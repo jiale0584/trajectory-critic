@@ -1,0 +1,6 @@
+{
+  "error_type": "RuntimeError",
+  "error": "old snapshot copy failed",
+  "elapsed_seconds": 5.514915249310434,
+  "gpu_acceptance": false
+}

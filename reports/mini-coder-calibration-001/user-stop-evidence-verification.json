@@ -1,0 +1,10 @@
+{
+  "members_verified": 2059,
+  "uncompressed_payload_bytes": 933124331,
+  "gzip_crc_verified": true,
+  "archive_sha256": "9e2d55ed8950f50b6d9768360e3ff53eebba66fb75901a5400bfaf6cc0674234",
+  "archive_bytes": 71282819,
+  "completed_records_unchanged": true,
+  "secrets_scan_matches": [],
+  "status": "user_cancelled"
+}

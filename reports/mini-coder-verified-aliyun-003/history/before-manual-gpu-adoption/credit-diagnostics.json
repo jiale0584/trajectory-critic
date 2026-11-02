@@ -1,0 +1,289 @@
+{
+  "epoch": 1793255235.5440052,
+  "training_steps": 0,
+  "verified_frozen_tasks": 12,
+  "verified_valid_scored": 4,
+  "verified_successes": 2,
+  "verified_success_rate": null,
+  "targeted_sympy": {
+    "sympy__sympy-12481": {
+      "new_seeds_frozen": 8,
+      "new_valid": 0,
+      "new_successes": 0,
+      "new_failures": 0,
+      "new_unscored": 8,
+      "new_rewards": [],
+      "new_only_mixed_rewards": false,
+      "historical_reward": 1,
+      "with_historical_mixed_rewards": false,
+      "new_only_A_E": [],
+      "new_only_nonzero_A_E": 0
+    },
+    "sympy__sympy-23950": {
+      "new_seeds_frozen": 8,
+      "new_valid": 0,
+      "new_successes": 0,
+      "new_failures": 0,
+      "new_unscored": 8,
+      "new_rewards": [],
+      "new_only_mixed_rewards": false,
+      "historical_reward": 1,
+      "with_historical_mixed_rewards": false,
+      "new_only_A_E": [],
+      "new_only_nonzero_A_E": 0
+    }
+  },
+  "same_task_mixed_groups_new_only": 0,
+  "same_task_mixed_groups_with_selected_history": 0,
+  "decisions_audited": 0,
+  "repository_projection_repeats": {
+    "groups": 0,
+    "repeat_groups": 0,
+    "repeat_decisions": 0,
+    "repeat_decision_fraction": null,
+    "cross_rollout_groups": 0,
+    "different_action_groups": 0,
+    "different_action_and_return_groups": 0
+  },
+  "visible_decision_context_repeats": {
+    "groups": 0,
+    "repeat_groups": 0,
+    "repeat_decisions": 0,
+    "repeat_decision_fraction": null,
+    "cross_rollout_groups": 0,
+    "different_action_groups": 0,
+    "different_action_and_return_groups": 0
+  },
+  "complete_state_including_rng_repeats": {
+    "groups": 0,
+    "repeat_groups": 0,
+    "repeat_decisions": 0,
+    "repeat_decision_fraction": null,
+    "cross_rollout_groups": 0,
+    "different_action_groups": 0,
+    "different_action_and_return_groups": 0
+  },
+  "repository_projection_groups_with_different_decision_contexts": 0,
+  "GiGPO_repository_projection_A_S": {
+    "decisions": 0,
+    "nonzero": 0,
+    "nonzero_fraction": null,
+    "scope": "observational projection diagnostic only; not certified full-state local action value or controlled supervision"
+  },
+  "GiGPO_noninitial_repository_projection_A_S": {
+    "decisions": 0,
+    "nonzero": 0,
+    "nonzero_fraction": null,
+    "scope": "observational projection diagnostic only; not certified full-state local action value or controlled supervision"
+  },
+  "GiGPO_decision_context_A_S": {
+    "decisions": 0,
+    "nonzero": 0,
+    "nonzero_fraction": null,
+    "scope": "observational projection diagnostic only; not certified full-state local action value or controlled supervision"
+  },
+  "strict_full_environment_equivalence_groups_certified": 0,
+  "GiGPO_strict_local_nonzero_ratio": null,
+  "GiGPO_reason": "Repository projections do not certify complete OS/process/environment equality; no controlled local-return labels collected.",
+  "RTMC_controlled_state_action_branches": 0,
+  "RTMC_observational_candidate_groups": 0,
+  "continuation_candidates": [],
+  "rows": [
+    {
+      "run_id": "resume-matplotlib__matplotlib-25122",
+      "task_id": "matplotlib__matplotlib-25122",
+      "seed": 1585027319,
+      "cohort": "verified_remaining_eight",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "resume-matplotlib__matplotlib-14623",
+      "task_id": "matplotlib__matplotlib-14623",
+      "seed": 2132970806,
+      "cohort": "verified_remaining_eight",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "resume-scikit-learn__scikit-learn-26194",
+      "task_id": "scikit-learn__scikit-learn-26194",
+      "seed": 2703032665,
+      "cohort": "verified_remaining_eight",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "resume-scikit-learn__scikit-learn-14894",
+      "task_id": "scikit-learn__scikit-learn-14894",
+      "seed": 1261581923,
+      "cohort": "verified_remaining_eight",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "resume-psf__requests-1724",
+      "task_id": "psf__requests-1724",
+      "seed": 3236471522,
+      "cohort": "verified_remaining_eight",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "resume-psf__requests-6028",
+      "task_id": "psf__requests-6028",
+      "seed": 3820576259,
+      "cohort": "verified_remaining_eight",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "resume-pytest-dev__pytest-7324",
+      "task_id": "pytest-dev__pytest-7324",
+      "seed": 3416584140,
+      "cohort": "verified_remaining_eight",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "resume-pytest-dev__pytest-6202",
+      "task_id": "pytest-dev__pytest-6202",
+      "seed": 2412647570,
+      "cohort": "verified_remaining_eight",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-1-seed-01",
+      "task_id": "sympy__sympy-12481",
+      "seed": 2026103001,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-1-seed-02",
+      "task_id": "sympy__sympy-12481",
+      "seed": 2026103002,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-1-seed-03",
+      "task_id": "sympy__sympy-12481",
+      "seed": 2026103003,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-1-seed-04",
+      "task_id": "sympy__sympy-12481",
+      "seed": 2026103004,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-1-seed-05",
+      "task_id": "sympy__sympy-12481",
+      "seed": 2026103005,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-1-seed-06",
+      "task_id": "sympy__sympy-12481",
+      "seed": 2026103006,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-1-seed-07",
+      "task_id": "sympy__sympy-12481",
+      "seed": 2026103007,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-1-seed-08",
+      "task_id": "sympy__sympy-12481",
+      "seed": 2026103008,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-2-seed-01",
+      "task_id": "sympy__sympy-23950",
+      "seed": 2026103009,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-2-seed-02",
+      "task_id": "sympy__sympy-23950",
+      "seed": 2026103010,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-2-seed-03",
+      "task_id": "sympy__sympy-23950",
+      "seed": 2026103011,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-2-seed-04",
+      "task_id": "sympy__sympy-23950",
+      "seed": 2026103012,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-2-seed-05",
+      "task_id": "sympy__sympy-23950",
+      "seed": 2026103013,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-2-seed-06",
+      "task_id": "sympy__sympy-23950",
+      "seed": 2026103014,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-2-seed-07",
+      "task_id": "sympy__sympy-23950",
+      "seed": 2026103015,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    },
+    {
+      "run_id": "sympy-2-seed-08",
+      "task_id": "sympy__sympy-23950",
+      "seed": 2026103016,
+      "cohort": "targeted_sympy_multiseed",
+      "reward": null,
+      "status": "not_started"
+    }
+  ],
+  "advantage_formula": "R - within-task mean(R), new cohort only",
+  "advantage_reference_sha256": "562329eb37283a3c220bb8b6d5b9a8a5be68f13a531e76b76d269c0bd2bf0acd",
+  "next_step": "\u5148\u5b8c\u6210\u6709\u6548\u591a Seed \u6570\u636e\uff0f\u5efa\u7acb\u53ef\u6062\u590d\u5171\u540c\u4e2d\u95f4\u72b6\u6001\uff0c\u518d\u5b89\u6392\u6700\u5c0f\u53d7\u63a7 Continuation\uff1b\u5f53\u524d\u4e0d\u4ee5\u96f6\u4f18\u52bf\u6216\u7f3a\u5931\u6570\u636e\u542f\u52a8\u8bad\u7ec3",
+  "automatic_continuation_or_training_started": false
+}

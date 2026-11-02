@@ -1,0 +1,564 @@
+{
+  "scope": "Existing metadata/results only; no model evaluation or raw-evidence rehash.",
+  "historical": {
+    "continuations": 855,
+    "recorded_states": 565,
+    "recorded_environment_checkpoints": 564,
+    "tasks": 25,
+    "repositories": 10,
+    "states_with_mixed_observed_labels": 84,
+    "mixed_label_tasks": 11,
+    "mixed_label_repositories": 8,
+    "mixed_label_states_without_selected_different_action_pair": [
+      "190a13e4f75ffc0130246610b8b3ac9a98100064f9096d4986cc6154dab7e4b0",
+      "2876bbc44b851178ba86130818896efdba47ca2c7b43b935fb44798b3479f75f"
+    ],
+    "unpaired_mixed_state_details": [
+      {
+        "state_id": "190a13e4f75ffc0130246610b8b3ac9a98100064f9096d4986cc6154dab7e4b0",
+        "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+        "distinct_action_ids": 1,
+        "members": [
+          {
+            "sample_id": "4462d7b7b1e6c831fdc0f079af9a9c54343198697f89512f908b76145bbbb2dc",
+            "action_id": "3fca5aed310158efd93167a470dbe68ff2f5bead328bf30405745a4e100732e7",
+            "label": 0
+          },
+          {
+            "sample_id": "9a2c5812f3a17118325e5a981fbe670e5ed0b1a77d8d40112ff715f1b3c5ef11",
+            "action_id": "3fca5aed310158efd93167a470dbe68ff2f5bead328bf30405745a4e100732e7",
+            "label": 1
+          }
+        ]
+      },
+      {
+        "state_id": "2876bbc44b851178ba86130818896efdba47ca2c7b43b935fb44798b3479f75f",
+        "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+        "distinct_action_ids": 1,
+        "members": [
+          {
+            "sample_id": "6015b13731333a05a78a1217702fbc9f15b0f61593f1128bae262683cc7d8534",
+            "action_id": "52d42d8a1fb9a947fe712de7d593b7f42ee5414825fc1b9085ab2c539470e6cb",
+            "label": 1
+          },
+          {
+            "sample_id": "e5d78e55abafa32c30d995613cd3c4b597d16dcd63193fb4e7324f14f4bf519c",
+            "action_id": "52d42d8a1fb9a947fe712de7d593b7f42ee5414825fc1b9085ab2c539470e6cb",
+            "label": 1
+          },
+          {
+            "sample_id": "15634b6dba223b7e9aec303b868cb05f63c4a5ebf161eb492e709f63f088e634",
+            "action_id": "52d42d8a1fb9a947fe712de7d593b7f42ee5414825fc1b9085ab2c539470e6cb",
+            "label": 1
+          },
+          {
+            "sample_id": "21fb81574ee84ba6cd77e7294711ec72fd6f918a9897e79314708e359ae2ea0a",
+            "action_id": "52d42d8a1fb9a947fe712de7d593b7f42ee5414825fc1b9085ab2c539470e6cb",
+            "label": 0
+          }
+        ]
+      }
+    ],
+    "record_matched_different_executable_action_pairs": 82,
+    "fully_controlled_confirmed_pairs": 0,
+    "fully_controlled_zero_means_unconfirmed_not_proven_invalid": true,
+    "selected_action_kind_counts": {
+      "inspection_only": 81,
+      "scratch_reproducer": 1
+    },
+    "pair_splits": {
+      "train": {
+        "continuations": 543,
+        "paired_states": 52,
+        "paired_tasks": 7,
+        "paired_repositories": 4,
+        "paired_parents": 25,
+        "substantive_information_actions": 29,
+        "fully_controlled_confirmed_pairs": 0
+      },
+      "validation": {
+        "continuations": 120,
+        "paired_states": 21,
+        "paired_tasks": 2,
+        "paired_repositories": 2,
+        "paired_parents": 10,
+        "substantive_information_actions": 9,
+        "fully_controlled_confirmed_pairs": 0
+      },
+      "test": {
+        "continuations": 192,
+        "paired_states": 9,
+        "paired_tasks": 2,
+        "paired_repositories": 2,
+        "paired_parents": 6,
+        "substantive_information_actions": 4,
+        "fully_controlled_confirmed_pairs": 0
+      }
+    },
+    "identifier_overlap_recount": {
+      "train__validation": {
+        "task_id": 0,
+        "repository": 0,
+        "parent_run_id": 0,
+        "checkpoint_fingerprint": 0,
+        "state_id": 0
+      },
+      "train__test": {
+        "task_id": 0,
+        "repository": 0,
+        "parent_run_id": 0,
+        "checkpoint_fingerprint": 0,
+        "state_id": 0
+      },
+      "validation__test": {
+        "task_id": 0,
+        "repository": 0,
+        "parent_run_id": 0,
+        "checkpoint_fingerprint": 0,
+        "state_id": 0
+      }
+    },
+    "existing_full_evidence_leakage_audit_reused": {
+      "task_id": 0,
+      "repository": 0,
+      "parent_run_id": 0,
+      "checkpoint_fingerprint": 0,
+      "state_id": 0,
+      "trace": 0,
+      "task_prompt": 0,
+      "nonempty_patch": 0
+    },
+    "tasks_with_pairs": [
+      {
+        "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+        "repository": "ansible__ansible",
+        "split": "train",
+        "states": 6,
+        "recorded_issue_title": "## Title: No option to control multipart encoding type in URI module",
+        "success_patch_paths": [
+          "lib/ansible/module_utils/urls.py"
+        ]
+      },
+      {
+        "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+        "repository": "ansible__ansible",
+        "split": "train",
+        "states": 1,
+        "recorded_issue_title": "",
+        "success_patch_paths": [
+          "lib/ansible/module_utils/common/file.py"
+        ]
+      },
+      {
+        "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+        "repository": "ansible__ansible",
+        "split": "train",
+        "states": 10,
+        "recorded_issue_title": "",
+        "success_patch_paths": [
+          "lib/ansible/playbook/play.py"
+        ]
+      },
+      {
+        "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+        "repository": "element-hq__element-web",
+        "split": "train",
+        "states": 16,
+        "recorded_issue_title": "## Title: Integration settings appear in the wrong location and toggle does not work properly",
+        "success_patch_paths": [
+          "src/components/views/settings/SetIntegrationManager.tsx",
+          "src/components/views/settings/tabs/user/GeneralUserSettingsTab.tsx",
+          "src/components/views/settings/tabs/user/SecurityUserSettingsTab.tsx",
+          "test/components/views/settings/SetIntegrationManager-test.tsx",
+          "test/components/views/settings/SetIntegrationManager-verify-test.tsx",
+          "test/components/views/settings/tabs/user/SecurityUserSettingsTab-integration-test.tsx"
+        ]
+      },
+      {
+        "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+        "repository": "element-hq__element-web",
+        "split": "train",
+        "states": 4,
+        "recorded_issue_title": "",
+        "success_patch_paths": [
+          "src/components/views/audio_messages/LiveRecordingWaveform.tsx",
+          "src/utils/FixedRollingArray.ts",
+          "src/voice/RecorderWorklet.ts",
+          "src/voice/consts.ts",
+          "test/utils/FixedRollingArray-test.ts",
+          "test/utils/FixedRollingArray-tmp-test.ts"
+        ]
+      },
+      {
+        "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+        "repository": "flipt-io__flipt",
+        "split": "train",
+        "states": 13,
+        "recorded_issue_title": "## Title: Authentication middleware does not support client tokens via cookies",
+        "success_patch_paths": [
+          "internal/server/auth/middleware.go",
+          "internal/server/auth/middleware_additional_test.go",
+          "internal/server/auth/zz_verify_middleware_test.go"
+        ]
+      },
+      {
+        "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+        "repository": "future-architect__vuls",
+        "split": "validation",
+        "states": 7,
+        "recorded_issue_title": "",
+        "success_patch_paths": [
+          "config/eol_fix_verify_test.go",
+          "config/eol_repro_test.go",
+          "config/os.go",
+          "config/os_test.go",
+          "config/zz_repro_test.go"
+        ]
+      },
+      {
+        "task_id": "instance_gravitational__teleport-b8fbb2d1e90ffcde88ed5fe9920015c1be075788-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+        "repository": "gravitational__teleport",
+        "split": "train",
+        "states": 2,
+        "recorded_issue_title": "# Title: mfa: failed registering multiple OTP devices",
+        "success_patch_paths": [
+          "lib/utils/prompt/stdin.go",
+          "lib/utils/prompt/stdin_tmp_test.go"
+        ]
+      },
+      {
+        "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+        "repository": "internetarchive__openlibrary",
+        "split": "validation",
+        "states": 14,
+        "recorded_issue_title": "",
+        "success_patch_paths": [
+          "openlibrary/catalog/add_book/__init__.py",
+          "openlibrary/catalog/add_book/tests/test_add_book.py"
+        ]
+      },
+      {
+        "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+        "repository": "navidrome__navidrome",
+        "split": "test",
+        "states": 7,
+        "recorded_issue_title": "## Title: `lastFMConstructor` does not set sensible defaults for API key",
+        "success_patch_paths": [
+          "core/agents/lastfm.go",
+          "core/agents/lastfm_defaults_repro_test.go",
+          "core/agents/lastfm_repro_test.go",
+          "core/agents/lastfm_test.go"
+        ]
+      },
+      {
+        "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+        "repository": "qutebrowser__qutebrowser",
+        "split": "test",
+        "states": 2,
+        "recorded_issue_title": "",
+        "success_patch_paths": [
+          "qutebrowser/utils/utils.py"
+        ]
+      }
+    ],
+    "state_action_repeat_groups": 6,
+    "conflicting_same_executable_action_groups": 3,
+    "source_combinations": {
+      "counterfactual-002 / historical": 70,
+      "historical / other_collected": 5,
+      "historical / historical": 7
+    },
+    "action_dependent_history_compression_pairs": 28
+  },
+  "controlled_batches": {
+    "001": {
+      "states": [
+        {
+          "state_id": "s00",
+          "task_id": "local3-bytes-boundary",
+          "anchor_sha256": "5fba71e281a6a20e1466b45f99e52ed885a0cf0d540654a18c271d91ad07f0d1",
+          "split": null,
+          "actions": [
+            {
+              "action_id": "ceea6c3485fd7c8280983e0c3ed6c234b5aacbe3692efe1a9b30f2b4d537398d",
+              "kind": "historical_actor_intervention",
+              "empirical_q": 1.0,
+              "n": 3
+            },
+            {
+              "action_id": "62f293073ff5697b1dd97085f410874c9c2ec6b27b58f72c3b664ef31dd46463",
+              "kind": "historical_actor_intervention",
+              "empirical_q": 0.0,
+              "n": 3
+            }
+          ],
+          "non_tied_pairs": 1,
+          "non_tied_pairs_excluding_reference": null
+        },
+        {
+          "state_id": "s01",
+          "task_id": "local3-singular-ss",
+          "anchor_sha256": "46eb7750089e5ad09cc5cb110238df7d81f1ca68941868185a65854030344125",
+          "split": null,
+          "actions": [
+            {
+              "action_id": "14c3d0c1223be031e463404c371f398ab3fd5ba1df67a0f99040666a35e064b9",
+              "kind": "historical_actor_intervention",
+              "empirical_q": 0.0,
+              "n": 3
+            },
+            {
+              "action_id": "d1070b714fe673303c90c504a50426b1dd52a38bd7bd5dc8d65153394f45cb36",
+              "kind": "historical_actor_intervention",
+              "empirical_q": 0.0,
+              "n": 3
+            }
+          ],
+          "non_tied_pairs": 0,
+          "non_tied_pairs_excluding_reference": null
+        },
+        {
+          "state_id": "s02",
+          "task_id": "local3-split-zero",
+          "anchor_sha256": "53dbd558c2f413c2b02e23903c071d70f44c86c25200c88062202cdcd690e09e",
+          "split": null,
+          "actions": [
+            {
+              "action_id": "3d29b6df1188fbc823d8aa2a9e018d2fa0bb227501991eb3ddebccd3b282fca0",
+              "kind": "historical_actor_intervention",
+              "empirical_q": 0.0,
+              "n": 3
+            },
+            {
+              "action_id": "df1ee48b03f58b8539d6135a51241ec1e403a472a2e904cde2fc2c8f3078b8b3",
+              "kind": "historical_actor_intervention",
+              "empirical_q": 0.0,
+              "n": 3
+            }
+          ],
+          "non_tied_pairs": 0,
+          "non_tied_pairs_excluding_reference": null
+        },
+        {
+          "state_id": "s03",
+          "task_id": "local3-bits-negative",
+          "anchor_sha256": "0fc6738e0f139b55e1d79912b39f4cd8b91c2b10f2fb100c67476b27faf93603",
+          "split": null,
+          "actions": [
+            {
+              "action_id": "f18d8f7bfbe15eb31268f36974e70b9003e4bfcad117c14e2241fd11e6808a20",
+              "kind": "historical_actor_intervention",
+              "empirical_q": 0.0,
+              "n": 3
+            },
+            {
+              "action_id": "a1c8571e601a2be18c3e442fad0b98f888c7ceaa4c3c5631279e1a9fb3e18d37",
+              "kind": "historical_actor_intervention",
+              "empirical_q": 0.0,
+              "n": 3
+            }
+          ],
+          "non_tied_pairs": 0,
+          "non_tied_pairs_excluding_reference": null
+        }
+      ],
+      "non_tied_states": 1,
+      "non_tied_pairs": 1,
+      "continuations": 24
+    },
+    "002": {
+      "states": [
+        {
+          "state_id": "s00",
+          "task_id": "local3-bytes-boundary",
+          "anchor_sha256": "f67ab0f8a01f592980ff6763f218697bf70282f2ca0ce69e209e0297f2eed3fa",
+          "split": "train",
+          "actions": [
+            {
+              "action_id": "02259d03a2251e912744b92a3024f19fe27568d30d0f77b24e7293f325406fdf",
+              "kind": "offline_semantic_mutation",
+              "empirical_q": 0.5,
+              "n": 2
+            },
+            {
+              "action_id": "88d93bc0e974ad741d45bf2a9acf5c280e94bd9ca48fc3e326259fdefd97ba53",
+              "kind": "upstream_reference",
+              "empirical_q": 1.0,
+              "n": 2
+            },
+            {
+              "action_id": "a2fb45e4eeaf1e3a1ab958c301fa2825928f0034ea7dfb3a9e72ff6541375b70",
+              "kind": "upstream_parent",
+              "empirical_q": 0.0,
+              "n": 2
+            }
+          ],
+          "non_tied_pairs": 3,
+          "non_tied_pairs_excluding_reference": 1
+        },
+        {
+          "state_id": "s01",
+          "task_id": "local3-singular-ss",
+          "anchor_sha256": "46eb7750089e5ad09cc5cb110238df7d81f1ca68941868185a65854030344125",
+          "split": "train",
+          "actions": [
+            {
+              "action_id": "6662716400dff784fa53a04423a5e86ea633ccca14204cb5e2829a4c70f9ef66",
+              "kind": "upstream_reference",
+              "empirical_q": 1.0,
+              "n": 2
+            },
+            {
+              "action_id": "b4e1e1e882cfcea1ec0b4d0720f3db3e58d11160b95a083aebe94f85444a74ad",
+              "kind": "offline_semantic_mutation",
+              "empirical_q": 0.5,
+              "n": 2
+            },
+            {
+              "action_id": "f76705bb3050e400a014598df5b4ade2d4dc423bf3589042495f6dabfcaf8f1a",
+              "kind": "upstream_parent",
+              "empirical_q": 0.0,
+              "n": 2
+            }
+          ],
+          "non_tied_pairs": 3,
+          "non_tied_pairs_excluding_reference": 1
+        },
+        {
+          "state_id": "s02",
+          "task_id": "local3-split-zero",
+          "anchor_sha256": "53dbd558c2f413c2b02e23903c071d70f44c86c25200c88062202cdcd690e09e",
+          "split": "test",
+          "actions": [
+            {
+              "action_id": "328b4406f6f8414c2f2d40ee42e86599e159b44f7b361cb0283cc8866928467b",
+              "kind": "upstream_parent",
+              "empirical_q": 0.0,
+              "n": 2
+            },
+            {
+              "action_id": "a0bea83d3c63591704cd91a57aa8ab0f1fab756702db5a2e35bb97820a84353d",
+              "kind": "offline_semantic_mutation",
+              "empirical_q": 0.0,
+              "n": 2
+            },
+            {
+              "action_id": "b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3",
+              "kind": "upstream_reference",
+              "empirical_q": 1.0,
+              "n": 2
+            }
+          ],
+          "non_tied_pairs": 2,
+          "non_tied_pairs_excluding_reference": 0
+        },
+        {
+          "state_id": "s03",
+          "task_id": "local3-bits-negative",
+          "anchor_sha256": "0fc6738e0f139b55e1d79912b39f4cd8b91c2b10f2fb100c67476b27faf93603",
+          "split": "dev",
+          "actions": [
+            {
+              "action_id": "102464a8f875cdda860d3ed3af301913a03790280b4a05bcb8b081b49404bbbd",
+              "kind": "upstream_parent",
+              "empirical_q": 0.0,
+              "n": 2
+            },
+            {
+              "action_id": "5c19cb53cec5f7c4eb6b49f1a4f135001c0e70bae579a2c5090cf52e1325fdd3",
+              "kind": "upstream_reference",
+              "empirical_q": 1.0,
+              "n": 2
+            },
+            {
+              "action_id": "6813b0780525e93085dfa7975db7206827b80c62dca075319e6a4fb6b3491fab",
+              "kind": "offline_semantic_mutation",
+              "empirical_q": 0.0,
+              "n": 2
+            }
+          ],
+          "non_tied_pairs": 2,
+          "non_tied_pairs_excluding_reference": 0
+        }
+      ],
+      "non_tied_states": 4,
+      "non_tied_pairs": 10,
+      "continuations": 24,
+      "splits": {
+        "train": {
+          "states": 2,
+          "tasks": 2,
+          "repositories": 1,
+          "non_tied_pairs": 6,
+          "non_tied_pairs_excluding_reference": 2
+        },
+        "dev": {
+          "states": 1,
+          "tasks": 1,
+          "repositories": 1,
+          "non_tied_pairs": 2,
+          "non_tied_pairs_excluding_reference": 0
+        },
+        "test": {
+          "states": 1,
+          "tasks": 1,
+          "repositories": 1,
+          "non_tied_pairs": 2,
+          "non_tied_pairs_excluding_reference": 0
+        }
+      }
+    }
+  },
+  "controlled_union": {
+    "distinct_full_anchors": 5,
+    "non_tied_full_anchors": 5,
+    "tasks": 4,
+    "repositories": 1,
+    "registered_within_batch_non_tied_pairs": 11,
+    "shared_anchors_across_batches": {
+      "46eb7750089e5ad09cc5cb110238df7d81f1ca68941868185a65854030344125": [
+        {
+          "batch": "001",
+          "state_id": "s01",
+          "task_id": "local3-singular-ss"
+        },
+        {
+          "batch": "002",
+          "state_id": "s01",
+          "task_id": "local3-singular-ss"
+        }
+      ],
+      "53dbd558c2f413c2b02e23903c071d70f44c86c25200c88062202cdcd690e09e": [
+        {
+          "batch": "001",
+          "state_id": "s02",
+          "task_id": "local3-split-zero"
+        },
+        {
+          "batch": "002",
+          "state_id": "s02",
+          "task_id": "local3-split-zero"
+        }
+      ],
+      "0fc6738e0f139b55e1d79912b39f4cd8b91c2b10f2fb100c67476b27faf93603": [
+        {
+          "batch": "001",
+          "state_id": "s03",
+          "task_id": "local3-bits-negative"
+        },
+        {
+          "batch": "002",
+          "state_id": "s03",
+          "task_id": "local3-bits-negative"
+        }
+      ]
+    },
+    "cross_batch_new_pairs_constructed": false
+  },
+  "decision": "NO-GO",
+  "next_BC_experiment": null,
+  "new_GPU_sessions": 0,
+  "new_rollouts": 0,
+  "new_models_trained_or_evaluated": 0,
+  "cold_storage_restored": false
+}

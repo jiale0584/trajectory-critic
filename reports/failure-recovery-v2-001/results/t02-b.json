@@ -1,0 +1,35 @@
+{
+  "status": "blocked",
+  "arm": "B",
+  "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+  "reward": null,
+  "error_type": "ContinuationFailure",
+  "error": "Canonical model patch export was not completed",
+  "stage": "artifact_retrieval_failure",
+  "partial": {},
+  "started_at_epoch": 1793109062.5026639,
+  "finished_at_epoch": 1793110757.8337102,
+  "paid_usage": {
+    "calls": 17,
+    "model_usd": 0.01313025,
+    "tokens": {
+      "input_tokens": 608871,
+      "cached_tokens": 576000,
+      "output_tokens": 10786
+    },
+    "tool_calls": 24,
+    "end_to_end_model_usd": 0.024880572,
+    "evidence": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/agent_state.json",
+    "evidence_sha256": "f5dffb0e63d99601b6f732f9cef54717ae208c82581a87844226edb1e1b1d1d6",
+    "scope": "observed model-response cost; repository snapshot incomplete; no terminal grade"
+  },
+  "prefix_matches": true,
+  "snapshot_export_attempt": {
+    "type": "FileNotFoundError",
+    "error": "[Errno 2] No such file or directory: '/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/manifest.json'"
+  },
+  "missing_final_snapshot_manifest": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/manifest.json",
+  "incomplete_archive": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/untracked.tar.gz",
+  "archive_check": "tar -tvzf returned 1: core expected 2248503296 bytes, truncated input",
+  "comparison_status": "retained in frozen 8-task admissions; excluded only from complete-case paired grading; reward remains null"
+}

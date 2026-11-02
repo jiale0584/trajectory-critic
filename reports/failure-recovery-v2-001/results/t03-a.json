@@ -1,0 +1,133 @@
+{
+  "status": "completed",
+  "arm": "A",
+  "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+  "repository": "flipt-io__flipt",
+  "reward": 0.0,
+  "summary": {
+    "branch_id": "t03-a",
+    "harbor_job": "tc-failure-recovery-v2-001-t03-a",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_flipt-io__flipt-524f277__YpZSBRN",
+    "first_resumed_api_call": 1,
+    "final_api_calls": 20,
+    "incremental_calls": 20,
+    "final_cost": 0.013436507999999996,
+    "incremental_cost": 0.013436507999999996,
+    "first_effective_modification": null,
+    "first_nonempty_checkpoint_patch": null,
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": null,
+    "timing": {
+      "rollout_wall_seconds": 522.8378855411429,
+      "restore_seconds": null,
+      "agent_seconds": 104.931815726,
+      "model_seconds": 43.275946960999995,
+      "tool_seconds": 61.50300049300002,
+      "patch_export_seconds": 0.09218687494285405,
+      "sandbox_and_harbor_overhead_seconds": 417.8138829402001,
+      "regrade_wall_seconds": 131.59883970790543,
+      "checkpoint_seconds": 0.0,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 522.8361076661386,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 520.112691,
+            "sandbox_create_ready_seconds": 318.413732,
+            "agent_setup_seconds": 2.710676,
+            "agent_execution_seconds": 116.188493,
+            "verifier_seconds": 82.089273,
+            "harbor_unattributed_seconds": 0.7105170000000953,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 131.59692725003697,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 129.830168,
+            "sandbox_create_ready_seconds": 1.837977,
+            "agent_setup_seconds": 7.9e-05,
+            "agent_execution_seconds": 0.28739,
+            "verifier_seconds": 127.245675,
+            "harbor_unattributed_seconds": 0.4590469999999698,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/roots/t03-a/root.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t03-a/instance_flipt-io__flipt-524f277__YpZSBRN/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t03-a-regrade",
+  "prefix_matches": true,
+  "tool_calls": 33,
+  "appended_cost": {
+    "model_usd": 0.013436507999999996,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.04253838714118815,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108381.669642,
+  "finished_at_epoch": 1793109036.101281,
+  "new_process_events": [
+    {
+      "message": 34,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"package common\\n\\nimport (\\n\\t\\\"encoding/base64\\\"\\n\\t\\\"encoding/json\\\"\\n\\n\\t\\\"go.flipt.io/flipt/errors\\\"\\n\\t\\\"go.uber.org/zap\\\"\\n)\\n\\n// decodePageToken is a utility function which determines the `PageToken` based on\\n// input.\\nfunc decodePageToken(logger *zap.Logger, pageToken string) (PageToken, error) {\\n\\tvar token PageToken\\n\\n\\ttok, err := base64.StdEncoding.DecodeString(pageToken)\\n\\tif err != nil {\\n\\t\\tlogger.Warn(\\\"invalid page token provided\\\", zap.Error(err))\\n\\t\\treturn token, errors.ErrInvalidf(\\\"pageToken is not valid: %q\\\", pageToken)\\n\\t}\\n\\n"
+    },
+    {
+      "message": 47,
+      "kind": "test_command"
+    },
+    {
+      "message": 48,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 go test ./internal/ext ./internal/storage/fs ./internal/storage/sql/common ./internal/server ./internal/cue 2\\u003e\\u00261 | tail -80\\u0027 timed out after 30 seconds\"\n}"
+    },
+    {
+      "message": 49,
+      "kind": "test_command"
+    },
+    {
+      "message": 50,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 go test ./internal/ext 2\\u003e\\u00261 | tail -80\\u0027 timed out after 30 seconds\"\n}"
+    }
+  ]
+}

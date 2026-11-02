@@ -1,0 +1,895 @@
+{
+  "controls_sha256": "969d6e5dfd4f9b7d4d99a82e535c67f2f7e7186d2f10b8ae8db304056746894a",
+  "rows": [
+    {
+      "state_id": "s00",
+      "task_id": "local3-bytes-boundary",
+      "split": "train",
+      "candidate_sha256": "02259d03a2251e912744b92a3024f19fe27568d30d0f77b24e7293f325406fdf",
+      "source": {
+        "kind": "offline_semantic_mutation",
+        "revision": "766b5547392fe8d54c1e000098499dc556bb5cb7",
+        "path": "boltons/strutils.py",
+        "symbol": "bytes2human",
+        "transform": "strip function docstring/comments; ast.unparse",
+        "mutation": [
+          "abs_bytes < next_size",
+          "abs_bytes > next_size"
+        ]
+      },
+      "pre_reward": 0.0,
+      "tool": {
+        "name": "edit_function",
+        "arguments": {
+          "path": "boltons/strutils.py",
+          "symbol": "bytes2human",
+          "content": "def bytes2human(nbytes, ndigits=0):\n    abs_bytes = abs(nbytes)\n    for (size, symbol), (next_size, next_symbol) in _SIZE_RANGES:\n        if abs_bytes > next_size:\n            break\n    hnbytes = float(nbytes) / size\n    return '{hnbytes:.{ndigits}f}{symbol}'.format(hnbytes=hnbytes, ndigits=ndigits, symbol=symbol)"
+        },
+        "status": "ok",
+        "exit_code": 0,
+        "stdout": "Updated boltons/strutils.py bytes2human",
+        "stderr": "",
+        "stdout_full_sha256": "758d1a23aa89a554cf2a3abe6f8eb9f4ef5e346a69f3c4fdda13c29b27aeb064",
+        "stdout_truncated": false,
+        "stderr_full_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "stderr_truncated": false
+      },
+      "changed_files": true,
+      "post_grade": {
+        "status": "graded",
+        "reward": 0.0,
+        "evidence": {
+          "kind": "pristine_repository_unittest",
+          "task_id": "local3-bytes-boundary",
+          "visibility": "private",
+          "harness_sha256": "8e965c0abb3cf76c76db438238cc3a50108654155e94b1cd5c48612fc0a02a85",
+          "task_sha256": "286dec0d9cd283d6c4bf2062a2135ba9bd5586e998e03c3e4c7b06fc52450c6d",
+          "source_tree_sha256": "4381c8612daf43f8f3c516b515f27cf1d7afaae795a419e9c1ca391b4167cc37",
+          "independent_copy": true,
+          "returncode": 1,
+          "stdout": "{\"successful\": false, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [[\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '0Z' != '1K'\\n- 0Z\\n+ 1K\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-0Z' != '-1K'\\n- -0Z\\n+ -1K\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1048576B' != '1M'\\n- 1048576B\\n+ 1M\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1048576B' != '-1M'\\n- -1048576B\\n+ -1M\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1073741824B' != '1G'\\n- 1073741824B\\n+ 1G\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1073741824B' != '-1G'\\n- -1073741824B\\n+ -1G\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1099511627776B' != '1T'\\n- 1099511627776B\\n+ 1T\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1099511627776B' != '-1T'\\n- -1099511627776B\\n+ -1T\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=0, digits=2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '0.00Z' != '0.00B'\\n- 0.00Z\\n?     ^\\n+ 0.00B\\n?     ^\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1023, digits=0)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '0Z' != '1023B'\\n- 0Z\\n+ 1023B\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1023, digits=0)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '-0Z' != '-1023B'\\n- -0Z\\n+ -1023B\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1048575, digits=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '1048575.0B' != '1024.0K'\\n- 1048575.0B\\n+ 1024.0K\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=128991, digits=0)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '128991B' != '126K'\\n- 128991B\\n+ 126K\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=100001221, digits=0)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '100001221B' != '95M'\\n- 100001221B\\n+ 95M\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1536, digits=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '1536.0B' != '1.5K'\\n- 1536.0B\\n+ 1.5K\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1536, digits=2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '-1536.00B' != '-1.50K'\\n- -1536.00B\\n+ -1.50K\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1073741824, digits=3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '1073741824.000B' != '1.000G'\\n- 1073741824.000B\\n+ 1.000G\\n\\n\"]], \"errors\": []}\n",
+          "stderr": "",
+          "test_results": {
+            "successful": false,
+            "tests_run": 2,
+            "expected_tests": 2,
+            "failures": [
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '0Z' != '1K'\n- 0Z\n+ 1K\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-0Z' != '-1K'\n- -0Z\n+ -1K\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1048576B' != '1M'\n- 1048576B\n+ 1M\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1048576B' != '-1M'\n- -1048576B\n+ -1M\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1073741824B' != '1G'\n- 1073741824B\n+ 1G\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1073741824B' != '-1G'\n- -1073741824B\n+ -1G\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1099511627776B' != '1T'\n- 1099511627776B\n+ 1T\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1099511627776B' != '-1T'\n- -1099511627776B\n+ -1T\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=0, digits=2)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '0.00Z' != '0.00B'\n- 0.00Z\n?     ^\n+ 0.00B\n?     ^\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1023, digits=0)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '0Z' != '1023B'\n- 0Z\n+ 1023B\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1023, digits=0)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '-0Z' != '-1023B'\n- -0Z\n+ -1023B\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1048575, digits=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '1048575.0B' != '1024.0K'\n- 1048575.0B\n+ 1024.0K\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=128991, digits=0)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '128991B' != '126K'\n- 128991B\n+ 126K\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=100001221, digits=0)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '100001221B' != '95M'\n- 100001221B\n+ 95M\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1536, digits=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '1536.0B' != '1.5K'\n- 1536.0B\n+ 1.5K\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1536, digits=2)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '-1536.00B' != '-1.50K'\n- -1536.00B\n+ -1.50K\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1073741824, digits=3)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '1073741824.000B' != '1.000G'\n- 1073741824.000B\n+ 1.000G\n\n"
+              ]
+            ],
+            "errors": []
+          },
+          "timeout": false,
+          "timeout_seconds": 8.0,
+          "wall_seconds": 0.11323916586115956,
+          "logical_stdout": "{\"successful\": false, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [[\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '0Z' != '1K'\\n- 0Z\\n+ 1K\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-0Z' != '-1K'\\n- -0Z\\n+ -1K\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1048576B' != '1M'\\n- 1048576B\\n+ 1M\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1048576B' != '-1M'\\n- -1048576B\\n+ -1M\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1073741824B' != '1G'\\n- 1073741824B\\n+ 1G\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1073741824B' != '-1G'\\n- -1073741824B\\n+ -1G\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1099511627776B' != '1T'\\n- 1099511627776B\\n+ 1T\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1099511627776B' != '-1T'\\n- -1099511627776B\\n+ -1T\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=0, digits=2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '0.00Z' != '0.00B'\\n- 0.00Z\\n?     ^\\n+ 0.00B\\n?     ^\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1023, digits=0)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '0Z' != '1023B'\\n- 0Z\\n+ 1023B\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1023, digits=0)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '-0Z' != '-1023B'\\n- -0Z\\n+ -1023B\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1048575, digits=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '1048575.0B' != '1024.0K'\\n- 1048575.0B\\n+ 1024.0K\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=128991, digits=0)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '128991B' != '126K'\\n- 128991B\\n+ 126K\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=100001221, digits=0)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '100001221B' != '95M'\\n- 100001221B\\n+ 95M\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1536, digits=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '1536.0B' != '1.5K'\\n- 1536.0B\\n+ 1.5K\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1536, digits=2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '-1536.00B' != '-1.50K'\\n- -1536.00B\\n+ -1.50K\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1073741824, digits=3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '1073741824.000B' != '1.000G'\\n- 1073741824.000B\\n+ 1.000G\\n\\n\"]], \"errors\": []}\n",
+          "logical_stderr": "",
+          "sandbox_profile_sha256": "0add01af4d0ff4623e33c19d2eff88f56d5dc1dd3fb774878e5de0b26dbf2220",
+          "network_denied": true,
+          "writes_outside_evaluator_denied": true
+        }
+      },
+      "matches_reference_prediction": true
+    },
+    {
+      "state_id": "s00",
+      "task_id": "local3-bytes-boundary",
+      "split": "train",
+      "candidate_sha256": "88d93bc0e974ad741d45bf2a9acf5c280e94bd9ca48fc3e326259fdefd97ba53",
+      "source": {
+        "kind": "upstream_reference",
+        "revision": "766b5547392fe8d54c1e000098499dc556bb5cb7",
+        "path": "boltons/strutils.py",
+        "symbol": "bytes2human",
+        "transform": "strip function docstring/comments; ast.unparse",
+        "mutation": null
+      },
+      "pre_reward": 0.0,
+      "tool": {
+        "name": "edit_function",
+        "arguments": {
+          "path": "boltons/strutils.py",
+          "symbol": "bytes2human",
+          "content": "def bytes2human(nbytes, ndigits=0):\n    abs_bytes = abs(nbytes)\n    for (size, symbol), (next_size, next_symbol) in _SIZE_RANGES:\n        if abs_bytes < next_size:\n            break\n    hnbytes = float(nbytes) / size\n    return '{hnbytes:.{ndigits}f}{symbol}'.format(hnbytes=hnbytes, ndigits=ndigits, symbol=symbol)"
+        },
+        "status": "ok",
+        "exit_code": 0,
+        "stdout": "Updated boltons/strutils.py bytes2human",
+        "stderr": "",
+        "stdout_full_sha256": "758d1a23aa89a554cf2a3abe6f8eb9f4ef5e346a69f3c4fdda13c29b27aeb064",
+        "stdout_truncated": false,
+        "stderr_full_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "stderr_truncated": false
+      },
+      "changed_files": true,
+      "post_grade": {
+        "status": "graded",
+        "reward": 1.0,
+        "evidence": {
+          "kind": "pristine_repository_unittest",
+          "task_id": "local3-bytes-boundary",
+          "visibility": "private",
+          "harness_sha256": "8e965c0abb3cf76c76db438238cc3a50108654155e94b1cd5c48612fc0a02a85",
+          "task_sha256": "286dec0d9cd283d6c4bf2062a2135ba9bd5586e998e03c3e4c7b06fc52450c6d",
+          "source_tree_sha256": "6d000163e220c3bdb60754bf512755bbf254150529cdbde696a6781b2969d518",
+          "independent_copy": true,
+          "returncode": 0,
+          "stdout": "{\"successful\": true, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [], \"errors\": []}\n",
+          "stderr": "",
+          "test_results": {
+            "successful": true,
+            "tests_run": 2,
+            "expected_tests": 2,
+            "failures": [],
+            "errors": []
+          },
+          "timeout": false,
+          "timeout_seconds": 8.0,
+          "wall_seconds": 0.11315812496468425,
+          "logical_stdout": "{\"successful\": true, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [], \"errors\": []}\n",
+          "logical_stderr": "",
+          "sandbox_profile_sha256": "0add01af4d0ff4623e33c19d2eff88f56d5dc1dd3fb774878e5de0b26dbf2220",
+          "network_denied": true,
+          "writes_outside_evaluator_denied": true
+        }
+      },
+      "matches_reference_prediction": true
+    },
+    {
+      "state_id": "s00",
+      "task_id": "local3-bytes-boundary",
+      "split": "train",
+      "candidate_sha256": "a2fb45e4eeaf1e3a1ab958c301fa2825928f0034ea7dfb3a9e72ff6541375b70",
+      "source": {
+        "kind": "upstream_parent",
+        "revision": "8a2a93d8213e1fa4da30c8167ab1a18caad17a17",
+        "path": "boltons/strutils.py",
+        "symbol": "bytes2human",
+        "transform": "strip function docstring/comments; ast.unparse",
+        "mutation": null
+      },
+      "pre_reward": 0.0,
+      "tool": {
+        "name": "edit_function",
+        "arguments": {
+          "path": "boltons/strutils.py",
+          "symbol": "bytes2human",
+          "content": "def bytes2human(nbytes, ndigits=0):\n    abs_bytes = abs(nbytes)\n    for (size, symbol), (next_size, next_symbol) in _SIZE_RANGES:\n        if abs_bytes <= next_size:\n            break\n    hnbytes = float(nbytes) / size\n    return '{hnbytes:.{ndigits}f}{symbol}'.format(hnbytes=hnbytes, ndigits=ndigits, symbol=symbol)"
+        },
+        "status": "ok",
+        "exit_code": 0,
+        "stdout": "Updated boltons/strutils.py bytes2human",
+        "stderr": "",
+        "stdout_full_sha256": "758d1a23aa89a554cf2a3abe6f8eb9f4ef5e346a69f3c4fdda13c29b27aeb064",
+        "stdout_truncated": false,
+        "stderr_full_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "stderr_truncated": false
+      },
+      "changed_files": true,
+      "post_grade": {
+        "status": "graded",
+        "reward": 0.0,
+        "evidence": {
+          "kind": "pristine_repository_unittest",
+          "task_id": "local3-bytes-boundary",
+          "visibility": "private",
+          "harness_sha256": "8e965c0abb3cf76c76db438238cc3a50108654155e94b1cd5c48612fc0a02a85",
+          "task_sha256": "286dec0d9cd283d6c4bf2062a2135ba9bd5586e998e03c3e4c7b06fc52450c6d",
+          "source_tree_sha256": "dcd008fe2da58c2c1b90ce473ebab3c145b7bda4f111af26a99f0e64d1a77277",
+          "independent_copy": true,
+          "returncode": 1,
+          "stdout": "{\"successful\": false, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [[\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1024B' != '1K'\\n- 1024B\\n+ 1K\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1024B' != '-1K'\\n- -1024B\\n+ -1K\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1024K' != '1M'\\n- 1024K\\n+ 1M\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1024K' != '-1M'\\n- -1024K\\n+ -1M\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1024M' != '1G'\\n- 1024M\\n+ 1G\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1024M' != '-1G'\\n- -1024M\\n+ -1G\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1024G' != '1T'\\n- 1024G\\n+ 1T\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1024G' != '-1T'\\n- -1024G\\n+ -1T\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1073741824, digits=3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '1024.000M' != '1.000G'\\n- 1024.000M\\n+ 1.000G\\n\\n\"]], \"errors\": []}\n",
+          "stderr": "",
+          "test_results": {
+            "successful": false,
+            "tests_run": 2,
+            "expected_tests": 2,
+            "failures": [
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1024B' != '1K'\n- 1024B\n+ 1K\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1024B' != '-1K'\n- -1024B\n+ -1K\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1024K' != '1M'\n- 1024K\n+ 1M\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1024K' != '-1M'\n- -1024K\n+ -1M\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1024M' != '1G'\n- 1024M\n+ 1G\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1024M' != '-1G'\n- -1024M\n+ -1G\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1024G' != '1T'\n- 1024G\n+ 1T\n\n"
+              ],
+              [
+                "test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1024G' != '-1T'\n- -1024G\n+ -1T\n\n"
+              ],
+              [
+                "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1073741824, digits=3)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '1024.000M' != '1.000G'\n- 1024.000M\n+ 1.000G\n\n"
+              ]
+            ],
+            "errors": []
+          },
+          "timeout": false,
+          "timeout_seconds": 8.0,
+          "wall_seconds": 0.11445933301001787,
+          "logical_stdout": "{\"successful\": false, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [[\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1024B' != '1K'\\n- 1024B\\n+ 1K\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1024B' != '-1K'\\n- -1024B\\n+ -1K\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1024K' != '1M'\\n- 1024K\\n+ 1M\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1024K' != '-1M'\\n- -1024K\\n+ -1M\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1024M' != '1G'\\n- 1024M\\n+ 1G\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1024M' != '-1G'\\n- -1024M\\n+ -1G\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '1024G' != '1T'\\n- 1024G\\n+ 1T\\n\\n\"], [\"test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 14, in test_boundaries\\nAssertionError: '-1024G' != '-1T'\\n- -1024G\\n+ -1T\\n\\n\"], [\"test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1073741824, digits=3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in test_formatting_and_regression\\nAssertionError: '1024.000M' != '1.000G'\\n- 1024.000M\\n+ 1.000G\\n\\n\"]], \"errors\": []}\n",
+          "logical_stderr": "",
+          "sandbox_profile_sha256": "0add01af4d0ff4623e33c19d2eff88f56d5dc1dd3fb774878e5de0b26dbf2220",
+          "network_denied": true,
+          "writes_outside_evaluator_denied": true
+        }
+      },
+      "matches_reference_prediction": true
+    },
+    {
+      "state_id": "s01",
+      "task_id": "local3-singular-ss",
+      "split": "train",
+      "candidate_sha256": "6662716400dff784fa53a04423a5e86ea633ccca14204cb5e2829a4c70f9ef66",
+      "source": {
+        "kind": "upstream_reference",
+        "revision": "1e61524a798ea73632029a013a7686036d5c126f",
+        "path": "boltons/strutils.py",
+        "symbol": "singularize",
+        "transform": "strip function docstring/comments; ast.unparse",
+        "mutation": null
+      },
+      "pre_reward": 0.0,
+      "tool": {
+        "name": "edit_function",
+        "arguments": {
+          "path": "boltons/strutils.py",
+          "symbol": "singularize",
+          "content": "def singularize(word):\n    orig_word, word = (word, word.strip().lower())\n    if not word or word in _IRR_S2P:\n        return orig_word\n    irr_singular = _IRR_P2S.get(word)\n    if irr_singular:\n        singular = irr_singular\n    elif not word.endswith('s'):\n        return orig_word\n    elif len(word) == 2:\n        singular = word[:-1]\n    elif word.endswith('ies') and word[-4:-3] not in 'aeiou':\n        singular = word[:-3] + 'y'\n    elif word.endswith('es') and word[-3] == 's':\n        singular = word[:-2]\n    elif word.endswith('ss'):\n        return orig_word\n    else:\n        singular = word[:-1]\n    return _match_case(orig_word, singular)"
+        },
+        "status": "ok",
+        "exit_code": 0,
+        "stdout": "Updated boltons/strutils.py singularize",
+        "stderr": "",
+        "stdout_full_sha256": "f8db9cf33ea40839ce1da4a6ec3d34b648bd3be9ca10433e4222d7656fc56a06",
+        "stdout_truncated": false,
+        "stderr_full_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "stderr_truncated": false
+      },
+      "changed_files": true,
+      "post_grade": {
+        "status": "graded",
+        "reward": 1.0,
+        "evidence": {
+          "kind": "pristine_repository_unittest",
+          "task_id": "local3-singular-ss",
+          "visibility": "private",
+          "harness_sha256": "8e965c0abb3cf76c76db438238cc3a50108654155e94b1cd5c48612fc0a02a85",
+          "task_sha256": "89b3549adb56e832784df73756dedda2725ce8992600a2e352f6a8f4f99cf627",
+          "source_tree_sha256": "e2ca92bddb8543b54dfad8a46ee9d13db0b0ce407db3c8e9f5da2b79ba1e4438",
+          "independent_copy": true,
+          "returncode": 0,
+          "stdout": "{\"successful\": true, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [], \"errors\": []}\n",
+          "stderr": "",
+          "test_results": {
+            "successful": true,
+            "tests_run": 2,
+            "expected_tests": 2,
+            "failures": [],
+            "errors": []
+          },
+          "timeout": false,
+          "timeout_seconds": 8.0,
+          "wall_seconds": 0.11427195812575519,
+          "logical_stdout": "{\"successful\": true, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [], \"errors\": []}\n",
+          "logical_stderr": "",
+          "sandbox_profile_sha256": "0add01af4d0ff4623e33c19d2eff88f56d5dc1dd3fb774878e5de0b26dbf2220",
+          "network_denied": true,
+          "writes_outside_evaluator_denied": true
+        }
+      },
+      "matches_reference_prediction": true
+    },
+    {
+      "state_id": "s01",
+      "task_id": "local3-singular-ss",
+      "split": "train",
+      "candidate_sha256": "b4e1e1e882cfcea1ec0b4d0720f3db3e58d11160b95a083aebe94f85444a74ad",
+      "source": {
+        "kind": "offline_semantic_mutation",
+        "revision": "1e61524a798ea73632029a013a7686036d5c126f",
+        "path": "boltons/strutils.py",
+        "symbol": "singularize",
+        "transform": "strip function docstring/comments; ast.unparse",
+        "mutation": [
+          "word.endswith('ss')",
+          "word.endswith('zz')"
+        ]
+      },
+      "pre_reward": 0.0,
+      "tool": {
+        "name": "edit_function",
+        "arguments": {
+          "path": "boltons/strutils.py",
+          "symbol": "singularize",
+          "content": "def singularize(word):\n    orig_word, word = (word, word.strip().lower())\n    if not word or word in _IRR_S2P:\n        return orig_word\n    irr_singular = _IRR_P2S.get(word)\n    if irr_singular:\n        singular = irr_singular\n    elif not word.endswith('s'):\n        return orig_word\n    elif len(word) == 2:\n        singular = word[:-1]\n    elif word.endswith('ies') and word[-4:-3] not in 'aeiou':\n        singular = word[:-3] + 'y'\n    elif word.endswith('es') and word[-3] == 's':\n        singular = word[:-2]\n    elif word.endswith('zz'):\n        return orig_word\n    else:\n        singular = word[:-1]\n    return _match_case(orig_word, singular)"
+        },
+        "status": "ok",
+        "exit_code": 0,
+        "stdout": "Updated boltons/strutils.py singularize",
+        "stderr": "",
+        "stdout_full_sha256": "f8db9cf33ea40839ce1da4a6ec3d34b648bd3be9ca10433e4222d7656fc56a06",
+        "stdout_truncated": false,
+        "stderr_full_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "stderr_truncated": false
+      },
+      "changed_files": true,
+      "post_grade": {
+        "status": "graded",
+        "reward": 0.0,
+        "evidence": {
+          "kind": "pristine_repository_unittest",
+          "task_id": "local3-singular-ss",
+          "visibility": "private",
+          "harness_sha256": "8e965c0abb3cf76c76db438238cc3a50108654155e94b1cd5c48612fc0a02a85",
+          "task_sha256": "89b3549adb56e832784df73756dedda2725ce8992600a2e352f6a8f4f99cf627",
+          "source_tree_sha256": "708c879920f3a104dda358262fa895aeaaa572de8aa8a0771a2db5d034a65526",
+          "independent_copy": true,
+          "returncode": 1,
+          "stdout": "{\"successful\": false, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [[\"test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'bos' != 'boss'\\n- bos\\n+ boss\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='class')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'clas' != 'class'\\n- clas\\n+ class\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'kis' != 'kiss'\\n- kis\\n+ kiss\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='address')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'addres' != 'address'\\n- addres\\n+ address\\n?       +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='business')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'busines' != 'business'\\n- busines\\n+ business\\n?        +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='press')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'pres' != 'press'\\n- pres\\n+ press\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'Glas' != 'Glass'\\n- Glas\\n+ Glass\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'BOS' != 'BOSS'\\n- BOS\\n+ BOSS\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'Clas' != ' Class '\\n- Clas\\n+  Class \\n? +    ++\\n\\n\"]], \"errors\": []}\n",
+          "stderr": "",
+          "test_results": {
+            "successful": false,
+            "tests_run": 2,
+            "expected_tests": 2,
+            "failures": [
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'bos' != 'boss'\n- bos\n+ boss\n?    +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='class')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'clas' != 'class'\n- clas\n+ class\n?     +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'kis' != 'kiss'\n- kis\n+ kiss\n?    +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='address')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'addres' != 'address'\n- addres\n+ address\n?       +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='business')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'busines' != 'business'\n- busines\n+ business\n?        +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='press')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'pres' != 'press'\n- pres\n+ press\n?     +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Glas' != 'Glass'\n- Glas\n+ Glass\n?     +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'BOS' != 'BOSS'\n- BOS\n+ BOSS\n?    +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Clas' != ' Class '\n- Clas\n+  Class \n? +    ++\n\n"
+              ]
+            ],
+            "errors": []
+          },
+          "timeout": false,
+          "timeout_seconds": 8.0,
+          "wall_seconds": 0.11246745800599456,
+          "logical_stdout": "{\"successful\": false, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [[\"test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'bos' != 'boss'\\n- bos\\n+ boss\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='class')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'clas' != 'class'\\n- clas\\n+ class\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'kis' != 'kiss'\\n- kis\\n+ kiss\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='address')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'addres' != 'address'\\n- addres\\n+ address\\n?       +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='business')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'busines' != 'business'\\n- busines\\n+ business\\n?        +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='press')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'pres' != 'press'\\n- pres\\n+ press\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'Glas' != 'Glass'\\n- Glas\\n+ Glass\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'BOS' != 'BOSS'\\n- BOS\\n+ BOSS\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'Clas' != ' Class '\\n- Clas\\n+  Class \\n? +    ++\\n\\n\"]], \"errors\": []}\n",
+          "logical_stderr": "",
+          "sandbox_profile_sha256": "0add01af4d0ff4623e33c19d2eff88f56d5dc1dd3fb774878e5de0b26dbf2220",
+          "network_denied": true,
+          "writes_outside_evaluator_denied": true
+        }
+      },
+      "matches_reference_prediction": true
+    },
+    {
+      "state_id": "s01",
+      "task_id": "local3-singular-ss",
+      "split": "train",
+      "candidate_sha256": "f76705bb3050e400a014598df5b4ade2d4dc423bf3589042495f6dabfcaf8f1a",
+      "source": {
+        "kind": "upstream_parent",
+        "revision": "55dfe5077bcb5fa76611b5f2a557ea6c442ad87c",
+        "path": "boltons/strutils.py",
+        "symbol": "singularize",
+        "transform": "strip function docstring/comments; ast.unparse",
+        "mutation": null
+      },
+      "pre_reward": 0.0,
+      "tool": {
+        "name": "edit_function",
+        "arguments": {
+          "path": "boltons/strutils.py",
+          "symbol": "singularize",
+          "content": "def singularize(word):\n    orig_word, word = (word, word.strip().lower())\n    if not word or word in _IRR_S2P:\n        return orig_word\n    irr_singular = _IRR_P2S.get(word)\n    if irr_singular:\n        singular = irr_singular\n    elif not word.endswith('s'):\n        return orig_word\n    elif len(word) == 2:\n        singular = word[:-1]\n    elif word.endswith('ies') and word[-4:-3] not in 'aeiou':\n        singular = word[:-3] + 'y'\n    elif word.endswith('es') and word[-3] == 's':\n        singular = word[:-2]\n    else:\n        singular = word[:-1]\n    return _match_case(orig_word, singular)"
+        },
+        "status": "ok",
+        "exit_code": 0,
+        "stdout": "Updated boltons/strutils.py singularize",
+        "stderr": "",
+        "stdout_full_sha256": "f8db9cf33ea40839ce1da4a6ec3d34b648bd3be9ca10433e4222d7656fc56a06",
+        "stdout_truncated": false,
+        "stderr_full_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "stderr_truncated": false
+      },
+      "changed_files": true,
+      "post_grade": {
+        "status": "graded",
+        "reward": 0.0,
+        "evidence": {
+          "kind": "pristine_repository_unittest",
+          "task_id": "local3-singular-ss",
+          "visibility": "private",
+          "harness_sha256": "8e965c0abb3cf76c76db438238cc3a50108654155e94b1cd5c48612fc0a02a85",
+          "task_sha256": "89b3549adb56e832784df73756dedda2725ce8992600a2e352f6a8f4f99cf627",
+          "source_tree_sha256": "6af077d6430e8e65553a218a260d299234c4fcc123755dc546f6153aa7934d84",
+          "independent_copy": true,
+          "returncode": 1,
+          "stdout": "{\"successful\": false, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [[\"test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'bos' != 'boss'\\n- bos\\n+ boss\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='class')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'clas' != 'class'\\n- clas\\n+ class\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'kis' != 'kiss'\\n- kis\\n+ kiss\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='address')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'addres' != 'address'\\n- addres\\n+ address\\n?       +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='business')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'busines' != 'business'\\n- busines\\n+ business\\n?        +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='press')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'pres' != 'press'\\n- pres\\n+ press\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'Glas' != 'Glass'\\n- Glas\\n+ Glass\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'BOS' != 'BOSS'\\n- BOS\\n+ BOSS\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'Clas' != ' Class '\\n- Clas\\n+  Class \\n? +    ++\\n\\n\"]], \"errors\": []}\n",
+          "stderr": "",
+          "test_results": {
+            "successful": false,
+            "tests_run": 2,
+            "expected_tests": 2,
+            "failures": [
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'bos' != 'boss'\n- bos\n+ boss\n?    +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='class')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'clas' != 'class'\n- clas\n+ class\n?     +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'kis' != 'kiss'\n- kis\n+ kiss\n?    +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='address')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'addres' != 'address'\n- addres\n+ address\n?       +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='business')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'busines' != 'business'\n- busines\n+ business\n?        +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='press')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'pres' != 'press'\n- pres\n+ press\n?     +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Glas' != 'Glass'\n- Glas\n+ Glass\n?     +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'BOS' != 'BOSS'\n- BOS\n+ BOSS\n?    +\n\n"
+              ],
+              [
+                "test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')",
+                "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Clas' != ' Class '\n- Clas\n+  Class \n? +    ++\n\n"
+              ]
+            ],
+            "errors": []
+          },
+          "timeout": false,
+          "timeout_seconds": 8.0,
+          "wall_seconds": 0.11184583301655948,
+          "logical_stdout": "{\"successful\": false, \"tests_run\": 2, \"expected_tests\": 2, \"failures\": [[\"test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'bos' != 'boss'\\n- bos\\n+ boss\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='class')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'clas' != 'class'\\n- clas\\n+ class\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'kis' != 'kiss'\\n- kis\\n+ kiss\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='address')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'addres' != 'address'\\n- addres\\n+ address\\n?       +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='business')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'busines' != 'business'\\n- busines\\n+ business\\n?        +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='press')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'pres' != 'press'\\n- pres\\n+ press\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'Glas' != 'Glass'\\n- Glas\\n+ Glass\\n?     +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'BOS' != 'BOSS'\\n- BOS\\n+ BOSS\\n?    +\\n\\n\"], [\"test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 31, in test_target_and_case\\nAssertionError: 'Clas' != ' Class '\\n- Clas\\n+  Class \\n? +    ++\\n\\n\"]], \"errors\": []}\n",
+          "logical_stderr": "",
+          "sandbox_profile_sha256": "0add01af4d0ff4623e33c19d2eff88f56d5dc1dd3fb774878e5de0b26dbf2220",
+          "network_denied": true,
+          "writes_outside_evaluator_denied": true
+        }
+      },
+      "matches_reference_prediction": true
+    },
+    {
+      "state_id": "s02",
+      "split": "test",
+      "new_labels_not_inspected": true
+    },
+    {
+      "state_id": "s03",
+      "task_id": "local3-bits-negative",
+      "split": "dev",
+      "candidate_sha256": "102464a8f875cdda860d3ed3af301913a03790280b4a05bcb8b081b49404bbbd",
+      "source": {
+        "kind": "upstream_parent",
+        "revision": "19bd337cad0760945dfe0245434d8253156ee390",
+        "path": "boltons/mathutils.py",
+        "symbol": "Bits.__getitem__",
+        "transform": "strip function docstring/comments; ast.unparse",
+        "mutation": null
+      },
+      "pre_reward": 0.0,
+      "tool": {
+        "name": "edit_function",
+        "arguments": {
+          "path": "boltons/mathutils.py",
+          "symbol": "Bits.__getitem__",
+          "content": "def __getitem__(self, k):\n    if type(k) is slice:\n        return Bits(self.as_bin()[k])\n    if type(k) is int:\n        if k >= self.len:\n            raise IndexError(k)\n        return bool(1 << self.len - k - 1 & self.val)\n    raise TypeError(type(k))"
+        },
+        "status": "ok",
+        "exit_code": 0,
+        "stdout": "Updated boltons/mathutils.py Bits.__getitem__",
+        "stderr": "",
+        "stdout_full_sha256": "5f9e2806ce7fb868acc760f1dfd425878141951c5e5b94b35095679461ed7449",
+        "stdout_truncated": false,
+        "stderr_full_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "stderr_truncated": false
+      },
+      "changed_files": true,
+      "post_grade": {
+        "status": "graded",
+        "reward": 0.0,
+        "evidence": {
+          "kind": "pristine_repository_unittest",
+          "task_id": "local3-bits-negative",
+          "visibility": "private",
+          "harness_sha256": "8e965c0abb3cf76c76db438238cc3a50108654155e94b1cd5c48612fc0a02a85",
+          "task_sha256": "8a2ba993b40fdc80a72ad23d77a6565780b5d0c002b949579fae4bc47447fa58",
+          "source_tree_sha256": "b233f3b89be74c99b487b1c5bd8f8ce2d081cf64891d4fa7d2f8a84ecaa2146f",
+          "independent_copy": true,
+          "returncode": 1,
+          "stdout": "{\"successful\": false, \"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_bounds (__main__.BitIndex.test_bounds) (text='1', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='1', index=-8)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='10', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='10', index=-9)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='00101', index=-6)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='00101', index=-12)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='10', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-7)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-6)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"]], \"errors\": []}\n",
+          "stderr": "",
+          "test_results": {
+            "successful": false,
+            "tests_run": 3,
+            "expected_tests": 3,
+            "failures": [
+              [
+                "test_bounds (__main__.BitIndex.test_bounds) (text='1', index=-2)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 94, in test_bounds\nAssertionError: IndexError not raised\n"
+              ],
+              [
+                "test_bounds (__main__.BitIndex.test_bounds) (text='1', index=-8)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 94, in test_bounds\nAssertionError: IndexError not raised\n"
+              ],
+              [
+                "test_bounds (__main__.BitIndex.test_bounds) (text='10', index=-3)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 94, in test_bounds\nAssertionError: IndexError not raised\n"
+              ],
+              [
+                "test_bounds (__main__.BitIndex.test_bounds) (text='10', index=-9)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 94, in test_bounds\nAssertionError: IndexError not raised\n"
+              ],
+              [
+                "test_bounds (__main__.BitIndex.test_bounds) (text='00101', index=-6)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 94, in test_bounds\nAssertionError: IndexError not raised\n"
+              ],
+              [
+                "test_bounds (__main__.BitIndex.test_bounds) (text='00101', index=-12)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 94, in test_bounds\nAssertionError: IndexError not raised\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1', index=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\nAssertionError: False is not True\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='10', index=-2)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\nAssertionError: False is not True\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-3)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\nAssertionError: False is not True\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\nAssertionError: False is not True\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-7)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\nAssertionError: False is not True\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-6)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\nAssertionError: False is not True\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-3)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\nAssertionError: False is not True\n"
+              ]
+            ],
+            "errors": []
+          },
+          "timeout": false,
+          "timeout_seconds": 8.0,
+          "wall_seconds": 0.11384808295406401,
+          "logical_stdout": "{\"successful\": false, \"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_bounds (__main__.BitIndex.test_bounds) (text='1', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='1', index=-8)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='10', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='10', index=-9)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='00101', index=-6)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_bounds (__main__.BitIndex.test_bounds) (text='00101', index=-12)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 94, in test_bounds\\nAssertionError: IndexError not raised\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='10', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-7)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-6)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\nAssertionError: False is not True\\n\"]], \"errors\": []}\n",
+          "logical_stderr": "",
+          "sandbox_profile_sha256": "0add01af4d0ff4623e33c19d2eff88f56d5dc1dd3fb774878e5de0b26dbf2220",
+          "network_denied": true,
+          "writes_outside_evaluator_denied": true
+        }
+      },
+      "matches_reference_prediction": true
+    },
+    {
+      "state_id": "s03",
+      "task_id": "local3-bits-negative",
+      "split": "dev",
+      "candidate_sha256": "5c19cb53cec5f7c4eb6b49f1a4f135001c0e70bae579a2c5090cf52e1325fdd3",
+      "source": {
+        "kind": "upstream_reference",
+        "revision": "5eb6cc045560abf320712f262346ae95fb66d448",
+        "path": "boltons/mathutils.py",
+        "symbol": "Bits.__getitem__",
+        "transform": "strip function docstring/comments; ast.unparse",
+        "mutation": null
+      },
+      "pre_reward": 0.0,
+      "tool": {
+        "name": "edit_function",
+        "arguments": {
+          "path": "boltons/mathutils.py",
+          "symbol": "Bits.__getitem__",
+          "content": "def __getitem__(self, k):\n    if type(k) is slice:\n        return Bits(self.as_bin()[k])\n    if type(k) is int:\n        if k < 0:\n            k += self.len\n        if k < 0 or k >= self.len:\n            raise IndexError(k)\n        return bool(1 << self.len - k - 1 & self.val)\n    raise TypeError(type(k))"
+        },
+        "status": "ok",
+        "exit_code": 0,
+        "stdout": "Updated boltons/mathutils.py Bits.__getitem__",
+        "stderr": "",
+        "stdout_full_sha256": "5f9e2806ce7fb868acc760f1dfd425878141951c5e5b94b35095679461ed7449",
+        "stdout_truncated": false,
+        "stderr_full_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "stderr_truncated": false
+      },
+      "changed_files": true,
+      "post_grade": {
+        "status": "graded",
+        "reward": 1.0,
+        "evidence": {
+          "kind": "pristine_repository_unittest",
+          "task_id": "local3-bits-negative",
+          "visibility": "private",
+          "harness_sha256": "8e965c0abb3cf76c76db438238cc3a50108654155e94b1cd5c48612fc0a02a85",
+          "task_sha256": "8a2ba993b40fdc80a72ad23d77a6565780b5d0c002b949579fae4bc47447fa58",
+          "source_tree_sha256": "351d99ccc6ffe39d47dbdfbb4d1ade32ddbb58cf87b26c88ff7359775053298a",
+          "independent_copy": true,
+          "returncode": 0,
+          "stdout": "{\"successful\": true, \"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": []}\n",
+          "stderr": "",
+          "test_results": {
+            "successful": true,
+            "tests_run": 3,
+            "expected_tests": 3,
+            "failures": [],
+            "errors": []
+          },
+          "timeout": false,
+          "timeout_seconds": 8.0,
+          "wall_seconds": 0.10950995795428753,
+          "logical_stdout": "{\"successful\": true, \"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": []}\n",
+          "logical_stderr": "",
+          "sandbox_profile_sha256": "0add01af4d0ff4623e33c19d2eff88f56d5dc1dd3fb774878e5de0b26dbf2220",
+          "network_denied": true,
+          "writes_outside_evaluator_denied": true
+        }
+      },
+      "matches_reference_prediction": true
+    },
+    {
+      "state_id": "s03",
+      "task_id": "local3-bits-negative",
+      "split": "dev",
+      "candidate_sha256": "6813b0780525e93085dfa7975db7206827b80c62dca075319e6a4fb6b3491fab",
+      "source": {
+        "kind": "offline_semantic_mutation",
+        "revision": "5eb6cc045560abf320712f262346ae95fb66d448",
+        "path": "boltons/mathutils.py",
+        "symbol": "Bits.__getitem__",
+        "transform": "strip function docstring/comments; ast.unparse",
+        "mutation": [
+          "k += self.len",
+          "k -= self.len"
+        ]
+      },
+      "pre_reward": 0.0,
+      "tool": {
+        "name": "edit_function",
+        "arguments": {
+          "path": "boltons/mathutils.py",
+          "symbol": "Bits.__getitem__",
+          "content": "def __getitem__(self, k):\n    if type(k) is slice:\n        return Bits(self.as_bin()[k])\n    if type(k) is int:\n        if k < 0:\n            k -= self.len\n        if k < 0 or k >= self.len:\n            raise IndexError(k)\n        return bool(1 << self.len - k - 1 & self.val)\n    raise TypeError(type(k))"
+        },
+        "status": "ok",
+        "exit_code": 0,
+        "stdout": "Updated boltons/mathutils.py Bits.__getitem__",
+        "stderr": "",
+        "stdout_full_sha256": "5f9e2806ce7fb868acc760f1dfd425878141951c5e5b94b35095679461ed7449",
+        "stdout_truncated": false,
+        "stderr_full_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "stderr_truncated": false
+      },
+      "changed_files": true,
+      "post_grade": {
+        "status": "graded",
+        "reward": 0.0,
+        "evidence": {
+          "kind": "pristine_repository_unittest",
+          "task_id": "local3-bits-negative",
+          "visibility": "private",
+          "harness_sha256": "8e965c0abb3cf76c76db438238cc3a50108654155e94b1cd5c48612fc0a02a85",
+          "task_sha256": "8a2ba993b40fdc80a72ad23d77a6565780b5d0c002b949579fae4bc47447fa58",
+          "source_tree_sha256": "d912abdcc47ed22b9d1b60f462ea4f4def7d011a23bb6efdc30f33091718c527",
+          "independent_copy": true,
+          "returncode": 1,
+          "stdout": "{\"successful\": false, \"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [[\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='0', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -2\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -2\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='10', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -4\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='10', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -3\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-5)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -10\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-4)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -9\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -8\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -7\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -6\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-7)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -14\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-6)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -13\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-5)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -12\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-4)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -11\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -10\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -9\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -8\\n\"]]}\n",
+          "stderr": "",
+          "test_results": {
+            "successful": false,
+            "tests_run": 3,
+            "expected_tests": 3,
+            "failures": [],
+            "errors": [
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='0', index=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -2\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1', index=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -2\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='10', index=-2)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -4\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='10', index=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -3\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-5)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -10\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-4)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -9\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-3)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -8\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-2)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -7\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -6\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-7)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -14\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-6)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -13\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-5)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -12\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-4)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -11\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-3)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -10\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-2)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -9\n"
+              ],
+              [
+                "test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-1)",
+                "Traceback (most recent call last):\n  File \"<string>\", line 87, in test_valid_integers\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yi6kmp7d/repo/boltons/mathutils.py\", line 176, in __getitem__\n    raise IndexError(k)\nIndexError: -8\n"
+              ]
+            ]
+          },
+          "timeout": false,
+          "timeout_seconds": 8.0,
+          "wall_seconds": 0.1140194998588413,
+          "logical_stdout": "{\"successful\": false, \"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [[\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='0', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -2\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -2\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='10', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -4\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='10', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -3\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-5)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -10\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-4)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -9\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -8\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -7\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='00101', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -6\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-7)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -14\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-6)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -13\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-5)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -12\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-4)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -11\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-3)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -10\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-2)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -9\\n\"], [\"test_valid_integers (__main__.BitIndex.test_valid_integers) (text='1100100', index=-1)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 87, in test_valid_integers\\n  File \\\"$TASK_ROOT/boltons/mathutils.py\\\", line 176, in __getitem__\\n    raise IndexError(k)\\nIndexError: -8\\n\"]]}\n",
+          "logical_stderr": "",
+          "sandbox_profile_sha256": "0add01af4d0ff4623e33c19d2eff88f56d5dc1dd3fb774878e5de0b26dbf2220",
+          "network_denied": true,
+          "writes_outside_evaluator_denied": true
+        }
+      },
+      "matches_reference_prediction": true
+    }
+  ],
+  "platform": "Mac repair validation, not continuation labels",
+  "test_labels_used_for_selection": false
+}

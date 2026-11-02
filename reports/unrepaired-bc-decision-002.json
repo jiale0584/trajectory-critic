@@ -1,0 +1,20 @@
+{
+  "schema": "tc-unrepaired-bc-decision-v1",
+  "admitted_for_exploratory_BC": false,
+  "bc_executed": false,
+  "optimizer_steps": 0,
+  "selected": "state_action_bce",
+  "dev_ranking_ties_half": 0.25,
+  "test_ranking_ties_half": 0.5,
+  "test_equal_length_ranking": 0.0,
+  "state_only_dev_test_ranking": 0.5,
+  "length_only_dev_test_ranking": 0.75,
+  "reasons": [
+    "Selected terminal Critic fails dev independent-task action ranking.",
+    "Held-out task ranking only equals ties baseline and fails equal-length contrast.",
+    "Action-length baseline outperforms selected action model; no validated value signal for Actor updates."
+  ],
+  "protocol_relaxed": false,
+  "additional_seed_sampling": false,
+  "test_used_to_retune": false
+}

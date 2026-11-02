@@ -1,0 +1,36 @@
+{
+  "schema_version": "trajectory-critic-batch-v1",
+  "batch_id": "counterfactual-002",
+  "experiment_identity": "trajectory-critic-counterfactual-002",
+  "status": "authorized_for_collection",
+  "policy_version": "evidence-gap-v2",
+  "source_snapshot": "/Users/Apple/Projects/trajectory-critic/data/de4763f37a03d7a0",
+  "source_samples_digest": "2c5ab96e971fd083f51b3cbd2a179a40cf9a953f38b71b7c55d7d89490a6f37e",
+  "queue_digest": "771857ab3b033b80a515dce7db97adb29c20c1b5c72b9b475dc17a0ca90d7b9a",
+  "queue_size": 126,
+  "concurrency": 60,
+  "sandbox_provider": "alibaba-e2b",
+  "model": "deepseek/deepseek-flash",
+  "sampling": {
+    "temperature": 0.7,
+    "max_tokens": 8192
+  },
+  "execution_entrypoint": "./run.sh night --batch counterfactual-002",
+  "reused_execution": "collect.py + ARE run_checkpoint_continuation, per-batch paths only",
+  "batch_time_limit": null,
+  "batch_spend_limit": null,
+  "per_checkpoint_sample_cap": null,
+  "review_policy": "Coverage is an intermediate statistic only; never a stopping boundary.",
+  "prior_chain_acceptance_sha256": "62c377dc5a7c605cb4005f70ce3523bf69914181cea33cc9b13534b4bcdbf0ea",
+  "admission_review": null,
+  "execution_policy": {
+    "version": 2,
+    "natural_end": "all_126_frozen_candidates_processed",
+    "early_stop": [
+      "systemic_failure",
+      "explicit_user_stop"
+    ],
+    "source": "user_requested_full_queue_execution",
+    "previous_policy_evidence": "/Users/Apple/Projects/trajectory-critic/plans/counterfactual-002/history/first-task-coverage.json"
+  }
+}

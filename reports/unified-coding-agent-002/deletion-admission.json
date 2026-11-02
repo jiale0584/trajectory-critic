@@ -1,0 +1,38 @@
+[
+  {
+    "remote": "/workspace/trajectory-critic/training/artifacts/project2-local-v3.1-gpu-001.tar.gz",
+    "sha256": "046075f5155497842104f15f2e4a8b8fb7416f776708b4889ce22bcbfae41565",
+    "size": 4900422902,
+    "local_evidence": {
+      "path": "/Users/Apple/Projects/trajectory-critic/training/artifacts/project2-local-v3.1-gpu-001.tar.gz",
+      "size": 4900422902,
+      "sha256": "046075f5155497842104f15f2e4a8b8fb7416f776708b4889ce22bcbfae41565",
+      "files": 3465,
+      "payload_bytes": 8498240456,
+      "stream_verified": true,
+      "archive": "project2-local-v3.1-gpu-001.tar.gz",
+      "passed": true,
+      "cloud_verification": "All cloud parts fully read back and SHA256-matched; ordered whole SHA256 equals original archive",
+      "payload_verification": "Original gzip/tar streamed to EOF; every regular member hashed and counted",
+      "member_manifest": "project2-local-v3.1-gpu-001.tar.gz.manifest.jsonl.zst",
+      "member_manifest_sha256": "b7f74bdff488d9744836b0884391ed55194b85a92637bc12cb1bddb5724f9b8a",
+      "versions": "code-versions.json",
+      "restore": "RESTORE.md; restore.py download/file"
+    },
+    "remote_sha256": "046075f5155497842104f15f2e4a8b8fb7416f776708b4889ce22bcbfae41565"
+  },
+  {
+    "remote": "/workspace/project2-failure-aware-sft-v2-004-training.tar.gz",
+    "local": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-004/gpu-training-artifacts.tar.gz",
+    "sha256": "a76dbae051d599f4bc1a019f0794cc445194f6c35ec70cac42ff49cfcdf527a4",
+    "size": 902934923,
+    "remote_sha256": "a76dbae051d599f4bc1a019f0794cc445194f6c35ec70cac42ff49cfcdf527a4"
+  },
+  {
+    "remote": "/workspace/project2-failure-aware-sft-v2-005-training.tar.gz",
+    "local": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/gpu-training-artifacts.tar.gz",
+    "sha256": "e0ea0c129c0c1b8a3016808155efa3e395263a4527fe0daa9588558aec70fad8",
+    "size": 901108312,
+    "remote_sha256": "e0ea0c129c0c1b8a3016808155efa3e395263a4527fe0daa9588558aec70fad8"
+  }
+]

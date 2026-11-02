@@ -1,0 +1,15 @@
+{
+  "epoch": 1793246007.7148302,
+  "task_id": "sympy__sympy-12481",
+  "passed": true,
+  "source_sandbox": "sbx-3169898c-4912-4804-9372-9e73bc62be5d",
+  "restored_sandbox": "sbx-9b4fa899-f2ac-4977-a585-1fd98acb04f9",
+  "manifest_sha256": "55b59edec0c1ff8d8f11a87c0dc8fc46c28a8763c8a55bf6947cc6f8cc694dc3",
+  "agent_state_sha256": "c07fc1a259c9aa228bbcc0fef726bcbeea248955d3bb6d463f7cf6b076ab29f1",
+  "restored_patch_sha256": "685a09f00b37224a4ad9919760f658a691dcc38e5c965f1155678e58b337ec58",
+  "equal_repository_patch_and_new_file_bytes": true,
+  "agent_messages_and_tool_feedback_equal": true,
+  "model_calls": 0,
+  "gpu_started": false,
+  "native_vm_snapshot_claimed": false
+}

@@ -1,0 +1,35 @@
+{
+  "before": {
+    "UHostId": "gpu-instance-f7cfb46e",
+    "Name": "host",
+    "State": "Running",
+    "Region": "cn-bj2",
+    "Zone": "cn-bj2-03",
+    "CPU": 14,
+    "Memory": 65536,
+    "GPU": 1,
+    "GpuType": "4090",
+    "StartTime": 1793115299
+  },
+  "archive_sha256": "19d73d5a828fda3d295860f16e4cf48d42e75b234d83034c97b455782e3be603",
+  "requested_at": "2026-10-28T00:39:18+08:00",
+  "archive_verified_before_stop": true,
+  "instance_deleted": false,
+  "stop_api_retcode": 0,
+  "after": {
+    "UHostId": "gpu-instance-f7cfb46e",
+    "Name": "host",
+    "State": "Stopped",
+    "Region": "cn-bj2",
+    "Zone": "cn-bj2-03",
+    "CPU": 14,
+    "Memory": 65536,
+    "GPU": 1,
+    "GpuType": "4090",
+    "StartTime": 1793115299
+  },
+  "confirmed_at": "2026-10-28T00:39:26+08:00",
+  "compute_stopped": true,
+  "stop_epoch": 1793119161,
+  "usage_seconds": 55032
+}

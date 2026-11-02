@@ -1,0 +1,3690 @@
+{
+  "run/frozen-agent-data.json": {
+    "sha256": "97e639e6307a0ddbff9ad1107600ad43339c10084a861d8a9392c7a03bc377cd",
+    "bytes": 21696
+  },
+  "run/frozen-evaluation-data.json": {
+    "sha256": "c6abe34942c8d892270e5bc10679cc050d2d2f05bb7fd51bac3921225aa5bb81",
+    "bytes": 440279
+  },
+  "run/gpu/evidence/64k-generation.json": {
+    "sha256": "0c36d6abc99a59d909f82ea476a5690d01872dfb8e4884f1865605e2b7a3cc92",
+    "bytes": 803738
+  },
+  "run/gpu/evidence/compatibility-pin.log": {
+    "sha256": "89b9096fd3ec25e6e246da9311516aa689a3ba396e7100067e0469f19424744a",
+    "bytes": 4280
+  },
+  "run/gpu/evidence/final-gpu.txt": {
+    "sha256": "a8ca0970b3a7b48851deda9f2488853bf68e16337ae78d134a92544d9b11da43",
+    "bytes": 1689
+  },
+  "run/gpu/evidence/final-pip-freeze.txt": {
+    "sha256": "5413815ea2987cd5b410b2a3e8648e6f1b14d7667ddc1aee9273d9772c784565",
+    "bytes": 3196
+  },
+  "run/gpu/evidence/gpu-memory.jsonl": {
+    "sha256": "d4f8158779934291273302adeaf08ddefe3f10436f41432b22aaf1759a92594b",
+    "bytes": 79076
+  },
+  "run/gpu/evidence/pip-freeze.txt": {
+    "sha256": "ee1360e325b8a177288d5a8cb2a40fa5704efceddf8cf91f661837e0db705971",
+    "bytes": 3195
+  },
+  "run/gpu/evidence/resume-service-final.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/gpu/evidence/resume-service.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/gpu/evidence/serve-controller.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/gpu/evidence/server-ready-gate-001.json": {
+    "sha256": "902d8946d7c57e94ec8bc3b7556189fa430dd79a017cea57f2da19812277cfd2",
+    "bytes": 1182
+  },
+  "run/gpu/evidence/server-ready-transport-002.json": {
+    "sha256": "225fd1df8258dcca2c8c111f0496c94a87fefe0c0201b1c1add23fb74297297a",
+    "bytes": 1239
+  },
+  "run/gpu/evidence/server-ready.json": {
+    "sha256": "612634af39dbb5daa26ec66fadbc62eacb6ff844bb1dd1c2ce5d218e09a1001d",
+    "bytes": 1239
+  },
+  "run/gpu/evidence/setup-complete.json": {
+    "sha256": "3836a6b34777f5918f01dbfe6cd9144d7a49898cae7b85ca98da2d62bf257bb2",
+    "bytes": 342
+  },
+  "run/gpu/evidence/setup.log": {
+    "sha256": "809ad9e2d9350f433fb81cfec0e511bfeeb170e2850b2d72e5b5245c20acda80",
+    "bytes": 55904
+  },
+  "run/gpu/evidence/vllm-0-launch.json": {
+    "sha256": "b2e8419929a2fbec79d12276b5fdcce4f3dcecc4cb3ddccd414d00d6599ea32d",
+    "bytes": 538
+  },
+  "run/gpu/evidence/vllm-0.log": {
+    "sha256": "48364bc7b373facd54e5f90934685826270f89d99bc147457421157bd86f162a",
+    "bytes": 13886
+  },
+  "run/gpu/evidence/vllm-resumed-final.log": {
+    "sha256": "e5f579e65089e404f53af03415c0688c3500522eb7aed964d1b962117f602e94",
+    "bytes": 39847
+  },
+  "run/gpu/evidence/vllm-resumed.log": {
+    "sha256": "45537567e9766e09432a89645ff3d7338388738e9d86960afa47fc3ad3b8bd33",
+    "bytes": 7665
+  },
+  "run/gpu/migration-verified.json": {
+    "sha256": "1ac45740e4d06179a02234e1a06fc01a7092c5af484b8fa7a57ebfafda8b06af",
+    "bytes": 1842
+  },
+  "run/gpu/payload-manifest.json": {
+    "sha256": "87b0a0f421dd8653ba7bde290463c25f188f2e600df8212941f33ca78a04eba9",
+    "bytes": 3034
+  },
+  "run/gpu/resume-service.py": {
+    "sha256": "9e3c264cb7a7f476eb1d03a84d3e4fe36d1e11532ed10cf50cbc335317d69167",
+    "bytes": 1383
+  },
+  "run/gpu/serve.py": {
+    "sha256": "c62d32a128b919edce843f267534bf18cf892d9ba540d7c89837c7d7a40aa493",
+    "bytes": 5502
+  },
+  "run/gpu/setup.py": {
+    "sha256": "cd63bda6e86829a095f0449301f812ae81c1248154c5d21a129724f65c84a78c",
+    "bytes": 2065
+  },
+  "run/gpu-evidence.tar.gz": {
+    "sha256": "5cd4ce458b0c301c13a688717fa1ec27a102c60f6bd35086b3e272f89811a547",
+    "bytes": 49987
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/64k-generation.json": {
+    "sha256": "0c36d6abc99a59d909f82ea476a5690d01872dfb8e4884f1865605e2b7a3cc92",
+    "bytes": 803738
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/compatibility-pin.log": {
+    "sha256": "89b9096fd3ec25e6e246da9311516aa689a3ba396e7100067e0469f19424744a",
+    "bytes": 4280
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/final-gpu.txt": {
+    "sha256": "bf74cfd205109a105cf01ade0b9a911c31652e562635d13bd0ecacaf6aef3cdb",
+    "bytes": 1689
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/final-pip-freeze.txt": {
+    "sha256": "5413815ea2987cd5b410b2a3e8648e6f1b14d7667ddc1aee9273d9772c784565",
+    "bytes": 3196
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/gpu-memory.jsonl": {
+    "sha256": "10602f39f2f854c260642b084957860bfc124b66838f5400157dbe42a5aa3a72",
+    "bytes": 10218
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/pip-freeze.txt": {
+    "sha256": "ee1360e325b8a177288d5a8cb2a40fa5704efceddf8cf91f661837e0db705971",
+    "bytes": 3195
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/serve-controller.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/server-ready.json": {
+    "sha256": "902d8946d7c57e94ec8bc3b7556189fa430dd79a017cea57f2da19812277cfd2",
+    "bytes": 1182
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/setup-complete.json": {
+    "sha256": "3836a6b34777f5918f01dbfe6cd9144d7a49898cae7b85ca98da2d62bf257bb2",
+    "bytes": 342
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/setup.log": {
+    "sha256": "809ad9e2d9350f433fb81cfec0e511bfeeb170e2850b2d72e5b5245c20acda80",
+    "bytes": 55904
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/vllm-0-launch.json": {
+    "sha256": "b2e8419929a2fbec79d12276b5fdcce4f3dcecc4cb3ddccd414d00d6599ea32d",
+    "bytes": 538
+  },
+  "run/history/acceptance-gate-001/gpu/evidence/vllm-0.log": {
+    "sha256": "48364bc7b373facd54e5f90934685826270f89d99bc147457421157bd86f162a",
+    "bytes": 13886
+  },
+  "run/history/acceptance-gate-001/gpu/migration-verified.json": {
+    "sha256": "1ac45740e4d06179a02234e1a06fc01a7092c5af484b8fa7a57ebfafda8b06af",
+    "bytes": 1842
+  },
+  "run/history/acceptance-gate-001/gpu/payload-manifest.json": {
+    "sha256": "8e9b221c25e0c37f5d13891a342de1dc7520c8f0c56376da76fe68ad078ae607",
+    "bytes": 2040
+  },
+  "run/history/acceptance-gate-001/gpu/serve.py": {
+    "sha256": "c62d32a128b919edce843f267534bf18cf892d9ba540d7c89837c7d7a40aa493",
+    "bytes": 5502
+  },
+  "run/history/acceptance-gate-001/gpu/setup.py": {
+    "sha256": "cd63bda6e86829a095f0449301f812ae81c1248154c5d21a129724f65c84a78c",
+    "bytes": 2065
+  },
+  "run/history/acceptance-gate-001/gpu-evidence.tar.gz": {
+    "sha256": "b177c58784637e1843e633933d6c41e86b00e538990b774fc6fa2d3cb42c9787",
+    "bytes": 31358
+  },
+  "run/history/acceptance-gate-001/session-exception.txt": {
+    "sha256": "1b8e4eb8c9386cdbe8cbc6e1f840b522b19a65f68cdfa4dbf17c1eb80efcc1cd",
+    "bytes": 456
+  },
+  "run/history/transport-002/gpu/evidence/64k-generation.json": {
+    "sha256": "0c36d6abc99a59d909f82ea476a5690d01872dfb8e4884f1865605e2b7a3cc92",
+    "bytes": 803738
+  },
+  "run/history/transport-002/gpu/evidence/compatibility-pin.log": {
+    "sha256": "89b9096fd3ec25e6e246da9311516aa689a3ba396e7100067e0469f19424744a",
+    "bytes": 4280
+  },
+  "run/history/transport-002/gpu/evidence/final-gpu.txt": {
+    "sha256": "f1f0ebba160a7e9998ae58bce5e6567fb2f8833aa091affe488316e4bb5713fc",
+    "bytes": 1689
+  },
+  "run/history/transport-002/gpu/evidence/final-pip-freeze.txt": {
+    "sha256": "5413815ea2987cd5b410b2a3e8648e6f1b14d7667ddc1aee9273d9772c784565",
+    "bytes": 3196
+  },
+  "run/history/transport-002/gpu/evidence/gpu-memory.jsonl": {
+    "sha256": "2a6a1dff2564be24ac1d502b05507c5b67544d9e386cada07a5f159043d038cf",
+    "bytes": 12335
+  },
+  "run/history/transport-002/gpu/evidence/pip-freeze.txt": {
+    "sha256": "ee1360e325b8a177288d5a8cb2a40fa5704efceddf8cf91f661837e0db705971",
+    "bytes": 3195
+  },
+  "run/history/transport-002/gpu/evidence/resume-service.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/history/transport-002/gpu/evidence/serve-controller.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/history/transport-002/gpu/evidence/server-ready-gate-001.json": {
+    "sha256": "902d8946d7c57e94ec8bc3b7556189fa430dd79a017cea57f2da19812277cfd2",
+    "bytes": 1182
+  },
+  "run/history/transport-002/gpu/evidence/server-ready.json": {
+    "sha256": "225fd1df8258dcca2c8c111f0496c94a87fefe0c0201b1c1add23fb74297297a",
+    "bytes": 1239
+  },
+  "run/history/transport-002/gpu/evidence/setup-complete.json": {
+    "sha256": "3836a6b34777f5918f01dbfe6cd9144d7a49898cae7b85ca98da2d62bf257bb2",
+    "bytes": 342
+  },
+  "run/history/transport-002/gpu/evidence/setup.log": {
+    "sha256": "809ad9e2d9350f433fb81cfec0e511bfeeb170e2850b2d72e5b5245c20acda80",
+    "bytes": 55904
+  },
+  "run/history/transport-002/gpu/evidence/vllm-0-launch.json": {
+    "sha256": "b2e8419929a2fbec79d12276b5fdcce4f3dcecc4cb3ddccd414d00d6599ea32d",
+    "bytes": 538
+  },
+  "run/history/transport-002/gpu/evidence/vllm-0.log": {
+    "sha256": "48364bc7b373facd54e5f90934685826270f89d99bc147457421157bd86f162a",
+    "bytes": 13886
+  },
+  "run/history/transport-002/gpu/evidence/vllm-resumed.log": {
+    "sha256": "45537567e9766e09432a89645ff3d7338388738e9d86960afa47fc3ad3b8bd33",
+    "bytes": 7665
+  },
+  "run/history/transport-002/gpu/migration-verified.json": {
+    "sha256": "1ac45740e4d06179a02234e1a06fc01a7092c5af484b8fa7a57ebfafda8b06af",
+    "bytes": 1842
+  },
+  "run/history/transport-002/gpu/payload-manifest.json": {
+    "sha256": "8bd163ea1d3d7e7301f22810c3a394213d0b337e88d557d0697eedc4c735b6eb",
+    "bytes": 2593
+  },
+  "run/history/transport-002/gpu/resume-service.py": {
+    "sha256": "61b45490aaf3ee9f8b0a1736f0df4f6fa6d3b2c3de54aa712269ec52f6d3ff1a",
+    "bytes": 1377
+  },
+  "run/history/transport-002/gpu/serve.py": {
+    "sha256": "c62d32a128b919edce843f267534bf18cf892d9ba540d7c89837c7d7a40aa493",
+    "bytes": 5502
+  },
+  "run/history/transport-002/gpu/setup.py": {
+    "sha256": "cd63bda6e86829a095f0449301f812ae81c1248154c5d21a129724f65c84a78c",
+    "bytes": 2065
+  },
+  "run/history/transport-002/gpu-evidence.tar.gz": {
+    "sha256": "acb53b1ba6aa68490fda7ed2aa28e63a9775d0626b291c34b48a29d0476445e3",
+    "bytes": 33131
+  },
+  "run/history/transport-002/session-exception.txt": {
+    "sha256": "0b09ca5840fbe7635f0910eb3c93129f70fb95e6b82876154362b733eb58bb2e",
+    "bytes": 1134
+  },
+  "run/images/django__django-14559/identity.json": {
+    "sha256": "849d2fe52a30792077490c1c79392496bfa87041b129c260519a84324ee8e286",
+    "bytes": 533
+  },
+  "run/images/django__django-14559/pull.log": {
+    "sha256": "ae1447c16dbd6cc80cde89e7d90c5c1da7abb39859a9ab28263e6382b95fdc62",
+    "bytes": 1641
+  },
+  "run/images/django__django-16642/identity.json": {
+    "sha256": "676067cc25a65263ca9de93fdb8c1f05ca8a39151ab6c0d83aa725dd051898fb",
+    "bytes": 533
+  },
+  "run/images/django__django-16642/pull.log": {
+    "sha256": "10468aecb49de611f673fb9c744a2421a0674035f25a4f88003b9734a6125f48",
+    "bytes": 1608
+  },
+  "run/images/matplotlib__matplotlib-14623/pull.log": {
+    "sha256": "50680fc264231df100bc74f88d9c41fb58161ad1ee439820b21c11efa0339e04",
+    "bytes": 662
+  },
+  "run/images/matplotlib__matplotlib-25122/pull.log": {
+    "sha256": "9a88cd884231c2721163ad6a8c8a1f12687ec95355b2b9053ed95f73c48622b5",
+    "bytes": 562
+  },
+  "run/images/scikit-learn__scikit-learn-14894/pull.log": {
+    "sha256": "e686b76ae68073e8eb891874db083b97e70f33f58167e5064092f4804cfa20cf",
+    "bytes": 752
+  },
+  "run/images/scikit-learn__scikit-learn-26194/pull.log": {
+    "sha256": "618765bc986dad5942ede1a43afc38b4f3fd39dda4bbad05517ed96f4801f87c",
+    "bytes": 600
+  },
+  "run/images/sympy__sympy-12481/identity.json": {
+    "sha256": "036740833cf01088e061b6666ef049cc6dd093a394e190d053ec8db8792057eb",
+    "bytes": 527
+  },
+  "run/images/sympy__sympy-12481/pull.log": {
+    "sha256": "63bc7dbc37c1a0636c52d4a0e801165bd365b9b5a81769927b54fc0782018936",
+    "bytes": 1573
+  },
+  "run/images/sympy__sympy-23950/identity.json": {
+    "sha256": "0872b34c4ec9f44f472ac45dd002ae359dd7be867dd04079d0328ac13d9a44ff",
+    "bytes": 527
+  },
+  "run/images/sympy__sympy-23950/pull.log": {
+    "sha256": "04f2cf729be34403e006af3bc79f281d9ba7d6a4341fef4097600463593ce47f",
+    "bytes": 1032
+  },
+  "run/inference-tunnel-final.log": {
+    "sha256": "6631161aa9abbb63b08d16680555897b9276b4e967e1854c3b5c2d95d8fb33e2",
+    "bytes": 139
+  },
+  "run/inference-tunnel-resumed.log": {
+    "sha256": "fefe5275755bae04ce7a0ba428fc2a05536d3b08855ac51a12ebc46e192c1e91",
+    "bytes": 79
+  },
+  "run/inference-tunnel.log": {
+    "sha256": "fefe5275755bae04ce7a0ba428fc2a05536d3b08855ac51a12ebc46e192c1e91",
+    "bytes": 79
+  },
+  "run/migration-direct-controller.log": {
+    "sha256": "8fb022abf87b1fbc8a9dcbef89f394e4efb837ceb6557e93bbc2585e9150e92d",
+    "bytes": 85
+  },
+  "run/migration-direct.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/migration-transport.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/migration.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/prefetch.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/progress.jsonl": {
+    "sha256": "a8b88dc3db5a5ff34b36f2b84146369bee2dd688b272f84e06698df819506faa",
+    "bytes": 34272
+  },
+  "run/publication.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/resume-controller.log": {
+    "sha256": "a4c61545081013d963184a630d7645af46bf0db53aa161f8d11f0cc63eb76250",
+    "bytes": 55
+  },
+  "run/resume-final-controller.log": {
+    "sha256": "6ea6c0e7b31656d05c01bce580e8c33b5a5147e5755b8239b3e827469583f07b",
+    "bytes": 55
+  },
+  "run/run.log": {
+    "sha256": "77346d50d154bb7c745048f2dde33bc43f23bf22b4434e0cc27c78a9383b80b8",
+    "bytes": 3011
+  },
+  "run/session-events.jsonl": {
+    "sha256": "0ac6a0b1ce1bfd39e31660f298aeceb13ecb838c612054a30bf299408e17e9ad",
+    "bytes": 2328
+  },
+  "run/session-exception.txt": {
+    "sha256": "bebd08db702ba725f51b74f67dc439d6c022ec05e78425cbb33805df1f09e5d9",
+    "bytes": 454
+  },
+  "run/smoke/worker-0/checkpoints/001/boundary.json": {
+    "sha256": "4ecd35b614a16f0feb3af65cd813de57e8db587e831ef50327e16857c3409a67",
+    "bytes": 379
+  },
+  "run/smoke/worker-0/checkpoints/001/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-0/checkpoints/001/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-0/checkpoints/002/boundary.json": {
+    "sha256": "b618c40e1d3fc82b2dcf16a6c1409730e564656b12e90991cc8ec699170b7225",
+    "bytes": 378
+  },
+  "run/smoke/worker-0/checkpoints/002/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-0/checkpoints/002/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-0/checkpoints/003/boundary.json": {
+    "sha256": "7f4a7ae35777feea2d87c461bdfcde0d7316c9733286645b2b00c1535d610949",
+    "bytes": 378
+  },
+  "run/smoke/worker-0/checkpoints/003/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-0/checkpoints/003/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-0/checkpoints/004/boundary.json": {
+    "sha256": "48a7b8995cc833bf659002e81d762679786120482192611ccc37f8cd2b4cd2b8",
+    "bytes": 377
+  },
+  "run/smoke/worker-0/checkpoints/004/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-0/checkpoints/004/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-0/generations.jsonl": {
+    "sha256": "ac97c4ab4c9a84f5c1e1ebd7cc91ea1685be947d4210534af5cdf52d2dcf8ff2",
+    "bytes": 119329
+  },
+  "run/smoke/worker-0/request-intents.jsonl": {
+    "sha256": "771c34b13d1f88d3477124a64f35e13bdc0a132eac66a0a16fa29670eed49750",
+    "bytes": 35265
+  },
+  "run/smoke/worker-0/result.json": {
+    "sha256": "265b99308e001dca213d6caeed649b6fa74d3d8b10df97c0b3b2e94993ec7a61",
+    "bytes": 251
+  },
+  "run/smoke/worker-0/tools.jsonl": {
+    "sha256": "d92189305e90c000afb592818859f980174f076ff83f4a2a3df53e57677e89e5",
+    "bytes": 2578
+  },
+  "run/smoke/worker-0/trajectory.json": {
+    "sha256": "9a5423b19a34c3135f4db33734b6ea51db4acc8107d8a72a5f44c307b1c5415c",
+    "bytes": 130486
+  },
+  "run/smoke/worker-1/checkpoints/001/boundary.json": {
+    "sha256": "02483532af94e193f230da500be88217ad1fde856635f555343862823fb81e35",
+    "bytes": 378
+  },
+  "run/smoke/worker-1/checkpoints/001/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-1/checkpoints/001/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-1/checkpoints/002/boundary.json": {
+    "sha256": "dc0af235638d470a96aebbe5bd4b97a3bb1b5cd4868e715abc71c38b5488ced7",
+    "bytes": 378
+  },
+  "run/smoke/worker-1/checkpoints/002/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-1/checkpoints/002/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-1/generations.jsonl": {
+    "sha256": "96643b848a8f232b3210232a83a3a83f2eb0256d79c09465fd8979f85182a77d",
+    "bytes": 43633
+  },
+  "run/smoke/worker-1/request-intents.jsonl": {
+    "sha256": "3b57a6d39268cd2f3f99a352b242c9656df2108f96e98a22570acb601a1bc62e",
+    "bytes": 13908
+  },
+  "run/smoke/worker-1/result.json": {
+    "sha256": "3c3f10e55f3fc803bbbc7ee287910110a56a48a6c5983275fbadb9b69467c8bf",
+    "bytes": 252
+  },
+  "run/smoke/worker-1/tools.jsonl": {
+    "sha256": "61415e99ed0873c3acdfae46a016c4451cd4fa4a71651f59b6a1e796416d6478",
+    "bytes": 411
+  },
+  "run/smoke/worker-1/trajectory.json": {
+    "sha256": "8ee7836ae44c0a109f1636bd3bca438963a06e366fe73295af1574411a3c168c",
+    "bytes": 57389
+  },
+  "run/smoke/worker-2/checkpoints/001/boundary.json": {
+    "sha256": "840311eaac2657ae19f84fbe93cfc5227929de413d10b899cccc1e8dcd11c7e8",
+    "bytes": 376
+  },
+  "run/smoke/worker-2/checkpoints/001/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-2/checkpoints/001/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-2/checkpoints/002/boundary.json": {
+    "sha256": "8a5ea5f16cbf7a5863fcf7457cde990cee24a03bb420f63c8e0da5bf86fae3f0",
+    "bytes": 376
+  },
+  "run/smoke/worker-2/checkpoints/002/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-2/checkpoints/002/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-2/checkpoints/003/boundary.json": {
+    "sha256": "1a03e5ba439282c7075078d2f804d8967d5dc8bf4c33eed42433a3df0ee23b9b",
+    "bytes": 374
+  },
+  "run/smoke/worker-2/checkpoints/003/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-2/checkpoints/003/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-2/generations.jsonl": {
+    "sha256": "0a1f0e91c5388c8fbc45a53d8806108e1b6d21257ecad6ad91374a0558c5908c",
+    "bytes": 76271
+  },
+  "run/smoke/worker-2/request-intents.jsonl": {
+    "sha256": "dc657938248f171f933b05ee9ba9e649452ddcd9056eb7cb1334c0d58a56c8bb",
+    "bytes": 21960
+  },
+  "run/smoke/worker-2/result.json": {
+    "sha256": "0d7c09fb6efec4b14fc6739753139e3d048c2e77ce5ab65a3d0303da2ec09493",
+    "bytes": 251
+  },
+  "run/smoke/worker-2/tools.jsonl": {
+    "sha256": "670623de4c83bc6f4ba36b95331496473f6469884237c191c7563ada1164e65f",
+    "bytes": 620
+  },
+  "run/smoke/worker-2/trajectory.json": {
+    "sha256": "e8ea24010b1af20a44fd7605180351a4a3e662807634262d67ef3e73db85e97f",
+    "bytes": 104279
+  },
+  "run/smoke/worker-3/checkpoints/001/boundary.json": {
+    "sha256": "7f32f8297179805af215f42718386ca1b2e74a527558cee58b48277adc43f4d8",
+    "bytes": 377
+  },
+  "run/smoke/worker-3/checkpoints/001/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-3/checkpoints/001/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-3/checkpoints/002/boundary.json": {
+    "sha256": "879935165fe44154e8c70e97f49c789b33597af5850dcb32b37986d7e57e2ebf",
+    "bytes": 376
+  },
+  "run/smoke/worker-3/checkpoints/002/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-3/checkpoints/002/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-3/checkpoints/003/boundary.json": {
+    "sha256": "369a4b986f96ffaf74bc081a3c8956bbfd781a7634ab83a3b9acee4247488f74",
+    "bytes": 376
+  },
+  "run/smoke/worker-3/checkpoints/003/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-3/checkpoints/003/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-3/checkpoints/004/boundary.json": {
+    "sha256": "10ce253956563844a2ee7ffe889614b48ffbc541e5507b94e979aa7b547c23aa",
+    "bytes": 376
+  },
+  "run/smoke/worker-3/checkpoints/004/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/smoke/worker-3/checkpoints/004/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/smoke/worker-3/generations.jsonl": {
+    "sha256": "eeb81f799836d9ba22c59dd98e5b8bc3922f367f36edc826ec4442d34debfe6b",
+    "bytes": 125286
+  },
+  "run/smoke/worker-3/request-intents.jsonl": {
+    "sha256": "7a5373c2afc92cea90e938b9c4d85aaf03db0a42bcb6328da090ebde1eb0470a",
+    "bytes": 37115
+  },
+  "run/smoke/worker-3/tools.jsonl": {
+    "sha256": "989927d924a0a7c869316bf5448bb539c608308575fd48d4642e1ee9bec63009",
+    "bytes": 3118
+  },
+  "run/smoke/worker-3/trajectory.json": {
+    "sha256": "52b6c9e9c3855f0d63ab9a56b9340b37ffee827cae0ce89f915ef8da4d66c881",
+    "bytes": 133671
+  },
+  "run/smoke.log": {
+    "sha256": "e3673b87c4edc503d396f627df7468b40f4d6f685a5c70c2417c07cb780e4f45",
+    "bytes": 4361
+  },
+  "run/tasks/django__django-14559/checkpoints/001/boundary.json": {
+    "sha256": "05eb93b0c0e79e2bdfc84ecf04a4237eeee6d191f2e1d7f9d6b3346e371cd8b3",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/001/trajectory.json": {
+    "sha256": "261979114efa14fde3817af3217dac5d52a47d15b2bc3b8c67e3940e38f52c7e",
+    "bytes": 26710
+  },
+  "run/tasks/django__django-14559/checkpoints/001/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/001/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-14559/checkpoints/002/boundary.json": {
+    "sha256": "e6926d98b835f35b608cbcea0867bfd38e7847a68c2fc71795258e293d74af57",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/002/trajectory.json": {
+    "sha256": "487d0aa082c3258726f1a8872143102275a1f08842d7d8cd365511ec204e08f0",
+    "bytes": 39417
+  },
+  "run/tasks/django__django-14559/checkpoints/002/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/002/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-14559/checkpoints/003/boundary.json": {
+    "sha256": "f232514fb702b1efb13f7a9d14f9cb0da38557f4462cb91ae7cc5064fe11bd5e",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/003/trajectory.json": {
+    "sha256": "d42b3619b0859e19c3dd460f3d930d04a56ddfc2af2a899c5f8382fbe4b22772",
+    "bytes": 47232
+  },
+  "run/tasks/django__django-14559/checkpoints/003/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/003/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-14559/checkpoints/004/boundary.json": {
+    "sha256": "6e4e1d6905c732e09338728ab7bcddb7f8702bd4267f8a2d49bfb9ac60dec139",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/004/trajectory.json": {
+    "sha256": "8af2020ebc7ad7d13fd62130a7aec70c75cafc6ac85b19fa2133830dfc8ccffb",
+    "bytes": 59372
+  },
+  "run/tasks/django__django-14559/checkpoints/004/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/004/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-14559/checkpoints/005/boundary.json": {
+    "sha256": "eb5d50c4d65984143b994e606cbb8631ad8cf023fcb7a3ae261e954e69d64f5e",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/005/trajectory.json": {
+    "sha256": "377416f144522bd597cacda6d0d80d3dd4c7b3d0fa0bc73202618f468305df08",
+    "bytes": 66981
+  },
+  "run/tasks/django__django-14559/checkpoints/005/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/005/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-14559/checkpoints/006/boundary.json": {
+    "sha256": "1af920f7e6ade6fd05146fb238f5671a824d69c56b8a9c53a1d969c7aa253fff",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/006/trajectory.json": {
+    "sha256": "771109c3251ea93885e6277f32508c3dc0c216e9b02164a06efd669c1cca3923",
+    "bytes": 74999
+  },
+  "run/tasks/django__django-14559/checkpoints/006/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/006/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-14559/checkpoints/007/boundary.json": {
+    "sha256": "0d147336e53ff4f3a0f8e9fa390bf089d849d87a5794af7c3c04a5af6d97944e",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/007/trajectory.json": {
+    "sha256": "a98b7408500b88ea10ae6d8f8327030f33823551789b39797073c9c05a9a1c44",
+    "bytes": 93820
+  },
+  "run/tasks/django__django-14559/checkpoints/007/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/007/worktree.patch": {
+    "sha256": "91e75c3898539f0fbbd4b691a40181d90ff51ccdceb0fcafde39778dbc91c897",
+    "bytes": 5232
+  },
+  "run/tasks/django__django-14559/checkpoints/008/boundary.json": {
+    "sha256": "da59f42a5695338d7e0f65cb8e5658e5a8e9619f7c5613d006012346f76cd5d4",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/008/trajectory.json": {
+    "sha256": "50ad538a16fd993655b0666b9bc830849ff2ac146fca8ef7d0f795d2ad7f6ac7",
+    "bytes": 105314
+  },
+  "run/tasks/django__django-14559/checkpoints/008/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/008/worktree.patch": {
+    "sha256": "91e75c3898539f0fbbd4b691a40181d90ff51ccdceb0fcafde39778dbc91c897",
+    "bytes": 5232
+  },
+  "run/tasks/django__django-14559/checkpoints/009/boundary.json": {
+    "sha256": "921995f7ea9948c339d1e3455c1d7bd922c9937b2c7f158244635c23f28f4a43",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/009/trajectory.json": {
+    "sha256": "09cb5fa834a28efc95a5731d10c04a18c454605f560bb42153db09881cf141b8",
+    "bytes": 119399
+  },
+  "run/tasks/django__django-14559/checkpoints/009/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/009/worktree.patch": {
+    "sha256": "91e75c3898539f0fbbd4b691a40181d90ff51ccdceb0fcafde39778dbc91c897",
+    "bytes": 5232
+  },
+  "run/tasks/django__django-14559/checkpoints/010/boundary.json": {
+    "sha256": "8ca57602fc8c9dc21e6dcc542617a93b127306bf0ae1de312c071a0539dca457",
+    "bytes": 380
+  },
+  "run/tasks/django__django-14559/checkpoints/010/trajectory.json": {
+    "sha256": "475e1c82485c87e05e984a064ffcc78a4178684db1076ab2b03c4b90bb418145",
+    "bytes": 128627
+  },
+  "run/tasks/django__django-14559/checkpoints/010/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/010/worktree.patch": {
+    "sha256": "91e75c3898539f0fbbd4b691a40181d90ff51ccdceb0fcafde39778dbc91c897",
+    "bytes": 5232
+  },
+  "run/tasks/django__django-14559/checkpoints/011/boundary.json": {
+    "sha256": "5ca3daa39d795b46577d73c4e44a54aef1dc9c18fbfa531804113b9d8c403aed",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/011/trajectory.json": {
+    "sha256": "c4babf6da7ac3d88c4c8f940aa60b21994a848e0a98f22ffeffc6c4f809181f2",
+    "bytes": 143026
+  },
+  "run/tasks/django__django-14559/checkpoints/011/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-14559/checkpoints/011/worktree.patch": {
+    "sha256": "91e75c3898539f0fbbd4b691a40181d90ff51ccdceb0fcafde39778dbc91c897",
+    "bytes": 5232
+  },
+  "run/tasks/django__django-14559/checkpoints/012/boundary.json": {
+    "sha256": "64125e25a7a745620aaeee5abc15c5c34619f5e112bba107f9af1f1a6d485fd6",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/012/trajectory.json": {
+    "sha256": "2cbfdf8020e9e688311c8398ec549210588db20e31ea65becdcf03efd5acd0d0",
+    "bytes": 151533
+  },
+  "run/tasks/django__django-14559/checkpoints/012/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/012/worktree.patch": {
+    "sha256": "91e75c3898539f0fbbd4b691a40181d90ff51ccdceb0fcafde39778dbc91c897",
+    "bytes": 5232
+  },
+  "run/tasks/django__django-14559/checkpoints/013/boundary.json": {
+    "sha256": "f033613097c97754da333aa21262e1f164b442506058136dd173d4e21ac89ebf",
+    "bytes": 380
+  },
+  "run/tasks/django__django-14559/checkpoints/013/trajectory.json": {
+    "sha256": "25b0c29c1e2b4d42799a4b1dec2896590cc7eb7a54a68a63b18c6687e8a474e6",
+    "bytes": 169927
+  },
+  "run/tasks/django__django-14559/checkpoints/013/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/013/worktree.patch": {
+    "sha256": "91e75c3898539f0fbbd4b691a40181d90ff51ccdceb0fcafde39778dbc91c897",
+    "bytes": 5232
+  },
+  "run/tasks/django__django-14559/checkpoints/014/boundary.json": {
+    "sha256": "be62f7449f20a3b5b3117308618df7d97f7beca16149b6f2a3dc68e38b5168ce",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/014/trajectory.json": {
+    "sha256": "4c404635b5b8717760b9f9a68facd72516b05a33986aae7a59da59862f48d58b",
+    "bytes": 245525
+  },
+  "run/tasks/django__django-14559/checkpoints/014/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/014/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/015/boundary.json": {
+    "sha256": "b3a7fb12d4f92995e10de41224717c8c6a7f3905b246a4c8cef7fd15eadb7507",
+    "bytes": 380
+  },
+  "run/tasks/django__django-14559/checkpoints/015/trajectory.json": {
+    "sha256": "9a897f58ccee4f510236809327c1118809ce2dec6ce5dfd9b99cec38d5979da1",
+    "bytes": 253071
+  },
+  "run/tasks/django__django-14559/checkpoints/015/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/015/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/016/boundary.json": {
+    "sha256": "e6a34da350eeb5c2d9ae9ea377fdda2e25035a3718153827e7af54ac3ab980c0",
+    "bytes": 378
+  },
+  "run/tasks/django__django-14559/checkpoints/016/trajectory.json": {
+    "sha256": "e36a4daccc71c8c86dbebe725749a87c4b2f35c767bb0b6d42ecb42a4ceb4eb7",
+    "bytes": 261417
+  },
+  "run/tasks/django__django-14559/checkpoints/016/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/016/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/017/boundary.json": {
+    "sha256": "98139285a3faa77a1897bb38db72e65ba224007543d6635f0688ea7b111c0269",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/017/trajectory.json": {
+    "sha256": "b913898356bd451d0d7597f4d77a35959764f3ba150e4f01d5fbff78f837a83f",
+    "bytes": 269298
+  },
+  "run/tasks/django__django-14559/checkpoints/017/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/017/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/018/boundary.json": {
+    "sha256": "4839ddbd788260722187fc42875622ce5a1e8309401881434b1120c63fdeb06f",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/018/trajectory.json": {
+    "sha256": "9eac9c074fcd350f6cd46fcf87c5ce7b423b507f7a3c10d9492aa4ecabea6dfd",
+    "bytes": 281235
+  },
+  "run/tasks/django__django-14559/checkpoints/018/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/018/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/019/boundary.json": {
+    "sha256": "3ebf2e097c546172c9aefe0d8aa202558b428cb028d6f0f9f2b7d1dd2a86438a",
+    "bytes": 380
+  },
+  "run/tasks/django__django-14559/checkpoints/019/trajectory.json": {
+    "sha256": "cd21c7099c7568bfb974fbedf01c822c79e0e789ac2bc40abc1bda3b66f91bef",
+    "bytes": 339523
+  },
+  "run/tasks/django__django-14559/checkpoints/019/untracked.tar.gz": {
+    "sha256": "728d472b1348d7bf458ddae9fac604f48016de3503a45c148a66b830006098a7",
+    "bytes": 21625
+  },
+  "run/tasks/django__django-14559/checkpoints/019/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/020/boundary.json": {
+    "sha256": "16a3dafd06f5c259e55db9f7782e36c91e8e9a324e03c91234244df00dd03bd8",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/020/trajectory.json": {
+    "sha256": "3f3b34b382d79b5438234f258434e8530dbbefbb6e3f77badc9a849b0ed6ba8e",
+    "bytes": 349817
+  },
+  "run/tasks/django__django-14559/checkpoints/020/untracked.tar.gz": {
+    "sha256": "728d472b1348d7bf458ddae9fac604f48016de3503a45c148a66b830006098a7",
+    "bytes": 21625
+  },
+  "run/tasks/django__django-14559/checkpoints/020/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/021/boundary.json": {
+    "sha256": "8ad3039e566b13c8529b6609ac62d0da7b7d442552f3d87c969644a69831ab66",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/021/trajectory.json": {
+    "sha256": "b45b9d5ffb580a5e600bb4bc0b0bb95c0e26b700dde8d03561def88f8e70b9a8",
+    "bytes": 362449
+  },
+  "run/tasks/django__django-14559/checkpoints/021/untracked.tar.gz": {
+    "sha256": "728d472b1348d7bf458ddae9fac604f48016de3503a45c148a66b830006098a7",
+    "bytes": 21625
+  },
+  "run/tasks/django__django-14559/checkpoints/021/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/022/boundary.json": {
+    "sha256": "f38c2dd1b1b6121265c02e13a7d0d000cf624dd813baf463588f5bb5f268d89d",
+    "bytes": 380
+  },
+  "run/tasks/django__django-14559/checkpoints/022/trajectory.json": {
+    "sha256": "5f5187864a83a8b0dabb711a37030052eeb9f012a4d401d22534facb97052a44",
+    "bytes": 371670
+  },
+  "run/tasks/django__django-14559/checkpoints/022/untracked.tar.gz": {
+    "sha256": "728d472b1348d7bf458ddae9fac604f48016de3503a45c148a66b830006098a7",
+    "bytes": 21625
+  },
+  "run/tasks/django__django-14559/checkpoints/022/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/023/boundary.json": {
+    "sha256": "e9acd0671381dc8df05548add37e2d54b44d43a6191bc34122be97df531f0565",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/023/trajectory.json": {
+    "sha256": "97a23f1619ff3de263794b6021871ee6c7d84540cfc19f0a824d4bc2cf79e9ee",
+    "bytes": 380867
+  },
+  "run/tasks/django__django-14559/checkpoints/023/untracked.tar.gz": {
+    "sha256": "728d472b1348d7bf458ddae9fac604f48016de3503a45c148a66b830006098a7",
+    "bytes": 21625
+  },
+  "run/tasks/django__django-14559/checkpoints/023/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/024/boundary.json": {
+    "sha256": "c250de8b9f3ed534b69a2a362e8814008ff1d2be7b9025c492f114e070bba453",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/024/trajectory.json": {
+    "sha256": "8f1a03e0326b5f9c59dbdae1ba1ada31bc6640a9c3d18704520cd9f49f38cd74",
+    "bytes": 395102
+  },
+  "run/tasks/django__django-14559/checkpoints/024/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/024/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/025/boundary.json": {
+    "sha256": "019a060a55c4152b21474d2b183448f4b9f2f6a3b2fa920d77ae75ef7ad15463",
+    "bytes": 380
+  },
+  "run/tasks/django__django-14559/checkpoints/025/trajectory.json": {
+    "sha256": "c7de8143cdd5d36fcd9ed720f44932c0f357980a217a3ce8fb2d1fc4879cf65f",
+    "bytes": 404823
+  },
+  "run/tasks/django__django-14559/checkpoints/025/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/025/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/checkpoints/026/boundary.json": {
+    "sha256": "48a36db7223fd098d16250f5125d72229e16caf73ab53cf921237f89ce2664f7",
+    "bytes": 379
+  },
+  "run/tasks/django__django-14559/checkpoints/026/trajectory.json": {
+    "sha256": "3c6984a4b44da5e59332c0f622367686dc9167de58d190a038422c9e45fa9033",
+    "bytes": 437781
+  },
+  "run/tasks/django__django-14559/checkpoints/026/untracked.tar.gz": {
+    "sha256": "d7949c25d6eb9043fd4a56cff2a0eb51904277b81967add1ec49d74729fd4570",
+    "bytes": 20902
+  },
+  "run/tasks/django__django-14559/checkpoints/026/worktree.patch": {
+    "sha256": "9fc3267673e9231ad666ae6c23e79a506a8f0c163dc80bd7848a7b595054c99d",
+    "bytes": 5527
+  },
+  "run/tasks/django__django-14559/exit.json": {
+    "sha256": "e93c0d855b949a009ed81be07bd8e22f7f87cf304ceff35633fb013bc5cc82f6",
+    "bytes": 5699
+  },
+  "run/tasks/django__django-14559/generations.jsonl": {
+    "sha256": "5803e865e98b79f3fa13d71882dafeb68ca86107c3b95a211daf815534cf5eb7",
+    "bytes": 1927560
+  },
+  "run/tasks/django__django-14559/image-cleanup.json": {
+    "sha256": "a19d22e04e9ff5d03d4b8b90a3fb7a53fa6de1f34d8b39a893c3a501a5ea313c",
+    "bytes": 766
+  },
+  "run/tasks/django__django-14559/model-checkpoint-001.json": {
+    "sha256": "261979114efa14fde3817af3217dac5d52a47d15b2bc3b8c67e3940e38f52c7e",
+    "bytes": 26710
+  },
+  "run/tasks/django__django-14559/model-checkpoint-002.json": {
+    "sha256": "487d0aa082c3258726f1a8872143102275a1f08842d7d8cd365511ec204e08f0",
+    "bytes": 39417
+  },
+  "run/tasks/django__django-14559/model-checkpoint-003.json": {
+    "sha256": "d42b3619b0859e19c3dd460f3d930d04a56ddfc2af2a899c5f8382fbe4b22772",
+    "bytes": 47232
+  },
+  "run/tasks/django__django-14559/model-checkpoint-004.json": {
+    "sha256": "8af2020ebc7ad7d13fd62130a7aec70c75cafc6ac85b19fa2133830dfc8ccffb",
+    "bytes": 59372
+  },
+  "run/tasks/django__django-14559/model-checkpoint-005.json": {
+    "sha256": "377416f144522bd597cacda6d0d80d3dd4c7b3d0fa0bc73202618f468305df08",
+    "bytes": 66981
+  },
+  "run/tasks/django__django-14559/model-checkpoint-006.json": {
+    "sha256": "771109c3251ea93885e6277f32508c3dc0c216e9b02164a06efd669c1cca3923",
+    "bytes": 74999
+  },
+  "run/tasks/django__django-14559/model-checkpoint-007.json": {
+    "sha256": "a98b7408500b88ea10ae6d8f8327030f33823551789b39797073c9c05a9a1c44",
+    "bytes": 93820
+  },
+  "run/tasks/django__django-14559/model-checkpoint-008.json": {
+    "sha256": "50ad538a16fd993655b0666b9bc830849ff2ac146fca8ef7d0f795d2ad7f6ac7",
+    "bytes": 105314
+  },
+  "run/tasks/django__django-14559/model-checkpoint-009.json": {
+    "sha256": "09cb5fa834a28efc95a5731d10c04a18c454605f560bb42153db09881cf141b8",
+    "bytes": 119399
+  },
+  "run/tasks/django__django-14559/model-checkpoint-010.json": {
+    "sha256": "475e1c82485c87e05e984a064ffcc78a4178684db1076ab2b03c4b90bb418145",
+    "bytes": 128627
+  },
+  "run/tasks/django__django-14559/model-checkpoint-011.json": {
+    "sha256": "c4babf6da7ac3d88c4c8f940aa60b21994a848e0a98f22ffeffc6c4f809181f2",
+    "bytes": 143026
+  },
+  "run/tasks/django__django-14559/model-checkpoint-012.json": {
+    "sha256": "2cbfdf8020e9e688311c8398ec549210588db20e31ea65becdcf03efd5acd0d0",
+    "bytes": 151533
+  },
+  "run/tasks/django__django-14559/model-checkpoint-013.json": {
+    "sha256": "25b0c29c1e2b4d42799a4b1dec2896590cc7eb7a54a68a63b18c6687e8a474e6",
+    "bytes": 169927
+  },
+  "run/tasks/django__django-14559/model-checkpoint-014.json": {
+    "sha256": "4c404635b5b8717760b9f9a68facd72516b05a33986aae7a59da59862f48d58b",
+    "bytes": 245525
+  },
+  "run/tasks/django__django-14559/model-checkpoint-015.json": {
+    "sha256": "9a897f58ccee4f510236809327c1118809ce2dec6ce5dfd9b99cec38d5979da1",
+    "bytes": 253071
+  },
+  "run/tasks/django__django-14559/model-checkpoint-016.json": {
+    "sha256": "e36a4daccc71c8c86dbebe725749a87c4b2f35c767bb0b6d42ecb42a4ceb4eb7",
+    "bytes": 261417
+  },
+  "run/tasks/django__django-14559/model-checkpoint-017.json": {
+    "sha256": "b913898356bd451d0d7597f4d77a35959764f3ba150e4f01d5fbff78f837a83f",
+    "bytes": 269298
+  },
+  "run/tasks/django__django-14559/model-checkpoint-018.json": {
+    "sha256": "9eac9c074fcd350f6cd46fcf87c5ce7b423b507f7a3c10d9492aa4ecabea6dfd",
+    "bytes": 281235
+  },
+  "run/tasks/django__django-14559/model-checkpoint-019.json": {
+    "sha256": "cd21c7099c7568bfb974fbedf01c822c79e0e789ac2bc40abc1bda3b66f91bef",
+    "bytes": 339523
+  },
+  "run/tasks/django__django-14559/model-checkpoint-020.json": {
+    "sha256": "3f3b34b382d79b5438234f258434e8530dbbefbb6e3f77badc9a849b0ed6ba8e",
+    "bytes": 349817
+  },
+  "run/tasks/django__django-14559/model-checkpoint-021.json": {
+    "sha256": "b45b9d5ffb580a5e600bb4bc0b0bb95c0e26b700dde8d03561def88f8e70b9a8",
+    "bytes": 362449
+  },
+  "run/tasks/django__django-14559/model-checkpoint-022.json": {
+    "sha256": "5f5187864a83a8b0dabb711a37030052eeb9f012a4d401d22534facb97052a44",
+    "bytes": 371670
+  },
+  "run/tasks/django__django-14559/model-checkpoint-023.json": {
+    "sha256": "97a23f1619ff3de263794b6021871ee6c7d84540cfc19f0a824d4bc2cf79e9ee",
+    "bytes": 380867
+  },
+  "run/tasks/django__django-14559/model-checkpoint-024.json": {
+    "sha256": "8f1a03e0326b5f9c59dbdae1ba1ada31bc6640a9c3d18704520cd9f49f38cd74",
+    "bytes": 395102
+  },
+  "run/tasks/django__django-14559/model-checkpoint-025.json": {
+    "sha256": "c7de8143cdd5d36fcd9ed720f44932c0f357980a217a3ce8fb2d1fc4879cf65f",
+    "bytes": 404823
+  },
+  "run/tasks/django__django-14559/model-checkpoint-026.json": {
+    "sha256": "3c6984a4b44da5e59332c0f622367686dc9167de58d190a038422c9e45fa9033",
+    "bytes": 437781
+  },
+  "run/tasks/django__django-14559/request-intents.jsonl": {
+    "sha256": "80e7bc3809bf6a561d16ac6fc53647831d9b3ff06c89bc47ae5ce7f4a47a8464",
+    "bytes": 744608
+  },
+  "run/tasks/django__django-14559/result.json": {
+    "sha256": "aac7b00b877dbe117fe46a41e14315f681c4cae76af0f1b1f4f79ff7dfe9792c",
+    "bytes": 8812
+  },
+  "run/tasks/django__django-14559/terminal.patch": {
+    "sha256": "e154b58b56aac20460ae2b912b1ae0ff74162c8a8adbbbda95377272ede047c4",
+    "bytes": 95456
+  },
+  "run/tasks/django__django-14559/tools.jsonl": {
+    "sha256": "39f0133db3317600a264536da0d490b52a25d003ee0876e97c46fe40a45c78c5",
+    "bytes": 37248
+  },
+  "run/tasks/django__django-14559/trajectory.json": {
+    "sha256": "a8fc5ef193a3ced82507db77b6cb83563020417e31562a0d1366d3c89ed84deb",
+    "bytes": 1103729
+  },
+  "run/tasks/django__django-14559/verifier/apply.log": {
+    "sha256": "600ad84958db521ad14e77f395c45d5fb11ca1090b36a2aa5c94b4a52c573c25",
+    "bytes": 200
+  },
+  "run/tasks/django__django-14559/verifier/eval.sh": {
+    "sha256": "cab84950573734612d1f7feb71bb4c7e2a2d2e70d8b2558bb9a8732380cadeb7",
+    "bytes": 2078
+  },
+  "run/tasks/django__django-14559/verifier/patch.diff": {
+    "sha256": "e154b58b56aac20460ae2b912b1ae0ff74162c8a8adbbbda95377272ede047c4",
+    "bytes": 95456
+  },
+  "run/tasks/django__django-14559/verifier/report.json": {
+    "sha256": "af2894f6322b004ba4e6cd311e0d673319cb8ca9ab4a04ec6e7607bbe2395fae",
+    "bytes": 2570
+  },
+  "run/tasks/django__django-14559/verifier/test_output.txt": {
+    "sha256": "c3976e5997a2da87bc2875337b03524990c9abc5414edc9ba1aa8ea9b096842f",
+    "bytes": 38930
+  },
+  "run/tasks/django__django-16642/checkpoints/001/boundary.json": {
+    "sha256": "b8a94dc57b55df0c3b5cf0cc31611e75b5952cffa05e07b584904c9fbf047032",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/001/trajectory.json": {
+    "sha256": "1051e2637145a7194cd5269653f202da4e7f967075dbaed793fcb400050ed2ee",
+    "bytes": 32331
+  },
+  "run/tasks/django__django-16642/checkpoints/001/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/001/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/002/boundary.json": {
+    "sha256": "7d543fb8769e87459fdbd769a831f82b646d68d26801bdc56945dfb915cb47b3",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/002/trajectory.json": {
+    "sha256": "4f01446682f4a89344b58f2ea43195a24ea4fef1667dba1be9637c2a5dd38a4f",
+    "bytes": 38407
+  },
+  "run/tasks/django__django-16642/checkpoints/002/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/002/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/003/boundary.json": {
+    "sha256": "9dfc31bf8c18af14cd4faebd16f585a122c465cf5d4d1197c049bb2aecf8736c",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/003/trajectory.json": {
+    "sha256": "2c88081d94cfc3c1104dd61e5dea8429e256a52dc76ce090fcefc252015efddb",
+    "bytes": 80814
+  },
+  "run/tasks/django__django-16642/checkpoints/003/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/003/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/004/boundary.json": {
+    "sha256": "15bbafbd328f343c0601146cd20672ff863329786b88d876f751dfd3ccbe2cdc",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/004/trajectory.json": {
+    "sha256": "0b1cf4e93646ca219b7638f623e9aab551b96c3aa53d247477e4801058bf619e",
+    "bytes": 90188
+  },
+  "run/tasks/django__django-16642/checkpoints/004/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/004/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/005/boundary.json": {
+    "sha256": "58380484308cf8dbf46eacb1d3af77f908071d7f651be1d5e81ea564cedbc55e",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/005/trajectory.json": {
+    "sha256": "ad85a5126337f14de5dcfa5dd3280292519aae637744d8ac00509e987f8eb91d",
+    "bytes": 109621
+  },
+  "run/tasks/django__django-16642/checkpoints/005/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/005/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/006/boundary.json": {
+    "sha256": "3342ca203e52a2f7223aa2d3bcb3e909ca4cfba2e202d833de8d7943d9a78487",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/006/trajectory.json": {
+    "sha256": "427eab02526bc232415dc98d7015765849bfed16dda21a7767947a13d61da2fd",
+    "bytes": 133392
+  },
+  "run/tasks/django__django-16642/checkpoints/006/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/006/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/007/boundary.json": {
+    "sha256": "c8c076f02d7ac3fbd142f68998268ce6e6ae46112e7fa52e54671edc1726614f",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/007/trajectory.json": {
+    "sha256": "3cff23ce6e7efb24315c2396610f99a645b461e4652f7bdde11648d93ed8d57f",
+    "bytes": 158931
+  },
+  "run/tasks/django__django-16642/checkpoints/007/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/007/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/008/boundary.json": {
+    "sha256": "8e3fd6bb6fdfda21257fd3fd13d11822d027f0b218b5a66c70a743a912d14d57",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/008/trajectory.json": {
+    "sha256": "b83b8da3967a092c7870471ebe6ae3dc7c7ef9d0d6258adba3d26b67d43c21e4",
+    "bytes": 190678
+  },
+  "run/tasks/django__django-16642/checkpoints/008/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/008/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/009/boundary.json": {
+    "sha256": "afe6f19eab57135c8a40dc143c6cdca9c1cc3ae76f279ae15dd5b49d50ded1b1",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/009/trajectory.json": {
+    "sha256": "c03f7054a2a3e989c71ad249f3a7556d3f537594385b9f239e729ed8671fadd5",
+    "bytes": 233517
+  },
+  "run/tasks/django__django-16642/checkpoints/009/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/009/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/010/boundary.json": {
+    "sha256": "4f71577219946c79b7747ff52f4aee656f3767f0f4ee28d238bbbeab65b44f4a",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/010/trajectory.json": {
+    "sha256": "517dd6d39a7e3a5cbbc0a8408e22e058159d5ac4087f58bc06968d48b503e8cb",
+    "bytes": 285464
+  },
+  "run/tasks/django__django-16642/checkpoints/010/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/010/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/011/boundary.json": {
+    "sha256": "38e1024613c7bdf3a693b0af7f74a950ac12e51f6dd1aaf769bfd2c6bb6a6e1c",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/011/trajectory.json": {
+    "sha256": "fa8a3dd42d6ca80a70945b1edf23a422c79770678b806707e1693be87199c22b",
+    "bytes": 318735
+  },
+  "run/tasks/django__django-16642/checkpoints/011/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/django__django-16642/checkpoints/011/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/012/boundary.json": {
+    "sha256": "56b551be5239b6a3eb4f2f51e1153fd404f15a79645b596fdf438c7bbd9c8e99",
+    "bytes": 377
+  },
+  "run/tasks/django__django-16642/checkpoints/012/trajectory.json": {
+    "sha256": "fe8b20ba96a7fe0cc8c8b7b8dadf93fcb09a1b13cb3b92ff4021f7939f5eb416",
+    "bytes": 366097
+  },
+  "run/tasks/django__django-16642/checkpoints/012/untracked.tar.gz": {
+    "sha256": "befb9f87bb6a0f3dae6f02cdae17bbe2d2b8999836147cea6f52fb4b0f4864c0",
+    "bytes": 587
+  },
+  "run/tasks/django__django-16642/checkpoints/012/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/013/boundary.json": {
+    "sha256": "171e7331886636bb3c6ffc4504b8e492f998a24ded62e9d2e976c4d48effe74a",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/013/trajectory.json": {
+    "sha256": "210f6221aec287447b7cecd0547359c1943f2b84c031f30d0410adda8d5176a7",
+    "bytes": 387902
+  },
+  "run/tasks/django__django-16642/checkpoints/013/untracked.tar.gz": {
+    "sha256": "befb9f87bb6a0f3dae6f02cdae17bbe2d2b8999836147cea6f52fb4b0f4864c0",
+    "bytes": 587
+  },
+  "run/tasks/django__django-16642/checkpoints/013/worktree.patch": {
+    "sha256": "8c9509579cc4b4d97442538964dd5e292a4cda69aa31acef214b2d7bd439db14",
+    "bytes": 607
+  },
+  "run/tasks/django__django-16642/checkpoints/014/boundary.json": {
+    "sha256": "568b739e716ae90e660adab853f4fea63f62f07a92fc01b2525ce472ca85bad5",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/014/trajectory.json": {
+    "sha256": "4943e9963f0288878ea494990e64445ada4b58c9b9a7764321326701ba31465a",
+    "bytes": 395412
+  },
+  "run/tasks/django__django-16642/checkpoints/014/untracked.tar.gz": {
+    "sha256": "befb9f87bb6a0f3dae6f02cdae17bbe2d2b8999836147cea6f52fb4b0f4864c0",
+    "bytes": 587
+  },
+  "run/tasks/django__django-16642/checkpoints/014/worktree.patch": {
+    "sha256": "8c9509579cc4b4d97442538964dd5e292a4cda69aa31acef214b2d7bd439db14",
+    "bytes": 607
+  },
+  "run/tasks/django__django-16642/checkpoints/015/boundary.json": {
+    "sha256": "27faea722a6acf262b4e986f593891387be9a1c32cb1112d42085a3b2b5cde26",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/015/trajectory.json": {
+    "sha256": "5620f8d34fb08b64c7fda466391351053a872af2f009fcf032564570baad8d76",
+    "bytes": 453347
+  },
+  "run/tasks/django__django-16642/checkpoints/015/untracked.tar.gz": {
+    "sha256": "307a12392902bf959a2646efa55d1973cb09b16e898f53a4d7a969e2f0f0e5ba",
+    "bytes": 1042
+  },
+  "run/tasks/django__django-16642/checkpoints/015/worktree.patch": {
+    "sha256": "8c9509579cc4b4d97442538964dd5e292a4cda69aa31acef214b2d7bd439db14",
+    "bytes": 607
+  },
+  "run/tasks/django__django-16642/checkpoints/016/boundary.json": {
+    "sha256": "58c7d97934234640c6744dfbd150bf0c80657787172eeb1d8bfefd7276ac19bc",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/016/trajectory.json": {
+    "sha256": "3899b7bb87e6e8cd9344e3708a9e8093c28236a3cfb85d3c87f553f8b9e90318",
+    "bytes": 503968
+  },
+  "run/tasks/django__django-16642/checkpoints/016/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/016/worktree.patch": {
+    "sha256": "8c9509579cc4b4d97442538964dd5e292a4cda69aa31acef214b2d7bd439db14",
+    "bytes": 607
+  },
+  "run/tasks/django__django-16642/checkpoints/017/boundary.json": {
+    "sha256": "e68f33b0b54d7cf5bb611cad2b5481f9710e2e923cb805749a862674433eb8ea",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/017/trajectory.json": {
+    "sha256": "708e1bd0f14a450cdf8166a6f1708d4f50773317c70ffd28296d44e82ba86457",
+    "bytes": 523370
+  },
+  "run/tasks/django__django-16642/checkpoints/017/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/017/worktree.patch": {
+    "sha256": "8c9509579cc4b4d97442538964dd5e292a4cda69aa31acef214b2d7bd439db14",
+    "bytes": 607
+  },
+  "run/tasks/django__django-16642/checkpoints/018/boundary.json": {
+    "sha256": "89227d1b2791975bb573814d5aab7cf2a8fee054267401b790746648fb92e70f",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/018/trajectory.json": {
+    "sha256": "e01aab832c8684034e23756b080c2324a9bf5406889664b4ced8fe74a733e20a",
+    "bytes": 561853
+  },
+  "run/tasks/django__django-16642/checkpoints/018/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/018/worktree.patch": {
+    "sha256": "c564c2d3d1125bf61fffda0501beaaf16b9230706056b792dab762d5da2270b1",
+    "bytes": 1203
+  },
+  "run/tasks/django__django-16642/checkpoints/019/boundary.json": {
+    "sha256": "5e17a1c881f7fced5bc9fb2f8e8e3e671bd01871f11f44d8c999c7cb5a020692",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/019/trajectory.json": {
+    "sha256": "ba0017a0d9eb97a0789ef361e49487c051c98fd74533713de718b66d87642415",
+    "bytes": 568955
+  },
+  "run/tasks/django__django-16642/checkpoints/019/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/019/worktree.patch": {
+    "sha256": "c564c2d3d1125bf61fffda0501beaaf16b9230706056b792dab762d5da2270b1",
+    "bytes": 1203
+  },
+  "run/tasks/django__django-16642/checkpoints/020/boundary.json": {
+    "sha256": "51bf3e8180f7c6caf087f750ac2150ff47761f86bee41d4d1ad5c1f2dff8a1e7",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/020/trajectory.json": {
+    "sha256": "6fcf79a0f050c06750b2feead8fadd5f8eb38e72a0c51ce5ddb840f53a5abb50",
+    "bytes": 575181
+  },
+  "run/tasks/django__django-16642/checkpoints/020/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/020/worktree.patch": {
+    "sha256": "e15f04118d5d133895d48d6b2ab8839ea8a93c85b68614e7e4e991ae66d67f72",
+    "bytes": 1183
+  },
+  "run/tasks/django__django-16642/checkpoints/021/boundary.json": {
+    "sha256": "5faee0de0905ccac8f1c81e161d9ceedf0a76e3f9f4506ed0bc5355a4ffe9175",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/021/trajectory.json": {
+    "sha256": "c890a36dac6c8bdac1a62493a5d6b8285160221da4c536e1dd1d20e7275dc1ad",
+    "bytes": 581719
+  },
+  "run/tasks/django__django-16642/checkpoints/021/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/021/worktree.patch": {
+    "sha256": "e15f04118d5d133895d48d6b2ab8839ea8a93c85b68614e7e4e991ae66d67f72",
+    "bytes": 1183
+  },
+  "run/tasks/django__django-16642/checkpoints/022/boundary.json": {
+    "sha256": "a73b273c8264aa73e83d025eb5472ad169230067f196c4f28375ac8b22951006",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/022/trajectory.json": {
+    "sha256": "eb4b30e522b92daf7e87333fd132245fd64f741c75e380094394ad2559286af5",
+    "bytes": 598454
+  },
+  "run/tasks/django__django-16642/checkpoints/022/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/022/worktree.patch": {
+    "sha256": "674c2c929e457bc3d7f1eed2c7106108156897afe47cba89ae6dc1adf9249bab",
+    "bytes": 1239
+  },
+  "run/tasks/django__django-16642/checkpoints/023/boundary.json": {
+    "sha256": "c2b2807427f68c223d34960981a9f43419f3a5f498d14c2738305dd34732fbbf",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/023/trajectory.json": {
+    "sha256": "ae6a8163bba380991bdf1e5b829d370488012cdea91bce7b1ed3fa82a96931f5",
+    "bytes": 604843
+  },
+  "run/tasks/django__django-16642/checkpoints/023/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/023/worktree.patch": {
+    "sha256": "674c2c929e457bc3d7f1eed2c7106108156897afe47cba89ae6dc1adf9249bab",
+    "bytes": 1239
+  },
+  "run/tasks/django__django-16642/checkpoints/024/boundary.json": {
+    "sha256": "9f35be21ffa35769b6892971fdba790e76f802e460c92a1d6381cd781d4ba9d2",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/024/trajectory.json": {
+    "sha256": "9d1ab51f892dff2a84d3e1271184524fff3e1520ef6994a6246f70d36117eedf",
+    "bytes": 614438
+  },
+  "run/tasks/django__django-16642/checkpoints/024/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/024/worktree.patch": {
+    "sha256": "674c2c929e457bc3d7f1eed2c7106108156897afe47cba89ae6dc1adf9249bab",
+    "bytes": 1239
+  },
+  "run/tasks/django__django-16642/checkpoints/025/boundary.json": {
+    "sha256": "68bb3465f7656372268a955b85adbd822dcd4a93ab2ffe699a5b86a74004d95c",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/025/trajectory.json": {
+    "sha256": "9229bf95d62edd36f20f5bd6c21f48bbf1d4ef3cb58df93d40eac3570d869a94",
+    "bytes": 646539
+  },
+  "run/tasks/django__django-16642/checkpoints/025/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/025/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/026/boundary.json": {
+    "sha256": "14584e2eb1e551fc9a0acc2cf78b243534cc65281f8ce0dc23ec191210a917e2",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/026/trajectory.json": {
+    "sha256": "27188f8f3f020023e38b03f1cd43645c9b052c31214864480dc525fb15eaf60b",
+    "bytes": 654953
+  },
+  "run/tasks/django__django-16642/checkpoints/026/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/026/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/027/boundary.json": {
+    "sha256": "796838c95d4294380fefd44309374c550c15c20356a153f5ba6401f0ebef37a6",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/027/trajectory.json": {
+    "sha256": "34668497548291d7523238000795f2ddfe2124cb0518a9048ac009af050b911f",
+    "bytes": 665416
+  },
+  "run/tasks/django__django-16642/checkpoints/027/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/027/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/028/boundary.json": {
+    "sha256": "d99621f19760898d547cd2d0fcca2e87c6a21d97810edc75679a805c48aafbe5",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/028/trajectory.json": {
+    "sha256": "5d94ab34e01ef602d629b226ea51262c2afaaf34cd74ad8797ff9957142fcabc",
+    "bytes": 673496
+  },
+  "run/tasks/django__django-16642/checkpoints/028/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/028/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/029/boundary.json": {
+    "sha256": "9e8244c91bbce64bdc24a94679dc67299c842e21d56a9ee216ad29153c0b45bd",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/029/trajectory.json": {
+    "sha256": "74f5ddbe07bf437cf955c975dbb0da288862c77df7c42884cd764bf0bb36a644",
+    "bytes": 678581
+  },
+  "run/tasks/django__django-16642/checkpoints/029/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/029/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/030/boundary.json": {
+    "sha256": "329ca83a866a39de0ba3245b081c3988e84996b412104aaa772a4fe189b1b053",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/030/trajectory.json": {
+    "sha256": "bfa80c8560ad09a50bcd204b515dcbc65a8d5f572cbc081326b134f80ebdfbd2",
+    "bytes": 689463
+  },
+  "run/tasks/django__django-16642/checkpoints/030/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/030/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/031/boundary.json": {
+    "sha256": "e0088f8476c9175c19fc4a2efebaae075c317defdcc350d5612902d8cf1aa70b",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/031/trajectory.json": {
+    "sha256": "4a000b78cc80ffd77baead753abf1c50d69a26a7678045de956cd44330c7ec92",
+    "bytes": 697496
+  },
+  "run/tasks/django__django-16642/checkpoints/031/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/031/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/032/boundary.json": {
+    "sha256": "24b546e06e6b3dbf1f38ca7586a011df0b145fbd2d1361e1b5094c10f4b10d21",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/032/trajectory.json": {
+    "sha256": "c57e9caac17fef4c13f1bb03e26dfd27e1c4f5248a986d344dcfc1bd00e78640",
+    "bytes": 704695
+  },
+  "run/tasks/django__django-16642/checkpoints/032/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/032/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/033/boundary.json": {
+    "sha256": "47e2e048eb8a782bf28f7159d3c32080adcf1eb92bd1a5bd7d0e46047d891793",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/033/trajectory.json": {
+    "sha256": "74d583d412c6d4b4d6ebb6dabacd6016c0aad94fe99c588a3a4b31e78bedd7aa",
+    "bytes": 712319
+  },
+  "run/tasks/django__django-16642/checkpoints/033/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/033/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/034/boundary.json": {
+    "sha256": "7057e3bb49866108f2335e94dc8d7ff922cf2c3fcdd6b93e5d6e1fad5871c0b3",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/034/trajectory.json": {
+    "sha256": "0014869d453781b443b3587f8693a261257b83abe3402ecd5008e906df305099",
+    "bytes": 721754
+  },
+  "run/tasks/django__django-16642/checkpoints/034/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/034/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/035/boundary.json": {
+    "sha256": "9d0be548c66ad72e4c93f22ec76f758ec857678fd2737081afb2dc58ebc64227",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/035/trajectory.json": {
+    "sha256": "a035256870c8e898721419440eaf0b6353f7b944ebb5babf0938a8ec2a679974",
+    "bytes": 732385
+  },
+  "run/tasks/django__django-16642/checkpoints/035/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/035/worktree.patch": {
+    "sha256": "5eeb20c55b81f8ee1fcd4659d89210d9b342f60afce9be046eb9babdb5a5f2de",
+    "bytes": 1122
+  },
+  "run/tasks/django__django-16642/checkpoints/036/boundary.json": {
+    "sha256": "e53954d883768bbccca2df2a9ff217305a52939acca90c0da1f9969d3ebbe57a",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/036/trajectory.json": {
+    "sha256": "5c92876f70df71db525632f6af0c1ec0cc7eccbd1b2dba7c95732b2a83e6b693",
+    "bytes": 741038
+  },
+  "run/tasks/django__django-16642/checkpoints/036/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/036/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/037/boundary.json": {
+    "sha256": "d9037d97041d2a75d07f529bb535078d9585c87d95d2d6eb22c26280672188c9",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/037/trajectory.json": {
+    "sha256": "5acdb0edb6d30e17ee7eb79d035f4afc0edbf361d4dbc94a9963b802a63863b3",
+    "bytes": 751040
+  },
+  "run/tasks/django__django-16642/checkpoints/037/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/037/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/038/boundary.json": {
+    "sha256": "c7116acf8f229dc59731124882deda8a950853b0a02cfefff83694b5e86ee545",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/038/trajectory.json": {
+    "sha256": "3cb273e7213d3218a4d986cf616670769a68a77233bd9da785da7433331ab0d7",
+    "bytes": 761836
+  },
+  "run/tasks/django__django-16642/checkpoints/038/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/038/worktree.patch": {
+    "sha256": "a66e28ebd3bfb5d2b9e52b83b088ce1634e60de03de76bf376858a1df9722e13",
+    "bytes": 637
+  },
+  "run/tasks/django__django-16642/checkpoints/039/boundary.json": {
+    "sha256": "1d64dc4d6e65179b1288d1c0f58ee11d4ce710e8d53b2d7d98871bcd00481a51",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/039/trajectory.json": {
+    "sha256": "34870d7ff4ab273ad8483874930058c9f2eb49b5372d4c03ea4118bdd330202e",
+    "bytes": 773831
+  },
+  "run/tasks/django__django-16642/checkpoints/039/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/039/worktree.patch": {
+    "sha256": "8e60108966452360147144a72e105bf9c9a095757fcde40e186f036ac31b883d",
+    "bytes": 1905
+  },
+  "run/tasks/django__django-16642/checkpoints/040/boundary.json": {
+    "sha256": "694121c47ee2e7da2c436ebc255b4201a0025d7a529c646529cebb3893eea4d3",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/040/trajectory.json": {
+    "sha256": "d407897d572e0cf4a6a529418669e7af3dce5cab17eee48f56e1a895c8115daa",
+    "bytes": 782592
+  },
+  "run/tasks/django__django-16642/checkpoints/040/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/040/worktree.patch": {
+    "sha256": "8e60108966452360147144a72e105bf9c9a095757fcde40e186f036ac31b883d",
+    "bytes": 1905
+  },
+  "run/tasks/django__django-16642/checkpoints/041/boundary.json": {
+    "sha256": "bf0b28061380a5d719bd890189b8278d89eb3775821f620b8562703f2ce190ca",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/041/trajectory.json": {
+    "sha256": "a2fffdcb682c0c234211c377b87eab39ff2b8964a35114e374bb805aed6b5b0c",
+    "bytes": 789053
+  },
+  "run/tasks/django__django-16642/checkpoints/041/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/041/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/042/boundary.json": {
+    "sha256": "8416f1c43f1f01d8489af48ce9a05efc5d5d1c09402ea2d40121cc6b09fe8ec5",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/042/trajectory.json": {
+    "sha256": "e470a613691ddda479c8ab391d16ba315039651381e65dff6a44f364f2b62ed0",
+    "bytes": 801052
+  },
+  "run/tasks/django__django-16642/checkpoints/042/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/042/worktree.patch": {
+    "sha256": "76f1e54a824ab35d5c15b0b81158be6cf290a6c7782415b1e093cff06f7c8263",
+    "bytes": 647
+  },
+  "run/tasks/django__django-16642/checkpoints/043/boundary.json": {
+    "sha256": "08f371adbb30842a65599bb5c974c50e30e1131ef1682b5ab820ba40ebb4d7b7",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/043/trajectory.json": {
+    "sha256": "193c6ee2acf55815b99821cf0b1742815de4068d7ccbf3f862a97b21dc587226",
+    "bytes": 812774
+  },
+  "run/tasks/django__django-16642/checkpoints/043/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/043/worktree.patch": {
+    "sha256": "26dee9ef9c102b2644e032c5c2b0b33486107a0d3d29f35ec31648be86ed9395",
+    "bytes": 846
+  },
+  "run/tasks/django__django-16642/checkpoints/044/boundary.json": {
+    "sha256": "a2a2b75699100485220632e1f02eae998e45925ecbc036cef8beab32100ed5a7",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/044/trajectory.json": {
+    "sha256": "e108f6d3a97f13766ba03aac275532121853887cab74752e9d4fdd80478b2be6",
+    "bytes": 819633
+  },
+  "run/tasks/django__django-16642/checkpoints/044/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/044/worktree.patch": {
+    "sha256": "26dee9ef9c102b2644e032c5c2b0b33486107a0d3d29f35ec31648be86ed9395",
+    "bytes": 846
+  },
+  "run/tasks/django__django-16642/checkpoints/045/boundary.json": {
+    "sha256": "3b957368e265ceb805179e54e2c6c65155fbb27a9bbb280d59270136237df7c3",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/045/trajectory.json": {
+    "sha256": "258f81d5880f02ded27cd030f9a512f5347ee89e34095f76931e4a2e955eb743",
+    "bytes": 827771
+  },
+  "run/tasks/django__django-16642/checkpoints/045/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/045/worktree.patch": {
+    "sha256": "26dee9ef9c102b2644e032c5c2b0b33486107a0d3d29f35ec31648be86ed9395",
+    "bytes": 846
+  },
+  "run/tasks/django__django-16642/checkpoints/046/boundary.json": {
+    "sha256": "72c318788f196a2ecef41f24cc78a09b6c19d783d02fe00f25917fc1525cbf05",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/046/trajectory.json": {
+    "sha256": "a5efcb433fe095a5432253b01410e85f6252f51009568ece13ac51afb11d0d11",
+    "bytes": 850685
+  },
+  "run/tasks/django__django-16642/checkpoints/046/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/046/worktree.patch": {
+    "sha256": "26dee9ef9c102b2644e032c5c2b0b33486107a0d3d29f35ec31648be86ed9395",
+    "bytes": 846
+  },
+  "run/tasks/django__django-16642/checkpoints/047/boundary.json": {
+    "sha256": "eaffd2c89990868b5064d16ce829e305223e8c58898f91f2f7b57a5885f934bc",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/047/trajectory.json": {
+    "sha256": "e4ba839ca43672da5c38b93c97ac94cbc20625dc68ca8010845c4c68891ef0b7",
+    "bytes": 857622
+  },
+  "run/tasks/django__django-16642/checkpoints/047/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/047/worktree.patch": {
+    "sha256": "26dee9ef9c102b2644e032c5c2b0b33486107a0d3d29f35ec31648be86ed9395",
+    "bytes": 846
+  },
+  "run/tasks/django__django-16642/checkpoints/048/boundary.json": {
+    "sha256": "d10108c3a1e0107c5431ffaf103440832b0c459b88d28e2d6ac919a9ecf68834",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/048/trajectory.json": {
+    "sha256": "6df1d0ba64bf192a46bceb1d53ad98efee31ce2d773de784e97ae8d0811180cd",
+    "bytes": 870873
+  },
+  "run/tasks/django__django-16642/checkpoints/048/untracked.tar.gz": {
+    "sha256": "5183209cec2600e796d81172dfdb97fd6ef015fdb71d54971157b14831ccafd3",
+    "bytes": 1331
+  },
+  "run/tasks/django__django-16642/checkpoints/048/worktree.patch": {
+    "sha256": "26dee9ef9c102b2644e032c5c2b0b33486107a0d3d29f35ec31648be86ed9395",
+    "bytes": 846
+  },
+  "run/tasks/django__django-16642/checkpoints/049/boundary.json": {
+    "sha256": "012aaef97cd520913d31791b70be1940fed3d724bfa17b5e34f80101cb404d33",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/049/trajectory.json": {
+    "sha256": "c33cfb57b12663ae035a7e282b416c8f2a9f89b71c51408502b1acca42992b69",
+    "bytes": 903949
+  },
+  "run/tasks/django__django-16642/checkpoints/049/untracked.tar.gz": {
+    "sha256": "ad2039e1cf3891ed0fb455947e289c24425a6536c3d8686f447a58b449ccb784",
+    "bytes": 8165
+  },
+  "run/tasks/django__django-16642/checkpoints/049/worktree.patch": {
+    "sha256": "051d2afee130737ecf799765b43c2117ba941a1484f317e5d3acfc945a1df566",
+    "bytes": 2012
+  },
+  "run/tasks/django__django-16642/checkpoints/050/boundary.json": {
+    "sha256": "21d42c86368a9f3a4e4d1543b27a3d0fbc19fdebf05c40c0dd1145445623d8a1",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/050/trajectory.json": {
+    "sha256": "e0cf11179124706f888a3f4bb9dbd8e4070961bf76adcb8a4d6289ca8f6b489f",
+    "bytes": 910122
+  },
+  "run/tasks/django__django-16642/checkpoints/050/untracked.tar.gz": {
+    "sha256": "ad2039e1cf3891ed0fb455947e289c24425a6536c3d8686f447a58b449ccb784",
+    "bytes": 8165
+  },
+  "run/tasks/django__django-16642/checkpoints/050/worktree.patch": {
+    "sha256": "051d2afee130737ecf799765b43c2117ba941a1484f317e5d3acfc945a1df566",
+    "bytes": 2012
+  },
+  "run/tasks/django__django-16642/checkpoints/051/boundary.json": {
+    "sha256": "de956b23427f571867a627306fd15dc15a6b52819ebadae4af9cb5166d70b632",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/051/trajectory.json": {
+    "sha256": "7d06dd5681766a5885e927506d0f09ff7de32a1e8f84b22815a962f7df0d7c01",
+    "bytes": 915836
+  },
+  "run/tasks/django__django-16642/checkpoints/051/untracked.tar.gz": {
+    "sha256": "ad2039e1cf3891ed0fb455947e289c24425a6536c3d8686f447a58b449ccb784",
+    "bytes": 8165
+  },
+  "run/tasks/django__django-16642/checkpoints/051/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/052/boundary.json": {
+    "sha256": "259ae36b5c76cfd27ee7a2dbecb664f569ee1534cb40030ab2bb9c7e4ef42255",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/052/trajectory.json": {
+    "sha256": "9b24546b53eadb70ae440a0c7ebe2f0e01c521ee3512ac35dfb5373fd5b4e0a9",
+    "bytes": 924207
+  },
+  "run/tasks/django__django-16642/checkpoints/052/untracked.tar.gz": {
+    "sha256": "ad2039e1cf3891ed0fb455947e289c24425a6536c3d8686f447a58b449ccb784",
+    "bytes": 8165
+  },
+  "run/tasks/django__django-16642/checkpoints/052/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/django__django-16642/checkpoints/053/boundary.json": {
+    "sha256": "4455690a5050d1e83815440aab025dcff3a65159028e0a01e3bfb2038d365d64",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/053/trajectory.json": {
+    "sha256": "b881f8715ef3bf1e5c26765d8ea23d0e7b1069c35fddcb4f261c7230d3750142",
+    "bytes": 944844
+  },
+  "run/tasks/django__django-16642/checkpoints/053/untracked.tar.gz": {
+    "sha256": "ad2039e1cf3891ed0fb455947e289c24425a6536c3d8686f447a58b449ccb784",
+    "bytes": 8165
+  },
+  "run/tasks/django__django-16642/checkpoints/053/worktree.patch": {
+    "sha256": "26dee9ef9c102b2644e032c5c2b0b33486107a0d3d29f35ec31648be86ed9395",
+    "bytes": 846
+  },
+  "run/tasks/django__django-16642/checkpoints/054/boundary.json": {
+    "sha256": "953c0a0df7c7e07d311577b06fef6915589ce94fd38c054a2293b1e42d914626",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/054/trajectory.json": {
+    "sha256": "e2dcb3a7fae9e7c33e5f00f8a5ed5056f1c92e41ccba7dfdea50922799a115b0",
+    "bytes": 951006
+  },
+  "run/tasks/django__django-16642/checkpoints/054/untracked.tar.gz": {
+    "sha256": "ad2039e1cf3891ed0fb455947e289c24425a6536c3d8686f447a58b449ccb784",
+    "bytes": 8165
+  },
+  "run/tasks/django__django-16642/checkpoints/054/worktree.patch": {
+    "sha256": "26dee9ef9c102b2644e032c5c2b0b33486107a0d3d29f35ec31648be86ed9395",
+    "bytes": 846
+  },
+  "run/tasks/django__django-16642/checkpoints/055/boundary.json": {
+    "sha256": "36cc8fc1a0b1322dd55807cb6fb4057c04a8de2301bea115e7646c13e94018f9",
+    "bytes": 379
+  },
+  "run/tasks/django__django-16642/checkpoints/055/trajectory.json": {
+    "sha256": "0edc97b0cf4f9a4939c9bc4d287e1e22e58ca2e971b8ca2f4776e845d4039dc7",
+    "bytes": 992962
+  },
+  "run/tasks/django__django-16642/checkpoints/055/untracked.tar.gz": {
+    "sha256": "ad2039e1cf3891ed0fb455947e289c24425a6536c3d8686f447a58b449ccb784",
+    "bytes": 8165
+  },
+  "run/tasks/django__django-16642/checkpoints/055/worktree.patch": {
+    "sha256": "1462fa3a98289b138a56875935b7b91c99f0b18466b3bc89c881feb61640dda2",
+    "bytes": 2054
+  },
+  "run/tasks/django__django-16642/checkpoints/056/boundary.json": {
+    "sha256": "ddff5c5b9cef5c1bc124fb0a5db6be3eca762ec575cc2f742be850f1d423adbd",
+    "bytes": 378
+  },
+  "run/tasks/django__django-16642/checkpoints/056/trajectory.json": {
+    "sha256": "73e6e6510f27bb7a03cab14d784ba1d29bf0d86b0deed1a37cdf83de93dcc4f0",
+    "bytes": 1004313
+  },
+  "run/tasks/django__django-16642/checkpoints/056/untracked.tar.gz": {
+    "sha256": "ad2039e1cf3891ed0fb455947e289c24425a6536c3d8686f447a58b449ccb784",
+    "bytes": 8165
+  },
+  "run/tasks/django__django-16642/checkpoints/056/worktree.patch": {
+    "sha256": "1462fa3a98289b138a56875935b7b91c99f0b18466b3bc89c881feb61640dda2",
+    "bytes": 2054
+  },
+  "run/tasks/django__django-16642/checkpoints/057/boundary.json": {
+    "sha256": "ced194b56de38dd6ff0417199799f19d17d2fd32fb6422430a2fdc6e99854bb6",
+    "bytes": 380
+  },
+  "run/tasks/django__django-16642/checkpoints/057/trajectory.json": {
+    "sha256": "5d7b4861518757f9d87d98307318dd0bf7d8b365a92fbee85c74fc23c0501cfa",
+    "bytes": 1042692
+  },
+  "run/tasks/django__django-16642/checkpoints/057/untracked.tar.gz": {
+    "sha256": "ad2039e1cf3891ed0fb455947e289c24425a6536c3d8686f447a58b449ccb784",
+    "bytes": 8165
+  },
+  "run/tasks/django__django-16642/checkpoints/057/worktree.patch": {
+    "sha256": "1462fa3a98289b138a56875935b7b91c99f0b18466b3bc89c881feb61640dda2",
+    "bytes": 2054
+  },
+  "run/tasks/django__django-16642/exit.json": {
+    "sha256": "9fe744033d1585f9ba64310889548945eb051b67ef669a66af8cc35aa6eadace",
+    "bytes": 2197
+  },
+  "run/tasks/django__django-16642/generations.jsonl": {
+    "sha256": "fb2e92b981af84398e48d56359c860a65fb660d808c4d04c706271419bdbf59a",
+    "bytes": 7916055
+  },
+  "run/tasks/django__django-16642/image-cleanup.json": {
+    "sha256": "aa6eda0382a3ebe836c8721bd3b8578ad22872214242da026b307222c49694eb",
+    "bytes": 766
+  },
+  "run/tasks/django__django-16642/model-checkpoint-001.json": {
+    "sha256": "1051e2637145a7194cd5269653f202da4e7f967075dbaed793fcb400050ed2ee",
+    "bytes": 32331
+  },
+  "run/tasks/django__django-16642/model-checkpoint-002.json": {
+    "sha256": "4f01446682f4a89344b58f2ea43195a24ea4fef1667dba1be9637c2a5dd38a4f",
+    "bytes": 38407
+  },
+  "run/tasks/django__django-16642/model-checkpoint-003.json": {
+    "sha256": "2c88081d94cfc3c1104dd61e5dea8429e256a52dc76ce090fcefc252015efddb",
+    "bytes": 80814
+  },
+  "run/tasks/django__django-16642/model-checkpoint-004.json": {
+    "sha256": "0b1cf4e93646ca219b7638f623e9aab551b96c3aa53d247477e4801058bf619e",
+    "bytes": 90188
+  },
+  "run/tasks/django__django-16642/model-checkpoint-005.json": {
+    "sha256": "ad85a5126337f14de5dcfa5dd3280292519aae637744d8ac00509e987f8eb91d",
+    "bytes": 109621
+  },
+  "run/tasks/django__django-16642/model-checkpoint-006.json": {
+    "sha256": "427eab02526bc232415dc98d7015765849bfed16dda21a7767947a13d61da2fd",
+    "bytes": 133392
+  },
+  "run/tasks/django__django-16642/model-checkpoint-007.json": {
+    "sha256": "3cff23ce6e7efb24315c2396610f99a645b461e4652f7bdde11648d93ed8d57f",
+    "bytes": 158931
+  },
+  "run/tasks/django__django-16642/model-checkpoint-008.json": {
+    "sha256": "b83b8da3967a092c7870471ebe6ae3dc7c7ef9d0d6258adba3d26b67d43c21e4",
+    "bytes": 190678
+  },
+  "run/tasks/django__django-16642/model-checkpoint-009.json": {
+    "sha256": "c03f7054a2a3e989c71ad249f3a7556d3f537594385b9f239e729ed8671fadd5",
+    "bytes": 233517
+  },
+  "run/tasks/django__django-16642/model-checkpoint-010.json": {
+    "sha256": "517dd6d39a7e3a5cbbc0a8408e22e058159d5ac4087f58bc06968d48b503e8cb",
+    "bytes": 285464
+  },
+  "run/tasks/django__django-16642/model-checkpoint-011.json": {
+    "sha256": "fa8a3dd42d6ca80a70945b1edf23a422c79770678b806707e1693be87199c22b",
+    "bytes": 318735
+  },
+  "run/tasks/django__django-16642/model-checkpoint-012.json": {
+    "sha256": "fe8b20ba96a7fe0cc8c8b7b8dadf93fcb09a1b13cb3b92ff4021f7939f5eb416",
+    "bytes": 366097
+  },
+  "run/tasks/django__django-16642/model-checkpoint-013.json": {
+    "sha256": "210f6221aec287447b7cecd0547359c1943f2b84c031f30d0410adda8d5176a7",
+    "bytes": 387902
+  },
+  "run/tasks/django__django-16642/model-checkpoint-014.json": {
+    "sha256": "4943e9963f0288878ea494990e64445ada4b58c9b9a7764321326701ba31465a",
+    "bytes": 395412
+  },
+  "run/tasks/django__django-16642/model-checkpoint-015.json": {
+    "sha256": "5620f8d34fb08b64c7fda466391351053a872af2f009fcf032564570baad8d76",
+    "bytes": 453347
+  },
+  "run/tasks/django__django-16642/model-checkpoint-016.json": {
+    "sha256": "3899b7bb87e6e8cd9344e3708a9e8093c28236a3cfb85d3c87f553f8b9e90318",
+    "bytes": 503968
+  },
+  "run/tasks/django__django-16642/model-checkpoint-017.json": {
+    "sha256": "708e1bd0f14a450cdf8166a6f1708d4f50773317c70ffd28296d44e82ba86457",
+    "bytes": 523370
+  },
+  "run/tasks/django__django-16642/model-checkpoint-018.json": {
+    "sha256": "e01aab832c8684034e23756b080c2324a9bf5406889664b4ced8fe74a733e20a",
+    "bytes": 561853
+  },
+  "run/tasks/django__django-16642/model-checkpoint-019.json": {
+    "sha256": "ba0017a0d9eb97a0789ef361e49487c051c98fd74533713de718b66d87642415",
+    "bytes": 568955
+  },
+  "run/tasks/django__django-16642/model-checkpoint-020.json": {
+    "sha256": "6fcf79a0f050c06750b2feead8fadd5f8eb38e72a0c51ce5ddb840f53a5abb50",
+    "bytes": 575181
+  },
+  "run/tasks/django__django-16642/model-checkpoint-021.json": {
+    "sha256": "c890a36dac6c8bdac1a62493a5d6b8285160221da4c536e1dd1d20e7275dc1ad",
+    "bytes": 581719
+  },
+  "run/tasks/django__django-16642/model-checkpoint-022.json": {
+    "sha256": "eb4b30e522b92daf7e87333fd132245fd64f741c75e380094394ad2559286af5",
+    "bytes": 598454
+  },
+  "run/tasks/django__django-16642/model-checkpoint-023.json": {
+    "sha256": "ae6a8163bba380991bdf1e5b829d370488012cdea91bce7b1ed3fa82a96931f5",
+    "bytes": 604843
+  },
+  "run/tasks/django__django-16642/model-checkpoint-024.json": {
+    "sha256": "9d1ab51f892dff2a84d3e1271184524fff3e1520ef6994a6246f70d36117eedf",
+    "bytes": 614438
+  },
+  "run/tasks/django__django-16642/model-checkpoint-025.json": {
+    "sha256": "9229bf95d62edd36f20f5bd6c21f48bbf1d4ef3cb58df93d40eac3570d869a94",
+    "bytes": 646539
+  },
+  "run/tasks/django__django-16642/model-checkpoint-026.json": {
+    "sha256": "27188f8f3f020023e38b03f1cd43645c9b052c31214864480dc525fb15eaf60b",
+    "bytes": 654953
+  },
+  "run/tasks/django__django-16642/model-checkpoint-027.json": {
+    "sha256": "34668497548291d7523238000795f2ddfe2124cb0518a9048ac009af050b911f",
+    "bytes": 665416
+  },
+  "run/tasks/django__django-16642/model-checkpoint-028.json": {
+    "sha256": "5d94ab34e01ef602d629b226ea51262c2afaaf34cd74ad8797ff9957142fcabc",
+    "bytes": 673496
+  },
+  "run/tasks/django__django-16642/model-checkpoint-029.json": {
+    "sha256": "74f5ddbe07bf437cf955c975dbb0da288862c77df7c42884cd764bf0bb36a644",
+    "bytes": 678581
+  },
+  "run/tasks/django__django-16642/model-checkpoint-030.json": {
+    "sha256": "bfa80c8560ad09a50bcd204b515dcbc65a8d5f572cbc081326b134f80ebdfbd2",
+    "bytes": 689463
+  },
+  "run/tasks/django__django-16642/model-checkpoint-031.json": {
+    "sha256": "4a000b78cc80ffd77baead753abf1c50d69a26a7678045de956cd44330c7ec92",
+    "bytes": 697496
+  },
+  "run/tasks/django__django-16642/model-checkpoint-032.json": {
+    "sha256": "c57e9caac17fef4c13f1bb03e26dfd27e1c4f5248a986d344dcfc1bd00e78640",
+    "bytes": 704695
+  },
+  "run/tasks/django__django-16642/model-checkpoint-033.json": {
+    "sha256": "74d583d412c6d4b4d6ebb6dabacd6016c0aad94fe99c588a3a4b31e78bedd7aa",
+    "bytes": 712319
+  },
+  "run/tasks/django__django-16642/model-checkpoint-034.json": {
+    "sha256": "0014869d453781b443b3587f8693a261257b83abe3402ecd5008e906df305099",
+    "bytes": 721754
+  },
+  "run/tasks/django__django-16642/model-checkpoint-035.json": {
+    "sha256": "a035256870c8e898721419440eaf0b6353f7b944ebb5babf0938a8ec2a679974",
+    "bytes": 732385
+  },
+  "run/tasks/django__django-16642/model-checkpoint-036.json": {
+    "sha256": "5c92876f70df71db525632f6af0c1ec0cc7eccbd1b2dba7c95732b2a83e6b693",
+    "bytes": 741038
+  },
+  "run/tasks/django__django-16642/model-checkpoint-037.json": {
+    "sha256": "5acdb0edb6d30e17ee7eb79d035f4afc0edbf361d4dbc94a9963b802a63863b3",
+    "bytes": 751040
+  },
+  "run/tasks/django__django-16642/model-checkpoint-038.json": {
+    "sha256": "3cb273e7213d3218a4d986cf616670769a68a77233bd9da785da7433331ab0d7",
+    "bytes": 761836
+  },
+  "run/tasks/django__django-16642/model-checkpoint-039.json": {
+    "sha256": "34870d7ff4ab273ad8483874930058c9f2eb49b5372d4c03ea4118bdd330202e",
+    "bytes": 773831
+  },
+  "run/tasks/django__django-16642/model-checkpoint-040.json": {
+    "sha256": "d407897d572e0cf4a6a529418669e7af3dce5cab17eee48f56e1a895c8115daa",
+    "bytes": 782592
+  },
+  "run/tasks/django__django-16642/model-checkpoint-041.json": {
+    "sha256": "a2fffdcb682c0c234211c377b87eab39ff2b8964a35114e374bb805aed6b5b0c",
+    "bytes": 789053
+  },
+  "run/tasks/django__django-16642/model-checkpoint-042.json": {
+    "sha256": "e470a613691ddda479c8ab391d16ba315039651381e65dff6a44f364f2b62ed0",
+    "bytes": 801052
+  },
+  "run/tasks/django__django-16642/model-checkpoint-043.json": {
+    "sha256": "193c6ee2acf55815b99821cf0b1742815de4068d7ccbf3f862a97b21dc587226",
+    "bytes": 812774
+  },
+  "run/tasks/django__django-16642/model-checkpoint-044.json": {
+    "sha256": "e108f6d3a97f13766ba03aac275532121853887cab74752e9d4fdd80478b2be6",
+    "bytes": 819633
+  },
+  "run/tasks/django__django-16642/model-checkpoint-045.json": {
+    "sha256": "258f81d5880f02ded27cd030f9a512f5347ee89e34095f76931e4a2e955eb743",
+    "bytes": 827771
+  },
+  "run/tasks/django__django-16642/model-checkpoint-046.json": {
+    "sha256": "a5efcb433fe095a5432253b01410e85f6252f51009568ece13ac51afb11d0d11",
+    "bytes": 850685
+  },
+  "run/tasks/django__django-16642/model-checkpoint-047.json": {
+    "sha256": "e4ba839ca43672da5c38b93c97ac94cbc20625dc68ca8010845c4c68891ef0b7",
+    "bytes": 857622
+  },
+  "run/tasks/django__django-16642/model-checkpoint-048.json": {
+    "sha256": "6df1d0ba64bf192a46bceb1d53ad98efee31ce2d773de784e97ae8d0811180cd",
+    "bytes": 870873
+  },
+  "run/tasks/django__django-16642/model-checkpoint-049.json": {
+    "sha256": "c33cfb57b12663ae035a7e282b416c8f2a9f89b71c51408502b1acca42992b69",
+    "bytes": 903949
+  },
+  "run/tasks/django__django-16642/model-checkpoint-050.json": {
+    "sha256": "e0cf11179124706f888a3f4bb9dbd8e4070961bf76adcb8a4d6289ca8f6b489f",
+    "bytes": 910122
+  },
+  "run/tasks/django__django-16642/model-checkpoint-051.json": {
+    "sha256": "7d06dd5681766a5885e927506d0f09ff7de32a1e8f84b22815a962f7df0d7c01",
+    "bytes": 915836
+  },
+  "run/tasks/django__django-16642/model-checkpoint-052.json": {
+    "sha256": "9b24546b53eadb70ae440a0c7ebe2f0e01c521ee3512ac35dfb5373fd5b4e0a9",
+    "bytes": 924207
+  },
+  "run/tasks/django__django-16642/model-checkpoint-053.json": {
+    "sha256": "b881f8715ef3bf1e5c26765d8ea23d0e7b1069c35fddcb4f261c7230d3750142",
+    "bytes": 944844
+  },
+  "run/tasks/django__django-16642/model-checkpoint-054.json": {
+    "sha256": "e2dcb3a7fae9e7c33e5f00f8a5ed5056f1c92e41ccba7dfdea50922799a115b0",
+    "bytes": 951006
+  },
+  "run/tasks/django__django-16642/model-checkpoint-055.json": {
+    "sha256": "0edc97b0cf4f9a4939c9bc4d287e1e22e58ca2e971b8ca2f4776e845d4039dc7",
+    "bytes": 992962
+  },
+  "run/tasks/django__django-16642/model-checkpoint-056.json": {
+    "sha256": "73e6e6510f27bb7a03cab14d784ba1d29bf0d86b0deed1a37cdf83de93dcc4f0",
+    "bytes": 1004313
+  },
+  "run/tasks/django__django-16642/model-checkpoint-057.json": {
+    "sha256": "5d7b4861518757f9d87d98307318dd0bf7d8b365a92fbee85c74fc23c0501cfa",
+    "bytes": 1042692
+  },
+  "run/tasks/django__django-16642/request-intents.jsonl": {
+    "sha256": "e9c312a6982a8f246e44427c23c62650a3f36d42857aee8952140881268c4dba",
+    "bytes": 3204268
+  },
+  "run/tasks/django__django-16642/result.json": {
+    "sha256": "fefa94a8191fcd0525650d31f337729c3b5fb9fc58501ed48c7e83062ac7693e",
+    "bytes": 6019
+  },
+  "run/tasks/django__django-16642/terminal.patch": {
+    "sha256": "19b8225bd4edb07ddae3f43cddfb11a69ca4b822e69b930f59ef55465e21f284",
+    "bytes": 33125
+  },
+  "run/tasks/django__django-16642/tools.jsonl": {
+    "sha256": "5fd354fbf09620b0a9cd27bf6b386376fd30a6828fc277b3f72348f329baadb0",
+    "bytes": 85947
+  },
+  "run/tasks/django__django-16642/trajectory.json": {
+    "sha256": "687828df27f4c0570d4fd551456fb3e1837b73de3eccdb43cb86914bfdfe7f39",
+    "bytes": 2781506
+  },
+  "run/tasks/django__django-16642/verifier/apply.log": {
+    "sha256": "cc0cd365e3bbb2938f756ccbe6803ad72846309daaa1df4e94f5f67f4cb6f12a",
+    "bytes": 785
+  },
+  "run/tasks/django__django-16642/verifier/eval.sh": {
+    "sha256": "a5dd210e52c6a230cb93c55c11c7b44968b794afe178128a6298ed8efc7b1a9e",
+    "bytes": 1349
+  },
+  "run/tasks/django__django-16642/verifier/patch.diff": {
+    "sha256": "19b8225bd4edb07ddae3f43cddfb11a69ca4b822e69b930f59ef55465e21f284",
+    "bytes": 33125
+  },
+  "run/tasks/django__django-16642/verifier/report.json": {
+    "sha256": "2c962b5eaba19180e7fa2ea1c748de01638cfc4bf6724f5096c8c0c4a4905253",
+    "bytes": 3288
+  },
+  "run/tasks/django__django-16642/verifier/test_output.txt": {
+    "sha256": "acf39d6b9aeb70b159e6934254204d992f851ca50fd5f738f3ebaf2a7f4b94bd",
+    "bytes": 17323
+  },
+  "run/tasks/matplotlib__matplotlib-14623/infrastructure-exception.txt": {
+    "sha256": "91c40c8bca8ef4846a17d761f5eecae7e81999150e8ce314812f19ec6f9e0c1c",
+    "bytes": 1703
+  },
+  "run/tasks/matplotlib__matplotlib-14623/result.json": {
+    "sha256": "7946a1c03ac9a678547a5e142db6c85f69437db332b44106f43e92f2076944e5",
+    "bytes": 213
+  },
+  "run/tasks/matplotlib__matplotlib-25122/infrastructure-exception.txt": {
+    "sha256": "ff3f0e5f321fed414a12d3f1704f4abb8c245dc5bacb9fa0ba31019fd02dbb6c",
+    "bytes": 1703
+  },
+  "run/tasks/matplotlib__matplotlib-25122/result.json": {
+    "sha256": "d34b0d4cac10b085e764e4a0baed516478fa320844f950ba9186352b426190d2",
+    "bytes": 213
+  },
+  "run/tasks/scikit-learn__scikit-learn-14894/infrastructure-exception.txt": {
+    "sha256": "f43f2d218efd0535db5cebed1373ad294b391c139c9543b0d85aede82546651b",
+    "bytes": 1707
+  },
+  "run/tasks/scikit-learn__scikit-learn-14894/result.json": {
+    "sha256": "2915f53fc43488b0ba57bc01e913fc0ce450b9ada9acbac7aa1e4bd6e30160e1",
+    "bytes": 221
+  },
+  "run/tasks/scikit-learn__scikit-learn-26194/infrastructure-exception.txt": {
+    "sha256": "f4551f067573db905f2f04cef890a9ebd4932f0a8db68ac45870c699c8168e9e",
+    "bytes": 1706
+  },
+  "run/tasks/scikit-learn__scikit-learn-26194/result.json": {
+    "sha256": "9b32532eda35531ae730191f67c3a93bd2964024a780165fc6a99ff1ff50b3b2",
+    "bytes": 221
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/001/boundary.json": {
+    "sha256": "d5bfe86adfc5cc004ca17ed28fb393fb9c4aba33f92db4d9130e06601dc4dd61",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/001/trajectory.json": {
+    "sha256": "78cfae204811c87eab61c3ca3dee6fe482a08bd175189cace1399dd495d3d9e8",
+    "bytes": 24181
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/001/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/001/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/002/boundary.json": {
+    "sha256": "4233649c7323b5e5a7b6792378c67ef31c5f57b8df88a58c92b9ada863605509",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/002/trajectory.json": {
+    "sha256": "1cfc3b89daca15f93814ace187926543f2cc309e644e328b6872e25dfc1618db",
+    "bytes": 126545
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/002/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/002/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/003/boundary.json": {
+    "sha256": "f82d0bd89f9bcf87aa15e518c9095134387a1eea5d81f0bfd9f3944b5c2de2d4",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/003/trajectory.json": {
+    "sha256": "3a756bec0808ab6a09f0fe4ac6829a06213feb00e577c0fedca2fd26111f4d50",
+    "bytes": 155445
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/003/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/003/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/004/boundary.json": {
+    "sha256": "c6b696f9e84190fd74fcf720caefcf244285cc72475d015f6734313c7d87eff4",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/004/trajectory.json": {
+    "sha256": "0f867bd9f37f4cc709890c8e626f80944d10c2f2b5b0f838e4ae5d191262cbf8",
+    "bytes": 189820
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/004/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/004/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/005/boundary.json": {
+    "sha256": "3fb6871633e7bc85b390a83290156964c6019c4a95d521794a86ad71763625c9",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/005/trajectory.json": {
+    "sha256": "134bbc918bbe636f01a01bf0edc3b6777fe03c384e85121c8bcdc3511803ccd5",
+    "bytes": 200071
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/005/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/005/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/006/boundary.json": {
+    "sha256": "292d973c8290357484d3523ca0545f672a0f6d6c4e74b43c621c4ed452ba78d2",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/006/trajectory.json": {
+    "sha256": "561bd2b5b15139001395a9429ba8c2d07580d0a9d17dcc1224ec20f506b2ae9c",
+    "bytes": 212923
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/006/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/006/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/007/boundary.json": {
+    "sha256": "6f21a3fe7913f83130a26e79e171c8d4e35a83b81b34b3a6a60678965f209cee",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/007/trajectory.json": {
+    "sha256": "ac078d9684f1a4c8698aa2444003482b0478484b86476d614799891d086b0171",
+    "bytes": 248819
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/007/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/007/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/008/boundary.json": {
+    "sha256": "397e1f93546ad57728b90968dc586d2bc9ba2d911f873bfc2a95534dccfd34b4",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/008/trajectory.json": {
+    "sha256": "23f4332141d5881bcbec7e68e9129b5923da53ab5e39fb7e3b732dfa597741d1",
+    "bytes": 285195
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/008/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/008/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/009/boundary.json": {
+    "sha256": "7e4399ecc6bc6adbb62c31d700f6918c3fad7b7907b6121e262514d5cd45ae5e",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/009/trajectory.json": {
+    "sha256": "df7a3e7e7ad7ca641c385a8d1edd14e29ea222877c5b34fdde3339f70a7793f8",
+    "bytes": 338006
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/009/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/009/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/010/boundary.json": {
+    "sha256": "e426929ac329dce76d29b0aa2f95d26eaf456143c1650bd60dc2ddc9ffe08138",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/010/trajectory.json": {
+    "sha256": "1674db0bbfef5f884019e0312df019ca5dfdc1545ef339eb321455eb2e5fad51",
+    "bytes": 398816
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/010/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/010/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/011/boundary.json": {
+    "sha256": "d4c959ac7641f125e622b0da67e2a74be7eb54f0591889c0babfb14b43ab2220",
+    "bytes": 378
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/011/trajectory.json": {
+    "sha256": "6e81c25950778a609b91bc6326f32f4c7e9b965956947b391294c63f97cf6c63",
+    "bytes": 414115
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/011/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/011/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/012/boundary.json": {
+    "sha256": "74765844d125383d8928f8564e410bea3f1f9b94150e6ba08111b7d4e1aa1f64",
+    "bytes": 378
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/012/trajectory.json": {
+    "sha256": "65665fdc7df75ad70f19d1b5614561307d406e9dae6126c6b6f1b2a3cc8f87e6",
+    "bytes": 462046
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/012/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/012/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/013/boundary.json": {
+    "sha256": "a95cfc35d295cbc769ca9adc096f794d11d114e43f333f9db5dfa723bb39d749",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/013/trajectory.json": {
+    "sha256": "941d32f227ef28fb2e5ef0162cb2cbd6afe8743b9612d11c989fdfcdce21aab5",
+    "bytes": 488875
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/013/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/013/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/014/boundary.json": {
+    "sha256": "77894db927dde255ca9d25f5335eb7264c43387434da165be03785feaddb9491",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/014/trajectory.json": {
+    "sha256": "d4a818db3feb7ab364f578c47945b4936d601a2dace37770f9c8a2ba88c0953d",
+    "bytes": 500515
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/014/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/014/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/015/boundary.json": {
+    "sha256": "f0e22192640274eb4ba0269ab046e58cd6493387ad0562277265d37d94bfc7cf",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/015/trajectory.json": {
+    "sha256": "a30cd160f7d9f54e8327e649d05195d8477d676d87a64a7b8fadc5d1b6503484",
+    "bytes": 553778
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/015/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/015/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/016/boundary.json": {
+    "sha256": "5a4bad91e43aae88558df1e513a58a16a743f1d1397cc8a762e6b71cea2c2109",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/016/trajectory.json": {
+    "sha256": "db3562e26ef52097e0a88f646b44a2f534b1b792db5c99b708950cac6b99f61e",
+    "bytes": 566991
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/016/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/016/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/017/boundary.json": {
+    "sha256": "fe0d653fef69d8592ac1b8d9e14bd3f354c6466037d90994ec568467678f6a07",
+    "bytes": 378
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/017/trajectory.json": {
+    "sha256": "303eff76a83f5160449d33b7d8cc6c8ca955b8f1be361c7c8c113fab10dc029b",
+    "bytes": 610393
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/017/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/017/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/018/boundary.json": {
+    "sha256": "22f6ddd035159ffe94524365906769529e5ca68f076be1518817ceb84823aef1",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/018/trajectory.json": {
+    "sha256": "8e1b219accf8753f1ad2218de9bd0a0080ea05f0e3b6c7139d69ac978d19a0ab",
+    "bytes": 690258
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/018/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/018/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/019/boundary.json": {
+    "sha256": "3338d8fcae5fd6e7f438091e7c429aea2219310a66638c948af18ad2fb7f43ea",
+    "bytes": 378
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/019/trajectory.json": {
+    "sha256": "6c7974fcb0cbce8a055d423b84d992ab88a773014ebdc6953a59a242dca995b7",
+    "bytes": 764323
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/019/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/019/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/020/boundary.json": {
+    "sha256": "eff95533b007f7083e37cbdb1ed3998fb95ddd638cd2b9413a22350ff9561f64",
+    "bytes": 378
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/020/trajectory.json": {
+    "sha256": "cd5c838f4aa7e14d09e9260f42c1887470e5d8d47bb22a25196c7bd43d4cce6e",
+    "bytes": 780034
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/020/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/020/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/021/boundary.json": {
+    "sha256": "7cfe066b941b066e8135a9d0f87c9d64acc90adf89aaa883ea448182b89afeff",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/021/trajectory.json": {
+    "sha256": "7e5d4b98c81f54cb17b907170351908445539b9046a414e42873024e5382c776",
+    "bytes": 813491
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/021/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/021/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/022/boundary.json": {
+    "sha256": "d64af98dec53e73ca1c4049863f6e903a13b16dcedf8c48de34511262046be80",
+    "bytes": 378
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/022/trajectory.json": {
+    "sha256": "f4f21ed9d7b58c376f450391b3b3ec3a1cd12b95c3a0804247bc3d142f9ea2db",
+    "bytes": 835507
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/022/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/022/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/023/boundary.json": {
+    "sha256": "c6723c9489c58a4cb0c6ff4bec5d3a584e851bc9d852d3072874962ea150cc5e",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/023/trajectory.json": {
+    "sha256": "c0f132e2fa6af8cef84c68d88c0179e1715ebf18063bcce03c95b9fcc83d44ec",
+    "bytes": 839011
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/023/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/023/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/024/boundary.json": {
+    "sha256": "9f3e1c34922af62346be5a7ad001c524b67b6e28781e0db3568c1220ad9d08cb",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/024/trajectory.json": {
+    "sha256": "b5306124976b9db19762ab014964852554f6600cc00befe60241ea70bd7bf37b",
+    "bytes": 841500
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/024/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/024/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/025/boundary.json": {
+    "sha256": "db882a380fbc598911c60f8a9cec9cac2cb7801e4b63f009131593201b1c1478",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/025/trajectory.json": {
+    "sha256": "42ed6d0b915f29ffa56c855d27b945ee76193d5dcb7d56142ea20b47b60be76e",
+    "bytes": 844783
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/025/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/025/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/026/boundary.json": {
+    "sha256": "3969e4dd3eee6f53ee9a5fc09d71a015c867986e88038828ae347dadf27437fd",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/026/trajectory.json": {
+    "sha256": "69799ca1edc2ea03e14771d985917223a931f636a054f4576df7baab769b3a30",
+    "bytes": 885650
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/026/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-12481/checkpoints/026/worktree.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/exit.json": {
+    "sha256": "7db7e78df488c047b6cfdd967de20232b11ce5560efe28d5b0a3fdbd7a1cd5ec",
+    "bytes": 650
+  },
+  "run/tasks/sympy__sympy-12481/generations.jsonl": {
+    "sha256": "0b0717debb70ff5574b0fa96a851b7eaf12631219b5b1e3fb702af9df44e54ea",
+    "bytes": 3085224
+  },
+  "run/tasks/sympy__sympy-12481/image-cleanup.json": {
+    "sha256": "9dd1961372afef5735319700109ca5868212a3df1aa2c95f05aeb8f32d8ae9dc",
+    "bytes": 1170
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-001.json": {
+    "sha256": "78cfae204811c87eab61c3ca3dee6fe482a08bd175189cace1399dd495d3d9e8",
+    "bytes": 24181
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-002.json": {
+    "sha256": "1cfc3b89daca15f93814ace187926543f2cc309e644e328b6872e25dfc1618db",
+    "bytes": 126545
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-003.json": {
+    "sha256": "3a756bec0808ab6a09f0fe4ac6829a06213feb00e577c0fedca2fd26111f4d50",
+    "bytes": 155445
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-004.json": {
+    "sha256": "0f867bd9f37f4cc709890c8e626f80944d10c2f2b5b0f838e4ae5d191262cbf8",
+    "bytes": 189820
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-005.json": {
+    "sha256": "134bbc918bbe636f01a01bf0edc3b6777fe03c384e85121c8bcdc3511803ccd5",
+    "bytes": 200071
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-006.json": {
+    "sha256": "561bd2b5b15139001395a9429ba8c2d07580d0a9d17dcc1224ec20f506b2ae9c",
+    "bytes": 212923
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-007.json": {
+    "sha256": "ac078d9684f1a4c8698aa2444003482b0478484b86476d614799891d086b0171",
+    "bytes": 248819
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-008.json": {
+    "sha256": "23f4332141d5881bcbec7e68e9129b5923da53ab5e39fb7e3b732dfa597741d1",
+    "bytes": 285195
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-009.json": {
+    "sha256": "df7a3e7e7ad7ca641c385a8d1edd14e29ea222877c5b34fdde3339f70a7793f8",
+    "bytes": 338006
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-010.json": {
+    "sha256": "1674db0bbfef5f884019e0312df019ca5dfdc1545ef339eb321455eb2e5fad51",
+    "bytes": 398816
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-011.json": {
+    "sha256": "6e81c25950778a609b91bc6326f32f4c7e9b965956947b391294c63f97cf6c63",
+    "bytes": 414115
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-012.json": {
+    "sha256": "65665fdc7df75ad70f19d1b5614561307d406e9dae6126c6b6f1b2a3cc8f87e6",
+    "bytes": 462046
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-013.json": {
+    "sha256": "941d32f227ef28fb2e5ef0162cb2cbd6afe8743b9612d11c989fdfcdce21aab5",
+    "bytes": 488875
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-014.json": {
+    "sha256": "d4a818db3feb7ab364f578c47945b4936d601a2dace37770f9c8a2ba88c0953d",
+    "bytes": 500515
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-015.json": {
+    "sha256": "a30cd160f7d9f54e8327e649d05195d8477d676d87a64a7b8fadc5d1b6503484",
+    "bytes": 553778
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-016.json": {
+    "sha256": "db3562e26ef52097e0a88f646b44a2f534b1b792db5c99b708950cac6b99f61e",
+    "bytes": 566991
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-017.json": {
+    "sha256": "303eff76a83f5160449d33b7d8cc6c8ca955b8f1be361c7c8c113fab10dc029b",
+    "bytes": 610393
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-018.json": {
+    "sha256": "8e1b219accf8753f1ad2218de9bd0a0080ea05f0e3b6c7139d69ac978d19a0ab",
+    "bytes": 690258
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-019.json": {
+    "sha256": "6c7974fcb0cbce8a055d423b84d992ab88a773014ebdc6953a59a242dca995b7",
+    "bytes": 764323
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-020.json": {
+    "sha256": "cd5c838f4aa7e14d09e9260f42c1887470e5d8d47bb22a25196c7bd43d4cce6e",
+    "bytes": 780034
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-021.json": {
+    "sha256": "7e5d4b98c81f54cb17b907170351908445539b9046a414e42873024e5382c776",
+    "bytes": 813491
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-022.json": {
+    "sha256": "f4f21ed9d7b58c376f450391b3b3ec3a1cd12b95c3a0804247bc3d142f9ea2db",
+    "bytes": 835507
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-023.json": {
+    "sha256": "c0f132e2fa6af8cef84c68d88c0179e1715ebf18063bcce03c95b9fcc83d44ec",
+    "bytes": 839011
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-024.json": {
+    "sha256": "b5306124976b9db19762ab014964852554f6600cc00befe60241ea70bd7bf37b",
+    "bytes": 841500
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-025.json": {
+    "sha256": "42ed6d0b915f29ffa56c855d27b945ee76193d5dcb7d56142ea20b47b60be76e",
+    "bytes": 844783
+  },
+  "run/tasks/sympy__sympy-12481/model-checkpoint-026.json": {
+    "sha256": "69799ca1edc2ea03e14771d985917223a931f636a054f4576df7baab769b3a30",
+    "bytes": 885650
+  },
+  "run/tasks/sympy__sympy-12481/request-intents.jsonl": {
+    "sha256": "b8ce65801ea049d381dfcba98a74a285fe5501af9e75d6a543e7cb7cbe5b2850",
+    "bytes": 1019175
+  },
+  "run/tasks/sympy__sympy-12481/result.json": {
+    "sha256": "a1af84079e0b25b81f679f2124fcaf0f57fddd5230aa2f59a245debb28718b5a",
+    "bytes": 1877
+  },
+  "run/tasks/sympy__sympy-12481/terminal.patch": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/tools.jsonl": {
+    "sha256": "c055078ce386a9f0a0c5239ab51782d644c677fe4848feef09a59768cd47fbef",
+    "bytes": 106245
+  },
+  "run/tasks/sympy__sympy-12481/trajectory.json": {
+    "sha256": "e94a06549bf2d8136b1558b44e2f727c4a9d7755b86218c1a6e84dec79c9dce7",
+    "bytes": 2340238
+  },
+  "run/tasks/sympy__sympy-12481/verifier/apply.log": {
+    "sha256": "ae0f75ca6634ac0f5f68e59d339bd8d1167380ecde452f1188126646576b3422",
+    "bytes": 113
+  },
+  "run/tasks/sympy__sympy-12481/verifier/eval.sh": {
+    "sha256": "1d35f04d761c29dc62671ef974e9cb446f8fbcf906ee1a716ee8ba50f9ca389e",
+    "bytes": 1900
+  },
+  "run/tasks/sympy__sympy-12481/verifier/patch.diff": {
+    "sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+    "bytes": 585
+  },
+  "run/tasks/sympy__sympy-12481/verifier/report.json": {
+    "sha256": "12ff186294db3f6a1f0e3a92309895599cb630e8c50af6381b858015790e1ce0",
+    "bytes": 722
+  },
+  "run/tasks/sympy__sympy-12481/verifier/test_output.txt": {
+    "sha256": "ed410946a7110ad187c8ea5bf95a7d2489a7fd7275919070a3bb36a0e5a7ef07",
+    "bytes": 338190
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/001/boundary.json": {
+    "sha256": "616bf844742d515cb9da42ba61799ef03a1ac6f8aaa89447399480aeb4e5a01e",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/001/trajectory.json": {
+    "sha256": "a4c3dc4bd01fca5428d37e1bc48dd7524bc8aaee63717d6ca94121596379ddde",
+    "bytes": 30326
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/001/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/001/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/002/boundary.json": {
+    "sha256": "6cc263d4f82511b412ed125a87e28df748d1083c734b3a55a7377387c366b2ce",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/002/trajectory.json": {
+    "sha256": "c548990275642d5af3e433b88daf12f54fcae55a76ea39e6e08334992f472c22",
+    "bytes": 40621
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/002/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/002/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/003/boundary.json": {
+    "sha256": "b3de5d664ed6f35eda839a4a2d7a68dc4554bb3e3c1bac66fada91a8c4df5196",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/003/trajectory.json": {
+    "sha256": "7b8aaf62180e0785c6187ef09ce19c6aa2e41d1ff40d86403873192d2466d895",
+    "bytes": 58612
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/003/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/003/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/004/boundary.json": {
+    "sha256": "d3b81d4dbc652ea057e844426c4cc835b81da0bc7adce7661f96c66e56130537",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/004/trajectory.json": {
+    "sha256": "20045f73cb98e23e17045401279ba9d4ce8b9853b6e1229214e584ca5e9d5d6e",
+    "bytes": 67885
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/004/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/004/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/005/boundary.json": {
+    "sha256": "3e03d6c9018959d4abccc928be1cf824c17e734f61680e2703c74f5d9ac464f5",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/005/trajectory.json": {
+    "sha256": "378c536905fddc1ca266cab8f69e4c8460f5bf5be27dcd30783c94aff0c9665b",
+    "bytes": 75384
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/005/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/005/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/006/boundary.json": {
+    "sha256": "c7566d0b829d2d6478a557448c8ab4c78445700e7340febcabd5090de14b6c39",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/006/trajectory.json": {
+    "sha256": "bdcb8b9c0ef1fbedb05afc9c0c48ebcdc572fe19580801694a28c32c926fcb18",
+    "bytes": 83604
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/006/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/006/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/007/boundary.json": {
+    "sha256": "2c82ec5effa6cb4040295bab19a17c7fe568745f28c7e020b59143a8f52075dd",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/007/trajectory.json": {
+    "sha256": "ae8a20a190f5a9e7594fabe81f5482fe21cba046f8e5d969442eee95696c7dc3",
+    "bytes": 96047
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/007/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/007/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/008/boundary.json": {
+    "sha256": "3ff1b995a9359e990e20d10a055ca16ff83d741630fd2fc40fd607245802dc20",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/008/trajectory.json": {
+    "sha256": "a82f652429be2e4c2d752344813f0edce36fda628c264635d5c182e0185f6a41",
+    "bytes": 115975
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/008/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/008/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/009/boundary.json": {
+    "sha256": "b30604dd1abddbdb3853c6da1d45bd8dd052bd32fd98e81e5d4aaa0edb1e3fd3",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/009/trajectory.json": {
+    "sha256": "b38443ec402e762d61b0e21f7809e6470ecfc334c8e74bbe7e0be5b923e0fb02",
+    "bytes": 128984
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/009/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/009/worktree.patch": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/010/boundary.json": {
+    "sha256": "5a02a635fd88e42e55eae863d4fbe85bd7ad20616e6326294d2e6f17ac875f91",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/010/trajectory.json": {
+    "sha256": "128d953631c4c19e64d95dfb1f46e5382f2c32a01c22cb9d3027ef8d3940941f",
+    "bytes": 144611
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/010/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/010/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/011/boundary.json": {
+    "sha256": "b16f1c1b16ddfb22a52ec7824005625ecda852976bce5909e1fc36e2feccbb6a",
+    "bytes": 378
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/011/trajectory.json": {
+    "sha256": "1dd688b998cb72338326f60c15dfbe0e723ca122733ec4c40ca0c601cb70bd1c",
+    "bytes": 158620
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/011/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/011/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/012/boundary.json": {
+    "sha256": "f5fc4208368772639c59653b0606b77cc4ca57b5163a8b310583a4f23e11b1f5",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/012/trajectory.json": {
+    "sha256": "c565791feff6ff8a187522032f816d84b83984b16ce3594173649db0d0552f6a",
+    "bytes": 175813
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/012/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/012/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/013/boundary.json": {
+    "sha256": "93843fe77088b0a3a27c4bdd2d0dcc928ad7591154346356ab76b8abd7544f63",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/013/trajectory.json": {
+    "sha256": "669128e31bebdd1b56cd813c7fc3a9e11e6fde296b61765617c93001f59e94da",
+    "bytes": 196740
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/013/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/013/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/014/boundary.json": {
+    "sha256": "9bbd1ff95b842a9bfada5298a445a71949e211c825fbcce9f3434419093b3303",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/014/trajectory.json": {
+    "sha256": "20da3f65068adfd13914ca10a000e31536cb9b8ea9958222c307d198c2592a66",
+    "bytes": 220024
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/014/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/014/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/015/boundary.json": {
+    "sha256": "9f8f67623106e05334ee719b382fa99f8134914038199d7d2228363361ff382e",
+    "bytes": 378
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/015/trajectory.json": {
+    "sha256": "db3f147f06f8dc64527b465a043f4380fcab768d87e19e9604b8076c72300504",
+    "bytes": 241669
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/015/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/015/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/016/boundary.json": {
+    "sha256": "6d1ac1b000e1843bf9136ceb7f37a44bf8714fcefc05bcfae1b4338228a8453d",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/016/trajectory.json": {
+    "sha256": "d55f9fe8fa7d6394f63d5e84f954c44b5a600f3f0901b2f6f05f280fd7adc235",
+    "bytes": 252704
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/016/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/016/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/017/boundary.json": {
+    "sha256": "c52e5230562fe1095a1dd88b8a7149d09f3fa797f0712f1f11247ed98d38b407",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/017/trajectory.json": {
+    "sha256": "e675f0d527e6ac4ee3598a9fa4313789ddc7e4001a0f8fe8488f5353cf3606e0",
+    "bytes": 257080
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/017/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/017/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/018/boundary.json": {
+    "sha256": "f540ae2d6585846000232a44f3d423a213716cc6f176f28f4386c8cd92463a79",
+    "bytes": 378
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/018/trajectory.json": {
+    "sha256": "d155e43f9ff030ddb9b710df2c4399b4f9d0d9729c5533b52620e310c0153446",
+    "bytes": 263733
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/018/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/018/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/019/boundary.json": {
+    "sha256": "3f5350b357e2575459945d400a4f25d63d3701a0cdc7a97b888c4b692046187a",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/019/trajectory.json": {
+    "sha256": "eb0a7347c8a4cc9b639cca4a0deb05c624a7f0720d51d96dcc4999c550793580",
+    "bytes": 295097
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/019/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/019/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/020/boundary.json": {
+    "sha256": "bcc0a97aafdc4c9f8eaa6be38318db57b0e8960a2dfff883e969c86b1ffd6b5b",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/020/trajectory.json": {
+    "sha256": "0ef21be0f5cf79a1c9e8269e7b70c67ec2980043cda350b685c8032949cad145",
+    "bytes": 305566
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/020/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/020/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/021/boundary.json": {
+    "sha256": "da0f60fb0df1c9d6b0075b2ac5ce86e03ccb62cccb3d03cfd3e30d0da1744ac8",
+    "bytes": 376
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/021/trajectory.json": {
+    "sha256": "f7d2dbafbfe55b02703f4d743ee0060676b065d37474aacb61b6d7e98a5c124f",
+    "bytes": 312452
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/021/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/021/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/022/boundary.json": {
+    "sha256": "00cc8d6aea4dca3dafd0b579f1d1a2fa9dea3ea96bdd2ed8cbf06cbbfbdf3411",
+    "bytes": 377
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/022/trajectory.json": {
+    "sha256": "acdcf23d277956d249882700ffc74acdd36b20f94a7a016863ef7903f158d77e",
+    "bytes": 352423
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/022/untracked.tar.gz": {
+    "sha256": "85cea451eec057fa7e734548ca3ba6d779ed5836a3f9de14b8394575ef0d7d8e",
+    "bytes": 45
+  },
+  "run/tasks/sympy__sympy-23950/checkpoints/022/worktree.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/exit.json": {
+    "sha256": "d1c10df2d50e4ca548b42c468fed89b76c85a033bfe0d8e6bc6111836b4c918f",
+    "bytes": 391
+  },
+  "run/tasks/sympy__sympy-23950/generations.jsonl": {
+    "sha256": "f4fd4ab0e4281f2b18030777a46025b1b07812facc63e000abc8a6da0224f2a0",
+    "bytes": 1227224
+  },
+  "run/tasks/sympy__sympy-23950/image-cleanup.json": {
+    "sha256": "0b6a8a2f6d45f3a236f9e5e1876500c432927368446fbd3302cbe2915c7e7718",
+    "bytes": 760
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-001.json": {
+    "sha256": "a4c3dc4bd01fca5428d37e1bc48dd7524bc8aaee63717d6ca94121596379ddde",
+    "bytes": 30326
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-002.json": {
+    "sha256": "c548990275642d5af3e433b88daf12f54fcae55a76ea39e6e08334992f472c22",
+    "bytes": 40621
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-003.json": {
+    "sha256": "7b8aaf62180e0785c6187ef09ce19c6aa2e41d1ff40d86403873192d2466d895",
+    "bytes": 58612
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-004.json": {
+    "sha256": "20045f73cb98e23e17045401279ba9d4ce8b9853b6e1229214e584ca5e9d5d6e",
+    "bytes": 67885
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-005.json": {
+    "sha256": "378c536905fddc1ca266cab8f69e4c8460f5bf5be27dcd30783c94aff0c9665b",
+    "bytes": 75384
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-006.json": {
+    "sha256": "bdcb8b9c0ef1fbedb05afc9c0c48ebcdc572fe19580801694a28c32c926fcb18",
+    "bytes": 83604
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-007.json": {
+    "sha256": "ae8a20a190f5a9e7594fabe81f5482fe21cba046f8e5d969442eee95696c7dc3",
+    "bytes": 96047
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-008.json": {
+    "sha256": "a82f652429be2e4c2d752344813f0edce36fda628c264635d5c182e0185f6a41",
+    "bytes": 115975
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-009.json": {
+    "sha256": "b38443ec402e762d61b0e21f7809e6470ecfc334c8e74bbe7e0be5b923e0fb02",
+    "bytes": 128984
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-010.json": {
+    "sha256": "128d953631c4c19e64d95dfb1f46e5382f2c32a01c22cb9d3027ef8d3940941f",
+    "bytes": 144611
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-011.json": {
+    "sha256": "1dd688b998cb72338326f60c15dfbe0e723ca122733ec4c40ca0c601cb70bd1c",
+    "bytes": 158620
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-012.json": {
+    "sha256": "c565791feff6ff8a187522032f816d84b83984b16ce3594173649db0d0552f6a",
+    "bytes": 175813
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-013.json": {
+    "sha256": "669128e31bebdd1b56cd813c7fc3a9e11e6fde296b61765617c93001f59e94da",
+    "bytes": 196740
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-014.json": {
+    "sha256": "20da3f65068adfd13914ca10a000e31536cb9b8ea9958222c307d198c2592a66",
+    "bytes": 220024
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-015.json": {
+    "sha256": "db3f147f06f8dc64527b465a043f4380fcab768d87e19e9604b8076c72300504",
+    "bytes": 241669
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-016.json": {
+    "sha256": "d55f9fe8fa7d6394f63d5e84f954c44b5a600f3f0901b2f6f05f280fd7adc235",
+    "bytes": 252704
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-017.json": {
+    "sha256": "e675f0d527e6ac4ee3598a9fa4313789ddc7e4001a0f8fe8488f5353cf3606e0",
+    "bytes": 257080
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-018.json": {
+    "sha256": "d155e43f9ff030ddb9b710df2c4399b4f9d0d9729c5533b52620e310c0153446",
+    "bytes": 263733
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-019.json": {
+    "sha256": "eb0a7347c8a4cc9b639cca4a0deb05c624a7f0720d51d96dcc4999c550793580",
+    "bytes": 295097
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-020.json": {
+    "sha256": "0ef21be0f5cf79a1c9e8269e7b70c67ec2980043cda350b685c8032949cad145",
+    "bytes": 305566
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-021.json": {
+    "sha256": "f7d2dbafbfe55b02703f4d743ee0060676b065d37474aacb61b6d7e98a5c124f",
+    "bytes": 312452
+  },
+  "run/tasks/sympy__sympy-23950/model-checkpoint-022.json": {
+    "sha256": "acdcf23d277956d249882700ffc74acdd36b20f94a7a016863ef7903f158d77e",
+    "bytes": 352423
+  },
+  "run/tasks/sympy__sympy-23950/request-intents.jsonl": {
+    "sha256": "cea24ab034807170679dd9660184a652bf46e24de5bd6ee3c2e5c11dfbd9cfd7",
+    "bytes": 416550
+  },
+  "run/tasks/sympy__sympy-23950/result.json": {
+    "sha256": "39fb67d1e9009a77751e6147591e946d04a964e3e9e0a77d34f8b510a012bebc",
+    "bytes": 1542
+  },
+  "run/tasks/sympy__sympy-23950/terminal.patch": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/tools.jsonl": {
+    "sha256": "c3d0b25494527df284e5d9dc5d45c4f8b682831028f8ef5a043b5965a9ec20f6",
+    "bytes": 22280
+  },
+  "run/tasks/sympy__sympy-23950/trajectory.json": {
+    "sha256": "83924f90d3729d77e837b451f34b8fffa0344af896a39cf02f0d6914aa33b8f6",
+    "bytes": 926937
+  },
+  "run/tasks/sympy__sympy-23950/verifier/apply.log": {
+    "sha256": "a3426a55dde6a1dc2a8cd1d970195f9f82e52ff9dd721de35624514a739e6a12",
+    "bytes": 87
+  },
+  "run/tasks/sympy__sympy-23950/verifier/eval.sh": {
+    "sha256": "230db17321aa7547933e2896985b067da71ad3acc64c13e2d07f7387164e5047",
+    "bytes": 1489
+  },
+  "run/tasks/sympy__sympy-23950/verifier/patch.diff": {
+    "sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+    "bytes": 329
+  },
+  "run/tasks/sympy__sympy-23950/verifier/report.json": {
+    "sha256": "a217ce4da5ebd517c873645f62539c1ca6ae66aea88785cf62ccbe44f5745281",
+    "bytes": 654
+  },
+  "run/tasks/sympy__sympy-23950/verifier/test_output.txt": {
+    "sha256": "e7d8c92315f10d2a361305e80991ae6e45dff76f962eda2954e06ab968f18701",
+    "bytes": 13768
+  },
+  "reports/REPORT.zh-CN.md": {
+    "sha256": "5dad3cdf8d2abed84b452aa9be3e5670f5c4f79caa7885ccfdd272ffe1664d3a",
+    "bytes": 2724
+  },
+  "reports/background-runtime-protection.json": {
+    "sha256": "703c7499dd6543c54b6ea2477908953b5b1614c3c53de13282f41515a7a833ea",
+    "bytes": 375
+  },
+  "reports/batch-failure.json": {
+    "sha256": "8fadeed345c83eba38c14c4f4193df59c9e69d5d32ff8d8150b0e4e71ee1d3c1",
+    "bytes": 799
+  },
+  "reports/batch-results.json": {
+    "sha256": "3688657efc0bb3bdded505a389f3d8b009115aea74e002d97c82c98c898fcafc",
+    "bytes": 19307
+  },
+  "reports/early-evidence-admission.json": {
+    "sha256": "a8a7f2cb1ef3a6f82ede7f040aad056602a452cb83ca2e22a3d17f58865eae57",
+    "bytes": 1266
+  },
+  "reports/final-target-start.json": {
+    "sha256": "c50078ad024ba1a40788b03a3a72b40ba29d55ca9b92ad575c7748c767b52866",
+    "bytes": 230
+  },
+  "reports/formal-source-manifest.json": {
+    "sha256": "8a14ec9c7a2e3f8c3cd1ac5cb21312226913f1b5c80bbe2ee0fc56e50fedf949",
+    "bytes": 1017
+  },
+  "reports/freeze.json": {
+    "sha256": "46b32ca06ec20b1497c99e92d1e57bc1204b6475aab7c676be14363910bb49ca",
+    "bytes": 2122
+  },
+  "reports/gpu-acceptance.json": {
+    "sha256": "8d9eda16809ae834123f05cf3d7bc57bd7a3d08ceeb82b9258705116c7dd6c77",
+    "bytes": 3618
+  },
+  "reports/gpu-export-receipt.json": {
+    "sha256": "cbfbb955bc646e411572060b0a6b4e8f650fae53e8f26e449eeb74c054cde6cc",
+    "bytes": 3431
+  },
+  "reports/gpu-export-verification.json": {
+    "sha256": "b0ad1ac5a35142099c8c1cee0c8d43c6476a6c2bcffccb103937caf652b37654",
+    "bytes": 200
+  },
+  "reports/history/acceptance-gate-001/REPORT.zh-CN.md": {
+    "sha256": "24062bad46f80fd6b8ce3835ef39e9b2a0719816b3c148e82c425c810524e7e9",
+    "bytes": 2693
+  },
+  "reports/history/acceptance-gate-001/formal-source-manifest.json": {
+    "sha256": "47102ae3f33f7a65e41c831db9f9143512b4aed41ecaf4cf73b9f15a44cf1f68",
+    "bytes": 930
+  },
+  "reports/history/acceptance-gate-001/gpu-export-receipt.json": {
+    "sha256": "e1224763eedfefd79ea97b0e3e9d20386296a33594034d4cf662c8784d47f022",
+    "bytes": 2381
+  },
+  "reports/history/acceptance-gate-001/gpu-export-verification.json": {
+    "sha256": "a06bb5bdfdefecd08dc4b24ced3a8abb1da3bbd1aa0a677eeab8ff0c016e9f98",
+    "bytes": 200
+  },
+  "reports/history/acceptance-gate-001/results.json": {
+    "sha256": "667bdbb515211e87289f2e4b189df7ae8528a11c83f2419783d7e6cff18c89ce",
+    "bytes": 5258
+  },
+  "reports/history/acceptance-gate-001/server-ready.json": {
+    "sha256": "7456e73669a6a6d5e799d1e3075c6a1210d1f1fb6340ad5dbf8a87ef55d7253c",
+    "bytes": 1183
+  },
+  "reports/history/acceptance-gate-001/shutdown-confirmation.json": {
+    "sha256": "8dfc8c78b0eaa9ace53b87d0779fd92037542b0b240537d284ea46887bbb0b24",
+    "bytes": 1513
+  },
+  "reports/history/acceptance-gate-001/tunnel-launch.json": {
+    "sha256": "295f598a40a3901345f008b8c56b1b8b6914a80e7418f3be7762433737d0417b",
+    "bytes": 73
+  },
+  "reports/history/transport-002/REPORT.zh-CN.md": {
+    "sha256": "71a9465724d398fd5a7604f58688794fca14dfd181eecd55291fffd398daaa00",
+    "bytes": 2692
+  },
+  "reports/history/transport-002/formal-source-manifest.json": {
+    "sha256": "90dcf6df6e7d354ec4345f3d886224fddef0d362fd9cbd2080c84a1d88ca359b",
+    "bytes": 1036
+  },
+  "reports/history/transport-002/gpu-export-receipt.json": {
+    "sha256": "4a088671dadbf05317c49d07b53ac7cbed586d972717090b11dcf051ad265d28",
+    "bytes": 2966
+  },
+  "reports/history/transport-002/gpu-export-verification.json": {
+    "sha256": "3a50c8fde38771f7a9be5bc3939b52dc5f3b72fe650722ebdc08d738115a25bc",
+    "bytes": 201
+  },
+  "reports/history/transport-002/results.json": {
+    "sha256": "48e6a0463d59c068cf4357707c4c01c5622995beec339e79a379af824371f0c8",
+    "bytes": 5261
+  },
+  "reports/history/transport-002/shutdown-confirmation.json": {
+    "sha256": "1fa1abddca9ca3a57e777c13bcd86d868ebd48e9d9596bd9003d0a501a25e3ba",
+    "bytes": 1514
+  },
+  "reports/history/transport-002/tunnel-launch.json": {
+    "sha256": "7720c1d7cef2daef15c163713d37d05c1c73e118265ae6d1d392143dc3f4fdfb",
+    "bytes": 73
+  },
+  "reports/local-validation.json": {
+    "sha256": "680743e3eb9ef6166a7c4a9d6e7a8cbfb601c19d4e96405af546097e9b2fc338",
+    "bytes": 250
+  },
+  "reports/migration-source-manifest.json": {
+    "sha256": "347635ca291c64fd77102857ef623738035820f17056ea42b713f1e4ce046cce",
+    "bytes": 1739
+  },
+  "reports/migration-transport-change.json": {
+    "sha256": "7cf4da783728f0f0d7c5a9eab7aa63cca78e83234c8b676fc8b120f5e4ae3b2a",
+    "bytes": 225
+  },
+  "reports/migration-verification.json": {
+    "sha256": "e3c5aff9448bf0b6fb2dde0a6a97179638a8782fd508d0b1440b78e01b9a1dce",
+    "bytes": 2154
+  },
+  "reports/native-agent-config.json": {
+    "sha256": "1b3b78ce4092884d750adf74cc7176bf3caaa36ffa0ec30216200d008ef5e172",
+    "bytes": 9530
+  },
+  "reports/old-cpu-stop-request.json": {
+    "sha256": "de9247e4870e018b86d41774e5bf9b305724e539c40f7b4b895daaa63fcb29a2",
+    "bytes": 64
+  },
+  "reports/old-evidence-reverification.json": {
+    "sha256": "5c34772acbe3d4f64af8570cc544aca5bb656cd0412ce62dc18c3fcd59d97bd3",
+    "bytes": 465
+  },
+  "reports/platform-admission.json": {
+    "sha256": "6b6fcfed9a122411bd0efa122040811775d341a2895f90cfaae6c3ddbbd259d9",
+    "bytes": 2319
+  },
+  "reports/results.json": {
+    "sha256": "541c69b6e7159acf072bad72e8fc0e9c0c33fd2060749a666dce6d77ac9aeb3e",
+    "bytes": 24188
+  },
+  "reports/resumed-service-launch.json": {
+    "sha256": "23c8b6cdc8a70d28681350e7f18d3e6c9479c74dfd891cd002ac3fa96cafa76f",
+    "bytes": 13
+  },
+  "reports/rollout-progress.json": {
+    "sha256": "ebcb92c233323a4458e8763eed45cc77b51f2abef4b871224a381a53f67933fb",
+    "bytes": 342
+  },
+  "reports/server-controller-launch.json": {
+    "sha256": "94537b76c7a6dd7ab527dd3463da754af4f8a74a4df891bd78b7456394d39584",
+    "bytes": 13
+  },
+  "reports/server-ready.json": {
+    "sha256": "afa87cd20ff74370deafd5cd750e643adbf20cf6aa6e19f701da2630000820eb",
+    "bytes": 1240
+  },
+  "reports/session-launch.json": {
+    "sha256": "ffac9a73da247a61de98cdaffcca75a7751a0e4d2480135f5d6d83d61b8cace1",
+    "bytes": 80
+  },
+  "reports/session-resume-launch.json": {
+    "sha256": "b7ec4c393d92e3dca20040bd85097450b8a8c7854eccf12dbccdb3cb3f493184",
+    "bytes": 74
+  },
+  "reports/setup-launch.json": {
+    "sha256": "f5be9f29528972ad058cfe823dd981a34ad7704e3a80a687d8076d2d25807161",
+    "bytes": 13
+  },
+  "reports/shutdown-confirmation.json": {
+    "sha256": "13b026de28a5f951cf8f1cac7be88db4cdf26e375749deb17c8e8b1a5f334fb7",
+    "bytes": 1513
+  },
+  "reports/smoke-docker-events.json": {
+    "sha256": "404381cb414fd21ccaf60655b3e178b71bffebd5f1cbfbe2cea2600a8b1c8727",
+    "bytes": 2210
+  },
+  "reports/stop-guard.json": {
+    "sha256": "c66889265c575eaf9cfeb13e9c61c8a379cf2d3261ddc5bd77bfe60137747c8b",
+    "bytes": 153
+  },
+  "reports/stop-guard.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "reports/target-resume-after-gate-correction.json": {
+    "sha256": "fd79c530a0a050ea343789c3402a04e206cc5283f125f5a76d60360b5265dc39",
+    "bytes": 204
+  },
+  "reports/task-families.json": {
+    "sha256": "c996d3fbb380e5f0aaf2f5c8974174fbac5b19ed0ff6bf1328e479bbddfc44a6",
+    "bytes": 894
+  },
+  "reports/tunnel-launch.json": {
+    "sha256": "8f86456dfed3ce18e90da3159a3e793ee472eefffef43678f1bc490277ac1434",
+    "bytes": 73
+  },
+  "source/training/verified_swebench.py": {
+    "sha256": "639d8fb26cdef713430e20006ee2b5065d2756d991aea476183f17663d0ad01a",
+    "bytes": 20805
+  },
+  "source/training/verified_session.py": {
+    "sha256": "d4e11d8649185ca1e18bd64c7a222c0be0facfbe5276a57b20fd1ae28bf2c4a2",
+    "bytes": 20839
+  },
+  "source/training/verified_vllm.py": {
+    "sha256": "c62d32a128b919edce843f267534bf18cf892d9ba540d7c89837c7d7a40aa493",
+    "bytes": 5502
+  },
+  "source/training/verified_gpu_setup.py": {
+    "sha256": "8dc8da220b31bb83cfcfd9cedcd3d7158db05c0212ad2ca3ac427d3eb1805fc3",
+    "bytes": 2148
+  },
+  "source/training/verified_platform.py": {
+    "sha256": "393db2be7e6a6e0d9b97e2f9347c171f870e0c71ec2638d9b1cc2836b1caeeb6",
+    "bytes": 2299
+  },
+  "source/training/verified_calibration.py": {
+    "sha256": "002fb37390d3528143c6e2108d1c85aef98ffff6140cd2dbf7996b1b129aab5b",
+    "bytes": 6601
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "episode_id": "e000",
+  "step_id": 0,
+  "finite": true,
+  "gradient_l2_fp64_reduction": 0.9832648517685207,
+  "unit_advantage_is_diagnostic_not_reward": true,
+  "optimizer_created": false,
+  "optimizer_steps": 0
+}

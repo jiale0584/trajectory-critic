@@ -1,0 +1,215 @@
+[
+  {
+    "episode_id": "reward-1-e000",
+    "round": 0,
+    "repeat": 0,
+    "task": "first_index",
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "real_python_function_tests",
+      "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+      "code_sha256": "ced627e0db1a7f0080fc3bcbab5e692828a1aa21dbd86729fc5daf1bb3db952f",
+      "harness_sha256": "586ea2e42e8578358eecae4b9ec4afc8dc0ace5d95e008e70c039a453f6c9e6a",
+      "timeout_seconds": 3.0,
+      "extraction": "single code fence or exact output, strip EOS strings",
+      "child_cpu_seconds": 0.029064,
+      "returncode": 0,
+      "test_results": {
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  },
+  {
+    "episode_id": "reward-1-e001",
+    "round": 0,
+    "repeat": 1,
+    "task": "first_index",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "real_python_function_tests",
+      "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+      "code_sha256": "d9ef207a7cd1ccaf44cc7d8e755592d9fbebaa7fc7f0b4903355798fb8c681ac",
+      "harness_sha256": "586ea2e42e8578358eecae4b9ec4afc8dc0ace5d95e008e70c039a453f6c9e6a",
+      "timeout_seconds": 3.0,
+      "extraction": "single code fence or exact output, strip EOS strings",
+      "child_cpu_seconds": 0.030663999999999997,
+      "returncode": 0,
+      "test_results": {
+        "passed": [
+          true,
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      }
+    }
+  },
+  {
+    "episode_id": "reward-1-e002",
+    "round": 0,
+    "repeat": 2,
+    "task": "first_index",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "real_python_function_tests",
+      "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+      "code_sha256": "76a905b42d03097903ab7757e1a690e14175c93fd854b5cca1fcb6728336e2ba",
+      "harness_sha256": "586ea2e42e8578358eecae4b9ec4afc8dc0ace5d95e008e70c039a453f6c9e6a",
+      "timeout_seconds": 3.0,
+      "extraction": "single code fence or exact output, strip EOS strings",
+      "candidate_error": "SyntaxError"
+    }
+  },
+  {
+    "episode_id": "reward-1-e003",
+    "round": 0,
+    "repeat": 3,
+    "task": "first_index",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "real_python_function_tests",
+      "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+      "code_sha256": "e0d8cb5b846f67647125c95c4bfd1a98a82f8c89e9e052fe766ecdb95b41f2e8",
+      "harness_sha256": "586ea2e42e8578358eecae4b9ec4afc8dc0ace5d95e008e70c039a453f6c9e6a",
+      "timeout_seconds": 3.0,
+      "extraction": "single code fence or exact output, strip EOS strings",
+      "child_cpu_seconds": 0.028688,
+      "returncode": 0,
+      "test_results": {
+        "passed": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    }
+  },
+  {
+    "episode_id": "reward-1-e004",
+    "round": 0,
+    "repeat": 0,
+    "task": "second_largest",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "real_python_function_tests",
+      "task_sha256": "ae16681864d14acee91c70f07ecbb573e475116df1e92439a7e9a2d3019131ab",
+      "code_sha256": "551904ed7f597660a78ea93d2984d297359ffc2e21e339d7e299cc49f9d0abe6",
+      "harness_sha256": "586ea2e42e8578358eecae4b9ec4afc8dc0ace5d95e008e70c039a453f6c9e6a",
+      "timeout_seconds": 3.0,
+      "extraction": "single code fence or exact output, strip EOS strings",
+      "child_cpu_seconds": 0.027861999999999998,
+      "returncode": 0,
+      "test_results": {
+        "passed": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    }
+  },
+  {
+    "episode_id": "reward-1-e005",
+    "round": 0,
+    "repeat": 1,
+    "task": "second_largest",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "real_python_function_tests",
+      "task_sha256": "ae16681864d14acee91c70f07ecbb573e475116df1e92439a7e9a2d3019131ab",
+      "code_sha256": "08f037e743755cb86139b2d088fe3f51203b615c9a822a590992305f8ba3cc34",
+      "harness_sha256": "586ea2e42e8578358eecae4b9ec4afc8dc0ace5d95e008e70c039a453f6c9e6a",
+      "timeout_seconds": 3.0,
+      "extraction": "single code fence or exact output, strip EOS strings",
+      "child_cpu_seconds": 0.02980899999999999,
+      "returncode": 0,
+      "test_results": {
+        "passed": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    }
+  },
+  {
+    "episode_id": "reward-1-e006",
+    "round": 0,
+    "repeat": 2,
+    "task": "second_largest",
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "real_python_function_tests",
+      "task_sha256": "ae16681864d14acee91c70f07ecbb573e475116df1e92439a7e9a2d3019131ab",
+      "code_sha256": "64d4382500156eafe1f381a49e263265360939e3dbaa53d2f5b49e4594f99a45",
+      "harness_sha256": "586ea2e42e8578358eecae4b9ec4afc8dc0ace5d95e008e70c039a453f6c9e6a",
+      "timeout_seconds": 3.0,
+      "extraction": "single code fence or exact output, strip EOS strings",
+      "child_cpu_seconds": 0.029049999999999986,
+      "returncode": 0,
+      "test_results": {
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  },
+  {
+    "episode_id": "reward-1-e007",
+    "round": 0,
+    "repeat": 3,
+    "task": "second_largest",
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "real_python_function_tests",
+      "task_sha256": "ae16681864d14acee91c70f07ecbb573e475116df1e92439a7e9a2d3019131ab",
+      "code_sha256": "493cbf21da258f3020dd54940a0594da581f214a75fd1f6370b637bc57c0e199",
+      "harness_sha256": "586ea2e42e8578358eecae4b9ec4afc8dc0ace5d95e008e70c039a453f6c9e6a",
+      "timeout_seconds": 3.0,
+      "extraction": "single code fence or exact output, strip EOS strings",
+      "child_cpu_seconds": 0.030110999999999985,
+      "returncode": 0,
+      "test_results": {
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  }
+]

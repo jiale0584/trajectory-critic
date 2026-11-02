@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+  "repository": "internetarchive__openlibrary",
+  "arm": "B",
+  "reward": 0.0,
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b/instance_internetarchive__openli__6hsrqHL/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b-exported-timeout-regrade",
+  "tool_calls": 0,
+  "infrastructure_interrupted": true,
+  "original_blocked_result": {
+    "status": "blocked",
+    "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+    "arm": "B",
+    "reward": null,
+    "error_type": "ContinuationFailure",
+    "error": "Continuation phase result is missing budget state",
+    "seconds": 1517.1279859542847
+  },
+  "summary": {
+    "termination_reason": "InfrastructureTimeoutExportedPatch",
+    "incremental_calls": 0,
+    "call_count_kind": "completed responses observed in preserved transcript; transport attempts in GPU ledger",
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": true
+    },
+    "timing": {
+      "rollout_wall_seconds": 1517.1279859542847,
+      "regrade_wall_seconds": 14.099682092666626
+    }
+  },
+  "seconds": 1531.2276690006256
+}

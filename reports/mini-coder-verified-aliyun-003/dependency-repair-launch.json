@@ -1,0 +1,8 @@
+{
+  "epoch": 1793254310.1935802,
+  "pid": 51507,
+  "existing_controller": 49100,
+  "keeps_live_matplotlib_worker": 49107,
+  "new_batch": false,
+  "frozen_rollouts_unchanged": true
+}

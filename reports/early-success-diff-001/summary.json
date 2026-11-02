@@ -1,0 +1,972 @@
+{
+  "schema": "tc-early-success-direct-diff-v1",
+  "investigation_head": "46bcc8f393532c95bf6a0c6c5cbaf8496623b5bd",
+  "archive_identities": {
+    "early": {
+      "path": "training/artifacts/project2-7b-archive-001.tar.gz",
+      "sha256": "cf5e731aac1881f307e715ad191d4bb5e6055c42dd3f99cfba20e71ed3f23ba6",
+      "bytes": 1209108402
+    },
+    "v1": {
+      "path": "training/artifacts/project2-7b-ab-002.tar.gz",
+      "sha256": "dcb443784646d8dcb4b145573e399a9490109f90c1307419120398c4b29e27c1",
+      "bytes": 95875094
+    },
+    "v2": {
+      "path": "training/artifacts/project2-7b-ab-v2-001.tar.gz",
+      "sha256": "e666609dbbbc45856cda1b38b1a678a0b185d89ebf77d1bea119bdfc28de4710",
+      "bytes": 233194899
+    },
+    "ac": {
+      "path": "training/artifacts/project2-agent-protocol-ac-001.tar.gz",
+      "sha256": "7edb7ba753680f7688918790fa5afe5996be65c5de609e431b68a17112ed0b83",
+      "bytes": 84384893
+    }
+  },
+  "stages": {
+    "early": {
+      "source_prefix": "training/artifacts/7b-boundary-reference-001/round-000/",
+      "tasks": {
+        "more-itertools-negative-dev": {
+          "episodes": 4,
+          "successes": 4,
+          "decisions": 16,
+          "parser_failures": 0,
+          "tool_errors": 0,
+          "applied_edits": 4,
+          "changed_edits": 4,
+          "public_calls": 4,
+          "public_passes": 4,
+          "terminations": {
+            "actor_finish": 4
+          },
+          "max_prompt_tokens": 1293,
+          "max_generated_action_tokens": 322,
+          "action_cap_hits": 0
+        },
+        "more-itertools-zero-dev": {
+          "episodes": 4,
+          "successes": 2,
+          "decisions": 40,
+          "parser_failures": 24,
+          "tool_errors": 0,
+          "applied_edits": 2,
+          "changed_edits": 2,
+          "public_calls": 2,
+          "public_passes": 2,
+          "terminations": {
+            "decision_limit": 2,
+            "actor_finish": 2
+          },
+          "max_prompt_tokens": 4540,
+          "max_generated_action_tokens": 309,
+          "action_cap_hits": 0
+        }
+      },
+      "identity": {
+        "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+        "base_weight_sha256": "2857c8acb12b73b37b291a7465f1ebfbae80f2bb99196188be9147dd1f325284",
+        "tokenizer_sha": "3473d45a20201f221a8b8851cc34b1aef9a8a537824488d49f8f6f392883699f",
+        "actor_version": "2998a6b39772be4170cd62bd298c15af5b40dc232114890def2018ae34432ed8",
+        "behavior_version": "2998a6b39772be4170cd62bd298c15af5b40dc232114890def2018ae34432ed8",
+        "action_protocol": "tc-repository-actions-v2.1"
+      },
+      "system_prompts": [
+        "You are a coding agent in a real Python repository. Reply with ONE tool action:\nREAD path qualified_symbol\n  Read a Python function/class/method with line numbers. Example symbol forms: chunked or OrderedMultiDict.addlist.\nREAD path\n  Read a file (bounded output).\nEDIT path qualified_symbol\ndef function_name(arguments):\n    complete replacement Python function code\n  Replace that function/method ONLY. Supply complete source with correct arguments. Methods may use self and super().\nLIST\nTEST\nFINISH\nDo not describe changes; execute them using EDIT. Do not implement tools. No JSON or markdown fences.\nThese are available actions, not a fixed sequence. Choose independently based on real observations.\nPrivate grading tests are not in the workspace. TEST runs only public smoke tests.\nUse actual repository-relative paths and actual qualified symbols, never the words path or qualified_symbol.\nExamples of valid syntax: READ boltons/dictutils.py OrderedMultiDict.addlist\nor READ more_itertools/more.py ichunked (choose files relevant to your task).\nEDIT must include both the path and qualified symbol, followed by complete function source.\nDo not output a plan or combine EDIT, TEST, or FINISH with another action.\nException: multiple READ lines alone are accepted as one read-only batch, in written order.\nEach response consumes one decision. Wait for real tool feedback before choosing again.\nAn EDIT response ends after ONE replacement function. Never include a second EDIT header."
+      ],
+      "user_prompts": {
+        "more-itertools-zero-dev": "Fix this real repository defect:\nDevelopment task: fix ONLY the zero-size behavior of ichunked(iterable, n) in more_itertools/more.py. For n=0 it must yield no chunks at all and must not consume the source, including for a nonempty source. Preserve positive-size lazy chunks and out-of-order chunk reading. Negative-size validation is outside THIS task's contract. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "more-itertools-negative-dev": "Fix this real repository defect:\nDevelopment task: fix ONLY the negative-size validation of ichunked(iterable, n) in more_itertools/more.py. When iterated with n<0, it must raise ValueError with exactly 'n must be at least 0', for both empty and nonempty inputs. Preserve positive-size lazy chunks and out-of-order chunk reading. Zero-size behavior is outside THIS task's contract. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only."
+      },
+      "sampling_variants": [
+        {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "top_k": 0,
+          "max_new_tokens": 1024
+        }
+      ],
+      "first_budget": {
+        "decisions_remaining": 16,
+        "max_new_tokens": 1024,
+        "tool_timeout_seconds": 8,
+        "max_file_bytes": 1048576,
+        "max_tool_output_chars": 6000,
+        "episode_generated_tokens_remaining": 8192,
+        "episode_timeout_seconds": 900,
+        "episode_wall_seconds_remaining": 899.9487178651616
+      },
+      "executor_tools": [
+        {
+          "name": "read_file"
+        },
+        {
+          "name": "read_files"
+        },
+        {
+          "name": "edit_function"
+        },
+        {
+          "name": "list_files"
+        },
+        {
+          "name": "run_tests"
+        },
+        {
+          "name": "finish"
+        }
+      ],
+      "model_tools_argument": null,
+      "context_limit": 16384,
+      "runtime": {
+        "executor": "tc-repository-file-rpc-v1",
+        "protocol": "tc-repository-actions-v2.1",
+        "executor_source_sha256": "6b9f1b623169ead66c8a9c5eda4382c1b86234b6b294bd9d74e042b59041ec95",
+        "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+        "public_harness_sha256": "db798127c0492d092432dccbb8576168123396bbb0e1b39008cd533ba92cb11c",
+        "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
+        "cwd": "$ROLLOUT_ROOT",
+        "processes": [],
+        "candidate_environment": {
+          "PATH": "/bin:/usr/bin",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONHASHSEED": "0",
+          "sandbox": "Linux chroot+seccomp+nobody-v1; no host proc; no network/fork"
+        },
+        "sandbox_source_sha256": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500",
+        "sandbox_runtime_sha256": "45ac82215e81553d5dcd213f7eb8a1a310665b9e242624a57dbf1d19a2a5961f"
+      }
+    },
+    "v1_dev": {
+      "source_prefix": "trajectory-critic/training/artifacts/ab-v1/20261026-A-first/dev-000/",
+      "tasks": {
+        "more-itertools-ichunked-boundaries": {
+          "episodes": 4,
+          "successes": 0,
+          "decisions": 24,
+          "parser_failures": 1,
+          "tool_errors": 10,
+          "applied_edits": 3,
+          "changed_edits": 3,
+          "public_calls": 3,
+          "public_passes": 3,
+          "terminations": {
+            "decision_limit": 1,
+            "actor_finish": 3
+          },
+          "max_prompt_tokens": 2380,
+          "max_generated_action_tokens": 318,
+          "action_cap_hits": 0
+        },
+        "more-itertools-negative-dev": {
+          "episodes": 4,
+          "successes": 3,
+          "decisions": 28,
+          "parser_failures": 1,
+          "tool_errors": 10,
+          "applied_edits": 4,
+          "changed_edits": 4,
+          "public_calls": 5,
+          "public_passes": 4,
+          "terminations": {
+            "actor_finish": 3,
+            "context_limit": 1
+          },
+          "max_prompt_tokens": 4146,
+          "max_generated_action_tokens": 333,
+          "action_cap_hits": 0
+        },
+        "more-itertools-zero-dev": {
+          "episodes": 4,
+          "successes": 2,
+          "decisions": 24,
+          "parser_failures": 0,
+          "tool_errors": 11,
+          "applied_edits": 3,
+          "changed_edits": 3,
+          "public_calls": 3,
+          "public_passes": 3,
+          "terminations": {
+            "actor_finish": 3,
+            "decision_limit": 1
+          },
+          "max_prompt_tokens": 2585,
+          "max_generated_action_tokens": 327,
+          "action_cap_hits": 0
+        }
+      },
+      "identity": {
+        "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+        "base_weight_sha256": "2857c8acb12b73b37b291a7465f1ebfbae80f2bb99196188be9147dd1f325284",
+        "tokenizer_sha": "3473d45a20201f221a8b8851cc34b1aef9a8a537824488d49f8f6f392883699f",
+        "actor_version": "7b43172634a6db7733dfbecc668d9848c8dbd64aec1a5f9ea2944cd025f76dde",
+        "behavior_version": "7b43172634a6db7733dfbecc668d9848c8dbd64aec1a5f9ea2944cd025f76dde",
+        "action_protocol": "tc-repository-actions-v2.2"
+      },
+      "system_prompts": [
+        "You are a coding agent in a real Python repository. Reply with ONE tool action:\nREAD path qualified_symbol\n  Read a Python function/class/method with line numbers. Example symbol forms: chunked or OrderedMultiDict.addlist.\nREAD path\n  Read a file (bounded output).\nEDIT path qualified_symbol\ndef function_name(arguments):\n    complete replacement Python function code\n  Replace that function/method ONLY. Supply complete source with correct arguments. Methods may use self and super().\nLIST\nTEST\nFINISH\nDo not describe changes; execute them using EDIT. Do not implement tools. No JSON or markdown fences.\nThese are available actions, not a fixed sequence. Choose independently based on real observations.\nPrivate grading tests are not in the workspace. TEST runs only public smoke tests.\nUse actual repository-relative paths and actual qualified symbols, never the words path or qualified_symbol.\nExamples of valid syntax: READ boltons/dictutils.py OrderedMultiDict.addlist\nor READ more_itertools/more.py ichunked (choose files relevant to your task).\nEDIT must include both the path and qualified symbol, followed by complete function source.\nDo not output a plan or combine EDIT, TEST, or FINISH with another action.\nException: multiple READ lines alone are accepted as one read-only batch, in written order.\nEach response consumes one decision. Wait for real tool feedback before choosing again.\nAn EDIT response ends after ONE replacement function. Never include a second EDIT header.\nEDIT header alone does nothing: include the entire replacement def in the SAME response.\nIf a replacement needs a new import, put that import INSIDE the function body.\nA single fenced action is accepted. Send the action alone without surrounding prose.\nOn a format error, send the corrected action itself, without an apology or explanation."
+      ],
+      "user_prompts": {
+        "more-itertools-zero-dev": "Fix this real repository defect:\nDevelopment task: fix ONLY the zero-size behavior of ichunked(iterable, n) in more_itertools/more.py. For n=0 it must yield no chunks at all and must not consume the source, including for a nonempty source. Preserve positive-size lazy chunks and out-of-order chunk reading. Negative-size validation is outside THIS task's contract. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "more-itertools-negative-dev": "Fix this real repository defect:\nDevelopment task: fix ONLY the negative-size validation of ichunked(iterable, n) in more_itertools/more.py. When iterated with n<0, it must raise ValueError with exactly 'n must be at least 0', for both empty and nonempty inputs. Preserve positive-size lazy chunks and out-of-order chunk reading. Zero-size behavior is outside THIS task's contract. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "more-itertools-ichunked-boundaries": "Fix this real repository defect:\nFix ichunked(iterable, n) in more_itertools/more.py to agree with chunked for n=0 and negative n: zero must yield no chunks and must not consume the source, even for a nonempty source; negative n must raise ValueError with 'n must be at least 0'. Preserve positive-size lazy chunks and out-of-order chunk reading. Understand the existing chunked contract and its take helper in more_itertools/recipes.py, and package exports in more_itertools/__init__.py. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only."
+      },
+      "sampling_variants": [
+        {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "top_k": 0,
+          "max_new_tokens": 768
+        }
+      ],
+      "first_budget": {
+        "decisions_remaining": 12,
+        "max_new_tokens": 768,
+        "tool_timeout_seconds": 8,
+        "max_file_bytes": 1048576,
+        "max_tool_output_chars": 4000,
+        "episode_generated_tokens_remaining": 4096,
+        "episode_timeout_seconds": 600,
+        "episode_wall_seconds_remaining": 599.9458921384066
+      },
+      "executor_tools": [
+        {
+          "name": "read_file"
+        },
+        {
+          "name": "read_files"
+        },
+        {
+          "name": "edit_function"
+        },
+        {
+          "name": "list_files"
+        },
+        {
+          "name": "run_tests"
+        },
+        {
+          "name": "finish"
+        }
+      ],
+      "model_tools_argument": null,
+      "context_limit": 5120,
+      "runtime": {
+        "executor": "tc-repository-file-rpc-v1",
+        "protocol": "tc-repository-actions-v2.2",
+        "executor_source_sha256": "b9285db300230b83859f528a57b4193011c873cd131f6147a1b1db7591c3463f",
+        "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+        "public_harness_sha256": "db798127c0492d092432dccbb8576168123396bbb0e1b39008cd533ba92cb11c",
+        "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
+        "cwd": "$ROLLOUT_ROOT",
+        "processes": [],
+        "candidate_environment": {
+          "PATH": "/bin:/usr/bin",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONHASHSEED": "0",
+          "sandbox": "Linux chroot+seccomp+nobody-v1; no host proc; no network/fork"
+        },
+        "sandbox_source_sha256": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500",
+        "sandbox_runtime_sha256": "45ac82215e81553d5dcd213f7eb8a1a310665b9e242624a57dbf1d19a2a5961f"
+      }
+    },
+    "v1_train": {
+      "source_prefix": "trajectory-critic/training/artifacts/ab-v1/20261026-A-first/round-000/",
+      "tasks": {
+        "ab-backoff-unit": {
+          "episodes": 4,
+          "successes": 0,
+          "decisions": 28,
+          "parser_failures": 0,
+          "tool_errors": 18,
+          "applied_edits": 2,
+          "changed_edits": 1,
+          "public_calls": 2,
+          "public_passes": 0,
+          "terminations": {
+            "context_limit": 3,
+            "decision_limit": 1
+          },
+          "max_prompt_tokens": 4262,
+          "max_generated_action_tokens": 768,
+          "action_cap_hits": 7
+        },
+        "ab-indexed-dead-slots": {
+          "episodes": 4,
+          "successes": 0,
+          "decisions": 43,
+          "parser_failures": 12,
+          "tool_errors": 1,
+          "applied_edits": 12,
+          "changed_edits": 10,
+          "public_calls": 3,
+          "public_passes": 3,
+          "terminations": {
+            "actor_finish": 3,
+            "decision_limit": 1
+          },
+          "max_prompt_tokens": 2633,
+          "max_generated_action_tokens": 564,
+          "action_cap_hits": 0
+        },
+        "ab-iso-fraction": {
+          "episodes": 4,
+          "successes": 0,
+          "decisions": 17,
+          "parser_failures": 0,
+          "tool_errors": 1,
+          "applied_edits": 4,
+          "changed_edits": 4,
+          "public_calls": 4,
+          "public_passes": 4,
+          "terminations": {
+            "actor_finish": 4
+          },
+          "max_prompt_tokens": 1415,
+          "max_generated_action_tokens": 432,
+          "action_cap_hits": 0
+        },
+        "ab-jsonl-seek": {
+          "episodes": 4,
+          "successes": 0,
+          "decisions": 34,
+          "parser_failures": 20,
+          "tool_errors": 4,
+          "applied_edits": 4,
+          "changed_edits": 4,
+          "public_calls": 2,
+          "public_passes": 1,
+          "terminations": {
+            "decision_limit": 2,
+            "context_limit": 1,
+            "actor_finish": 1
+          },
+          "max_prompt_tokens": 4170,
+          "max_generated_action_tokens": 768,
+          "action_cap_hits": 4
+        },
+        "ab-replace-empty": {
+          "episodes": 4,
+          "successes": 0,
+          "decisions": 44,
+          "parser_failures": 0,
+          "tool_errors": 0,
+          "applied_edits": 21,
+          "changed_edits": 19,
+          "public_calls": 18,
+          "public_passes": 0,
+          "terminations": {
+            "decision_limit": 3,
+            "actor_finish": 1
+          },
+          "max_prompt_tokens": 1832,
+          "max_generated_action_tokens": 106,
+          "action_cap_hits": 0
+        },
+        "boltons-addlist-iterators": {
+          "episodes": 4,
+          "successes": 0,
+          "decisions": 42,
+          "parser_failures": 5,
+          "tool_errors": 11,
+          "applied_edits": 8,
+          "changed_edits": 5,
+          "public_calls": 6,
+          "public_passes": 1,
+          "terminations": {
+            "decision_limit": 3,
+            "actor_finish": 1
+          },
+          "max_prompt_tokens": 3676,
+          "max_generated_action_tokens": 375,
+          "action_cap_hits": 0
+        }
+      },
+      "identity": {
+        "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+        "base_weight_sha256": "2857c8acb12b73b37b291a7465f1ebfbae80f2bb99196188be9147dd1f325284",
+        "tokenizer_sha": "3473d45a20201f221a8b8851cc34b1aef9a8a537824488d49f8f6f392883699f",
+        "actor_version": "7b43172634a6db7733dfbecc668d9848c8dbd64aec1a5f9ea2944cd025f76dde",
+        "behavior_version": "7b43172634a6db7733dfbecc668d9848c8dbd64aec1a5f9ea2944cd025f76dde",
+        "action_protocol": "tc-repository-actions-v2.2"
+      },
+      "system_prompts": [
+        "You are a coding agent in a real Python repository. Reply with ONE tool action:\nREAD path qualified_symbol\n  Read a Python function/class/method with line numbers. Example symbol forms: chunked or OrderedMultiDict.addlist.\nREAD path\n  Read a file (bounded output).\nEDIT path qualified_symbol\ndef function_name(arguments):\n    complete replacement Python function code\n  Replace that function/method ONLY. Supply complete source with correct arguments. Methods may use self and super().\nLIST\nTEST\nFINISH\nDo not describe changes; execute them using EDIT. Do not implement tools. No JSON or markdown fences.\nThese are available actions, not a fixed sequence. Choose independently based on real observations.\nPrivate grading tests are not in the workspace. TEST runs only public smoke tests.\nUse actual repository-relative paths and actual qualified symbols, never the words path or qualified_symbol.\nExamples of valid syntax: READ boltons/dictutils.py OrderedMultiDict.addlist\nor READ more_itertools/more.py ichunked (choose files relevant to your task).\nEDIT must include both the path and qualified symbol, followed by complete function source.\nDo not output a plan or combine EDIT, TEST, or FINISH with another action.\nException: multiple READ lines alone are accepted as one read-only batch, in written order.\nEach response consumes one decision. Wait for real tool feedback before choosing again.\nAn EDIT response ends after ONE replacement function. Never include a second EDIT header.\nEDIT header alone does nothing: include the entire replacement def in the SAME response.\nIf a replacement needs a new import, put that import INSIDE the function body.\nA single fenced action is accepted. Send the action alone without surrounding prose.\nOn a format error, send the corrected action itself, without an apology or explanation."
+      ],
+      "user_prompts": {
+        "ab-replace-empty": "Fix this real repository defect:\nAn empty MultiReplace mapping must be an identity operation for all strings. Preserve nonempty replacement behavior. Inspect boltons/strutils.py (MultiReplace.sub). Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab-iso-fraction": "Fix this real repository defect:\nScale ISO fractional seconds to microseconds: .1 means 100000, .051 means 51000. Truncate digits beyond six; preserve whole-second timestamps. Inspect boltons/timeutils.py (isoparse). Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab-backoff-unit": "Fix this real repository defect:\nFor valid stop>0, with factor=1 and count=None, equal start/stop yields exactly one value; unequal start/stop raises ValueError. Explicit finite count and repeat must still work, including zero start. Keep rejecting stop=0 and preserve growing factors. Inspect boltons/iterutils.py (backoff_iter). Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab-indexed-dead-slots": "Fix this real repository defect:\nFix IndexedSet slicing after removals using apparent indices, not dead slots; negative bounds clamp to zero. Preserve the historical negative-step convention of slicing the reversed stream with forward bounds. Integer indexing and pop must reject indices outside [-len, len), including negative overflow, before and after removals. Inspect iter_slice, _get_real_index, __getitem__, pop; more than one method may need editing. Inspect boltons/setutils.py (IndexedSet.iter_slice and IndexedSet._get_real_index and IndexedSet.__getitem__). Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab-jsonl-seek": "Fix this real repository defect:\nFix JSONLIterator negative rel_seek normalization (-0.5 means halfway from end) and nontermination when aligning past the last newline. At EOF alignment must stop at EOF, not spin. Preserve normal forward iteration and complete-line alignment. Inspect boltons/jsonutils.py (JSONLIterator.__init__ and JSONLIterator._align_to_newline). Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "boltons-addlist-iterators": "Fix this real repository defect:\nFix OrderedMultiDict.addlist accepting one-shot iterators/generators. Nonempty and empty iterators must behave like lists, preserving existing values and keeping getlist/get/keys/iteritems internally consistent. There are TWO separate implementations: boltons/dictutils.py and the vendored OrderedMultiDict in boltons/urlutils.py; fix both. Inspect their addlist methods and their helper methods if needed. Keep normal list/tuple inputs working. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only."
+      },
+      "sampling_variants": [
+        {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "top_k": 0,
+          "max_new_tokens": 768
+        }
+      ],
+      "first_budget": {
+        "decisions_remaining": 12,
+        "max_new_tokens": 768,
+        "tool_timeout_seconds": 8,
+        "max_file_bytes": 1048576,
+        "max_tool_output_chars": 4000,
+        "episode_generated_tokens_remaining": 4096,
+        "episode_timeout_seconds": 600,
+        "episode_wall_seconds_remaining": 599.8869232479483
+      },
+      "executor_tools": [
+        {
+          "name": "read_file"
+        },
+        {
+          "name": "read_files"
+        },
+        {
+          "name": "edit_function"
+        },
+        {
+          "name": "list_files"
+        },
+        {
+          "name": "run_tests"
+        },
+        {
+          "name": "finish"
+        }
+      ],
+      "model_tools_argument": null,
+      "context_limit": 5120,
+      "runtime": {
+        "executor": "tc-repository-file-rpc-v1",
+        "protocol": "tc-repository-actions-v2.2",
+        "executor_source_sha256": "b9285db300230b83859f528a57b4193011c873cd131f6147a1b1db7591c3463f",
+        "harness_sha256": "b1cf027519c2238c3bbbe56f7731a37e939aafa70ff94d4a6a59b27c2a6e2566",
+        "public_harness_sha256": "bbaf887fbad60a4558aa68b1a3890d096978880b2cf76947b08660e447c692c7",
+        "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
+        "cwd": "$ROLLOUT_ROOT",
+        "processes": [],
+        "candidate_environment": {
+          "PATH": "/bin:/usr/bin",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONHASHSEED": "0",
+          "sandbox": "Linux chroot+seccomp+nobody-v1; no host proc; no network/fork"
+        },
+        "sandbox_source_sha256": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500",
+        "sandbox_runtime_sha256": "45ac82215e81553d5dcd213f7eb8a1a310665b9e242624a57dbf1d19a2a5961f"
+      }
+    },
+    "v2": {
+      "source_prefix": "trajectory-critic/training/artifacts/ab-v2/calibration/attempt-000/calibration/",
+      "tasks": {
+        "ab2-addlist-two-copy": {
+          "episodes": 8,
+          "successes": 0,
+          "decisions": 96,
+          "parser_failures": 13,
+          "tool_errors": 47,
+          "applied_edits": 17,
+          "changed_edits": 12,
+          "public_calls": 9,
+          "public_passes": 1,
+          "terminations": {
+            "decision_limit": 8
+          },
+          "max_prompt_tokens": 3355,
+          "max_generated_action_tokens": 359,
+          "action_cap_hits": 0
+        },
+        "ab2-indexed-slice": {
+          "episodes": 8,
+          "successes": 0,
+          "decisions": 82,
+          "parser_failures": 15,
+          "tool_errors": 40,
+          "applied_edits": 5,
+          "changed_edits": 4,
+          "public_calls": 12,
+          "public_passes": 1,
+          "terminations": {
+            "decision_limit": 6,
+            "context_limit": 1,
+            "actor_finish": 1
+          },
+          "max_prompt_tokens": 3667,
+          "max_generated_action_tokens": 768,
+          "action_cap_hits": 3
+        },
+        "ab2-iso-observable": {
+          "episodes": 8,
+          "successes": 1,
+          "decisions": 85,
+          "parser_failures": 5,
+          "tool_errors": 26,
+          "applied_edits": 22,
+          "changed_edits": 19,
+          "public_calls": 21,
+          "public_passes": 1,
+          "terminations": {
+            "context_limit": 2,
+            "decision_limit": 5,
+            "actor_finish": 1
+          },
+          "max_prompt_tokens": 4263,
+          "max_generated_action_tokens": 534,
+          "action_cap_hits": 0
+        },
+        "ab2-replace-observable": {
+          "episodes": 8,
+          "successes": 0,
+          "decisions": 86,
+          "parser_failures": 22,
+          "tool_errors": 33,
+          "applied_edits": 6,
+          "changed_edits": 5,
+          "public_calls": 7,
+          "public_passes": 0,
+          "terminations": {
+            "decision_limit": 6,
+            "context_limit": 2
+          },
+          "max_prompt_tokens": 4319,
+          "max_generated_action_tokens": 437,
+          "action_cap_hits": 0
+        }
+      },
+      "identity": {
+        "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+        "base_weight_sha256": "2857c8acb12b73b37b291a7465f1ebfbae80f2bb99196188be9147dd1f325284",
+        "tokenizer_sha": "3473d45a20201f221a8b8851cc34b1aef9a8a537824488d49f8f6f392883699f",
+        "actor_version": "50032fd1137f4daa0eb4f664386af5d7e5a4a9e589decbd4a193e4261d4b367f",
+        "behavior_version": "50032fd1137f4daa0eb4f664386af5d7e5a4a9e589decbd4a193e4261d4b367f",
+        "action_protocol": "tc-repository-actions-v2.3"
+      },
+      "system_prompts": [
+        "You are a coding agent in a real Python repository. Reply with ONE tool action:\nREAD path qualified_symbol\n  Read a Python function/class/method with line numbers. Example symbol forms: chunked or OrderedMultiDict.addlist.\nREAD path\n  Read a file (bounded output).\nEDIT path qualified_symbol\ndef function_name(arguments):\n    complete replacement Python function code\n  Replace that function/method ONLY. Supply complete source with correct arguments. Methods may use self and super().\nLIST\nTEST\nFINISH\nDo not describe changes; execute them using EDIT. Do not implement tools. No JSON or markdown fences.\nThese are available actions, not a fixed sequence. Choose independently based on real observations.\nPrivate grading tests are not in the workspace. TEST runs only public diagnostic tests.\nUse actual repository-relative paths and actual qualified symbols, never the words path or qualified_symbol.\nExamples of valid syntax: READ boltons/dictutils.py OrderedMultiDict.addlist\nor READ more_itertools/more.py ichunked (choose files relevant to your task).\nEDIT must include both the path and qualified symbol, followed by complete function source.\nDo not output a plan or combine EDIT, TEST, or FINISH with another action.\nException: multiple READ lines alone are accepted as one read-only batch, in written order.\nEach response consumes one decision. Wait for real tool feedback before choosing again.\nAn EDIT response ends after ONE replacement function. Never include a second EDIT header.\nEDIT header alone does nothing: include the entire replacement def in the SAME response.\nIf a replacement needs a new import, put that import INSIDE the function body.\nA single fenced action is accepted. Send the action alone without surrounding prose.\nOn a format error, send the corrected action itself, without an apology or explanation.\nKeep replacement docstrings concise; preserve the function signature and behavior. Read related definitions when fields or helpers are unclear."
+      ],
+      "user_prompts": {
+        "ab2-replace-observable": "Fix this real repository defect:\nFix MultiReplace so an empty mapping or empty pair iterable is an identity operation, while nonempty literal/regex replacements retain their semantics. Inspect MultiReplace.sub, its constructor and callback in boltons/strutils.py to understand how replacement state is represented. Public TEST includes an empty case and normal replacement feedback. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab2-iso-observable": "Fix this real repository defect:\nFix isoparse fractional seconds in boltons/timeutils.py: scale fractional digits to microseconds, preserve leading-zero precision, truncate beyond six digits, and preserve whole-second/date fields. Inspect isoparse and the splitting expression it uses. Public TEST includes a fractional-second example. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab2-indexed-slice": "Fix this real repository defect:\nFix IndexedSet slicing after removals. Slice bounds refer to the live apparent sequence, not internal dead slots. Normalize negative bounds with clamping; support None bounds and positive strides. Preserve the historical negative-step convention: slice the reversed live stream using forward bounds (with negative bounds normalized by live length). Keep legal integer access, pop and mutation behavior working. Integer out-of-range/negative-overflow repair is a separate defect and is NOT required by this contract. Inspect IndexedSet.iter_slice, _get_real_index, __getitem__ and iteration in boltons/setutils.py. Public TEST exercises a deletion followed by slicing. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab2-addlist-two-copy": "Fix this real repository defect:\nFix OrderedMultiDict.addlist for one-shot iterators/generators in BOTH boltons/dictutils.py and the vendored implementation in boltons/urlutils.py. Nonempty and empty iterators must behave like lists: preserve existing values, do not introduce keys for empty inputs, and keep getlist/get/keys/iteritems internally consistent. Read both implementations and relevant helpers to understand the representation; preserve list/tuple inputs. Public TEST supplies iterator feedback for each implementation. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only."
+      },
+      "sampling_variants": [
+        {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "top_k": 0,
+          "max_new_tokens": 768
+        }
+      ],
+      "first_budget": {
+        "decisions_remaining": 12,
+        "max_new_tokens": 768,
+        "tool_timeout_seconds": 8,
+        "max_file_bytes": 1048576,
+        "max_tool_output_chars": 4000,
+        "episode_generated_tokens_remaining": 4096,
+        "episode_timeout_seconds": 600,
+        "episode_wall_seconds_remaining": 599.880740866065
+      },
+      "executor_tools": [
+        {
+          "name": "read_file"
+        },
+        {
+          "name": "read_files"
+        },
+        {
+          "name": "edit_function"
+        },
+        {
+          "name": "list_files"
+        },
+        {
+          "name": "run_tests"
+        },
+        {
+          "name": "finish"
+        }
+      ],
+      "model_tools_argument": null,
+      "context_limit": 5120,
+      "runtime": {
+        "executor": "tc-repository-file-rpc-v1",
+        "protocol": "tc-repository-actions-v2.3",
+        "executor_source_sha256": "4343c904bb5682b2a5bd3c3c10d33188749d384609ad9bcf09befc94054b182b",
+        "harness_sha256": "0228348dbad18c31663d19e94f62400ec5426d26c16384e40142efbbcb7d3541",
+        "public_harness_sha256": "5e6876dc290b02a194c6edda026cb88417ddab9b7e7623d581146e565f0dbf30",
+        "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
+        "cwd": "$ROLLOUT_ROOT",
+        "processes": [],
+        "candidate_environment": {
+          "PATH": "/bin:/usr/bin",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONHASHSEED": "0",
+          "sandbox": "Linux chroot+seccomp+nobody-v1; no host proc; no network/fork"
+        },
+        "sandbox_source_sha256": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500",
+        "sandbox_runtime_sha256": "45ac82215e81553d5dcd213f7eb8a1a310665b9e242624a57dbf1d19a2a5961f"
+      }
+    },
+    "ac_A": {
+      "source_prefix": "trajectory-critic/training/artifacts/agent-protocol-ac-001/",
+      "tasks": {
+        "ab2-addlist-two-copy": {
+          "episodes": 2,
+          "successes": 0,
+          "decisions": 24,
+          "parser_failures": 0,
+          "tool_errors": 2,
+          "applied_edits": 13,
+          "changed_edits": 8,
+          "public_calls": 6,
+          "public_passes": 0,
+          "terminations": {
+            "decision_limit": 2
+          },
+          "max_prompt_tokens": 3066,
+          "max_generated_action_tokens": 243,
+          "action_cap_hits": 0
+        },
+        "ab2-indexed-slice": {
+          "episodes": 2,
+          "successes": 0,
+          "decisions": 24,
+          "parser_failures": 8,
+          "tool_errors": 8,
+          "applied_edits": 3,
+          "changed_edits": 3,
+          "public_calls": 3,
+          "public_passes": 0,
+          "terminations": {
+            "decision_limit": 2
+          },
+          "max_prompt_tokens": 3773,
+          "max_generated_action_tokens": 441,
+          "action_cap_hits": 0
+        },
+        "ab2-iso-observable": {
+          "episodes": 2,
+          "successes": 0,
+          "decisions": 22,
+          "parser_failures": 0,
+          "tool_errors": 1,
+          "applied_edits": 10,
+          "changed_edits": 10,
+          "public_calls": 9,
+          "public_passes": 0,
+          "terminations": {
+            "context_limit": 1,
+            "decision_limit": 1
+          },
+          "max_prompt_tokens": 4301,
+          "max_generated_action_tokens": 538,
+          "action_cap_hits": 0
+        },
+        "ab2-replace-observable": {
+          "episodes": 2,
+          "successes": 0,
+          "decisions": 24,
+          "parser_failures": 0,
+          "tool_errors": 10,
+          "applied_edits": 5,
+          "changed_edits": 3,
+          "public_calls": 5,
+          "public_passes": 0,
+          "terminations": {
+            "decision_limit": 2
+          },
+          "max_prompt_tokens": 3022,
+          "max_generated_action_tokens": 427,
+          "action_cap_hits": 0
+        }
+      },
+      "identity": {
+        "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+        "base_weight_sha256": "2857c8acb12b73b37b291a7465f1ebfbae80f2bb99196188be9147dd1f325284",
+        "tokenizer_sha": "3473d45a20201f221a8b8851cc34b1aef9a8a537824488d49f8f6f392883699f",
+        "actor_version": "42cddbc85dfa0fef98eac6191270dd4ed16340ed9a6f922e8f1033e24fd7789d",
+        "behavior_version": "42cddbc85dfa0fef98eac6191270dd4ed16340ed9a6f922e8f1033e24fd7789d",
+        "action_protocol": "tc-repository-actions-v2.3"
+      },
+      "system_prompts": [
+        "You are a coding agent in a real Python repository. Reply with ONE tool action:\nREAD path qualified_symbol\n  Read a Python function/class/method with line numbers. Example symbol forms: chunked or OrderedMultiDict.addlist.\nREAD path\n  Read a file (bounded output).\nEDIT path qualified_symbol\ndef function_name(arguments):\n    complete replacement Python function code\n  Replace that function/method ONLY. Supply complete source with correct arguments. Methods may use self and super().\nLIST\nTEST\nFINISH\nDo not describe changes; execute them using EDIT. Do not implement tools. No JSON or markdown fences.\nThese are available actions, not a fixed sequence. Choose independently based on real observations.\nPrivate grading tests are not in the workspace. TEST runs only public diagnostic tests.\nUse actual repository-relative paths and actual qualified symbols, never the words path or qualified_symbol.\nExamples of valid syntax: READ boltons/dictutils.py OrderedMultiDict.addlist\nor READ more_itertools/more.py ichunked (choose files relevant to your task).\nEDIT must include both the path and qualified symbol, followed by complete function source.\nDo not output a plan or combine EDIT, TEST, or FINISH with another action.\nException: multiple READ lines alone are accepted as one read-only batch, in written order.\nEach response consumes one decision. Wait for real tool feedback before choosing again.\nAn EDIT response ends after ONE replacement function. Never include a second EDIT header.\nEDIT header alone does nothing: include the entire replacement def in the SAME response.\nIf a replacement needs a new import, put that import INSIDE the function body.\nA single fenced action is accepted. Send the action alone without surrounding prose.\nOn a format error, send the corrected action itself, without an apology or explanation.\nKeep replacement docstrings concise; preserve the function signature and behavior. Read related definitions when fields or helpers are unclear."
+      ],
+      "user_prompts": {
+        "ab2-replace-observable": "Fix this real repository defect:\nFix MultiReplace so an empty mapping or empty pair iterable is an identity operation, while nonempty literal/regex replacements retain their semantics. Inspect MultiReplace.sub, its constructor and callback in boltons/strutils.py to understand how replacement state is represented. Public TEST includes an empty case and normal replacement feedback. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab2-iso-observable": "Fix this real repository defect:\nFix isoparse fractional seconds in boltons/timeutils.py: scale fractional digits to microseconds, preserve leading-zero precision, truncate beyond six digits, and preserve whole-second/date fields. Inspect isoparse and the splitting expression it uses. Public TEST includes a fractional-second example. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab2-indexed-slice": "Fix this real repository defect:\nFix IndexedSet slicing after removals. Slice bounds refer to the live apparent sequence, not internal dead slots. Normalize negative bounds with clamping; support None bounds and positive strides. Preserve the historical negative-step convention: slice the reversed live stream using forward bounds (with negative bounds normalized by live length). Keep legal integer access, pop and mutation behavior working. Integer out-of-range/negative-overflow repair is a separate defect and is NOT required by this contract. Inspect IndexedSet.iter_slice, _get_real_index, __getitem__ and iteration in boltons/setutils.py. Public TEST exercises a deletion followed by slicing. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only.",
+        "ab2-addlist-two-copy": "Fix this real repository defect:\nFix OrderedMultiDict.addlist for one-shot iterators/generators in BOTH boltons/dictutils.py and the vendored implementation in boltons/urlutils.py. Nonempty and empty iterators must behave like lists: preserve existing values, do not introduce keys for empty inputs, and keep getlist/get/keys/iteritems internally consistent. Read both implementations and relevant helpers to understand the representation; preserve list/tuple inputs. Public TEST supplies iterator feedback for each implementation. Do not modify tests.\nUse READ path symbol to inspect focused source without dumping large files. TEST runs public tests only."
+      },
+      "sampling_variants": [
+        {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "top_k": 0,
+          "max_new_tokens": 768
+        }
+      ],
+      "first_budget": {
+        "decisions_remaining": 12,
+        "max_new_tokens": 768,
+        "tool_timeout_seconds": 8,
+        "max_file_bytes": 1048576,
+        "max_tool_output_chars": 4000,
+        "episode_generated_tokens_remaining": 4096,
+        "episode_timeout_seconds": 600,
+        "episode_wall_seconds_remaining": 599.8877573721111
+      },
+      "executor_tools": [
+        {
+          "name": "read_file"
+        },
+        {
+          "name": "read_files"
+        },
+        {
+          "name": "edit_function"
+        },
+        {
+          "name": "list_files"
+        },
+        {
+          "name": "run_tests"
+        },
+        {
+          "name": "finish"
+        }
+      ],
+      "model_tools_argument": null,
+      "context_limit": 5120,
+      "runtime": {
+        "executor": "tc-repository-file-rpc-v1",
+        "protocol": "tc-repository-actions-v2.3",
+        "executor_source_sha256": "4343c904bb5682b2a5bd3c3c10d33188749d384609ad9bcf09befc94054b182b",
+        "harness_sha256": "0228348dbad18c31663d19e94f62400ec5426d26c16384e40142efbbcb7d3541",
+        "public_harness_sha256": "5e6876dc290b02a194c6edda026cb88417ddab9b7e7623d581146e565f0dbf30",
+        "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
+        "cwd": "$ROLLOUT_ROOT",
+        "processes": [],
+        "candidate_environment": {
+          "PATH": "/bin:/usr/bin",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONHASHSEED": "0",
+          "sandbox": "Linux chroot+seccomp+nobody-v1; no host proc; no network/fork"
+        },
+        "sandbox_source_sha256": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500",
+        "sandbox_runtime_sha256": "45ac82215e81553d5dcd213f7eb8a1a310665b9e242624a57dbf1d19a2a5961f"
+      }
+    },
+    "ac_C": {
+      "source_prefix": "trajectory-critic/training/artifacts/agent-protocol-ac-001/",
+      "tasks": {
+        "ab2-addlist-two-copy": {
+          "episodes": 2,
+          "successes": 0,
+          "decisions": 24,
+          "parser_failures": 19,
+          "tool_errors": 0,
+          "applied_edits": 0,
+          "changed_edits": 0,
+          "public_calls": 5,
+          "public_passes": 0,
+          "terminations": {
+            "decision_limit": 2
+          },
+          "max_prompt_tokens": 3468,
+          "max_generated_action_tokens": 193,
+          "action_cap_hits": 0
+        },
+        "ab2-indexed-slice": {
+          "episodes": 2,
+          "successes": 0,
+          "decisions": 15,
+          "parser_failures": 12,
+          "tool_errors": 0,
+          "applied_edits": 0,
+          "changed_edits": 0,
+          "public_calls": 0,
+          "public_passes": 0,
+          "terminations": {
+            "context_limit": 1,
+            "decision_limit": 1
+          },
+          "max_prompt_tokens": 3170,
+          "max_generated_action_tokens": 71,
+          "action_cap_hits": 0
+        },
+        "ab2-iso-observable": {
+          "episodes": 2,
+          "successes": 0,
+          "decisions": 16,
+          "parser_failures": 1,
+          "tool_errors": 5,
+          "applied_edits": 2,
+          "changed_edits": 2,
+          "public_calls": 1,
+          "public_passes": 0,
+          "terminations": {
+            "context_limit": 2
+          },
+          "max_prompt_tokens": 4312,
+          "max_generated_action_tokens": 627,
+          "action_cap_hits": 0
+        },
+        "ab2-replace-observable": {
+          "episodes": 2,
+          "successes": 0,
+          "decisions": 16,
+          "parser_failures": 0,
+          "tool_errors": 4,
+          "applied_edits": 0,
+          "changed_edits": 0,
+          "public_calls": 0,
+          "public_passes": 0,
+          "terminations": {
+            "context_limit": 2
+          },
+          "max_prompt_tokens": 3138,
+          "max_generated_action_tokens": 42,
+          "action_cap_hits": 0
+        }
+      },
+      "identity": {
+        "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+        "base_weight_sha256": "2857c8acb12b73b37b291a7465f1ebfbae80f2bb99196188be9147dd1f325284",
+        "tokenizer_sha": "3473d45a20201f221a8b8851cc34b1aef9a8a537824488d49f8f6f392883699f",
+        "actor_version": "42cddbc85dfa0fef98eac6191270dd4ed16340ed9a6f922e8f1033e24fd7789d",
+        "behavior_version": "42cddbc85dfa0fef98eac6191270dd4ed16340ed9a6f922e8f1033e24fd7789d",
+        "action_protocol": "tc-search-replace-actions-v1"
+      },
+      "system_prompts": [
+        "You are a coding agent repairing a real Python repository.\nReply with one action. Use these formats (paths are repository-relative):\nREAD path\nREAD path start_line end_line\n  Lines are 1-based and inclusive. READ without numbers starts at line 1.\n  At most 120 lines are returned; request another range when needed.\nSEARCH path literal text\nSEARCH . literal text\n  Search exact, case-sensitive text, not regex. Results include paths and line numbers.\nEDIT path\n<<<<<<< SEARCH\nexact old text copied from the file, WITHOUT displayed line numbers\n=======\nreplacement text\n>>>>>>> REPLACE\n  Match exactly once, including whitespace. Use surrounding context to make it unique.\n  Repeat EDIT path and a SEARCH/REPLACE block for more changes, including other files.\n  Blocks run in written order against tentative contents. ALL blocks commit together,\n  or NONE commit on error. Empty replacement deletes text; empty SEARCH is invalid.\n  You may change imports, class contents, or any part of the allowed source files.\nTEST\n  Run real public diagnostic tests. Passing TEST does NOT prove the full repair.\nFINISH\n  Stop and submit the current files for independent private grading.\nSend the action alone, either plain text or inside one complete code fence.\nDo not append TEST or FINISH to an EDIT transaction. Wait for actual feedback.\nDo not rewrite a whole function if a small local edit suffices. Preserve unrelated behavior.\nAfter an error, inspect the indicated location and correct the action; repeating it unchanged\nwill not help. Use the remaining budget shown in feedback. FINISH when the repair is ready.\nExample syntax on an unrelated file:\nEDIT example.py\n<<<<<<< SEARCH\nlimit = 3\n=======\nlimit = 4\n>>>>>>> REPLACE"
+      ],
+      "user_prompts": {
+        "ab2-replace-observable": "Fix this real repository defect:\nFix MultiReplace so an empty mapping or empty pair iterable is an identity operation, while nonempty literal/regex replacements retain their semantics. Inspect MultiReplace.sub, its constructor and callback in boltons/strutils.py to understand how replacement state is represented. Public TEST includes an empty case and normal replacement feedback. Do not modify tests.\nUse SEARCH and focused READ ranges to inspect source. TEST runs public tests only.\nBudget: 12 decisions, 4096 generated tokens total, 768 per action. FINISH explicitly when ready.",
+        "ab2-iso-observable": "Fix this real repository defect:\nFix isoparse fractional seconds in boltons/timeutils.py: scale fractional digits to microseconds, preserve leading-zero precision, truncate beyond six digits, and preserve whole-second/date fields. Inspect isoparse and the splitting expression it uses. Public TEST includes a fractional-second example. Do not modify tests.\nUse SEARCH and focused READ ranges to inspect source. TEST runs public tests only.\nBudget: 12 decisions, 4096 generated tokens total, 768 per action. FINISH explicitly when ready.",
+        "ab2-indexed-slice": "Fix this real repository defect:\nFix IndexedSet slicing after removals. Slice bounds refer to the live apparent sequence, not internal dead slots. Normalize negative bounds with clamping; support None bounds and positive strides. Preserve the historical negative-step convention: slice the reversed live stream using forward bounds (with negative bounds normalized by live length). Keep legal integer access, pop and mutation behavior working. Integer out-of-range/negative-overflow repair is a separate defect and is NOT required by this contract. Inspect IndexedSet.iter_slice, _get_real_index, __getitem__ and iteration in boltons/setutils.py. Public TEST exercises a deletion followed by slicing. Do not modify tests.\nUse SEARCH and focused READ ranges to inspect source. TEST runs public tests only.\nBudget: 12 decisions, 4096 generated tokens total, 768 per action. FINISH explicitly when ready.",
+        "ab2-addlist-two-copy": "Fix this real repository defect:\nFix OrderedMultiDict.addlist for one-shot iterators/generators in BOTH boltons/dictutils.py and the vendored implementation in boltons/urlutils.py. Nonempty and empty iterators must behave like lists: preserve existing values, do not introduce keys for empty inputs, and keep getlist/get/keys/iteritems internally consistent. Read both implementations and relevant helpers to understand the representation; preserve list/tuple inputs. Public TEST supplies iterator feedback for each implementation. Do not modify tests.\nUse SEARCH and focused READ ranges to inspect source. TEST runs public tests only.\nBudget: 12 decisions, 4096 generated tokens total, 768 per action. FINISH explicitly when ready."
+      },
+      "sampling_variants": [
+        {
+          "temperature": 1.0,
+          "top_p": 1.0,
+          "top_k": 0,
+          "max_new_tokens": 768
+        }
+      ],
+      "first_budget": {
+        "decisions_remaining": 12,
+        "max_new_tokens": 768,
+        "tool_timeout_seconds": 8,
+        "max_file_bytes": 1048576,
+        "max_tool_output_chars": 4000,
+        "episode_generated_tokens_remaining": 4096,
+        "episode_timeout_seconds": 600,
+        "episode_wall_seconds_remaining": 599.8869427107275
+      },
+      "executor_tools": [
+        {
+          "name": "read_range"
+        },
+        {
+          "name": "search_text"
+        },
+        {
+          "name": "edit_text"
+        },
+        {
+          "name": "run_tests"
+        },
+        {
+          "name": "finish"
+        }
+      ],
+      "model_tools_argument": null,
+      "context_limit": 5120,
+      "runtime": {
+        "executor": "tc-exact-text-file-rpc-v1",
+        "protocol": "tc-search-replace-actions-v1",
+        "executor_source_sha256": "279b3e9eb4dc7ca1578c4b74d572296782d71d9cb6c6df8b02733f0f33abbe61",
+        "harness_sha256": "0228348dbad18c31663d19e94f62400ec5426d26c16384e40142efbbcb7d3541",
+        "public_harness_sha256": "5e6876dc290b02a194c6edda026cb88417ddab9b7e7623d581146e565f0dbf30",
+        "python": "3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]",
+        "cwd": "$ROLLOUT_ROOT",
+        "processes": [],
+        "candidate_environment": {
+          "PATH": "/bin:/usr/bin",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONHASHSEED": "0",
+          "sandbox": "Linux chroot+seccomp+nobody-v1; no host proc; no network/fork"
+        },
+        "sandbox_source_sha256": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500",
+        "sandbox_runtime_sha256": "45ac82215e81553d5dcd213f7eb8a1a310665b9e242624a57dbf1d19a2a5961f",
+        "base_executor_source_sha256": "4343c904bb5682b2a5bd3c3c10d33188749d384609ad9bcf09befc94054b182b",
+        "transaction_semantics": "validate all; sequential tentative edits; commit or rollback before observation",
+        "boundary_checkpoint": "tc-file-action-boundary-v1"
+      }
+    }
+  },
+  "early_success_dedup": {
+    "unique_exact_patches": 3,
+    "patch_groups": {
+      "d5a5cb2f3867c8b7b27d33aa8d17a60e16753b345991ff8ea2e1e01a44e5d3ff": [
+        "e002"
+      ],
+      "05a39b1ee89700f7383710be0a39f62cd655df8993bc3a2f91e7ba74ab8f38b2": [
+        "e003"
+      ],
+      "cf34e55cc5d23e364bb2cc2b1cb6d900305ae9dd2c02abd7e40519bafabc7e9d": [
+        "e004",
+        "e005",
+        "e006",
+        "e007"
+      ]
+    },
+    "unique_replacement_asts": 3,
+    "unique_initial_states": 1,
+    "unique_final_states": 3,
+    "unique_initial_files": 1,
+    "unique_final_files": 3,
+    "unique_initial_environments_including_task_runtime": 2,
+    "unique_final_environments_including_task_runtime": 3,
+    "unique_before_after_states_all_success_steps": 4
+  },
+  "code_identity": {
+    "c47f71c": {
+      "repo_environment.py": "6b9f1b623169ead66c8a9c5eda4382c1b86234b6b294bd9d74e042b59041ec95",
+      "config-7b.json": "9996f29f65041cd2ab2a1ac33db48dfa5f20a739336fc3ad721b25324a9bdd4c"
+    },
+    "0b31e91": {
+      "repo_environment.py": "b9285db300230b83859f528a57b4193011c873cd131f6147a1b1db7591c3463f",
+      "config-7b.json": "9996f29f65041cd2ab2a1ac33db48dfa5f20a739336fc3ad721b25324a9bdd4c"
+    },
+    "d171bcf": {
+      "repo_environment.py": "b9285db300230b83859f528a57b4193011c873cd131f6147a1b1db7591c3463f",
+      "config-7b.json": "9996f29f65041cd2ab2a1ac33db48dfa5f20a739336fc3ad721b25324a9bdd4c"
+    },
+    "93de390": {
+      "repo_environment.py": "4343c904bb5682b2a5bd3c3c10d33188749d384609ad9bcf09befc94054b182b",
+      "config-7b.json": "9996f29f65041cd2ab2a1ac33db48dfa5f20a739336fc3ad721b25324a9bdd4c"
+    },
+    "3ec7088": {
+      "repo_environment.py": "4343c904bb5682b2a5bd3c3c10d33188749d384609ad9bcf09befc94054b182b",
+      "config-7b.json": "9996f29f65041cd2ab2a1ac33db48dfa5f20a739336fc3ad721b25324a9bdd4c"
+    }
+  },
+  "raw_source_file_identities_checked": 26,
+  "actual_ac_freeze_matches_local_definition": true,
+  "all_early_frozen_actor_python_matches_c47f71c": true,
+  "no_sampling_no_regrade_no_updates": true
+}

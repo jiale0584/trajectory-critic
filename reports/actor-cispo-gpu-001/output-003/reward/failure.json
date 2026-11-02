@@ -1,0 +1,6 @@
+{
+  "error_type": "RuntimeError",
+  "error": "cached-generation vs old teacher-force parity failed: 0.23225903511047363 > 0.1",
+  "elapsed_seconds": 38.96970295999199,
+  "gpu_acceptance": false
+}

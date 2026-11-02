@@ -1,0 +1,939 @@
+{
+  "files": [
+    {
+      "path": "reports/failure-aware-sft-v2-001/freeze.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/freeze.json",
+      "bytes": 2160,
+      "sha256": "d33879e97d593c60a9da8adad1aa45a5a609b65bf4a8860cce7b6c98292ed530"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/context-amendment.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/context-amendment.json",
+      "bytes": 523,
+      "sha256": "c9c12b9841aa1753910abc064e6ac067f184680c3d90198fb3eaad714549cede"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/context-amendment-v2.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/context-amendment-v2.json",
+      "bytes": 723,
+      "sha256": "facc81be660c35e983ef28026874657880de7ab6897eaefe0bdd148c7436ae47"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/cpu-data-checks.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/cpu-data-checks.json",
+      "bytes": 3250,
+      "sha256": "c343e542b708421bdde1340c3433ba22a32b7af3253dccff428181dc3af7a50c"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/tokenization-checks.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/tokenization-checks.json",
+      "bytes": 583,
+      "sha256": "015f86249e32592ac488af6f97085037cdec00145a6195bae1ccfe2740ff438b"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/dataset-summary.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/dataset-summary.json",
+      "bytes": 979,
+      "sha256": "3fc9c7bc9742b630601ffc9bf5f25ebff91c532985d50102bcf9321bb324968a"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/cpu-acceptance.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/cpu-acceptance.json",
+      "bytes": 1915,
+      "sha256": "5000383ec01fce0e01006006332a7e1a9cdb31293b497d71666bb1bc74d341dc"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/supervision-diagnostics.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/supervision-diagnostics.json",
+      "bytes": 410,
+      "sha256": "9f0df68812550f1e38dc74d5802ed6191b48f332074afea9bc6c3c192f1a0dd3"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/budget-success-excluded.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/budget-success-excluded.json",
+      "bytes": 77943,
+      "sha256": "1fced357dd5e435f1fa6d02f57303f40a7b4835ee99aa311dd0e3a6e55a3453a"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/summary.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/summary.json",
+      "bytes": 52863,
+      "sha256": "7f710b2c29bba6d57d4f5eebf7c50cf4504496a72006e2c0c13cb2bf0c1cf01e"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/checkpoint-acceptance.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/checkpoint-acceptance.json",
+      "bytes": 574,
+      "sha256": "5744557e9d69b1a7a7e96f61a5848c2efbbc30abc261c7380b3762a65f311c0e"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/runtime-receipt.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/runtime-receipt.json",
+      "bytes": 243,
+      "sha256": "b5041c698eab748cc831d4bd9d8d72765c7be69bdfa54bda78b4324ef0f43a3f"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/transport-repair.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/transport-repair.json",
+      "bytes": 394,
+      "sha256": "26ee967f497a6b451302d6c6ed52d0779be8ae4462927888abadb1f042af8953"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/gpu-start.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/gpu-start.json",
+      "bytes": 405,
+      "sha256": "f6a8f18c1aa68656a666b8474421704d246e4bea0782ac294f41011c62ad347d"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/gpu-status.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/gpu-status.json",
+      "bytes": 260,
+      "sha256": "8ff96fb314731634239e86d6413e48e6a54ca60252374de91c3caf555323b036"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/shutdown-confirmation.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/shutdown-confirmation.json",
+      "bytes": 857,
+      "sha256": "cc4922acecbb8812f5cc2c390e90d3a25425a27036b8065d262f3a494b0b4ef8"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/local-archive-verification.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/local-archive-verification.json",
+      "bytes": 496,
+      "sha256": "d4e81bf6e7f1aafc4ba864d5ebcfc241186134c88ac14ea24db79a8f5c84c2ee"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/remote-archive-verification.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/remote-archive-verification.json",
+      "bytes": 309,
+      "sha256": "568c1a133a8766b5eabc4a50e15a88da67ea2beaee11976cbc830a419e863f3f"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/training-complete.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/training-complete.json",
+      "bytes": 2539,
+      "sha256": "cef2f3891e40228c78a448b60036b326236ffe481583967e32b3bf891be61f1e"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/inference-ledger.jsonl",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/inference-ledger.jsonl",
+      "bytes": 163571,
+      "sha256": "62a2524c4698adaa57ebc50cb2c53d2db7bfd7d810b75e798fb7f254be5be5c0"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/A/result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/A/result.json",
+      "bytes": 1142,
+      "sha256": "ff77e8a299b459d5e8921e2484fee7d4633e66faf1bd535f1799329a3b1e23c1"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/A/training-log.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/A/training-log.json",
+      "bytes": 9924,
+      "sha256": "7a6526ecf88dd954529123d08dbbd685033ff3208e70730c5d4738ca4990e2c2"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/A/stdout.log",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/train-A.log",
+      "bytes": 995,
+      "sha256": "56d6330781ad5ae7fbb256ee5fd181263420a22b542f1c0d854b2e01ccc5e160"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/B/result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/B/result.json",
+      "bytes": 1141,
+      "sha256": "63a083d6591553ba6a91c50db184dbf4835c7980d3a9e38cbdefdbc74a7dc060"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/B/training-log.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/B/training-log.json",
+      "bytes": 14705,
+      "sha256": "ad9301c6e1887f892e867216a3a3218e25abee3fb46e1b9f9e9de3a696ed6797"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/B/stdout.log",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/train-B.log",
+      "bytes": 995,
+      "sha256": "87af56a2b5ae0958f44366dc1cd56a91ba29f7dedc84f356aa452607a24d2291"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t00-base.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t00-base.json",
+      "bytes": 4060,
+      "sha256": "1b3cf8e37751b7ff5ab61cb6991615caff13baab29bac71d2267b77515bf7c16"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-base/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-base/instance_NodeBB__NodeBB-1ea9481a__Jj5Ebxw/agent/mini-swe-agent.trajectory.json",
+      "bytes": 28734,
+      "sha256": "dabbb8ad96f7d0304776480cb2cc3af29875f0166ebb2cb44dc2ec69a877f0af"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-base/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-base/instance_NodeBB__NodeBB-1ea9481a__Jj5Ebxw/agent/checkpoint-phase.json",
+      "bytes": 700,
+      "sha256": "ea3850fedff1eb0a745f1aeac35e8f6b828e023d327e38fa007d8a74ba6359ed"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-base/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-base/instance_NodeBB__NodeBB-1ea9481a__Jj5Ebxw/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-base/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__Gm4S36G/agent/replay.json",
+      "bytes": 133,
+      "sha256": "31692e4ea8de0d80a799ee04fd5a5b9cb310b972a3eb143b749b634a914b6bac"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-base/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__Gm4S36G/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-base/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__Gm4S36G/verifier/output.json",
+      "bytes": 36586,
+      "sha256": "8fde706fc9436c9fdf433f437e9050016a5328f022a8ab2034a2c5627cf2554b"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-base/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__Gm4S36G/verifier/run-script-stdout.txt",
+      "bytes": 184563,
+      "sha256": "dbea67c283d67d86c7ad71c4d698ac7e472971d82b20675036d61150e2094991"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-base/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__Gm4S36G/verifier/test-stdout.txt",
+      "bytes": 473,
+      "sha256": "e919728dc0e80135ae59af659d50abe0026189aa88811210291b8eedbe585212"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-base/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__Gm4S36G/result.json",
+      "bytes": 4526,
+      "sha256": "9e567a49fa46608334d5c45cf6cdb48384db727903c1ff515eb8e22cddd23941"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t01-base.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t01-base.json",
+      "bytes": 4024,
+      "sha256": "867076304d3af1b9f286e3415a2b58de774cbc2f433db838a926ba7ea452014f"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-base/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base/instance_flipt-io__flipt-524f277__vKeycnp/agent/mini-swe-agent.trajectory.json",
+      "bytes": 25287,
+      "sha256": "b4062df34eb27e8227a2f7054d9f3b2a04cca6bfa5a6b03d97b1e4f032012dd1"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-base/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base/instance_flipt-io__flipt-524f277__vKeycnp/agent/checkpoint-phase.json",
+      "bytes": 701,
+      "sha256": "c91bf502366518644fbe197373c30301e254b2ec330560d5a93001d5c70ef88e"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-base/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base/instance_flipt-io__flipt-524f277__vKeycnp/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-base/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base-regrade/instance_flipt-io__flipt-524f277__pHRmFny/agent/replay.json",
+      "bytes": 92,
+      "sha256": "94755d817b30b3e3fff6d3ded49104b4cfb77d1f416a37a11e901248bfc5c610"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-base/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base-regrade/instance_flipt-io__flipt-524f277__pHRmFny/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-base/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base-regrade/instance_flipt-io__flipt-524f277__pHRmFny/verifier/output.json",
+      "bytes": 17,
+      "sha256": "58e3a5c3daba970fc031b9e24d27bc107c18ca7c30e77371752d833e6b79d141"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-base/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base-regrade/instance_flipt-io__flipt-524f277__pHRmFny/verifier/run-script-stdout.txt",
+      "bytes": 26584,
+      "sha256": "23841352f20f7ad8e8ab081a5d878dd9895fdecee8600740bff40ae004a6cbd3"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-base/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base-regrade/instance_flipt-io__flipt-524f277__pHRmFny/verifier/test-stdout.txt",
+      "bytes": 1231,
+      "sha256": "4654e9c189dd113b108482dd2c98a45b9b53478b762e3b1857e2807203e5f934"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-base/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base-regrade/instance_flipt-io__flipt-524f277__pHRmFny/result.json",
+      "bytes": 4403,
+      "sha256": "02b83088dd8b294c9b46b5948dd8153c9d1a96138e7608fa0f2cf8b744c460f7"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t02-base.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t02-base.json",
+      "bytes": 4080,
+      "sha256": "9ea689fcc5ba3be882a1bc6f331c819aafad4e97e4dd42c7cfa4b5b8af8dfdcd"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-base/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-base/instance_internetarchive__openli__gxNmyr8/agent/mini-swe-agent.trajectory.json",
+      "bytes": 27631,
+      "sha256": "5c7bb4ad7205eb387d9c39823526ef5f1c8d43f7257b39634854047668a030ef"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-base/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-base/instance_internetarchive__openli__gxNmyr8/agent/checkpoint-phase.json",
+      "bytes": 694,
+      "sha256": "9042ce0ed77e6d58fdac4ab9a82f19f1f35165b4dd8fd04ea0a6c599c64ed09a"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-base/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-base/instance_internetarchive__openli__gxNmyr8/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-base/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-base-regrade/instance_internetarchive__openli__QxJu8io/agent/replay.json",
+      "bytes": 147,
+      "sha256": "ef9499d654368b2bbf8687656e4fa6ed6b3ad29c29905d396993dc116c344771"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-base/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-base-regrade/instance_internetarchive__openli__QxJu8io/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-base/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-base-regrade/instance_internetarchive__openli__QxJu8io/verifier/output.json",
+      "bytes": 1902,
+      "sha256": "048b8fb02748fdd40c167bc4bd1f95136b2a4e004bb8f752a6e96c19cb68c3a4"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-base/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-base-regrade/instance_internetarchive__openli__QxJu8io/verifier/run-script-stdout.txt",
+      "bytes": 5750,
+      "sha256": "c042b73aa734a3f50420c8430076c412ee03200ec5e7ace4210f1313747d1732"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-base/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-base-regrade/instance_internetarchive__openli__QxJu8io/verifier/test-stdout.txt",
+      "bytes": 715,
+      "sha256": "ee028d3de828e5b9d9aff10c4fa606629490756aeafbcae59575a45a6252e750"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-base/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-base-regrade/instance_internetarchive__openli__QxJu8io/result.json",
+      "bytes": 4568,
+      "sha256": "495fbf91f1fe44d76bec0c114e3c5d48b0552f899d1cfe4f0b8bd7db970a0ab7"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t03-base.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t03-base.json",
+      "bytes": 1742,
+      "sha256": "bc3c50d9715f64517967b5f04ebcaf3d9bc9ca7779efacab6ab56bfa600a997f"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-base/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base/instance_qutebrowser__qutebrowse__uMvqr75/agent/mini-swe-agent.trajectory.json",
+      "bytes": 28088,
+      "sha256": "e2d1daa4654708090e42934d43630889642c4f6d16efa166e3ea19bbd1dd8534"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-base/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base/instance_qutebrowser__qutebrowse__uMvqr75/agent/checkpoint-phase.json",
+      "bytes": 316,
+      "sha256": "022269d85052e65d054c47efff89a0b7b80cbe774ac199c0c736bc5a27908cbe"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-base/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base/instance_qutebrowser__qutebrowse__uMvqr75/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-base/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base-exported-timeout-regrade/instance_qutebrowser__qutebrowse__3tmeoMo/agent/replay.json",
+      "bytes": 143,
+      "sha256": "b40dde9ecda5d1a5ed09a06ea943b56bf25eacfbff90d1ad86d5b4608a683d9d"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-base/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base-exported-timeout-regrade/instance_qutebrowser__qutebrowse__3tmeoMo/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-base/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base-exported-timeout-regrade/instance_qutebrowser__qutebrowse__3tmeoMo/verifier/output.json",
+      "bytes": 7345,
+      "sha256": "52ffac4d1da57324e30ca85beea0b519abdff79a02759d06b49670f9c5e65320"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-base/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base-exported-timeout-regrade/instance_qutebrowser__qutebrowse__3tmeoMo/verifier/run-script-stdout.txt",
+      "bytes": 116397,
+      "sha256": "71c997b4b4825181559f3df998d5c68907f225d3ca010d7f01fbc555246390a5"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-base/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base-exported-timeout-regrade/instance_qutebrowser__qutebrowse__3tmeoMo/verifier/test-stdout.txt",
+      "bytes": 593,
+      "sha256": "a832c8438668d23dc259defe420cf7c865e6c3461dc4a128f7a7918a64f03859"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-base/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base-exported-timeout-regrade/instance_qutebrowser__qutebrowse__3tmeoMo/result.json",
+      "bytes": 4590,
+      "sha256": "73eca5c2d3d486e43bdd34a618c8ec8f4ca5ed69ba369e19119dc33d7dc8db91"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t00-a.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t00-a.json",
+      "bytes": 1697,
+      "sha256": "a277711b91b1bad5fdc7e66a79f5b2c985d00b7df32db8eff69103c243b9afee"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-a/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-a/instance_NodeBB__NodeBB-1ea9481a__HbZjNBh/agent/mini-swe-agent.trajectory.json",
+      "bytes": 25421,
+      "sha256": "678a997de63145a964b8165d1ed5e9989965c7ae617718db38e6e7b5422507ed"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-a/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-a/instance_NodeBB__NodeBB-1ea9481a__HbZjNBh/agent/checkpoint-phase.json",
+      "bytes": 316,
+      "sha256": "a7ae5cf7f46883d6b152aff90bfde00197c8ce939ace51920316a236f7b65a0d"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-a/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-a/instance_NodeBB__NodeBB-1ea9481a__HbZjNBh/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-a/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-a-exported-timeout-regrade/instance_NodeBB__NodeBB-1ea9481a__ArDCbDR/agent/replay.json",
+      "bytes": 133,
+      "sha256": "31692e4ea8de0d80a799ee04fd5a5b9cb310b972a3eb143b749b634a914b6bac"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-a/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-a-exported-timeout-regrade/instance_NodeBB__NodeBB-1ea9481a__ArDCbDR/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-a/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-a-exported-timeout-regrade/instance_NodeBB__NodeBB-1ea9481a__ArDCbDR/verifier/output.json",
+      "bytes": 36586,
+      "sha256": "8fde706fc9436c9fdf433f437e9050016a5328f022a8ab2034a2c5627cf2554b"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-a/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-a-exported-timeout-regrade/instance_NodeBB__NodeBB-1ea9481a__ArDCbDR/verifier/run-script-stdout.txt",
+      "bytes": 184535,
+      "sha256": "b2775337c6cb49c1cd811741174106ded39856873e88c5485a5965c107369525"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-a/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-a-exported-timeout-regrade/instance_NodeBB__NodeBB-1ea9481a__ArDCbDR/verifier/test-stdout.txt",
+      "bytes": 473,
+      "sha256": "cf9afcecb5b355a4cc3aa78300de3522f1d64b6d4cb7e97ad4c68326448430f4"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-a/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-a-exported-timeout-regrade/instance_NodeBB__NodeBB-1ea9481a__ArDCbDR/result.json",
+      "bytes": 4551,
+      "sha256": "2422b90f64bbad54497f9c54c83bea18eca1a7a5ba42e39dd6ea44a54885be57"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t01-a.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t01-a.json",
+      "bytes": 4009,
+      "sha256": "5cce36c89f26ddfb754dbb82b46f65ec7559b34bd43af330c1e9d0b14c03550e"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-a/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-a/instance_flipt-io__flipt-524f277__NAGXE3k/agent/mini-swe-agent.trajectory.json",
+      "bytes": 23625,
+      "sha256": "492289611f1862418bbdf0c8ebf07ef202536e527b8218eb96fa6be8ea947fed"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-a/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-a/instance_flipt-io__flipt-524f277__NAGXE3k/agent/checkpoint-phase.json",
+      "bytes": 702,
+      "sha256": "b1437b92145b5d3ecafeacd4d3192ce954bf9acb0330d5a3c840a341fa595c46"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-a/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-a/instance_flipt-io__flipt-524f277__NAGXE3k/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-a/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-a-regrade/instance_flipt-io__flipt-524f277__MGy3fbE/agent/replay.json",
+      "bytes": 92,
+      "sha256": "94755d817b30b3e3fff6d3ded49104b4cfb77d1f416a37a11e901248bfc5c610"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-a/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-a-regrade/instance_flipt-io__flipt-524f277__MGy3fbE/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-a/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-a-regrade/instance_flipt-io__flipt-524f277__MGy3fbE/verifier/output.json",
+      "bytes": 17,
+      "sha256": "58e3a5c3daba970fc031b9e24d27bc107c18ca7c30e77371752d833e6b79d141"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-a/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-a-regrade/instance_flipt-io__flipt-524f277__MGy3fbE/verifier/run-script-stdout.txt",
+      "bytes": 26584,
+      "sha256": "d845f0a6279ef09fcf97ebebe096bbf10bff99556700f0cd95f59ee431749c72"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-a/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-a-regrade/instance_flipt-io__flipt-524f277__MGy3fbE/verifier/test-stdout.txt",
+      "bytes": 1231,
+      "sha256": "bb67fc35a15ff898313b929a4eaf8e2c6c7950c8408f39cf24323fccb6484f8e"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-a/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-a-regrade/instance_flipt-io__flipt-524f277__MGy3fbE/result.json",
+      "bytes": 4394,
+      "sha256": "fba5f5a71fbb8face0ef97fcde8e533d17718dea35ae1da30f0d0ec073c9d14c"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t02-a.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t02-a.json",
+      "bytes": 4071,
+      "sha256": "be4e3774d3c8fbd9e55a9265879326646c10178ba3cd743c8c9b74c3cecddb91"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-a/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-a/instance_internetarchive__openli__QRqVzJy/agent/mini-swe-agent.trajectory.json",
+      "bytes": 33474,
+      "sha256": "b659681e6df876d123b078e3dc8921493cc763a220088646b01d42734441350a"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-a/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-a/instance_internetarchive__openli__QRqVzJy/agent/checkpoint-phase.json",
+      "bytes": 702,
+      "sha256": "2a9f72248f6c0e3bbd55a2671314310815630b529926f18773e3cc2c88b4e2f9"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-a/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-a/instance_internetarchive__openli__QRqVzJy/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-a/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-a-regrade/instance_internetarchive__openli__PvamiHD/agent/replay.json",
+      "bytes": 147,
+      "sha256": "ef9499d654368b2bbf8687656e4fa6ed6b3ad29c29905d396993dc116c344771"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-a/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-a-regrade/instance_internetarchive__openli__PvamiHD/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-a/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-a-regrade/instance_internetarchive__openli__PvamiHD/verifier/output.json",
+      "bytes": 1902,
+      "sha256": "048b8fb02748fdd40c167bc4bd1f95136b2a4e004bb8f752a6e96c19cb68c3a4"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-a/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-a-regrade/instance_internetarchive__openli__PvamiHD/verifier/run-script-stdout.txt",
+      "bytes": 5750,
+      "sha256": "79da24f25d3f66c350e0243e12929cf92335a2302a72531f2a22ffa4fb4ec9d3"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-a/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-a-regrade/instance_internetarchive__openli__PvamiHD/verifier/test-stdout.txt",
+      "bytes": 715,
+      "sha256": "ee028d3de828e5b9d9aff10c4fa606629490756aeafbcae59575a45a6252e750"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-a/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-a-regrade/instance_internetarchive__openli__PvamiHD/result.json",
+      "bytes": 4559,
+      "sha256": "e57e08cbea15e4cf8fd47590b12c6c76905c0784f53d788f220a3b82eb679b2b"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t03-a.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t03-a.json",
+      "bytes": 4060,
+      "sha256": "01cab614153426f7463d272dc0428b08afe1d1fcfaf5b24b6ee2ffb00310d436"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-a/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-a/instance_qutebrowser__qutebrowse__qP3tqMs/agent/mini-swe-agent.trajectory.json",
+      "bytes": 29711,
+      "sha256": "b3cedb64cd107c29030cd0facfb4e41a24ae14162efc7cee9ea3001f40024dc7"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-a/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-a/instance_qutebrowser__qutebrowse__qP3tqMs/agent/checkpoint-phase.json",
+      "bytes": 701,
+      "sha256": "189576fdff511b69052e270f61e6d27f53cf00870cb427f5ec325b83ff10435c"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-a/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-a/instance_qutebrowser__qutebrowse__qP3tqMs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-a/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-a-regrade/instance_qutebrowser__qutebrowse__pCrefvq/agent/replay.json",
+      "bytes": 143,
+      "sha256": "b40dde9ecda5d1a5ed09a06ea943b56bf25eacfbff90d1ad86d5b4608a683d9d"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-a/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-a-regrade/instance_qutebrowser__qutebrowse__pCrefvq/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-a/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-a-regrade/instance_qutebrowser__qutebrowse__pCrefvq/verifier/output.json",
+      "bytes": 7345,
+      "sha256": "52ffac4d1da57324e30ca85beea0b519abdff79a02759d06b49670f9c5e65320"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-a/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-a-regrade/instance_qutebrowser__qutebrowse__pCrefvq/verifier/run-script-stdout.txt",
+      "bytes": 116398,
+      "sha256": "dafadf8fd04816f875978d6fdfe22f776c770939662365b636adcef5616488c8"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-a/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-a-regrade/instance_qutebrowser__qutebrowse__pCrefvq/verifier/test-stdout.txt",
+      "bytes": 593,
+      "sha256": "fea3d42989c84d62c445bd8a91882abdc83e1af6bfa8bcc5f3bee185f6cd78ef"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-a/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-a-regrade/instance_qutebrowser__qutebrowse__pCrefvq/result.json",
+      "bytes": 4547,
+      "sha256": "450f3347fb79727c672b392d52ab7c742d5187d432fe16dce672f43e593af986"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t00-b.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t00-b.json",
+      "bytes": 4038,
+      "sha256": "430e95fe5c1b7056c3ec59fcd6c0ef06a8b24c18932717f4fed43c3f68b3667e"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-b/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-b/instance_NodeBB__NodeBB-1ea9481a__L4WEjbs/agent/mini-swe-agent.trajectory.json",
+      "bytes": 31318,
+      "sha256": "309a8b92ac92efa0c905801a0823a1f76ce8decef6d1f1b95819a432f2771279"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-b/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-b/instance_NodeBB__NodeBB-1ea9481a__L4WEjbs/agent/checkpoint-phase.json",
+      "bytes": 697,
+      "sha256": "2fa75d66d19acfc8171ac10640893118048d17f2af6e375051efd07c0ae49066"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-b/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-b/instance_NodeBB__NodeBB-1ea9481a__L4WEjbs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-b/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-b-regrade/instance_NodeBB__NodeBB-1ea9481a__ECvKp9a/agent/replay.json",
+      "bytes": 133,
+      "sha256": "31692e4ea8de0d80a799ee04fd5a5b9cb310b972a3eb143b749b634a914b6bac"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-b/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-b-regrade/instance_NodeBB__NodeBB-1ea9481a__ECvKp9a/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-b/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-b-regrade/instance_NodeBB__NodeBB-1ea9481a__ECvKp9a/verifier/output.json",
+      "bytes": 36586,
+      "sha256": "8fde706fc9436c9fdf433f437e9050016a5328f022a8ab2034a2c5627cf2554b"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-b/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-b-regrade/instance_NodeBB__NodeBB-1ea9481a__ECvKp9a/verifier/run-script-stdout.txt",
+      "bytes": 184571,
+      "sha256": "b93a402fb24d2d77aa1f7587513957b3f99ca16a051757d9271c117cccab9351"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-b/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-b-regrade/instance_NodeBB__NodeBB-1ea9481a__ECvKp9a/verifier/test-stdout.txt",
+      "bytes": 473,
+      "sha256": "103b0b45562b74119dc7a2c8fd2cf09c313a8a10ac8b47edb4fc6c0a6b556659"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t00-b/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t00-b-regrade/instance_NodeBB__NodeBB-1ea9481a__ECvKp9a/result.json",
+      "bytes": 4517,
+      "sha256": "d6ec54f60cdafe91be2cf49c3a14818c0ec1421966e6f20b4a3581e334bc34d9"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t01-b.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t01-b.json",
+      "bytes": 4012,
+      "sha256": "8909462abd17fff8e81ee521ff6e0aed74e1c24c25c3d5bfd4361ca309ba543b"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-b/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-b/instance_flipt-io__flipt-524f277__NZE6Mi5/agent/mini-swe-agent.trajectory.json",
+      "bytes": 26721,
+      "sha256": "893b8dfd6e16069b7441923668c21e80a16d478942e75b9729fbe9eb38bca958"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-b/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-b/instance_flipt-io__flipt-524f277__NZE6Mi5/agent/checkpoint-phase.json",
+      "bytes": 706,
+      "sha256": "a1fe9ed266690008934f3489b5ecaa6bf4330415ba9a1a4e4ffb58fed8fd6f1a"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-b/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-b/instance_flipt-io__flipt-524f277__NZE6Mi5/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-b/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-b-regrade/instance_flipt-io__flipt-524f277__HWF7ZSh/agent/replay.json",
+      "bytes": 92,
+      "sha256": "94755d817b30b3e3fff6d3ded49104b4cfb77d1f416a37a11e901248bfc5c610"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-b/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-b-regrade/instance_flipt-io__flipt-524f277__HWF7ZSh/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-b/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-b-regrade/instance_flipt-io__flipt-524f277__HWF7ZSh/verifier/output.json",
+      "bytes": 17,
+      "sha256": "58e3a5c3daba970fc031b9e24d27bc107c18ca7c30e77371752d833e6b79d141"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-b/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-b-regrade/instance_flipt-io__flipt-524f277__HWF7ZSh/verifier/run-script-stdout.txt",
+      "bytes": 26584,
+      "sha256": "31aff47154e37d7b29b4d657d619f38f6279ff152791481e7c0327b3d9824997"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-b/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-b-regrade/instance_flipt-io__flipt-524f277__HWF7ZSh/verifier/test-stdout.txt",
+      "bytes": 1231,
+      "sha256": "2004f081cb6d00a89c649b33b3f8091c17ab618cc05c6a701cc9b90af0609305"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t01-b/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-b-regrade/instance_flipt-io__flipt-524f277__HWF7ZSh/result.json",
+      "bytes": 4394,
+      "sha256": "47da729e1a591339a06ed37fb33d051b16cbddbf2e229447ab7d8c77bfe23146"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t02-b.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t02-b.json",
+      "bytes": 1742,
+      "sha256": "b4d1c15b7fe060b69b7f866ad81f5a9eab490c1a608cf70ad54f8b8cb3d5288c"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-b/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b/instance_internetarchive__openli__6hsrqHL/agent/mini-swe-agent.trajectory.json",
+      "bytes": 29153,
+      "sha256": "9bd0a5d1783995fd07541c78576fd469f7ce5986cdc2630ee461e32b51d720d4"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-b/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b/instance_internetarchive__openli__6hsrqHL/agent/checkpoint-phase.json",
+      "bytes": 316,
+      "sha256": "9f4de07fc478142ca95e7ab270089c844571988ab7be2bfba16a3f18af3ad94b"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-b/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b/instance_internetarchive__openli__6hsrqHL/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-b/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b-exported-timeout-regrade/instance_internetarchive__openli__48v7PYF/agent/replay.json",
+      "bytes": 147,
+      "sha256": "ef9499d654368b2bbf8687656e4fa6ed6b3ad29c29905d396993dc116c344771"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-b/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b-exported-timeout-regrade/instance_internetarchive__openli__48v7PYF/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-b/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b-exported-timeout-regrade/instance_internetarchive__openli__48v7PYF/verifier/output.json",
+      "bytes": 1902,
+      "sha256": "048b8fb02748fdd40c167bc4bd1f95136b2a4e004bb8f752a6e96c19cb68c3a4"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-b/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b-exported-timeout-regrade/instance_internetarchive__openli__48v7PYF/verifier/run-script-stdout.txt",
+      "bytes": 5750,
+      "sha256": "12cf3ed363dd62d1b35a6dc51dde8218a61aba449726195943524191783ee8f8"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-b/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b-exported-timeout-regrade/instance_internetarchive__openli__48v7PYF/verifier/test-stdout.txt",
+      "bytes": 715,
+      "sha256": "ee028d3de828e5b9d9aff10c4fa606629490756aeafbcae59575a45a6252e750"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t02-b/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t02-b-exported-timeout-regrade/instance_internetarchive__openli__48v7PYF/result.json",
+      "bytes": 4593,
+      "sha256": "0a4baccd93058d90440bd6cc4a046fa4155f265c725e53e626ad6357711549d4"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/results/t03-b.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/results/t03-b.json",
+      "bytes": 4073,
+      "sha256": "b114b09d2ab64df5c3a43f4d65bc21f88b73a02e80f7ffbb02782196ec739497"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-b/mini-swe-agent.trajectory.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-b/instance_qutebrowser__qutebrowse__B3z6mNR/agent/mini-swe-agent.trajectory.json",
+      "bytes": 37127,
+      "sha256": "c3acb7709632226e228e005299048157121dd2ad4c645b22a311d5f2c9ac2afa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-b/checkpoint-phase.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-b/instance_qutebrowser__qutebrowse__B3z6mNR/agent/checkpoint-phase.json",
+      "bytes": 707,
+      "sha256": "ae2e14eeae945f696ac4d15c83b3369441ac41f9bd3bb9f3203d0926c3eb0e62"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-b/model.patch",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-b/instance_qutebrowser__qutebrowse__B3z6mNR/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-b/pristine-replay.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-b-regrade/instance_qutebrowser__qutebrowse__6Bf4WoV/agent/replay.json",
+      "bytes": 143,
+      "sha256": "b40dde9ecda5d1a5ed09a06ea943b56bf25eacfbff90d1ad86d5b4608a683d9d"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-b/verifier-reward.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-b-regrade/instance_qutebrowser__qutebrowse__6Bf4WoV/verifier/reward.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-b/verifier-output.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-b-regrade/instance_qutebrowser__qutebrowse__6Bf4WoV/verifier/output.json",
+      "bytes": 7345,
+      "sha256": "52ffac4d1da57324e30ca85beea0b519abdff79a02759d06b49670f9c5e65320"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-b/verifier-run-script-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-b-regrade/instance_qutebrowser__qutebrowse__6Bf4WoV/verifier/run-script-stdout.txt",
+      "bytes": 116397,
+      "sha256": "f129e5655275ab5f9524e231cd0f00caec53e52bbd922e41557877ab10fd22da"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-b/verifier-test-stdout.txt",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-b-regrade/instance_qutebrowser__qutebrowse__6Bf4WoV/verifier/test-stdout.txt",
+      "bytes": 593,
+      "sha256": "f5527f719ef20873989bfff75fddfa31cbf606bdc6d34be0626addea37a0cb20"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/evidence/t03-b/pristine-result.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-b-regrade/instance_qutebrowser__qutebrowse__6Bf4WoV/result.json",
+      "bytes": 4547,
+      "sha256": "7be1cbb055e45552e6a452bb6cdc4acf3ca4099a4cbab857844ff9fa9c276e1c"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/incidents/exported-timeouts/t03-base.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/incidents/exported-timeouts/t03-base.json",
+      "bytes": 330,
+      "sha256": "ef54b72a045246cb27d4c7445f1ca9942320fcb22428a4b213b792f0155ffd88"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/incidents/exported-timeouts/t00-a.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/incidents/exported-timeouts/t00-a.json",
+      "bytes": 316,
+      "sha256": "14b275da5a148583978dcc4c04947dd6f9af645d0a20a1ce1d5a7f35f0a1427a"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/incidents/exported-timeouts/t02-b.json",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/incidents/exported-timeouts/t02-b.json",
+      "bytes": 331,
+      "sha256": "7836c399836529820d65ec4f11255d6d9b7ec7084c744dc22b7c5be8b649d297"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/incidents/prelaunch-driver.log",
+      "source_path": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/opencode/p2-sft-advance.log",
+      "bytes": 878,
+      "sha256": "1d6db1fcde31c1dcfb0fc60057d9ea72eed06cdc8e40b08cc5a17e89460d41e2"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/incidents/prelaunch-symlink-race.log",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/worker-2.log",
+      "bytes": 806,
+      "sha256": "18a42150c4f3f01683c237b9bde9df4487214afd860afb6f52de6764ced2c514"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/incidents/server-before-keepalive.log",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/server-before-keepalive.log",
+      "bytes": 1435,
+      "sha256": "ddf30d099b50db5fc229e7f2ee5632eca308a98feaf1eebddc86a2833fce2947"
+    },
+    {
+      "path": "reports/failure-aware-sft-v2-001/incidents/server-after-keepalive.log",
+      "source_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/server.log",
+      "bytes": 9529,
+      "sha256": "b418077beb1ccf32cf6fcbb447ee7f7c40f8cb7628defca8eb8fccc8ac4a1896"
+    }
+  ],
+  "gpu_archive": {
+    "remote_path": "/workspace/project2-failure-aware-sft-v2-001-gpu.tar.gz",
+    "bytes": 908964401,
+    "sha256": "19d73d5a828fda3d295860f16e4cf48d42e75b234d83034c97b455782e3be603",
+    "payload_files": 51,
+    "all_payload_hashes_match": true,
+    "gzip_crc_verified": true,
+    "verified_epoch": 1793119070.5502987,
+    "local_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/gpu-artifacts.tar.gz",
+    "local_sha256_matches": true,
+    "local_verified_epoch": 1793119137.431921
+  },
+  "large_artifacts": {
+    "A_checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/A/checkpoint",
+    "B_checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/B/checkpoint",
+    "optimizer_states": "A/training.pt and B/training.pt retained in verified GPU archive"
+  }
+}

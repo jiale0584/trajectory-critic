@@ -1,0 +1,6 @@
+{
+  "candidates": [],
+  "not_executed": true,
+  "proposed_max_rollouts": 0,
+  "protocol": "At most 2 states x 2 exact observed actions x 2 paired suffix seeds; verify source state first, match remaining budget and original policy, isolate test patches; separate future authorization required."
+}

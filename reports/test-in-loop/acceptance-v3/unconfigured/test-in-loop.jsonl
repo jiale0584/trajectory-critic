@@ -1,0 +1,2 @@
+{"version": "tc-test-in-loop-v1", "kind": "action_boundary", "reason": "no_configured_relevant_test", "changed_paths": ["calc.py"], "tests": 0, "actor_action": 1, "remaining": {"tests": 3, "test_seconds": 6.0, "tool_calls": 59}}
+{"version": "tc-test-in-loop-v1", "kind": "action_boundary", "reason": "unchanged", "changed_paths": [], "tests": 0, "actor_action": 2, "remaining": {"tests": 3, "test_seconds": 6.0, "tool_calls": 58}}

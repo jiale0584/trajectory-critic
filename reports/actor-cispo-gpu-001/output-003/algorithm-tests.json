@@ -1,0 +1,72 @@
+{
+  "scope": "CPU random tiny Qwen + actual PEFT backward/optimizer; not pretrained 1.5B/GPU/environment RL",
+  "tests_run": 14,
+  "passed": true,
+  "failures": 0,
+  "errors": 0,
+  "torch": "2.6.0+cu124",
+  "cuda_available": true,
+  "tiny_cpu_updates": [
+    {
+      "advantage": 1.0,
+      "logprob_mean_before": -4.114202499389648,
+      "logprob_mean_after": -4.106328010559082,
+      "status": "updated",
+      "optimizer_step": true,
+      "valid_tokens": 4,
+      "microbatches": 1,
+      "normalization": "sum_loss_over_all_generated_tokens_in_window",
+      "loss": 4.114203453063965,
+      "gradient_l2_before_clip": 0.26841145753860474,
+      "parameter_delta_l2": 0.07999668035637196,
+      "parameter_delta_max": 0.009999998845160007,
+      "actor_version_before": "d7edd1888bb820fa714ae8ba78dac22beb6f9508e167d79e07771c357c85f884",
+      "actor_version_after": "6cf52c59734b0ec48061df6f5c939087872d4e7b4e52171862dff96f8eece063",
+      "behavior_version": "d7edd1888bb820fa714ae8ba78dac22beb6f9508e167d79e07771c357c85f884",
+      "behavior_adapter_sha_unchanged": "a68da311140520732be4d6b06e9090f619eb70effe8a7cbfb5369b61e2257577",
+      "diagnostics": [
+        {
+          "valid_tokens": 4,
+          "clip_fraction": 0.0,
+          "ratio_mean": 1.000000238418636,
+          "log_ratio_max": 4.76837158203125e-07,
+          "weight_min": 1.0,
+          "weight_max": 1.0000004768371582
+        }
+      ]
+    },
+    {
+      "advantage": -1.0,
+      "logprob_mean_before": -4.114202499389648,
+      "logprob_mean_after": -4.122226715087891,
+      "status": "updated",
+      "optimizer_step": true,
+      "valid_tokens": 4,
+      "microbatches": 1,
+      "normalization": "sum_loss_over_all_generated_tokens_in_window",
+      "loss": -4.114203453063965,
+      "gradient_l2_before_clip": 0.26841145753860474,
+      "parameter_delta_l2": 0.07999668035637196,
+      "parameter_delta_max": 0.009999998845160007,
+      "actor_version_before": "d7edd1888bb820fa714ae8ba78dac22beb6f9508e167d79e07771c357c85f884",
+      "actor_version_after": "57e00ec4d821d14701bc482ed68553eb904f33212202e58160d7bbea02b835f6",
+      "behavior_version": "d7edd1888bb820fa714ae8ba78dac22beb6f9508e167d79e07771c357c85f884",
+      "behavior_adapter_sha_unchanged": "a68da311140520732be4d6b06e9090f619eb70effe8a7cbfb5369b61e2257577",
+      "diagnostics": [
+        {
+          "valid_tokens": 4,
+          "clip_fraction": 0.0,
+          "ratio_mean": 1.000000238418636,
+          "log_ratio_max": 4.76837158203125e-07,
+          "weight_min": 1.0,
+          "weight_max": 1.0000004768371582
+        }
+      ]
+    }
+  ],
+  "tiny_cpu_checkpoint": {
+    "resume_next_update_bitwise_equal": true,
+    "actor_version": "6cf52c59734b0ec48061df6f5c939087872d4e7b4e52171862dff96f8eece063",
+    "behavior_version": "d7edd1888bb820fa714ae8ba78dac22beb6f9508e167d79e07771c357c85f884"
+  }
+}

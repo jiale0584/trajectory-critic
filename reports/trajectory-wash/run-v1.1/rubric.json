@@ -1,0 +1,22 @@
+{
+  "version": "trajectory-wash-v1.1",
+  "scale": [
+    0,
+    100
+  ],
+  "aggregation": "equal mean of available dimensions",
+  "tool_execution": "1 - (format/command-unavailable + .5*timeout)/observed events; ordinary test/nonzero feedback not penalized",
+  "edit_evidence": "fraction of recognizable destructive edits with an explicitly read target before the action; missing prefix/unknown targets => unknown",
+  "test_feedback": "per failed test/probe: same exact command later rc0=1, later read/edit attempt=.5, neither=0; no failed probe => unknown",
+  "verifiability": "half feedback alignment + half independent grade availability (not its outcome)",
+  "default_selection": {
+    "min_score": 60,
+    "min_evidence": 0.75,
+    "pair_mode": "expand"
+  },
+  "unknowns": [
+    "semantic task/patch consistency",
+    "causal root cause",
+    "unobserved future behavior"
+  ]
+}

@@ -1,0 +1,20 @@
+diff --git a/calc.py b/calc.py
+new file mode 100644
+index 0000000..4693ad3
+--- /dev/null
++++ b/calc.py
+@@ -0,0 +1,2 @@
++def add(a, b):
++    return a + b
+diff --git a/test_calc.py b/test_calc.py
+new file mode 100644
+index 0000000..537fc1e
+--- /dev/null
++++ b/test_calc.py
+@@ -0,0 +1,6 @@
++import unittest
++from calc import add
++class AddTest(unittest.TestCase):
++    def test_add(self):
++        self.assertEqual(add(2, 3), 5)
++if __name__ == '__main__': unittest.main()

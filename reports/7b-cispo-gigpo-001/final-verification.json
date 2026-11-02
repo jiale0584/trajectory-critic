@@ -1,0 +1,21 @@
+{
+  "current_actor_python_sources_exactly_match_executed_freeze_005": true,
+  "current_config_and_task_manifest_match_executed_freeze": true,
+  "original_private_and_public_harness_unchanged_from_520f628": true,
+  "pretrained_7b_sampled_decisions": 149,
+  "generated_tokens": 18739,
+  "completed_episodes": 21,
+  "ungraded_partial_decisions": 1,
+  "offline_context_and_mask_decisions_checked": 149,
+  "actual_B_optimizer_steps": 1,
+  "A_optimizer_steps": 0,
+  "actual_recovery_all_exact": true,
+  "final_sampled_behavior_logprob_audit_passed": true,
+  "same_initial_A_B_hash_verified": true,
+  "official_compute_billing_duration_seconds": 5320.0,
+  "actual_compute_paid_cny": 3.17,
+  "actual_disk_paid_cny_as_observed": 0.06,
+  "observed_total_paid_cny": 3.23,
+  "compute_shutdown_confirmed": true,
+  "local_full_archive_file_hashes_verified": 665
+}

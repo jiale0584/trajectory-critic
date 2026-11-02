@@ -1,0 +1,27 @@
+{
+  "python": "Python 3.12.11",
+  "versions": {
+    "torch": "2.6.0",
+    "transformers": "4.48.3",
+    "peft": "0.14.0",
+    "accelerate": "1.3.0",
+    "numpy": "2.2.6",
+    "safetensors": "0.5.3",
+    "huggingface-hub": "0.28.1",
+    "tokenizers": "0.21.4"
+  },
+  "bwrap_returncode": 1,
+  "bwrap_stderr": "bwrap: No permissions to create new namespace, likely because the kernel does not allow non-privileged user namespaces. See <https://deb.li/bubblewrap> or <file:///usr/share/doc/bubblewrap/README.Debian.gz>.\n",
+  "kernel": "Linux gpu-instance-dcf5d7fd 6.12.101-compshare #1compshare SMP PREEMPT_DYNAMIC Mon Aug 17 10:58:35 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux",
+  "runtime": {
+    "python": "/usr/local/miniconda3/envs/py312/bin/python3.12",
+    "stdlib": "/usr/local/miniconda3/envs/py312/lib/python3.12",
+    "backend": "chroot-seccomp-nobody-v1",
+    "network": "denied",
+    "fork": "denied",
+    "host_proc": "absent",
+    "runtime_tree_sha256": "08f5498f8fd21d3472fd1c914d2d00908d1aef27c3d2a9b7ae04a9ad81699cf5"
+  },
+  "git_head": "520f62861c87aea1e937c503bfdf5542cfe6853c",
+  "git_status": " M actor/config-7b.json\n M actor/multistep.py\n M actor/pilot_7b.py\n M actor/preparation_tests.py\n M actor/repo_environment.py\n M actor/repo_prepare.py\n M actor/sandbox_probe.py\n M actor/transport.py\n?? actor/chroot_seccomp.py\n?? actor/pilot-7b-boundary-dev.json\n?? actor/repo_development_harness.py\n?? actor/repo_tasks_dev7b.json\n"
+}

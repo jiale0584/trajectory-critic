@@ -1,0 +1,11 @@
+{
+  "patch_export_seconds": 1.6383842499926686,
+  "artifact_provenance": {
+    "status": "completed",
+    "source": "live_repository_after_agent_exit",
+    "path": "/logs/agent/model.patch",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "truncated": true
+  }
+}

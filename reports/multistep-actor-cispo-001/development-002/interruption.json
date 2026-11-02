@@ -1,0 +1,7 @@
+{
+  "status": "development_attempt_interrupted_before_update",
+  "reason": "1.5B Actor copied verbose JSON tool metadata into malformed write arguments. Preserve actual outputs; simplify the exposed protocol to explicit READ/WRITE/RUN_TESTS/FINISH lines and policy-visible tool output to exit_code/stdout/stderr, then collect a new on-policy batch.",
+  "signal": "SIGTERM",
+  "optimizer_step": false,
+  "reuse_for_training": false
+}

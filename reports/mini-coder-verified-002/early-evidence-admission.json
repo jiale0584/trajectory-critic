@@ -1,0 +1,43 @@
+{
+  "epoch": 1793211346.600095,
+  "sample": "first formal generation and first tool checkpoint of each initial worker; no extra model calls",
+  "checks": [
+    {
+      "task": "django__django-14559",
+      "prompt_token_ids_present": true,
+      "prompt_count_equal": true,
+      "generated_token_logprobs": 79,
+      "completion_tokens": 79,
+      "token_id_encoding": true,
+      "checkpoint_patch_sha256_equal": true
+    },
+    {
+      "task": "django__django-16642",
+      "prompt_token_ids_present": true,
+      "prompt_count_equal": true,
+      "generated_token_logprobs": 120,
+      "completion_tokens": 120,
+      "token_id_encoding": true,
+      "checkpoint_patch_sha256_equal": true
+    },
+    {
+      "task": "sympy__sympy-12481",
+      "prompt_token_ids_present": true,
+      "prompt_count_equal": true,
+      "generated_token_logprobs": 55,
+      "completion_tokens": 55,
+      "token_id_encoding": true,
+      "checkpoint_patch_sha256_equal": true
+    },
+    {
+      "task": "sympy__sympy-23950",
+      "prompt_token_ids_present": true,
+      "prompt_count_equal": true,
+      "generated_token_logprobs": 107,
+      "completion_tokens": 107,
+      "token_id_encoding": true,
+      "checkpoint_patch_sha256_equal": true
+    }
+  ],
+  "all_passed": true
+}

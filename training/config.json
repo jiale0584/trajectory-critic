@@ -1,0 +1,26 @@
+{
+  "schema": "tc-training-v1",
+  "source_snapshot": "data/0b543e15ef46e1a5",
+  "dataset": "training/artifacts/critic-v1",
+  "model_name": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+  "seed": 20261021,
+  "view": "first_action",
+  "max_length": 8192,
+  "anchor_tokens": 2048,
+  "action_tokens": 2048,
+  "epochs": 3,
+  "learning_rate": 0.0001,
+  "micro_batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "split_repositories": {
+    "validation": ["internetarchive__openlibrary", "future-architect__vuls"],
+    "test": ["navidrome__navidrome", "qutebrowser__qutebrowser"],
+    "train": ["NodeBB__NodeBB", "ansible__ansible", "element-hq__element-web", "flipt-io__flipt", "gravitational__teleport", "tutao__tutanota"]
+  }
+}

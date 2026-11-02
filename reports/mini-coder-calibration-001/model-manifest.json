@@ -1,0 +1,23 @@
+{
+  "model_id": "ricdomolm/mini-coder-4b",
+  "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+  "base_files_sha256": {
+    "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+    "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+  },
+  "metadata_git_blobs": {
+    "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+    "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+    "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+    "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+    "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+    "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+    "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+    "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+    "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+    "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+  },
+  "metadata_sha256": {
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  }
+}

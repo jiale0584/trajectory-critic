@@ -1,0 +1,20 @@
+# Preserve archived diagnostic CSV bytes; CRLF is a legitimate record terminator.
+training/analysis/first-run-diagnostics/*.csv -text whitespace=cr-at-eol
+
+# Content-addressed experimental source and upstream licenses are immutable bytes.
+reports/multifile-gigpo-001/final/blobs/* -text whitespace=-blank-at-eol,-blank-at-eof
+reports/multifile-gigpo-001/final/LICENSE-*.txt -text whitespace=cr-at-eol
+
+# Preserve raw verifier indentation, terminal CRLF and trailing spaces byte-exact.
+reports/failure-aware-sft-v2-001/evidence/*/verifier-*.txt -text whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+
+# New evaluation evidence is byte-exact, including patches and console output.
+reports/failure-aware-sft-v2-00[23]/evidence/*/verifier-*.txt -text whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+reports/failure-aware-sft-v2-00[23]/evidence/*/model.patch -text whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+reports/failure-aware-sft-v2-00[23]/logs/* -text whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+
+# Keep published experiment tables and upstream reference captures byte-exact.
+reports/mini-coder-agentic-rl-004/*.csv -text whitespace=cr-at-eol,-blank-at-eol
+reports/portfolio-offline-20261031/*.csv -text whitespace=cr-at-eol
+reports/mini-coder-calibration-001/author-model-card.md -text whitespace=-blank-at-eol
+reports/mini-coder-calibration-001/sandbox-price-source.html -text whitespace=-blank-at-eol,-blank-at-eof

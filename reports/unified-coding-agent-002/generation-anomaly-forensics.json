@@ -1,0 +1,42 @@
+{
+  "source": "runs/unified-coding-agent-002/gpu/evidence/generation-ledger.jsonl and inference-ledger.jsonl",
+  "source_evidence_sha256": {
+    "generation-ledger.jsonl": "6b9e982d57c5a7c32bcd045415020ddb1f924bcf787afb34dc8a1f3065fe7e4c",
+    "inference-ledger.jsonl": "03a1525711fd3d22fae6a508d3d51d3c60b9aab83d341a242c2e0021834faacc"
+  },
+  "model_calls": 10,
+  "generated_tokens": 46,
+  "single_token_calls": 6,
+  "single_token_termination": {
+    "token_id": 151645,
+    "decoded_token": "<|im_end|>",
+    "finish_reason": "stop",
+    "alternative_observed": false,
+    "basis": "Each raw generation record contains generated_token_ids=[151645] and raw_generated_text=<|im_end|>; the matching inference ledger contains the incomplete forced prefix and finish_reason=stop."
+  },
+  "generation_config": {
+    "transformers": "4.48.3",
+    "model_max_length": 20,
+    "request_max_new_tokens": 1024,
+    "eos_token_ids": [151645, 151643],
+    "observed_truncation": false,
+    "reason": "The bridge passed max_new_tokens=1024 and each one-token output contains the actual selected EOS token and its generate score; no transport truncation or output postprocessing removed a longer sequence. max_new_tokens is the active per-call budget."
+  },
+  "tool_calls": [
+    {"response_id": "chatcmpl-1793182074663270654", "tool_call_id": "call_1793182074662905508_0", "command": "ls -la /app", "request_sha256": "2466678f05653d4d2b0a8bad98d32f122f5242c8112b221b1ac49dd045a79207"},
+    {"response_id": "chatcmpl-1793182080016526186", "tool_call_id": "call_1793182080015942779_0", "command": "ls -la /app", "request_sha256": "c5e2e0840453c7effd10e804f682b2f719873dd5f8c2c89dec7c842aa98b15ac"},
+    {"response_id": "chatcmpl-1793182083113236687", "tool_call_id": "call_1793182083112620549_0", "command": "ls -la /app", "request_sha256": "99ce5535a6e59421225749273497dbc6775827ae04866d5b73363022a95448fc"},
+    {"response_id": "chatcmpl-1793182090839427054", "tool_call_id": "call_1793182090839185790_0", "command": "ls -la /app", "request_sha256": "a6fb299e4b8769e98f9db723c3002d062d5439be73e03ddbc3c6a7ac45a28423"}
+  ],
+  "cache_analysis": {
+    "response_cache_hit": false,
+    "basis": "recovery_sft_serve.py only reads/writes response_cache when record_generation is false; this run used true. All four ls calls have different request hashes, and the model outputs contain native JSON for that command."
+  },
+  "repetition_cause": {
+    "bridge_tool_call_ids_are_distinct": true,
+    "command_is_literal_in_injected_instructional_example": true,
+    "prompt_rewrite": "--align-tool-example rewrote the task's pseudo-action example into an executable native <tool_call> whose command is ls -la. The same task prompt describes the repository at /app.",
+    "assessment": "These are real deterministic model generations, not bridge replays. The prompt combines an executable ls -la example with the repository path /app, a strong source for the repeated command; after incomplete outputs, mini-SWE's format-error feedback replays the same task history and the model again selects it."
+  },
+  "protocol_fix": "Mask EOS token IDs while the existing parser rejects the native Bash JSON prefix plus generated suffix. Preserve original prompt examples in unified rollouts."
+}

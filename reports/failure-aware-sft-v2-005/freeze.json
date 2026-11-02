@@ -1,0 +1,59 @@
+{
+  "schema": "failure-aware-sft-v2-005",
+  "created_epoch": 1793114851.4485388,
+  "source_commit": "e7fab65",
+  "canonical_sha256": "25dd3c45a4befebcc497ff9574a33527846dc85259179647d27e004f3697f474",
+  "recovery_sha256": "3d19ce137658dcbc9ef82c94215a4c0b65df60ec2bd661570c2d75aeae87d75a",
+  "evaluation_repositories": [
+    "NodeBB__NodeBB",
+    "flipt-io__flipt",
+    "internetarchive__openlibrary",
+    "qutebrowser__qutebrowser"
+  ],
+  "evaluation_tasks": [
+    {
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516"
+    },
+    {
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15"
+    },
+    {
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a"
+    },
+    {
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171"
+    }
+  ],
+  "selection": "lexicographically first task per prespecified held-out repository; no outcome selection",
+  "scope": "exploratory repository-held-out comparison; not statistically powered",
+  "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "seed": 20261028,
+  "max_length": 8192,
+  "target_budget_per_arm": 4096,
+  "supervised_tokens_per_step": 2048,
+  "learning_rate": 0.0001,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.0,
+  "recovery_fraction_B": null,
+  "evaluation_max_calls": 20,
+  "evaluation_max_new_tokens": 2048,
+  "evaluation_temperature": 0.0,
+  "baseline": "unmodified pinned base in same NF4 precision as trained arms",
+  "context_policy": "causal repair-centred windows, protected two recent turns, exact matched real input exposure",
+  "loss_policy": "complete JSON argument continuation after mandatory prefill, no EOS/prose/prefix labels",
+  "source_policy": "matched natural Submitted restart tasks; recovery termination retained separately",
+  "training_tasks": [
+    "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0"
+  ],
+  "dataset_sha256": {
+    "A": "f854a770449ae7b83553f498271c50194a4e4d873f16ce175df7c655df4caaa7",
+    "B": "1afd8ad3d8686314418864534236f08b5dc78a1f33f521f95f390f5c24de2aaf"
+  }
+}

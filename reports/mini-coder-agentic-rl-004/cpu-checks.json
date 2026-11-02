@@ -1,0 +1,30 @@
+{
+  "scope": "CPU correctness only; not 4B GPU acceptance or a completed RL study",
+  "successful_command": "TOKENIZERS_PARALLELISM=false .venv-prep/bin/python -B -m unittest training.test_agentic_rl actor.tests actor.gigpo_tests actor.gigpo_scope_tests",
+  "tests_run": 31,
+  "successful": true,
+  "observed_duration_seconds": 2.043,
+  "coverage": [
+    "Declared temperature/top-k/top-p selected-token likelihood and nonzero clipped CISPO gradient",
+    "Unobserved boundary ties and current-policy support changes remain explicit",
+    "Independent formal A/B common initialization and fresh own-policy next-batch scheduling",
+    "Existing CISPO, token alignment, checkpoint, GiGPO and scope regression suite"
+  ],
+  "earlier_broader_run": {
+    "tests_run": 39,
+    "errors": 1,
+    "failure": "actor.numeric_filter_tests.FilterTests.test_historical_records",
+    "reason": "Missing cold-storage fixture training/artifacts/project2-7b-ab-v2-001.tar.gz",
+    "fixture_restored": false,
+    "not_reported_as_passing": true
+  },
+  "final_targeted_command": "TOKENIZERS_PARALLELISM=false .venv-prep/bin/python -B -m unittest training.test_agentic_rl",
+  "final_targeted_tests_run": 6,
+  "final_targeted_successful": true,
+  "final_targeted_duration_seconds": 0.182,
+  "final_targeted_additional_coverage": [
+    "Tracked image modifications cannot be accepted or cleaned",
+    "Explicit official-image untracked build-product archival precedes cleanup"
+  ],
+  "gpu_optimizer_steps_proven_by_this_file": 0
+}

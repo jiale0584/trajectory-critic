@@ -1,0 +1,9 @@
+{
+  "scope": "offline file/context evidence verification, no sampling, grading or batch replay",
+  "archive_sha256": "cf5e731aac1881f307e715ad191d4bb5e6055c42dd3f99cfba20e71ed3f23ba6",
+  "archive_bytes": 1209108402,
+  "verified_full_artifact_files": 665,
+  "all_artifact_file_hashes_exact": true,
+  "elapsed_seconds": 6.876250743865967,
+  "local_archive_path": "/Users/Apple/Projects/trajectory-critic/training/artifacts/project2-7b-archive-001.tar.gz"
+}

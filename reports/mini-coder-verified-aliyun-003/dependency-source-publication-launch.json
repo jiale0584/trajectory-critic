@@ -1,0 +1,11 @@
+{
+  "epoch": 1793255025.3436108,
+  "sources": {
+    "training/aliyun_verified_backend.py": "465d9d16a4e41aaf849d10d050157b29fcd0b2f3369ca0eaa7b8d2e39e0d50c0",
+    "training/aliyun_preparation_support.py": "6ea22d5da0626082049bcbb8572ad32d4bbac2d8ee92d90ecedfb4efe1761730",
+    "training/test_aliyun_environment_dependencies.py": "00c444267a8338e092231192d20b35a099c2158aaef97ca6913764d8e039c67e"
+  },
+  "cloud_actions": 0,
+  "waits_for_existing_publishers": true,
+  "revision": 3
+}

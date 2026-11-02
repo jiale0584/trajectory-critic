@@ -1,0 +1,10 @@
+{
+  "observed_epoch": 1793170507.970266,
+  "operation": "StartCompShareInstance",
+  "instance_id": "gpu-instance-f7cfb46e",
+  "attempt": "single bounded retry after 600s backoff",
+  "previous_state": "Stopped",
+  "error_code": "226604",
+  "retry_after": 0,
+  "outcome": "GPU resource unavailable"
+}

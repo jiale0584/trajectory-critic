@@ -1,0 +1,1654 @@
+{
+  "status": "completed_exploratory_two_rounds_per_arm",
+  "training_episodes": 96,
+  "dev_episodes": 48,
+  "optimizer_steps_per_arm": {
+    "A": 2,
+    "B": 2
+  },
+  "origins_equal": true,
+  "rounds": [
+    {
+      "status": "updated",
+      "arm": "A",
+      "round": 0,
+      "episodes": 24,
+      "optimizer_step": true,
+      "loss": -0.002893482871201875,
+      "gradient_l2_before_clip": 0.0032121373806148767,
+      "parameter_delta_l2": 0.042252469870613936,
+      "reward_counts": {
+        "0.0": 21,
+        "1.0": 3
+      },
+      "generated_tokens": 34392,
+      "valid_tokens_after": 34388,
+      "anomalous_tokens": 4,
+      "actor_version_before": "c98d0aa90931f39d73961893863aef21a42c98e5e08c0e994d9dad608c3f0ecb",
+      "actor_version_after": "d31cb6de3cf402929021ef39f1898a8e43b9aeec689fc976f94dbd20fd5de538",
+      "task_results": {
+        "local3-bits-negative": {
+          "episodes": 6,
+          "successes": 1.0
+        },
+        "local3-bytes-boundary": {
+          "episodes": 6,
+          "successes": 2.0
+        },
+        "local3-singular-ss": {
+          "episodes": 6,
+          "successes": 0.0
+        },
+        "local3-split-zero": {
+          "episodes": 6,
+          "successes": 0.0
+        }
+      },
+      "successes": 3.0,
+      "terminations": {
+        "actor_finish": 11,
+        "decision_limit": 11,
+        "context_limit": 2
+      },
+      "advantages": {
+        "A_E": {
+          "decisions": 275,
+          "tokens": 34392,
+          "min": -0.3333333333333333,
+          "max": 0.8333333333333334,
+          "mean": -0.035757575757575745,
+          "nonzero_decisions": 120,
+          "nonzero_tokens": 13181,
+          "sum": -9.83333333333333,
+          "absolute_sum": 37.833333333333336
+        },
+        "A_S": {
+          "decisions": 275,
+          "tokens": 34392,
+          "min": -0.16,
+          "max": 0.9636363636363636,
+          "mean": -4.541821464375641e-19,
+          "nonzero_decisions": 80,
+          "nonzero_tokens": 10468,
+          "sum": -1.249000902703301e-16,
+          "absolute_sum": 10.574545454545454
+        },
+        "combined": {
+          "decisions": 275,
+          "tokens": 34392,
+          "min": -0.4933333333333333,
+          "max": 1.7969696969696969,
+          "mean": -0.03575757575757574,
+          "nonzero_decisions": 120,
+          "nonzero_tokens": 13181,
+          "sum": -9.833333333333329,
+          "absolute_sum": 48.407878787878786
+        },
+        "B_minus_A": {
+          "decisions": 275,
+          "tokens": 34392,
+          "min": -0.15999999999999998,
+          "max": 0.9636363636363635,
+          "mean": 5.147397659625726e-18,
+          "nonzero_decisions": 80,
+          "nonzero_tokens": 10468,
+          "sum": 1.4155343563970746e-15,
+          "absolute_sum": 10.574545454545452
+        }
+      },
+      "local_advantage_sources": {
+        "step_zero": {
+          "decisions": 24,
+          "tokens": 465,
+          "min": -0.16,
+          "max": 0.9636363636363636,
+          "mean": 0.07590909090909091,
+          "nonzero_decisions": 12,
+          "nonzero_tokens": 311,
+          "sum": 1.8218181818181818,
+          "absolute_sum": 3.4654545454545453
+        },
+        "initial_environment_revisit": {
+          "decisions": 124,
+          "tokens": 14471,
+          "min": -0.16,
+          "max": 0.9636363636363636,
+          "mean": -0.01469208211143695,
+          "nonzero_decisions": 68,
+          "nonzero_tokens": 10157,
+          "sum": -1.8218181818181818,
+          "absolute_sum": 7.109090909090909
+        },
+        "noninitial_environment": {
+          "decisions": 127,
+          "tokens": 19456,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 127,
+          "tokens": 19456,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 148,
+          "tokens": 14936,
+          "min": -0.16,
+          "max": 0.9636363636363636,
+          "mean": -8.439195288535819e-19,
+          "nonzero_decisions": 80,
+          "nonzero_tokens": 10468,
+          "sum": -1.249000902703301e-16,
+          "absolute_sum": 10.574545454545454
+        }
+      },
+      "resources": {
+        "elapsed_seconds": 403.2350684781559,
+        "peak_allocated_bytes": 22974927360,
+        "peak_reserved_bytes": 24767365120,
+        "estimated_cost": 0.2408211178544249
+      },
+      "accepted_backward_decisions_reconstructed": 120,
+      "diagnostics": {
+        "tasks": {
+          "local3-bytes-boundary": {
+            "rewards": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e000",
+              "e001",
+              "e003",
+              "e005"
+            ],
+            "finish_episodes": [
+              "e000",
+              "e001",
+              "e003",
+              "e005"
+            ],
+            "semantic_failure_episodes": [
+              "e001",
+              "e005"
+            ],
+            "mixed": true,
+            "mixed_with_proven_semantic_failure": true
+          },
+          "local3-singular-ss": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e006",
+              "e009",
+              "e010"
+            ],
+            "finish_episodes": [
+              "e009",
+              "e010"
+            ],
+            "semantic_failure_episodes": [
+              "e006",
+              "e010"
+            ],
+            "mixed": false,
+            "mixed_with_proven_semantic_failure": false
+          },
+          "local3-split-zero": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e012",
+              "e013",
+              "e014",
+              "e015",
+              "e016",
+              "e017"
+            ],
+            "finish_episodes": [
+              "e014"
+            ],
+            "semantic_failure_episodes": [
+              "e012",
+              "e015",
+              "e016"
+            ],
+            "mixed": false,
+            "mixed_with_proven_semantic_failure": false
+          },
+          "local3-bits-negative": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "read_change_test_episodes": [
+              "e019",
+              "e021",
+              "e023"
+            ],
+            "finish_episodes": [
+              "e019",
+              "e021",
+              "e023"
+            ],
+            "semantic_failure_episodes": [
+              "e021"
+            ],
+            "mixed": true,
+            "mixed_with_proven_semantic_failure": true
+          }
+        },
+        "semantic_failure_episodes": [
+          "e001",
+          "e005",
+          "e006",
+          "e010",
+          "e012",
+          "e015",
+          "e016",
+          "e021"
+        ],
+        "natural_successful_chains": [
+          "e000",
+          "e003",
+          "e023"
+        ],
+        "parse_failure_fraction": 0.33090909090909093,
+        "budget_exhaustion_fraction": 0.5416666666666666,
+        "terminations": {
+          "actor_finish": 11,
+          "decision_limit": 11,
+          "context_limit": 2
+        },
+        "tool_status_counts": [
+          {
+            "tool": "edit_function",
+            "status": "ok",
+            "count": 64
+          },
+          {
+            "tool": "edit_function",
+            "status": "tool_error",
+            "count": 19
+          },
+          {
+            "tool": "finish",
+            "status": "ok",
+            "count": 11
+          },
+          {
+            "tool": "list_files",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "tool": "parse_failure",
+            "status": "invalid_action",
+            "count": 91
+          },
+          {
+            "tool": "read_file",
+            "status": "ok",
+            "count": 25
+          },
+          {
+            "tool": "read_file",
+            "status": "tool_error",
+            "count": 1
+          },
+          {
+            "tool": "read_files",
+            "status": "ok",
+            "count": 1
+          },
+          {
+            "tool": "read_files",
+            "status": "tool_error",
+            "count": 1
+          },
+          {
+            "tool": "run_tests",
+            "status": "ok",
+            "count": 60
+          }
+        ],
+        "exact_repeated_failed_actions": 79,
+        "failure_loops": 92,
+        "error_transitions": 105,
+        "failure_loop_rate": 0.8761904761904762,
+        "parse_budget_loop_are_diagnostics_not_global_gates": true,
+        "generated_tokens": 34392,
+        "quality_metrics_are_diagnostics_only": true
+      }
+    },
+    {
+      "status": "updated",
+      "arm": "A",
+      "round": 1,
+      "episodes": 24,
+      "optimizer_step": true,
+      "loss": -0.0004691232077463854,
+      "gradient_l2_before_clip": 0.003692873287945986,
+      "parameter_delta_l2": 0.03122317587962618,
+      "reward_counts": {
+        "0.0": 17,
+        "1.0": 7
+      },
+      "generated_tokens": 28971,
+      "valid_tokens_after": 28969,
+      "anomalous_tokens": 2,
+      "actor_version_before": "d31cb6de3cf402929021ef39f1898a8e43b9aeec689fc976f94dbd20fd5de538",
+      "actor_version_after": "b2bc5e2d594711c72b319f630a95e20989f92e9ce5d26b7ccac44aac585108b0",
+      "task_results": {
+        "local3-bits-negative": {
+          "episodes": 6,
+          "successes": 5.0
+        },
+        "local3-bytes-boundary": {
+          "episodes": 6,
+          "successes": 2.0
+        },
+        "local3-singular-ss": {
+          "episodes": 6,
+          "successes": 0.0
+        },
+        "local3-split-zero": {
+          "episodes": 6,
+          "successes": 0.0
+        }
+      },
+      "successes": 7.0,
+      "terminations": {
+        "actor_finish": 14,
+        "context_limit": 3,
+        "decision_limit": 7
+      },
+      "advantages": {
+        "A_E": {
+          "decisions": 223,
+          "tokens": 28971,
+          "min": -0.8333333333333334,
+          "max": 0.6666666666666667,
+          "mean": -0.07100149476831091,
+          "nonzero_decisions": 82,
+          "nonzero_tokens": 5101,
+          "sum": -15.833333333333334,
+          "absolute_sum": 34.166666666666664
+        },
+        "A_S": {
+          "decisions": 223,
+          "tokens": 28971,
+          "min": -0.38461538461538464,
+          "max": 0.7894736842105263,
+          "mean": 9.957157171526067e-19,
+          "nonzero_decisions": 45,
+          "nonzero_tokens": 3050,
+          "sum": 2.220446049250313e-16,
+          "absolute_sum": 18.62348178137652
+        },
+        "combined": {
+          "decisions": 223,
+          "tokens": 28971,
+          "min": -1.217948717948718,
+          "max": 1.456140350877193,
+          "mean": -0.07100149476831091,
+          "nonzero_decisions": 82,
+          "nonzero_tokens": 5101,
+          "sum": -15.833333333333334,
+          "absolute_sum": 52.79014844804318
+        },
+        "B_minus_A": {
+          "decisions": 223,
+          "tokens": 28971,
+          "min": -0.3846153846153847,
+          "max": 0.7894736842105263,
+          "mean": 7.467867878644551e-19,
+          "nonzero_decisions": 45,
+          "nonzero_tokens": 3050,
+          "sum": 1.6653345369377348e-16,
+          "absolute_sum": 18.62348178137652
+        }
+      },
+      "local_advantage_sources": {
+        "step_zero": {
+          "decisions": 24,
+          "tokens": 273,
+          "min": -0.38461538461538464,
+          "max": 0.7894736842105263,
+          "mean": 0.1428812415654521,
+          "nonzero_decisions": 12,
+          "nonzero_tokens": 132,
+          "sum": 3.4291497975708505,
+          "absolute_sum": 5.8825910931174095
+        },
+        "initial_environment_revisit": {
+          "decisions": 64,
+          "tokens": 7637,
+          "min": -0.38461538461538464,
+          "max": 0.7894736842105263,
+          "mean": -0.05358046558704453,
+          "nonzero_decisions": 33,
+          "nonzero_tokens": 2918,
+          "sum": -3.42914979757085,
+          "absolute_sum": 12.74089068825911
+        },
+        "noninitial_environment": {
+          "decisions": 135,
+          "tokens": 21061,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 126,
+          "tokens": 21030,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 97,
+          "tokens": 7941,
+          "min": -0.38461538461538464,
+          "max": 0.7894736842105263,
+          "mean": 2.2891196384023846e-18,
+          "nonzero_decisions": 45,
+          "nonzero_tokens": 3050,
+          "sum": 2.220446049250313e-16,
+          "absolute_sum": 18.62348178137652
+        }
+      },
+      "resources": {
+        "elapsed_seconds": 2112.1632745768875,
+        "peak_allocated_bytes": 22956468224,
+        "peak_reserved_bytes": 24391974912,
+        "estimated_cost": 1.2614310028745677
+      },
+      "accepted_backward_decisions_reconstructed": 82,
+      "diagnostics": {
+        "tasks": {
+          "local3-bytes-boundary": {
+            "rewards": [
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "read_change_test_episodes": [
+              "e000",
+              "e001",
+              "e003",
+              "e004",
+              "e005"
+            ],
+            "finish_episodes": [
+              "e000",
+              "e001",
+              "e003",
+              "e004",
+              "e005"
+            ],
+            "semantic_failure_episodes": [
+              "e000",
+              "e003",
+              "e004"
+            ],
+            "mixed": true,
+            "mixed_with_proven_semantic_failure": true
+          },
+          "local3-singular-ss": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e006",
+              "e007",
+              "e008",
+              "e010",
+              "e011"
+            ],
+            "finish_episodes": [
+              "e007",
+              "e010",
+              "e011"
+            ],
+            "semantic_failure_episodes": [
+              "e006",
+              "e007",
+              "e008",
+              "e010",
+              "e011"
+            ],
+            "mixed": false,
+            "mixed_with_proven_semantic_failure": false
+          },
+          "local3-split-zero": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e012",
+              "e013",
+              "e014",
+              "e016",
+              "e017"
+            ],
+            "finish_episodes": [
+              "e013"
+            ],
+            "semantic_failure_episodes": [
+              "e012",
+              "e013",
+              "e017"
+            ],
+            "mixed": false,
+            "mixed_with_proven_semantic_failure": false
+          },
+          "local3-bits-negative": {
+            "rewards": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e018",
+              "e019",
+              "e020",
+              "e021",
+              "e022"
+            ],
+            "finish_episodes": [
+              "e018",
+              "e019",
+              "e020",
+              "e021",
+              "e022"
+            ],
+            "semantic_failure_episodes": [],
+            "mixed": true,
+            "mixed_with_proven_semantic_failure": false
+          }
+        },
+        "semantic_failure_episodes": [
+          "e000",
+          "e003",
+          "e004",
+          "e006",
+          "e007",
+          "e008",
+          "e010",
+          "e011",
+          "e012",
+          "e013",
+          "e017"
+        ],
+        "natural_successful_chains": [
+          "e001",
+          "e005",
+          "e018",
+          "e019",
+          "e020",
+          "e021",
+          "e022"
+        ],
+        "parse_failure_fraction": 0.12556053811659193,
+        "budget_exhaustion_fraction": 0.4166666666666667,
+        "terminations": {
+          "actor_finish": 14,
+          "context_limit": 3,
+          "decision_limit": 7
+        },
+        "tool_status_counts": [
+          {
+            "tool": "edit_function",
+            "status": "ok",
+            "count": 69
+          },
+          {
+            "tool": "edit_function",
+            "status": "tool_error",
+            "count": 12
+          },
+          {
+            "tool": "finish",
+            "status": "ok",
+            "count": 14
+          },
+          {
+            "tool": "parse_failure",
+            "status": "invalid_action",
+            "count": 28
+          },
+          {
+            "tool": "read_file",
+            "status": "ok",
+            "count": 36
+          },
+          {
+            "tool": "read_file",
+            "status": "tool_error",
+            "count": 2
+          },
+          {
+            "tool": "run_tests",
+            "status": "ok",
+            "count": 62
+          }
+        ],
+        "exact_repeated_failed_actions": 28,
+        "failure_loops": 27,
+        "error_transitions": 39,
+        "failure_loop_rate": 0.6923076923076923,
+        "parse_budget_loop_are_diagnostics_not_global_gates": true,
+        "generated_tokens": 28971,
+        "quality_metrics_are_diagnostics_only": true
+      }
+    },
+    {
+      "status": "updated",
+      "arm": "B",
+      "round": 0,
+      "episodes": 24,
+      "optimizer_step": true,
+      "loss": -0.002967115436545926,
+      "gradient_l2_before_clip": 0.005512802861630917,
+      "parameter_delta_l2": 0.04353281037686592,
+      "reward_counts": {
+        "0.0": 21,
+        "1.0": 3
+      },
+      "generated_tokens": 34392,
+      "valid_tokens_after": 34388,
+      "anomalous_tokens": 4,
+      "actor_version_before": "c98d0aa90931f39d73961893863aef21a42c98e5e08c0e994d9dad608c3f0ecb",
+      "actor_version_after": "492768ed40da3bb47d7206d6f37f51c65dd6fb1db0419c2479c52247f344eb23",
+      "task_results": {
+        "local3-bits-negative": {
+          "episodes": 6,
+          "successes": 1.0
+        },
+        "local3-bytes-boundary": {
+          "episodes": 6,
+          "successes": 2.0
+        },
+        "local3-singular-ss": {
+          "episodes": 6,
+          "successes": 0.0
+        },
+        "local3-split-zero": {
+          "episodes": 6,
+          "successes": 0.0
+        }
+      },
+      "successes": 3.0,
+      "terminations": {
+        "actor_finish": 11,
+        "decision_limit": 11,
+        "context_limit": 2
+      },
+      "advantages": {
+        "A_E": {
+          "decisions": 275,
+          "tokens": 34392,
+          "min": -0.3333333333333333,
+          "max": 0.8333333333333334,
+          "mean": -0.035757575757575745,
+          "nonzero_decisions": 120,
+          "nonzero_tokens": 13181,
+          "sum": -9.83333333333333,
+          "absolute_sum": 37.833333333333336
+        },
+        "A_S": {
+          "decisions": 275,
+          "tokens": 34392,
+          "min": -0.16,
+          "max": 0.9636363636363636,
+          "mean": -4.541821464375641e-19,
+          "nonzero_decisions": 80,
+          "nonzero_tokens": 10468,
+          "sum": -1.249000902703301e-16,
+          "absolute_sum": 10.574545454545454
+        },
+        "combined": {
+          "decisions": 275,
+          "tokens": 34392,
+          "min": -0.4933333333333333,
+          "max": 1.7969696969696969,
+          "mean": -0.03575757575757574,
+          "nonzero_decisions": 120,
+          "nonzero_tokens": 13181,
+          "sum": -9.833333333333329,
+          "absolute_sum": 48.407878787878786
+        },
+        "B_minus_A": {
+          "decisions": 275,
+          "tokens": 34392,
+          "min": -0.15999999999999998,
+          "max": 0.9636363636363635,
+          "mean": 5.147397659625726e-18,
+          "nonzero_decisions": 80,
+          "nonzero_tokens": 10468,
+          "sum": 1.4155343563970746e-15,
+          "absolute_sum": 10.574545454545452
+        }
+      },
+      "local_advantage_sources": {
+        "step_zero": {
+          "decisions": 24,
+          "tokens": 465,
+          "min": -0.16,
+          "max": 0.9636363636363636,
+          "mean": 0.07590909090909091,
+          "nonzero_decisions": 12,
+          "nonzero_tokens": 311,
+          "sum": 1.8218181818181818,
+          "absolute_sum": 3.4654545454545453
+        },
+        "initial_environment_revisit": {
+          "decisions": 124,
+          "tokens": 14471,
+          "min": -0.16,
+          "max": 0.9636363636363636,
+          "mean": -0.01469208211143695,
+          "nonzero_decisions": 68,
+          "nonzero_tokens": 10157,
+          "sum": -1.8218181818181818,
+          "absolute_sum": 7.109090909090909
+        },
+        "noninitial_environment": {
+          "decisions": 127,
+          "tokens": 19456,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 127,
+          "tokens": 19456,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 148,
+          "tokens": 14936,
+          "min": -0.16,
+          "max": 0.9636363636363636,
+          "mean": -8.439195288535819e-19,
+          "nonzero_decisions": 80,
+          "nonzero_tokens": 10468,
+          "sum": -1.249000902703301e-16,
+          "absolute_sum": 10.574545454545454
+        }
+      },
+      "resources": {
+        "elapsed_seconds": 2785.697797436267,
+        "peak_allocated_bytes": 22974577152,
+        "peak_reserved_bytes": 24431820800,
+        "estimated_cost": 1.663680773885371
+      },
+      "accepted_backward_decisions_reconstructed": 120,
+      "diagnostics": {
+        "tasks": {
+          "local3-bytes-boundary": {
+            "rewards": [
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e000",
+              "e001",
+              "e003",
+              "e005"
+            ],
+            "finish_episodes": [
+              "e000",
+              "e001",
+              "e003",
+              "e005"
+            ],
+            "semantic_failure_episodes": [
+              "e001",
+              "e005"
+            ],
+            "mixed": true,
+            "mixed_with_proven_semantic_failure": true
+          },
+          "local3-singular-ss": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e006",
+              "e009",
+              "e010"
+            ],
+            "finish_episodes": [
+              "e009",
+              "e010"
+            ],
+            "semantic_failure_episodes": [
+              "e006",
+              "e010"
+            ],
+            "mixed": false,
+            "mixed_with_proven_semantic_failure": false
+          },
+          "local3-split-zero": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e012",
+              "e013",
+              "e014",
+              "e015",
+              "e016",
+              "e017"
+            ],
+            "finish_episodes": [
+              "e014"
+            ],
+            "semantic_failure_episodes": [
+              "e012",
+              "e015",
+              "e016"
+            ],
+            "mixed": false,
+            "mixed_with_proven_semantic_failure": false
+          },
+          "local3-bits-negative": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "read_change_test_episodes": [
+              "e019",
+              "e021",
+              "e023"
+            ],
+            "finish_episodes": [
+              "e019",
+              "e021",
+              "e023"
+            ],
+            "semantic_failure_episodes": [
+              "e021"
+            ],
+            "mixed": true,
+            "mixed_with_proven_semantic_failure": true
+          }
+        },
+        "semantic_failure_episodes": [
+          "e001",
+          "e005",
+          "e006",
+          "e010",
+          "e012",
+          "e015",
+          "e016",
+          "e021"
+        ],
+        "natural_successful_chains": [
+          "e000",
+          "e003",
+          "e023"
+        ],
+        "parse_failure_fraction": 0.33090909090909093,
+        "budget_exhaustion_fraction": 0.5416666666666666,
+        "terminations": {
+          "actor_finish": 11,
+          "decision_limit": 11,
+          "context_limit": 2
+        },
+        "tool_status_counts": [
+          {
+            "tool": "edit_function",
+            "status": "ok",
+            "count": 64
+          },
+          {
+            "tool": "edit_function",
+            "status": "tool_error",
+            "count": 19
+          },
+          {
+            "tool": "finish",
+            "status": "ok",
+            "count": 11
+          },
+          {
+            "tool": "list_files",
+            "status": "ok",
+            "count": 2
+          },
+          {
+            "tool": "parse_failure",
+            "status": "invalid_action",
+            "count": 91
+          },
+          {
+            "tool": "read_file",
+            "status": "ok",
+            "count": 25
+          },
+          {
+            "tool": "read_file",
+            "status": "tool_error",
+            "count": 1
+          },
+          {
+            "tool": "read_files",
+            "status": "ok",
+            "count": 1
+          },
+          {
+            "tool": "read_files",
+            "status": "tool_error",
+            "count": 1
+          },
+          {
+            "tool": "run_tests",
+            "status": "ok",
+            "count": 60
+          }
+        ],
+        "exact_repeated_failed_actions": 79,
+        "failure_loops": 92,
+        "error_transitions": 105,
+        "failure_loop_rate": 0.8761904761904762,
+        "parse_budget_loop_are_diagnostics_not_global_gates": true,
+        "generated_tokens": 34392,
+        "quality_metrics_are_diagnostics_only": true
+      }
+    },
+    {
+      "status": "updated",
+      "arm": "B",
+      "round": 1,
+      "episodes": 24,
+      "optimizer_step": true,
+      "loss": 0.0006982222799477011,
+      "gradient_l2_before_clip": 0.005848559085279703,
+      "parameter_delta_l2": 0.03176722559072932,
+      "reward_counts": {
+        "0.0": 18,
+        "1.0": 6
+      },
+      "generated_tokens": 30770,
+      "valid_tokens_after": 30769,
+      "anomalous_tokens": 1,
+      "actor_version_before": "492768ed40da3bb47d7206d6f37f51c65dd6fb1db0419c2479c52247f344eb23",
+      "actor_version_after": "aeff8a6c84a114d325f88f3ef5db8e99c421ae54273ccd586d5bbddda9780ad0",
+      "task_results": {
+        "local3-bits-negative": {
+          "episodes": 6,
+          "successes": 5.0
+        },
+        "local3-bytes-boundary": {
+          "episodes": 6,
+          "successes": 1.0
+        },
+        "local3-singular-ss": {
+          "episodes": 6,
+          "successes": 0.0
+        },
+        "local3-split-zero": {
+          "episodes": 6,
+          "successes": 0.0
+        }
+      },
+      "successes": 6.0,
+      "terminations": {
+        "actor_finish": 13,
+        "decision_limit": 7,
+        "context_limit": 4
+      },
+      "advantages": {
+        "A_E": {
+          "decisions": 233,
+          "tokens": 30770,
+          "min": -0.8333333333333334,
+          "max": 0.8333333333333334,
+          "mean": -0.06294706723891273,
+          "nonzero_decisions": 94,
+          "nonzero_tokens": 7323,
+          "sum": -14.666666666666668,
+          "absolute_sum": 29.0
+        },
+        "A_S": {
+          "decisions": 233,
+          "tokens": 30770,
+          "min": -0.38461538461538464,
+          "max": 0.9259259259259259,
+          "mean": 4.764905685086509e-19,
+          "nonzero_decisions": 53,
+          "nonzero_tokens": 4729,
+          "sum": 1.1102230246251565e-16,
+          "absolute_sum": 16.011396011396013
+        },
+        "combined": {
+          "decisions": 233,
+          "tokens": 30770,
+          "min": -1.217948717948718,
+          "max": 1.7592592592592593,
+          "mean": -0.06294706723891273,
+          "nonzero_decisions": 94,
+          "nonzero_tokens": 7323,
+          "sum": -14.666666666666668,
+          "absolute_sum": 45.01139601139601
+        },
+        "B_minus_A": {
+          "decisions": 233,
+          "tokens": 30770,
+          "min": -0.3846153846153847,
+          "max": 0.9259259259259259,
+          "mean": -3.335433979560556e-18,
+          "nonzero_decisions": 53,
+          "nonzero_tokens": 4729,
+          "sum": -7.771561172376096e-16,
+          "absolute_sum": 16.011396011396013
+        }
+      },
+      "local_advantage_sources": {
+        "step_zero": {
+          "decisions": 24,
+          "tokens": 273,
+          "min": -0.38461538461538464,
+          "max": 0.9259259259259259,
+          "mean": 0.13532763532763534,
+          "nonzero_decisions": 12,
+          "nonzero_tokens": 132,
+          "sum": 3.247863247863248,
+          "absolute_sum": 4.757834757834758
+        },
+        "initial_environment_revisit": {
+          "decisions": 71,
+          "tokens": 9019,
+          "min": -0.38461538461538464,
+          "max": 0.9259259259259259,
+          "mean": -0.04574455278680631,
+          "nonzero_decisions": 41,
+          "nonzero_tokens": 4597,
+          "sum": -3.247863247863248,
+          "absolute_sum": 11.253561253561253
+        },
+        "noninitial_environment": {
+          "decisions": 138,
+          "tokens": 21478,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 129,
+          "tokens": 21447,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 104,
+          "tokens": 9323,
+          "min": -0.38461538461538464,
+          "max": 0.9259259259259259,
+          "mean": 1.0675221390626506e-18,
+          "nonzero_decisions": 53,
+          "nonzero_tokens": 4729,
+          "sum": 1.1102230246251565e-16,
+          "absolute_sum": 16.011396011396013
+        }
+      },
+      "resources": {
+        "elapsed_seconds": 2747.118891508784,
+        "peak_allocated_bytes": 22960122880,
+        "peak_reserved_bytes": 23869784064,
+        "estimated_cost": 1.6406407526510818
+      },
+      "accepted_backward_decisions_reconstructed": 94,
+      "diagnostics": {
+        "tasks": {
+          "local3-bytes-boundary": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "read_change_test_episodes": [
+              "e000",
+              "e001",
+              "e003",
+              "e004",
+              "e005"
+            ],
+            "finish_episodes": [
+              "e000",
+              "e003",
+              "e004",
+              "e005"
+            ],
+            "semantic_failure_episodes": [
+              "e000",
+              "e003",
+              "e004"
+            ],
+            "mixed": true,
+            "mixed_with_proven_semantic_failure": true
+          },
+          "local3-singular-ss": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e006",
+              "e007",
+              "e008",
+              "e010",
+              "e011"
+            ],
+            "finish_episodes": [
+              "e007",
+              "e010",
+              "e011"
+            ],
+            "semantic_failure_episodes": [
+              "e006",
+              "e007",
+              "e008",
+              "e010",
+              "e011"
+            ],
+            "mixed": false,
+            "mixed_with_proven_semantic_failure": false
+          },
+          "local3-split-zero": {
+            "rewards": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e012",
+              "e013",
+              "e014",
+              "e015",
+              "e016",
+              "e017"
+            ],
+            "finish_episodes": [
+              "e013"
+            ],
+            "semantic_failure_episodes": [
+              "e012",
+              "e013",
+              "e017"
+            ],
+            "mixed": false,
+            "mixed_with_proven_semantic_failure": false
+          },
+          "local3-bits-negative": {
+            "rewards": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ],
+            "read_change_test_episodes": [
+              "e018",
+              "e019",
+              "e020",
+              "e021",
+              "e022"
+            ],
+            "finish_episodes": [
+              "e018",
+              "e019",
+              "e020",
+              "e021",
+              "e022"
+            ],
+            "semantic_failure_episodes": [],
+            "mixed": true,
+            "mixed_with_proven_semantic_failure": false
+          }
+        },
+        "semantic_failure_episodes": [
+          "e000",
+          "e003",
+          "e004",
+          "e006",
+          "e007",
+          "e008",
+          "e010",
+          "e011",
+          "e012",
+          "e013",
+          "e017"
+        ],
+        "natural_successful_chains": [
+          "e005",
+          "e018",
+          "e019",
+          "e020",
+          "e021",
+          "e022"
+        ],
+        "parse_failure_fraction": 0.11158798283261803,
+        "budget_exhaustion_fraction": 0.4583333333333333,
+        "terminations": {
+          "actor_finish": 13,
+          "decision_limit": 7,
+          "context_limit": 4
+        },
+        "tool_status_counts": [
+          {
+            "tool": "edit_function",
+            "status": "ok",
+            "count": 68
+          },
+          {
+            "tool": "edit_function",
+            "status": "tool_error",
+            "count": 25
+          },
+          {
+            "tool": "finish",
+            "status": "ok",
+            "count": 13
+          },
+          {
+            "tool": "parse_failure",
+            "status": "invalid_action",
+            "count": 26
+          },
+          {
+            "tool": "read_file",
+            "status": "ok",
+            "count": 36
+          },
+          {
+            "tool": "read_file",
+            "status": "tool_error",
+            "count": 2
+          },
+          {
+            "tool": "run_tests",
+            "status": "ok",
+            "count": 63
+          }
+        ],
+        "exact_repeated_failed_actions": 35,
+        "failure_loops": 37,
+        "error_transitions": 49,
+        "failure_loop_rate": 0.7551020408163265,
+        "parse_budget_loop_are_diagnostics_not_global_gates": true,
+        "generated_tokens": 30770,
+        "quality_metrics_are_diagnostics_only": true
+      }
+    }
+  ],
+  "dev": {
+    "A": [
+      {
+        "split": "dev",
+        "round": 0,
+        "seed": 20310101,
+        "actor_version": "c98d0aa90931f39d73961893863aef21a42c98e5e08c0e994d9dad608c3f0ecb",
+        "optimizer_sha256": "8a135b94238987ca39c96a8ed035442a1a7300462f7ce297b4bf7703b3c5b388",
+        "task_pass_at_1": {
+          "more-itertools-negative-dev": 1.0,
+          "more-itertools-ichunked-boundaries": 0.0,
+          "more-itertools-zero-dev": 0.75
+        },
+        "macro_pass_at_1": 0.5833333333333334,
+        "episodes": 12,
+        "optimizer_unchanged": true,
+        "rng_restored": true,
+        "parse_failures": 17
+      },
+      {
+        "split": "dev",
+        "round": 2,
+        "seed": 20310101,
+        "actor_version": "b2bc5e2d594711c72b319f630a95e20989f92e9ce5d26b7ccac44aac585108b0",
+        "optimizer_sha256": "200229dc092922a8fff3e02e54b7c502b173581950fcfd9abba98b245decaf1b",
+        "task_pass_at_1": {
+          "more-itertools-ichunked-boundaries": 0.25,
+          "more-itertools-negative-dev": 1.0,
+          "more-itertools-zero-dev": 0.75
+        },
+        "macro_pass_at_1": 0.6666666666666666,
+        "episodes": 12,
+        "optimizer_unchanged": true,
+        "rng_restored": true,
+        "parse_failures": 17
+      }
+    ],
+    "B": [
+      {
+        "split": "dev",
+        "round": 0,
+        "seed": 20310101,
+        "actor_version": "c98d0aa90931f39d73961893863aef21a42c98e5e08c0e994d9dad608c3f0ecb",
+        "optimizer_sha256": "8a135b94238987ca39c96a8ed035442a1a7300462f7ce297b4bf7703b3c5b388",
+        "task_pass_at_1": {
+          "more-itertools-ichunked-boundaries": 0.0,
+          "more-itertools-zero-dev": 0.75,
+          "more-itertools-negative-dev": 1.0
+        },
+        "macro_pass_at_1": 0.5833333333333334,
+        "episodes": 12,
+        "optimizer_unchanged": true,
+        "rng_restored": true,
+        "parse_failures": 17
+      },
+      {
+        "split": "dev",
+        "round": 2,
+        "seed": 20310101,
+        "actor_version": "aeff8a6c84a114d325f88f3ef5db8e99c421ae54273ccd586d5bbddda9780ad0",
+        "optimizer_sha256": "6642f4c4a9e35fa42831fc077563854f475ec5bf495ad2ab640f751dc2bf8cb7",
+        "task_pass_at_1": {
+          "more-itertools-ichunked-boundaries": 0.0,
+          "more-itertools-zero-dev": 0.75,
+          "more-itertools-negative-dev": 1.0
+        },
+        "macro_pass_at_1": 0.5833333333333334,
+        "episodes": 12,
+        "optimizer_unchanged": true,
+        "rng_restored": true,
+        "parse_failures": 17
+      }
+    ]
+  },
+  "resources": {
+    "A": {
+      "status": "complete",
+      "command": "train",
+      "elapsed_seconds": 2854.8356345309876,
+      "estimated_cost": 1.704971283157951
+    },
+    "B": {
+      "status": "complete",
+      "command": "train",
+      "elapsed_seconds": 6281.64948308887,
+      "estimated_cost": 3.7515406650312424
+    }
+  },
+  "gradient_comparisons": [
+    {
+      "A_gradient_l2": 0.003212706547660124,
+      "B_gradient_l2": 0.005512802659783679,
+      "gradient_difference_l2": 0.0026421961154452244,
+      "cosine_similarity": 0.9522681795532929,
+      "relative_difference_to_A": 0.8224206214444287,
+      "both_zero": false,
+      "category_differences": {
+        "local3-bits-negative:first_action": {
+          "A_l2": 0.0001415025293248572,
+          "B_l2": 0.0002693478035419048,
+          "difference_l2": 0.0001577366907992639,
+          "difference_dot_total_difference": 3.350475769748297e-08
+        },
+        "local3-bits-negative:initial_environment_revisit": {
+          "A_l2": 0.0009189857668934618,
+          "B_l2": 0.0015261355251894883,
+          "difference_l2": 0.0006959311086497521,
+          "difference_dot_total_difference": 5.646702461972354e-07
+        },
+        "local3-bits-negative:noninitial_environment": {
+          "A_l2": 2.3650546050273068e-05,
+          "B_l2": 2.3649451512893314e-05,
+          "difference_l2": 1.5943846170499649e-07,
+          "difference_dot_total_difference": -3.880514618480185e-12
+        },
+        "local3-bytes-boundary:first_action": {
+          "A_l2": 0.0008476926702529466,
+          "B_l2": 0.0012978072591730433,
+          "difference_l2": 0.0004550444157927086,
+          "difference_dot_total_difference": 2.0629809543450912e-07
+        },
+        "local3-bytes-boundary:initial_environment_revisit": {
+          "A_l2": 0.002367238137031012,
+          "B_l2": 0.004777519821058024,
+          "difference_l2": 0.002476288748957231,
+          "difference_dot_total_difference": 6.176073453743667e-06
+        },
+        "local3-bytes-boundary:noninitial_environment": {
+          "A_l2": 0.0017284140587533036,
+          "B_l2": 0.0017291489929888745,
+          "difference_l2": 1.10502655525158e-05,
+          "difference_dot_total_difference": 6.578431522335114e-10
+        }
+      },
+      "category_sum_vs_total_difference_residual_l2": 3.045993126097231e-10,
+      "same_initial_actor_optimizer_separate_restores": false,
+      "A_optimizer_step": false,
+      "comparison_scope": "single on-policy batch mechanism only; not policy performance",
+      "finite": true,
+      "comparable": true,
+      "same_B_policy_batch": true,
+      "baseline_optimizer_unchanged": true,
+      "B_optimizer_step": true,
+      "category_normalization": "final retained token count; before gradient clipping",
+      "round": 0,
+      "aggregated_state_sources": {
+        "first_action": {
+          "task_category_difference_l2": {
+            "local3-bits-negative:first_action": 0.0001577366907992639,
+            "local3-bytes-boundary:first_action": 0.0004550444157927086
+          },
+          "dot_total_difference": 2.398028531319921e-07,
+          "projected_fraction_of_squared_total_difference": 0.03434980266982432
+        },
+        "initial_environment_revisit": {
+          "task_category_difference_l2": {
+            "local3-bits-negative:initial_environment_revisit": 0.0006959311086497521,
+            "local3-bytes-boundary:initial_environment_revisit": 0.002476288748957231
+          },
+          "dot_total_difference": 6.740743699940903e-06,
+          "projected_fraction_of_squared_total_difference": 0.9655565516286233
+        },
+        "noninitial_environment": {
+          "task_category_difference_l2": {
+            "local3-bits-negative:noninitial_environment": 1.5943846170499649e-07,
+            "local3-bytes-boundary:noninitial_environment": 1.10502655525158e-05
+          },
+          "dot_total_difference": 6.539626376150311e-10,
+          "projected_fraction_of_squared_total_difference": 9.367481354840185e-05
+        }
+      },
+      "actual_backward_observer_decisions": 120,
+      "counterfactual_backward_observer_decisions": 120
+    },
+    {
+      "A_gradient_l2": 0.0029165737923613193,
+      "B_gradient_l2": 0.005848558710362721,
+      "gradient_difference_l2": 0.003249010099982621,
+      "cosine_similarity": 0.9425618642763481,
+      "relative_difference_to_A": 1.1139817920917934,
+      "both_zero": false,
+      "category_differences": {
+        "local3-bits-negative:first_action": {
+          "A_l2": 1.1741619933439496e-06,
+          "B_l2": 0.0005440989337740731,
+          "difference_l2": 0.0005441534729720994,
+          "difference_dot_total_difference": 2.787634651588673e-07
+        },
+        "local3-bits-negative:initial_environment_revisit": {
+          "A_l2": 0.001793306095677954,
+          "B_l2": 0.0036255828615859497,
+          "difference_l2": 0.002201318712286756,
+          "difference_dot_total_difference": 4.751818828099114e-06
+        },
+        "local3-bits-negative:noninitial_environment": {
+          "A_l2": 0.00017729730907849607,
+          "B_l2": 0.0001773020378208982,
+          "difference_l2": 1.1575309178498963e-06,
+          "difference_dot_total_difference": -4.758447454263936e-11
+        },
+        "local3-bytes-boundary:first_action": {
+          "A_l2": 4.5558667241330275e-07,
+          "B_l2": 5.263831625209316e-05,
+          "difference_l2": 5.2595462297030695e-05,
+          "difference_dot_total_difference": 5.0889542983188725e-09
+        },
+        "local3-bytes-boundary:initial_environment_revisit": {
+          "A_l2": 0.0022588565624745032,
+          "B_l2": 0.0045974676490908185,
+          "difference_l2": 0.0023614299575989706,
+          "difference_dot_total_difference": 5.520541677117413e-06
+        },
+        "local3-bytes-boundary:noninitial_environment": {
+          "A_l2": 0.0005933085709790777,
+          "B_l2": 0.000592890413744324,
+          "difference_l2": 4.453182994346456e-06,
+          "difference_dot_total_difference": -9.873703881796889e-11
+        }
+      },
+      "category_sum_vs_total_difference_residual_l2": 3.490732028246707e-10,
+      "same_initial_actor_optimizer_separate_restores": false,
+      "A_optimizer_step": false,
+      "comparison_scope": "single on-policy batch mechanism only; not policy performance",
+      "finite": true,
+      "comparable": true,
+      "same_B_policy_batch": true,
+      "baseline_optimizer_unchanged": true,
+      "B_optimizer_step": true,
+      "category_normalization": "final retained token count; before gradient clipping",
+      "round": 1,
+      "aggregated_state_sources": {
+        "first_action": {
+          "task_category_difference_l2": {
+            "local3-bits-negative:first_action": 0.0005441534729720994,
+            "local3-bytes-boundary:first_action": 5.2595462297030695e-05
+          },
+          "dot_total_difference": 2.8385241945718617e-07,
+          "projected_fraction_of_squared_total_difference": 0.026889979896125172
+        },
+        "initial_environment_revisit": {
+          "task_category_difference_l2": {
+            "local3-bits-negative:initial_environment_revisit": 0.002201318712286756,
+            "local3-bytes-boundary:initial_environment_revisit": 0.0023614299575989706
+          },
+          "dot_total_difference": 1.0272360505216527e-05,
+          "projected_fraction_of_squared_total_difference": 0.9731238789482497
+        },
+        "noninitial_environment": {
+          "task_category_difference_l2": {
+            "local3-bits-negative:noninitial_environment": 1.1575309178498963e-06,
+            "local3-bytes-boundary:noninitial_environment": 4.453182994346456e-06
+          },
+          "dot_total_difference": -1.4632151336060826e-10,
+          "projected_fraction_of_squared_total_difference": -1.3861366974294279e-05
+        }
+      },
+      "actual_backward_observer_decisions": 94,
+      "counterfactual_backward_observer_decisions": 94
+    }
+  ],
+  "peak_allocated_bytes": 22974927360,
+  "peak_reserved_bytes": 24767365120,
+  "recovery_elapsed_seconds": 9168.816748142242
+}

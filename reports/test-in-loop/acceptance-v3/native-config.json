@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "source_globs": [
+    "calc.py"
+  ],
+  "tests": [
+    {
+      "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+      "paths": [
+        "calc.py"
+      ],
+      "source": "public local task configuration"
+    }
+  ],
+  "max_tests": 3,
+  "timeout_seconds": 3,
+  "max_total_seconds": 6
+}

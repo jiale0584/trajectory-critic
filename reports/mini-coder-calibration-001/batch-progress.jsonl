@@ -1,0 +1,13 @@
+{"run_id": "t01-s1", "reward": 0.0, "seconds": 200.95055508613586, "completed_epoch": 1793203742.82254}
+{"run_id": "t01-s2", "reward": 0.0, "seconds": 213.14707207679749, "completed_epoch": 1793203955.9702551}
+{"run_id": "t01-s3", "reward": 0.0, "seconds": 377.6754159927368, "completed_epoch": 1793204333.648133}
+{"run_id": "t01-s4", "reward": 0.0, "seconds": 165.26510214805603, "completed_epoch": 1793204498.914874}
+{"run_id": "t02-s1", "reward": 0.0, "seconds": 191.94220495224, "completed_epoch": 1793204690.8596559}
+{"run_id": "t02-s2", "reward": 0.0, "seconds": 211.13628387451172, "completed_epoch": 1793204901.998813}
+{"run_id": "t02-s3", "reward": 0.0, "seconds": 265.49086689949036, "completed_epoch": 1793205167.490357}
+{"run_id": "t02-s4", "reward": 0.0, "seconds": 244.4214940071106, "completed_epoch": 1793205411.912509}
+{"run_id": "t03-s1", "reward": 0.0, "seconds": 355.6227707862854, "completed_epoch": 1793205767.538015}
+{"run_id": "t03-s2", "reward": 0.0, "seconds": 359.28042697906494, "completed_epoch": 1793206126.821779}
+{"run_id": "t03-s3", "reward": 0.0, "seconds": 329.2948958873749, "completed_epoch": 1793206456.118026}
+{"run_id": "t03-s4", "reward": 0.0, "seconds": 414.41819310188293, "completed_epoch": 1793206870.5385711}
+{"run_id": "t04-s1", "reward": 0.0, "seconds": 336.0682361125946, "completed_epoch": 1793207206.610734}

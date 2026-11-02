@@ -1,0 +1,24 @@
+{
+  "kind": "task-group_centered_real_terminal_rewards",
+  "values": [
+    0.75,
+    -0.25,
+    -0.25,
+    -0.25,
+    -0.5,
+    -0.5,
+    0.5,
+    0.5
+  ],
+  "episode_ids": [
+    "reward-1-e000",
+    "reward-1-e001",
+    "reward-1-e002",
+    "reward-1-e003",
+    "reward-1-e004",
+    "reward-1-e005",
+    "reward-1-e006",
+    "reward-1-e007"
+  ],
+  "batch_hash": "02c9c6400b9fbac0ff43b19dadeca4a39a18207f3c75e6f99ae29fce34ca6b01"
+}

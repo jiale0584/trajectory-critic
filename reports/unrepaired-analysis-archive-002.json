@@ -1,0 +1,8 @@
+{
+  "archive": "/Users/Apple/Projects/trajectory-critic-local-credit/training/artifacts/project2-unrepaired-controlled-002-analysis.tar.gz",
+  "bytes": 100250,
+  "sha256": "b7a07f821236fbaccaad7f8a73d936d54d9f840706c4f17e18858ab0d117d5cf",
+  "payload_files": 75,
+  "all_payload_hashes_and_gzip_verified": true,
+  "post_shutdown_mac_analysis": true
+}

@@ -1,0 +1,14 @@
+{
+  "epoch": 1793122557.4625611,
+  "initial_probe_summary_sha256": "7594265e32e02510dc51285c340d4e9d41d3e8814a049be1bf9fc4aa860d5d59",
+  "reason": "All three one-call example-alignment probes still produced no native calls; model emits JSON inside Markdown.",
+  "fix": "Mandatory sole-bash native assistant prefill: <tool_call> followed by name=bash and arguments field; no command prefilled",
+  "shared_by_arms": [
+    "base",
+    "A",
+    "B"
+  ],
+  "additional_probe_calls_per_arm": 1,
+  "parser_relaxation": false,
+  "model_or_training_changes": false
+}

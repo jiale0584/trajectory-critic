@@ -1,0 +1,114 @@
+{
+  "status": "completed",
+  "arm": "A",
+  "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+  "repository": "internetarchive__openlibrary",
+  "reward": 0.0,
+  "summary": {
+    "branch_id": "t06-a",
+    "harbor_job": "tc-failure-recovery-v2-001-t06-a",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_internetarchive__openli__Z7BrcuE",
+    "first_resumed_api_call": 1,
+    "final_api_calls": 20,
+    "incremental_calls": 20,
+    "final_cost": 0.014063843999999999,
+    "incremental_cost": 0.014063843999999999,
+    "first_effective_modification": null,
+    "first_nonempty_checkpoint_patch": null,
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "2d1dc78c0856f1a4f7e84d4009af3bc56ee6932aa680e98fb97ce4b25d514323",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 4239,
+      "sha256": "2d1dc78c0856f1a4f7e84d4009af3bc56ee6932aa680e98fb97ce4b25d514323",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": null,
+    "timing": {
+      "rollout_wall_seconds": 313.8886558332015,
+      "restore_seconds": null,
+      "agent_seconds": 86.238841664,
+      "model_seconds": 74.05646315499999,
+      "tool_seconds": 12.005041454,
+      "patch_export_seconds": 0.08837866690009832,
+      "sandbox_and_harbor_overhead_seconds": 227.56143550230138,
+      "regrade_wall_seconds": 14.46534658386372,
+      "checkpoint_seconds": 0.0,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 313.88766545895487,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 311.222035,
+            "sandbox_create_ready_seconds": 199.380155,
+            "agent_setup_seconds": 2.256101,
+            "agent_execution_seconds": 98.755732,
+            "verifier_seconds": 10.262052,
+            "harbor_unattributed_seconds": 0.5679949999999963,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 14.464031374780461,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 12.889279,
+            "sandbox_create_ready_seconds": 1.837075,
+            "agent_setup_seconds": 7.5e-05,
+            "agent_execution_seconds": 1.459431,
+            "verifier_seconds": 9.335645,
+            "harbor_unattributed_seconds": 0.25705300000000086,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/roots/t06-a/root.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t06-a/instance_internetarchive__openli__Z7BrcuE/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t06-a-regrade",
+  "prefix_matches": true,
+  "tool_calls": 20,
+  "appended_cost": {
+    "model_usd": 0.014063843999999999,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.02134301015710924,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108381.656893,
+  "finished_at_epoch": 1793108710.013022,
+  "new_process_events": [
+    {
+      "message": 40,
+      "kind": "edit_command"
+    }
+  ]
+}

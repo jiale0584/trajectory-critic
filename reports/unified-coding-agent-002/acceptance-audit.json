@@ -1,0 +1,119 @@
+{
+  "schema": "tc-unified-acceptance-audit-v1",
+  "unique_task_count": 1,
+  "ledger_records": 10,
+  "ledger_sha256": "6b9e982d57c5a7c32bcd045415020ddb1f924bcf787afb34dc8a1f3065fe7e4c",
+  "runs": [
+    {
+      "run_id": "root-000",
+      "raw_sha256": "8f6893b73e175e626a34b5910cffb0e9c1e6624bf0412b1ed405916dd7ca3aed",
+      "rl_export_sha256": "d117a872ecbdd8013916107c605499be6783b6edbca16627f6c1d31990e7e864",
+      "generation_records_in_context": 9,
+      "new_generation_count": 9,
+      "new_generated_tokens": 45,
+      "restore_link_audit": null,
+      "generated_tokens_in_context": 45,
+      "usage": {
+        "input_tokens": 43907,
+        "output_tokens": 45,
+        "model_calls": 9
+      },
+      "tool_calls_in_context": 4,
+      "paired_feedback": 4,
+      "tool_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "format_error_feedback": 5,
+      "checkpoint_payloads_verified": 20,
+      "reward": 0.0,
+      "termination": "RepeatedFormatError",
+      "patch_bytes": 0,
+      "restore_seconds": null,
+      "first_effective_modification": null,
+      "rl_metadata": {
+        "raw_generation_tokens_available": true,
+        "generation_logprobs_available": true,
+        "posthoc_logprob_recompute_allowed": false,
+        "reason": "response-ID-linked original bridge decoding scores",
+        "cispo_sampling_eligible": false,
+        "direct_legacy_trainer_compatible": false,
+        "training_gate": "load exactly the recorded quantization/base/adapter/prefix policy and verify token alignment before any update; legacy BF16 Actor is not silently substituted",
+        "environment_state_source": "project-one CheckpointHarborAgent checkpoints and trajectory messages",
+        "terminal_reward_source": "project-one pristine PatchReplay/Regrade"
+      },
+      "negative_checks": {
+        "missing_generation": "generation ledger is incomplete; refusing an RL-admissible export",
+        "trajectory_tampering": "original trajectory changed since record creation"
+      }
+    },
+    {
+      "run_id": "restore-000",
+      "raw_sha256": "aa862014991c2dde636ef13a9fbcf661c2bb0e988acf410a7b288d3e9235531a",
+      "rl_export_sha256": "582490c9e1c735a5d4b5334cc426a4330bc91031382a8da84f3a440c4e06ed90",
+      "generation_records_in_context": 7,
+      "new_generation_count": 1,
+      "new_generated_tokens": 1,
+      "restore_link_audit": {
+        "original_record_source": "/Users/Apple/Projects/trajectory-critic/runs/unified-coding-agent-002/harbor/jobs/unified-coding-agent-002-root-000/instance_future-architect__vuls__mHavdSm/agent/checkpoints/step-0006",
+        "source_manifest_sha256": "5f2cf637a8c189c833d13b5d8cfd9c61bb2b0b60ca241d91ce1dbabe6140a6bb",
+        "restored_message_prefix_exact": true,
+        "restored_api_calls": 6,
+        "rl_export_preserves_source_field": false,
+        "new_generation_checkpoint_links": [
+          null
+        ],
+        "new_generation_root_labels": [
+          "root:instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0"
+        ]
+      },
+      "generated_tokens_in_context": 43,
+      "usage": {
+        "input_tokens": 29365,
+        "output_tokens": 43,
+        "model_calls": 7
+      },
+      "tool_calls_in_context": 4,
+      "paired_feedback": 4,
+      "tool_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "format_error_feedback": 3,
+      "checkpoint_payloads_verified": 0,
+      "reward": 0.0,
+      "termination": "LimitsExceeded",
+      "patch_bytes": 0,
+      "restore_seconds": 0.08844541199999867,
+      "first_effective_modification": null,
+      "rl_metadata": {
+        "raw_generation_tokens_available": true,
+        "generation_logprobs_available": true,
+        "posthoc_logprob_recompute_allowed": false,
+        "reason": "response-ID-linked original bridge decoding scores",
+        "cispo_sampling_eligible": false,
+        "direct_legacy_trainer_compatible": false,
+        "training_gate": "load exactly the recorded quantization/base/adapter/prefix policy and verify token alignment before any update; legacy BF16 Actor is not silently substituted",
+        "environment_state_source": "project-one CheckpointHarborAgent checkpoints and trajectory messages",
+        "terminal_reward_source": "project-one pristine PatchReplay/Regrade"
+      },
+      "negative_checks": {
+        "missing_generation": "generation ledger is incomplete; refusing an RL-admissible export",
+        "trajectory_tampering": "original trajectory changed since record creation"
+      }
+    }
+  ],
+  "data_integrity_passed": true,
+  "full_acceptance_passed": false,
+  "continuation_rl_state_link_complete": false,
+  "coverage_limits": [
+    "No Actor file edit or nonempty patch occurred.",
+    "No nonzero Bash exit occurred; format-error feedback did occur.",
+    "Greedy traces are not full-support CISPO sampling or legacy BF16 trainer input.",
+    "Continuation RL export loses restored_from_checkpoint and labels its new generation as root state; original record/source manifest remain available."
+  ]
+}

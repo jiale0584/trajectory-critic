@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "task_ids_equal_original_freeze": true,
+  "all_12_PR_descriptions_unchanged": [
+    {
+      "arm": "base",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "unchanged_pr_sha256": "8497ca09fa2610325970270f8faa3f3f8f14151722235df0ebd6a477b5d47d2e",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "A",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "unchanged_pr_sha256": "8497ca09fa2610325970270f8faa3f3f8f14151722235df0ebd6a477b5d47d2e",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "B",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "unchanged_pr_sha256": "8497ca09fa2610325970270f8faa3f3f8f14151722235df0ebd6a477b5d47d2e",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "base",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "unchanged_pr_sha256": "524888164b7d352cb9922947117abcbe779682a2a8c9d2b142dbc830d0c18ea1",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "A",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "unchanged_pr_sha256": "524888164b7d352cb9922947117abcbe779682a2a8c9d2b142dbc830d0c18ea1",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "B",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "unchanged_pr_sha256": "524888164b7d352cb9922947117abcbe779682a2a8c9d2b142dbc830d0c18ea1",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "base",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "unchanged_pr_sha256": "29af2c4a3c1e108e3ccde8cfef245ec82d241451c76ad1b3c4abd4f7fb39432c",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "A",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "unchanged_pr_sha256": "29af2c4a3c1e108e3ccde8cfef245ec82d241451c76ad1b3c4abd4f7fb39432c",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "B",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "unchanged_pr_sha256": "29af2c4a3c1e108e3ccde8cfef245ec82d241451c76ad1b3c4abd4f7fb39432c",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "base",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "unchanged_pr_sha256": "f782ab7bd6ae5439c4dcb266cb6dcd8165eacb51da2ee9bdb5c123401ced207f",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "A",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "unchanged_pr_sha256": "f782ab7bd6ae5439c4dcb266cb6dcd8165eacb51da2ee9bdb5c123401ced207f",
+      "mini_swe_version": "2.4.6"
+    },
+    {
+      "arm": "B",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "unchanged_pr_sha256": "f782ab7bd6ae5439c4dcb266cb6dcd8165eacb51da2ee9bdb5c123401ced207f",
+      "mini_swe_version": "2.4.6"
+    }
+  ],
+  "server_source_matches_deployed_snapshot": true,
+  "diagnostic_mapper_source_matches_deployed_snapshot": true,
+  "training_steps_this_run": 0,
+  "new_training_recovery_collection": 0,
+  "model_visible_PR_descriptions_unchanged_after_alignment": true
+}

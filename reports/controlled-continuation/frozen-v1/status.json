@@ -1,0 +1,13 @@
+{
+  "frozen": true,
+  "paid_runs_executed": 0,
+  "scoped_checkpoints_inspected": 4,
+  "valid": 4,
+  "selected": 2,
+  "planned_runs": 8,
+  "missing_resources": [
+    "running GPU/model endpoint and verified serving identity",
+    "authorized fresh execution/verifier Sandboxes"
+  ],
+  "global_checkpoint_inventory_claimed": false
+}

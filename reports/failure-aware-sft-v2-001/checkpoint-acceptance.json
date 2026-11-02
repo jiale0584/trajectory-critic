@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "arms": {
+    "A": {
+      "recorded_steps": 8,
+      "optimizer_parameter_step_values": [
+        8
+      ],
+      "optimizer_state_parameters": 392,
+      "training_pt_sha256": "948e7cba9868309d8e6b986b53da45c44acbd465a953ba113f412e2ecddc21db"
+    },
+    "B": {
+      "recorded_steps": 8,
+      "optimizer_parameter_step_values": [
+        8
+      ],
+      "optimizer_state_parameters": 392,
+      "training_pt_sha256": "d68ca943eee67639717ee9793a61a295703b054a97207a7671c656edd3db7249"
+    }
+  },
+  "checkpoint_reloaded_for_real_evaluation": true
+}

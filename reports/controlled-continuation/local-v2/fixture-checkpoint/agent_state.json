@@ -1,0 +1,63 @@
+{
+  "info": {
+    "model_stats": {
+      "instance_cost": 0.0,
+      "api_calls": 1
+    },
+    "config": {
+      "agent": {
+        "system_template": "Local controlled fixture.",
+        "instance_template": "{{task}}",
+        "step_limit": 4,
+        "cost_limit": 0.0,
+        "wall_time_limit_seconds": 0,
+        "max_consecutive_format_errors": 3,
+        "output_path": null
+      },
+      "agent_type": "minisweagent.agents.default.DefaultAgent",
+      "model_type": "deterministic_local_acceptance_no_api",
+      "environment": {
+        "cwd": "/Users/Apple/Projects/trajectory-critic/training/artifacts/s0-local/verified-control-qggxolkb/base",
+        "env": {},
+        "timeout": 30
+      },
+      "environment_type": "minisweagent.environments.local.LocalEnvironment"
+    },
+    "mini_version": "2.4.6",
+    "exit_status": "",
+    "submission": ""
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "Local controlled fixture."
+    },
+    {
+      "role": "user",
+      "content": "Fix calc.add."
+    },
+    {
+      "role": "assistant",
+      "content": "Deterministic local acceptance action.\n```bash\n/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v\n```",
+      "extra": {
+        "actions": [
+          {
+            "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v"
+          }
+        ],
+        "cost": 0
+      }
+    },
+    {
+      "role": "user",
+      "content": "<returncode>1</returncode>\n<output>test_add (test_calc.AddTest.test_add) ... FAIL\n\n======================================================================\nFAIL: test_add (test_calc.AddTest.test_add)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/Users/Apple/Projects/trajectory-critic/training/artifacts/s0-local/verified-control-qggxolkb/base/test_calc.py\", line 5, in test_add\n    self.assertEqual(add(2, 3), 5)\nAssertionError: -1 != 5\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n</output>",
+      "extra": {
+        "raw_output": "test_add (test_calc.AddTest.test_add) ... FAIL\n\n======================================================================\nFAIL: test_add (test_calc.AddTest.test_add)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/Users/Apple/Projects/trajectory-critic/training/artifacts/s0-local/verified-control-qggxolkb/base/test_calc.py\", line 5, in test_add\n    self.assertEqual(add(2, 3), 5)\nAssertionError: -1 != 5\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n",
+        "returncode": 1,
+        "timestamp": 1793441731.0786712,
+        "exception_info": ""
+      }
+    }
+  ],
+  "trajectory_format": "mini-swe-agent-1.1"
+}

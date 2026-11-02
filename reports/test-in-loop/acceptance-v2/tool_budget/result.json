@@ -1,0 +1,134 @@
+{
+  "name": "tool_budget",
+  "configuration": {
+    "enabled": true,
+    "source_globs": [
+      "calc.py"
+    ],
+    "tests": [
+      {
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+        "paths": [
+          "calc.py"
+        ],
+        "source": "public local task configuration"
+      }
+    ],
+    "max_tests": 3,
+    "timeout_seconds": 3,
+    "max_total_seconds": 6,
+    "tool_limit": 2
+  },
+  "exit": {
+    "exit_status": "LimitsExceeded",
+    "submission": "",
+    "reason": "shared_actor_and_test_tool_budget_exhausted"
+  },
+  "actor_calls": 1,
+  "test_attempts": 1,
+  "completed_test_executions": 1,
+  "statuses": {
+    "passed": 1
+  },
+  "feedback_delivered": 0,
+  "feedback_available": 1,
+  "total_seconds": 0.1615854580886662,
+  "automatic_test_seconds": 0.035060541005805135,
+  "state": {
+    "version": "tc-test-in-loop-v1",
+    "config_sha256": "eb424c44203ab5856a78ffd5fc35115a1b0bd69940a9e207e11fe7ac65839cf1",
+    "tests_used": 1,
+    "test_seconds": 0.035060541005805135,
+    "probe_calls": 2,
+    "probe_seconds": 0.09903287491761148,
+    "actor_actions": 1,
+    "tested": [
+      "62d14ea94f89117acf94ee1299f62081d18fa76963fcef8bb46eb3be6ea5c506"
+    ],
+    "last_test": {
+      "source_fingerprint": "151bb23e9107a20e494549e55c422ba5643d6f47ba22682a6a638c8e0b62c0a6",
+      "status": "passed",
+      "returncode": 0,
+      "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v"
+    }
+  },
+  "final_source": "def add(a, b):\n    return a + b\n",
+  "wash": {
+    "rubric_version": "trajectory-wash-v1.1",
+    "score": 75.0,
+    "dimension_coverage": 0.5,
+    "feedback_coverage": 1,
+    "dimensions": {
+      "tool_execution": {
+        "score": 1.0,
+        "support": {
+          "actions": 2,
+          "invalid_actions": 0,
+          "unavailable": 0,
+          "timeouts": 0
+        }
+      },
+      "edit_evidence": {
+        "score": null,
+        "support": {
+          "prior_read_supported": 0,
+          "assessable_edits": 0
+        },
+        "limitation": "Lexical prior-read proxy; does not certify task relevance or patch correctness."
+      },
+      "test_feedback": {
+        "score": null,
+        "support": [],
+        "limitation": "Same-command rc0 is not full-suite verification; read/edit is only a response attempt."
+      },
+      "verifiability": {
+        "score": 0.5,
+        "support": {
+          "known_feedback": 2,
+          "actions": 2,
+          "independent_grade_available": false
+        }
+      }
+    },
+    "unknown_dimensions": [
+      "edit_evidence",
+      "test_feedback"
+    ],
+    "semantic_consistency": "unknown",
+    "causal_root_cause": "unknown",
+    "failure_onset": null,
+    "onset_is_causal": false,
+    "diagnostics": [],
+    "action_evidence": [
+      {
+        "event": 0,
+        "message": 2,
+        "origin": "actor",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": true,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "origin": "test_in_loop",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": true,
+        "edit_prior_read_supported": null
+      }
+    ],
+    "event_count": 2,
+    "error_types": [],
+    "content_fingerprint": "eb672f2228998d2f5d764f7cacaa7b188b4474263cec954735d3395a76e52526"
+  },
+  "boundary_reasons": {
+    "source_content_changed": 1
+  },
+  "feedback_max_chars": 0
+}

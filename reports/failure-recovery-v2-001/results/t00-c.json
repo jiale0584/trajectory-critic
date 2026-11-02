@@ -1,0 +1,114 @@
+{
+  "status": "completed",
+  "arm": "C",
+  "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+  "repository": "NodeBB__NodeBB",
+  "reward": 0.0,
+  "summary": {
+    "branch_id": "t00-c",
+    "harbor_job": "tc-failure-recovery-v2-001-t00-c",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_NodeBB__NodeBB-1ea9481a__6gg5e3f",
+    "first_resumed_api_call": 5,
+    "final_api_calls": 24,
+    "incremental_calls": 20,
+    "final_cost": 0.010815288,
+    "incremental_cost": 0.009809406,
+    "first_effective_modification": null,
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 1.137592089,
+    "timing": {
+      "rollout_wall_seconds": 109.3517482499592,
+      "restore_seconds": 1.137592089,
+      "agent_seconds": 54.19355135,
+      "model_seconds": 51.99714394599999,
+      "tool_seconds": 1.3699242809999976,
+      "patch_export_seconds": 0.086882249917835,
+      "sandbox_and_harbor_overhead_seconds": 53.93372256104137,
+      "regrade_wall_seconds": 41.74134345795028,
+      "checkpoint_seconds": 0.7455119159999679,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 109.35051283310167,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 107.708197,
+            "sandbox_create_ready_seconds": 1.862055,
+            "agent_setup_seconds": 0.706589,
+            "agent_execution_seconds": 64.435599,
+            "verifier_seconds": 35.056665,
+            "harbor_unattributed_seconds": 5.647289000000001,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 41.73968775011599,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 39.855682,
+            "sandbox_create_ready_seconds": 1.746489,
+            "agent_setup_seconds": 0.000108,
+            "agent_execution_seconds": 0.289905,
+            "verifier_seconds": 37.467277,
+            "harbor_unattributed_seconds": 0.3519030000000001,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t00-c/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t00-c/instance_NodeBB__NodeBB-1ea9481a__6gg5e3f/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t00-c-regrade",
+  "prefix_matches": true,
+  "tool_calls": 20,
+  "appended_cost": {
+    "model_usd": 0.009809406,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": 0.013996565999999998,
+  "sandbox_reference_cny": 0.009821050961014117,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108716.477505,
+  "finished_at_epoch": 1793108867.5777202,
+  "new_process_events": [
+    {
+      "message": 39,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 2,\n  \"output\": \"\\t\\tnconf.set(\\u0027sessionKey\\u0027, \\u0027express.sid\\u0027);\\n\\t}\\n\\n\\tawait meta.dependencies.check();\\n\\n\\tconst webserver = require(\\u0027../../src/webserver\\u0027);\\n\\tconst sockets = require(\\u0027../../src/socket.io\\u0027);\\n\\tawait sockets.init(webserver.server);\\n\\n\\trequire(\\u0027../../src/notifications\\u0027).startJobs();\\n\\trequire(\\u0027../../src/user\\u0027).startJobs();\\n\\n\\tawait webserver.listen();\\n\\n\\t// Iterate over all of the test suites/contexts\\n\\tthis.test.parent.suites.forEach((suite) =\\u003e {\\n\\t\\t// Attach an afterAll listener that"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "epoch": 1793119017.927842,
+  "torch": "2.6.0+cu124",
+  "transformers": "4.48.3",
+  "peft": "0.14.0",
+  "bitsandbytes": "0.45.2",
+  "cuda": "12.4",
+  "hourly_quote_cny": 2.15,
+  "bridge_stopped_after_all_12_actor_terminal_exports": true
+}

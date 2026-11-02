@@ -1,0 +1,2668 @@
+[
+  {
+    "episode_id": "e000",
+    "task_id": "more-itertools-zero-dev",
+    "decisions": 16,
+    "dispatches": 0,
+    "tools": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "termination": "decision_limit",
+    "final_environment": {
+      "schema": "tc-repository-snapshot-v1",
+      "executor": "tc-repository-file-rpc-v1",
+      "files": {
+        ".gitattributes": {
+          "type": "file",
+          "mode": 420,
+          "size": 81,
+          "sha256": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4"
+        },
+        ".github/ISSUE_TEMPLATE/other-issues.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 88,
+          "sha256": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e"
+        },
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 589,
+          "sha256": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3"
+        },
+        ".github/PULL_REQUEST_TEMPLATE.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 687,
+          "sha256": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4"
+        },
+        ".github/workflows/python-app.yml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1001,
+          "sha256": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5"
+        },
+        ".gitignore": {
+          "type": "file",
+          "mode": 420,
+          "size": 385,
+          "sha256": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0"
+        },
+        ".readthedocs.yaml": {
+          "type": "file",
+          "mode": 420,
+          "size": 200,
+          "sha256": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550"
+        },
+        "LICENSE": {
+          "type": "file",
+          "mode": 420,
+          "size": 1053,
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        },
+        "MANIFEST.in": {
+          "type": "file",
+          "mode": 420,
+          "size": 177,
+          "sha256": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4"
+        },
+        "Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 872,
+          "sha256": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db"
+        },
+        "README.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 41435,
+          "sha256": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f"
+        },
+        "docs/Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 5596,
+          "sha256": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28"
+        },
+        "docs/_static/theme_overrides.css": {
+          "type": "file",
+          "mode": 420,
+          "size": 437,
+          "sha256": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0"
+        },
+        "docs/api.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 7901,
+          "sha256": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8"
+        },
+        "docs/conf.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 9041,
+          "sha256": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08"
+        },
+        "docs/index.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 34,
+          "sha256": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908"
+        },
+        "docs/license.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 646,
+          "sha256": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18"
+        },
+        "docs/make.bat": {
+          "type": "file",
+          "mode": 420,
+          "size": 5112,
+          "sha256": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7"
+        },
+        "docs/requirements.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 24,
+          "sha256": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6"
+        },
+        "docs/testing.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 302,
+          "sha256": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c"
+        },
+        "docs/toctree.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 137,
+          "sha256": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7"
+        },
+        "docs/versions.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 39285,
+          "sha256": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45"
+        },
+        "more_itertools/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 149,
+          "sha256": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b"
+        },
+        "more_itertools/__init__.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 43,
+          "sha256": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0"
+        },
+        "more_itertools/more.py": {
+          "type": "file",
+          "mode": 493,
+          "size": 175087,
+          "sha256": "a05c57c1a0e206e0fb13aa9b205eba86e1af2e1282a3b23bad8ce85afac71098"
+        },
+        "more_itertools/more.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 28838,
+          "sha256": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9"
+        },
+        "more_itertools/py.typed": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "more_itertools/recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 46585,
+          "sha256": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "more_itertools/recipes.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 7020,
+          "sha256": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583"
+        },
+        "pyproject.toml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1572,
+          "sha256": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a"
+        },
+        "requirements/development.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 122,
+          "sha256": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9"
+        },
+        "requirements/packaging.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 58,
+          "sha256": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282"
+        },
+        "requirements/testing.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 14,
+          "sha256": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f"
+        },
+        "requirements/typechecks.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 5,
+          "sha256": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e"
+        },
+        "setup.cfg": {
+          "type": "file",
+          "mode": 420,
+          "size": 601,
+          "sha256": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f"
+        },
+        "tests/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tests/test_more.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 255198,
+          "sha256": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510"
+        },
+        "tests/test_recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 58008,
+          "sha256": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4"
+        },
+        "tox.ini": {
+          "type": "file",
+          "mode": 420,
+          "size": 121,
+          "sha256": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+        }
+      },
+      "files_sha256": {
+        ".gitattributes": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4",
+        ".github/ISSUE_TEMPLATE/other-issues.md": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e",
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3",
+        ".github/PULL_REQUEST_TEMPLATE.md": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4",
+        ".github/workflows/python-app.yml": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5",
+        ".gitignore": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0",
+        ".readthedocs.yaml": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550",
+        "LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "MANIFEST.in": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4",
+        "Makefile": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db",
+        "README.rst": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f",
+        "docs/Makefile": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28",
+        "docs/_static/theme_overrides.css": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0",
+        "docs/api.rst": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8",
+        "docs/conf.py": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08",
+        "docs/index.rst": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908",
+        "docs/license.rst": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18",
+        "docs/make.bat": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7",
+        "docs/requirements.txt": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6",
+        "docs/testing.rst": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c",
+        "docs/toctree.rst": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7",
+        "docs/versions.rst": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45",
+        "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+        "more_itertools/__init__.pyi": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+        "more_itertools/more.py": "a05c57c1a0e206e0fb13aa9b205eba86e1af2e1282a3b23bad8ce85afac71098",
+        "more_itertools/more.pyi": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9",
+        "more_itertools/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c",
+        "more_itertools/recipes.pyi": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583",
+        "pyproject.toml": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a",
+        "requirements/development.txt": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9",
+        "requirements/packaging.txt": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282",
+        "requirements/testing.txt": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f",
+        "requirements/typechecks.txt": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e",
+        "setup.cfg": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f",
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/test_more.py": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510",
+        "tests/test_recipes.py": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4",
+        "tox.ini": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+      },
+      "git_index": null,
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-zero-dev",
+      "visibility": "private",
+      "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+      "task_sha256": "07b1005d11222b073a145e8282002157be660ef229c741d2f057e9177449f5cd",
+      "source_tree_sha256": "0ddb45bf65f16450bdd449e9065ad3cc6f35d672d6ea27f4540f1608cffa99df",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [[\"test_zero (__main__.BoundaryDevelopmentCases.test_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 22, in test_zero\\n  File \\\"/workspace/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [],
+        "errors": [
+          [
+            "test_zero (__main__.BoundaryDevelopmentCases.test_zero)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 22, in test_zero\n  File \"/workspace/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+          ]
+        ],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8,
+      "wall_seconds": 0.524975995067507,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [[\"test_zero (__main__.BoundaryDevelopmentCases.test_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 22, in test_zero\\n  File \\\"/workspace/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "a06e1565b834176192aee798bf07ff015a6110f15b6f99cec868259ab93cdba4",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    },
+    "elapsed_seconds": 40.33031737897545,
+    "generated_tokens": 552,
+    "peak_allocated_bytes": 18311418368,
+    "peak_reserved_bytes": 18446548992
+  },
+  {
+    "episode_id": "e001",
+    "task_id": "more-itertools-zero-dev",
+    "decisions": 16,
+    "dispatches": 8,
+    "tools": [
+      "read_file",
+      null,
+      "read_file",
+      null,
+      "read_file",
+      null,
+      "read_file",
+      null,
+      "read_file",
+      null,
+      "read_file",
+      null,
+      "read_file",
+      null,
+      "read_file",
+      null
+    ],
+    "termination": "decision_limit",
+    "final_environment": {
+      "schema": "tc-repository-snapshot-v1",
+      "executor": "tc-repository-file-rpc-v1",
+      "files": {
+        ".gitattributes": {
+          "type": "file",
+          "mode": 420,
+          "size": 81,
+          "sha256": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4"
+        },
+        ".github/ISSUE_TEMPLATE/other-issues.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 88,
+          "sha256": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e"
+        },
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 589,
+          "sha256": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3"
+        },
+        ".github/PULL_REQUEST_TEMPLATE.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 687,
+          "sha256": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4"
+        },
+        ".github/workflows/python-app.yml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1001,
+          "sha256": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5"
+        },
+        ".gitignore": {
+          "type": "file",
+          "mode": 420,
+          "size": 385,
+          "sha256": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0"
+        },
+        ".readthedocs.yaml": {
+          "type": "file",
+          "mode": 420,
+          "size": 200,
+          "sha256": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550"
+        },
+        "LICENSE": {
+          "type": "file",
+          "mode": 420,
+          "size": 1053,
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        },
+        "MANIFEST.in": {
+          "type": "file",
+          "mode": 420,
+          "size": 177,
+          "sha256": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4"
+        },
+        "Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 872,
+          "sha256": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db"
+        },
+        "README.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 41435,
+          "sha256": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f"
+        },
+        "docs/Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 5596,
+          "sha256": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28"
+        },
+        "docs/_static/theme_overrides.css": {
+          "type": "file",
+          "mode": 420,
+          "size": 437,
+          "sha256": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0"
+        },
+        "docs/api.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 7901,
+          "sha256": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8"
+        },
+        "docs/conf.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 9041,
+          "sha256": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08"
+        },
+        "docs/index.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 34,
+          "sha256": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908"
+        },
+        "docs/license.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 646,
+          "sha256": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18"
+        },
+        "docs/make.bat": {
+          "type": "file",
+          "mode": 420,
+          "size": 5112,
+          "sha256": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7"
+        },
+        "docs/requirements.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 24,
+          "sha256": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6"
+        },
+        "docs/testing.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 302,
+          "sha256": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c"
+        },
+        "docs/toctree.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 137,
+          "sha256": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7"
+        },
+        "docs/versions.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 39285,
+          "sha256": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45"
+        },
+        "more_itertools/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 149,
+          "sha256": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b"
+        },
+        "more_itertools/__init__.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 43,
+          "sha256": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0"
+        },
+        "more_itertools/more.py": {
+          "type": "file",
+          "mode": 493,
+          "size": 175087,
+          "sha256": "a05c57c1a0e206e0fb13aa9b205eba86e1af2e1282a3b23bad8ce85afac71098"
+        },
+        "more_itertools/more.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 28838,
+          "sha256": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9"
+        },
+        "more_itertools/py.typed": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "more_itertools/recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 46585,
+          "sha256": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "more_itertools/recipes.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 7020,
+          "sha256": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583"
+        },
+        "pyproject.toml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1572,
+          "sha256": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a"
+        },
+        "requirements/development.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 122,
+          "sha256": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9"
+        },
+        "requirements/packaging.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 58,
+          "sha256": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282"
+        },
+        "requirements/testing.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 14,
+          "sha256": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f"
+        },
+        "requirements/typechecks.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 5,
+          "sha256": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e"
+        },
+        "setup.cfg": {
+          "type": "file",
+          "mode": 420,
+          "size": 601,
+          "sha256": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f"
+        },
+        "tests/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tests/test_more.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 255198,
+          "sha256": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510"
+        },
+        "tests/test_recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 58008,
+          "sha256": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4"
+        },
+        "tox.ini": {
+          "type": "file",
+          "mode": 420,
+          "size": 121,
+          "sha256": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+        }
+      },
+      "files_sha256": {
+        ".gitattributes": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4",
+        ".github/ISSUE_TEMPLATE/other-issues.md": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e",
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3",
+        ".github/PULL_REQUEST_TEMPLATE.md": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4",
+        ".github/workflows/python-app.yml": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5",
+        ".gitignore": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0",
+        ".readthedocs.yaml": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550",
+        "LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "MANIFEST.in": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4",
+        "Makefile": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db",
+        "README.rst": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f",
+        "docs/Makefile": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28",
+        "docs/_static/theme_overrides.css": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0",
+        "docs/api.rst": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8",
+        "docs/conf.py": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08",
+        "docs/index.rst": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908",
+        "docs/license.rst": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18",
+        "docs/make.bat": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7",
+        "docs/requirements.txt": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6",
+        "docs/testing.rst": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c",
+        "docs/toctree.rst": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7",
+        "docs/versions.rst": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45",
+        "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+        "more_itertools/__init__.pyi": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+        "more_itertools/more.py": "a05c57c1a0e206e0fb13aa9b205eba86e1af2e1282a3b23bad8ce85afac71098",
+        "more_itertools/more.pyi": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9",
+        "more_itertools/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c",
+        "more_itertools/recipes.pyi": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583",
+        "pyproject.toml": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a",
+        "requirements/development.txt": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9",
+        "requirements/packaging.txt": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282",
+        "requirements/testing.txt": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f",
+        "requirements/typechecks.txt": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e",
+        "setup.cfg": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f",
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/test_more.py": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510",
+        "tests/test_recipes.py": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4",
+        "tox.ini": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+      },
+      "git_index": null,
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-zero-dev",
+      "visibility": "private",
+      "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+      "task_sha256": "07b1005d11222b073a145e8282002157be660ef229c741d2f057e9177449f5cd",
+      "source_tree_sha256": "0ddb45bf65f16450bdd449e9065ad3cc6f35d672d6ea27f4540f1608cffa99df",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [[\"test_zero (__main__.BoundaryDevelopmentCases.test_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 22, in test_zero\\n  File \\\"/workspace/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [],
+        "errors": [
+          [
+            "test_zero (__main__.BoundaryDevelopmentCases.test_zero)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 22, in test_zero\n  File \"/workspace/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+          ]
+        ],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8,
+      "wall_seconds": 0.5298229639884084,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [[\"test_zero (__main__.BoundaryDevelopmentCases.test_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 22, in test_zero\\n  File \\\"/workspace/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "a06e1565b834176192aee798bf07ff015a6110f15b6f99cec868259ab93cdba4",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    },
+    "elapsed_seconds": 23.13509259885177,
+    "generated_tokens": 176,
+    "peak_allocated_bytes": 19119620608,
+    "peak_reserved_bytes": 19348324352
+  },
+  {
+    "episode_id": "e002",
+    "task_id": "more-itertools-zero-dev",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "edit_function",
+      "run_tests",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "schema": "tc-repository-snapshot-v1",
+      "executor": "tc-repository-file-rpc-v1",
+      "files": {
+        ".gitattributes": {
+          "type": "file",
+          "mode": 420,
+          "size": 81,
+          "sha256": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4"
+        },
+        ".github/ISSUE_TEMPLATE/other-issues.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 88,
+          "sha256": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e"
+        },
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 589,
+          "sha256": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3"
+        },
+        ".github/PULL_REQUEST_TEMPLATE.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 687,
+          "sha256": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4"
+        },
+        ".github/workflows/python-app.yml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1001,
+          "sha256": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5"
+        },
+        ".gitignore": {
+          "type": "file",
+          "mode": 420,
+          "size": 385,
+          "sha256": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0"
+        },
+        ".readthedocs.yaml": {
+          "type": "file",
+          "mode": 420,
+          "size": 200,
+          "sha256": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550"
+        },
+        "LICENSE": {
+          "type": "file",
+          "mode": 420,
+          "size": 1053,
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        },
+        "MANIFEST.in": {
+          "type": "file",
+          "mode": 420,
+          "size": 177,
+          "sha256": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4"
+        },
+        "Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 872,
+          "sha256": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db"
+        },
+        "README.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 41435,
+          "sha256": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f"
+        },
+        "docs/Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 5596,
+          "sha256": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28"
+        },
+        "docs/_static/theme_overrides.css": {
+          "type": "file",
+          "mode": 420,
+          "size": 437,
+          "sha256": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0"
+        },
+        "docs/api.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 7901,
+          "sha256": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8"
+        },
+        "docs/conf.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 9041,
+          "sha256": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08"
+        },
+        "docs/index.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 34,
+          "sha256": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908"
+        },
+        "docs/license.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 646,
+          "sha256": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18"
+        },
+        "docs/make.bat": {
+          "type": "file",
+          "mode": 420,
+          "size": 5112,
+          "sha256": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7"
+        },
+        "docs/requirements.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 24,
+          "sha256": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6"
+        },
+        "docs/testing.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 302,
+          "sha256": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c"
+        },
+        "docs/toctree.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 137,
+          "sha256": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7"
+        },
+        "docs/versions.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 39285,
+          "sha256": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45"
+        },
+        "more_itertools/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 149,
+          "sha256": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b"
+        },
+        "more_itertools/__init__.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 43,
+          "sha256": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0"
+        },
+        "more_itertools/more.py": {
+          "type": "file",
+          "mode": 493,
+          "size": 175118,
+          "sha256": "97d4df43f8d8b2b321fea73c662c3df521152e39208955a35412ae5489b51b09"
+        },
+        "more_itertools/more.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 28838,
+          "sha256": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9"
+        },
+        "more_itertools/py.typed": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "more_itertools/recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 46585,
+          "sha256": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "more_itertools/recipes.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 7020,
+          "sha256": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583"
+        },
+        "pyproject.toml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1572,
+          "sha256": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a"
+        },
+        "requirements/development.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 122,
+          "sha256": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9"
+        },
+        "requirements/packaging.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 58,
+          "sha256": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282"
+        },
+        "requirements/testing.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 14,
+          "sha256": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f"
+        },
+        "requirements/typechecks.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 5,
+          "sha256": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e"
+        },
+        "setup.cfg": {
+          "type": "file",
+          "mode": 420,
+          "size": 601,
+          "sha256": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f"
+        },
+        "tests/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tests/test_more.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 255198,
+          "sha256": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510"
+        },
+        "tests/test_recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 58008,
+          "sha256": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4"
+        },
+        "tox.ini": {
+          "type": "file",
+          "mode": 420,
+          "size": 121,
+          "sha256": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+        }
+      },
+      "files_sha256": {
+        ".gitattributes": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4",
+        ".github/ISSUE_TEMPLATE/other-issues.md": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e",
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3",
+        ".github/PULL_REQUEST_TEMPLATE.md": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4",
+        ".github/workflows/python-app.yml": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5",
+        ".gitignore": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0",
+        ".readthedocs.yaml": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550",
+        "LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "MANIFEST.in": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4",
+        "Makefile": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db",
+        "README.rst": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f",
+        "docs/Makefile": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28",
+        "docs/_static/theme_overrides.css": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0",
+        "docs/api.rst": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8",
+        "docs/conf.py": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08",
+        "docs/index.rst": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908",
+        "docs/license.rst": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18",
+        "docs/make.bat": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7",
+        "docs/requirements.txt": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6",
+        "docs/testing.rst": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c",
+        "docs/toctree.rst": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7",
+        "docs/versions.rst": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45",
+        "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+        "more_itertools/__init__.pyi": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+        "more_itertools/more.py": "97d4df43f8d8b2b321fea73c662c3df521152e39208955a35412ae5489b51b09",
+        "more_itertools/more.pyi": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9",
+        "more_itertools/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c",
+        "more_itertools/recipes.pyi": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583",
+        "pyproject.toml": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a",
+        "requirements/development.txt": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9",
+        "requirements/packaging.txt": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282",
+        "requirements/testing.txt": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f",
+        "requirements/typechecks.txt": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e",
+        "setup.cfg": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f",
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/test_more.py": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510",
+        "tests/test_recipes.py": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4",
+        "tox.ini": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+      },
+      "git_index": null,
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-zero-dev",
+      "visibility": "private",
+      "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+      "task_sha256": "07b1005d11222b073a145e8282002157be660ef229c741d2f057e9177449f5cd",
+      "source_tree_sha256": "23e28f5841212f62dcb00e9c12ed3e2e2d165a69db1d991dc0ca77f00527fa8a",
+      "independent_copy": true,
+      "returncode": 0,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [],
+        "errors": [],
+        "successful": true
+      },
+      "timeout": false,
+      "timeout_seconds": 8,
+      "wall_seconds": 0.5224113690201193,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "a06e1565b834176192aee798bf07ff015a6110f15b6f99cec868259ab93cdba4",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    },
+    "elapsed_seconds": 20.673563866876066,
+    "generated_tokens": 325,
+    "peak_allocated_bytes": 18129526272,
+    "peak_reserved_bytes": 19348324352
+  },
+  {
+    "episode_id": "e003",
+    "task_id": "more-itertools-zero-dev",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "edit_function",
+      "run_tests",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "schema": "tc-repository-snapshot-v1",
+      "executor": "tc-repository-file-rpc-v1",
+      "files": {
+        ".gitattributes": {
+          "type": "file",
+          "mode": 420,
+          "size": 81,
+          "sha256": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4"
+        },
+        ".github/ISSUE_TEMPLATE/other-issues.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 88,
+          "sha256": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e"
+        },
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 589,
+          "sha256": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3"
+        },
+        ".github/PULL_REQUEST_TEMPLATE.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 687,
+          "sha256": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4"
+        },
+        ".github/workflows/python-app.yml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1001,
+          "sha256": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5"
+        },
+        ".gitignore": {
+          "type": "file",
+          "mode": 420,
+          "size": 385,
+          "sha256": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0"
+        },
+        ".readthedocs.yaml": {
+          "type": "file",
+          "mode": 420,
+          "size": 200,
+          "sha256": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550"
+        },
+        "LICENSE": {
+          "type": "file",
+          "mode": 420,
+          "size": 1053,
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        },
+        "MANIFEST.in": {
+          "type": "file",
+          "mode": 420,
+          "size": 177,
+          "sha256": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4"
+        },
+        "Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 872,
+          "sha256": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db"
+        },
+        "README.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 41435,
+          "sha256": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f"
+        },
+        "docs/Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 5596,
+          "sha256": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28"
+        },
+        "docs/_static/theme_overrides.css": {
+          "type": "file",
+          "mode": 420,
+          "size": 437,
+          "sha256": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0"
+        },
+        "docs/api.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 7901,
+          "sha256": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8"
+        },
+        "docs/conf.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 9041,
+          "sha256": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08"
+        },
+        "docs/index.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 34,
+          "sha256": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908"
+        },
+        "docs/license.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 646,
+          "sha256": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18"
+        },
+        "docs/make.bat": {
+          "type": "file",
+          "mode": 420,
+          "size": 5112,
+          "sha256": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7"
+        },
+        "docs/requirements.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 24,
+          "sha256": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6"
+        },
+        "docs/testing.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 302,
+          "sha256": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c"
+        },
+        "docs/toctree.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 137,
+          "sha256": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7"
+        },
+        "docs/versions.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 39285,
+          "sha256": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45"
+        },
+        "more_itertools/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 149,
+          "sha256": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b"
+        },
+        "more_itertools/__init__.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 43,
+          "sha256": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0"
+        },
+        "more_itertools/more.py": {
+          "type": "file",
+          "mode": 493,
+          "size": 175116,
+          "sha256": "b438cfa33845eb8dafe70b270c2a0ae273d5871e71632914eff8f8591bba2a79"
+        },
+        "more_itertools/more.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 28838,
+          "sha256": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9"
+        },
+        "more_itertools/py.typed": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "more_itertools/recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 46585,
+          "sha256": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "more_itertools/recipes.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 7020,
+          "sha256": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583"
+        },
+        "pyproject.toml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1572,
+          "sha256": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a"
+        },
+        "requirements/development.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 122,
+          "sha256": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9"
+        },
+        "requirements/packaging.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 58,
+          "sha256": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282"
+        },
+        "requirements/testing.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 14,
+          "sha256": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f"
+        },
+        "requirements/typechecks.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 5,
+          "sha256": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e"
+        },
+        "setup.cfg": {
+          "type": "file",
+          "mode": 420,
+          "size": 601,
+          "sha256": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f"
+        },
+        "tests/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tests/test_more.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 255198,
+          "sha256": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510"
+        },
+        "tests/test_recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 58008,
+          "sha256": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4"
+        },
+        "tox.ini": {
+          "type": "file",
+          "mode": 420,
+          "size": 121,
+          "sha256": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+        }
+      },
+      "files_sha256": {
+        ".gitattributes": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4",
+        ".github/ISSUE_TEMPLATE/other-issues.md": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e",
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3",
+        ".github/PULL_REQUEST_TEMPLATE.md": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4",
+        ".github/workflows/python-app.yml": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5",
+        ".gitignore": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0",
+        ".readthedocs.yaml": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550",
+        "LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "MANIFEST.in": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4",
+        "Makefile": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db",
+        "README.rst": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f",
+        "docs/Makefile": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28",
+        "docs/_static/theme_overrides.css": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0",
+        "docs/api.rst": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8",
+        "docs/conf.py": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08",
+        "docs/index.rst": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908",
+        "docs/license.rst": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18",
+        "docs/make.bat": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7",
+        "docs/requirements.txt": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6",
+        "docs/testing.rst": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c",
+        "docs/toctree.rst": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7",
+        "docs/versions.rst": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45",
+        "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+        "more_itertools/__init__.pyi": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+        "more_itertools/more.py": "b438cfa33845eb8dafe70b270c2a0ae273d5871e71632914eff8f8591bba2a79",
+        "more_itertools/more.pyi": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9",
+        "more_itertools/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c",
+        "more_itertools/recipes.pyi": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583",
+        "pyproject.toml": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a",
+        "requirements/development.txt": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9",
+        "requirements/packaging.txt": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282",
+        "requirements/testing.txt": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f",
+        "requirements/typechecks.txt": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e",
+        "setup.cfg": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f",
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/test_more.py": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510",
+        "tests/test_recipes.py": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4",
+        "tox.ini": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+      },
+      "git_index": null,
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-zero-dev",
+      "visibility": "private",
+      "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+      "task_sha256": "07b1005d11222b073a145e8282002157be660ef229c741d2f057e9177449f5cd",
+      "source_tree_sha256": "7fef79e37ff8932e4465f5588809e56d51b4a4967c260fae5a0410d820637ebb",
+      "independent_copy": true,
+      "returncode": 0,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [],
+        "errors": [],
+        "successful": true
+      },
+      "timeout": false,
+      "timeout_seconds": 8,
+      "wall_seconds": 0.5344615490175784,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "a06e1565b834176192aee798bf07ff015a6110f15b6f99cec868259ab93cdba4",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    },
+    "elapsed_seconds": 20.690223610028625,
+    "generated_tokens": 325,
+    "peak_allocated_bytes": 18129526272,
+    "peak_reserved_bytes": 19348324352
+  },
+  {
+    "episode_id": "e004",
+    "task_id": "more-itertools-negative-dev",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "edit_function",
+      "run_tests",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "schema": "tc-repository-snapshot-v1",
+      "executor": "tc-repository-file-rpc-v1",
+      "files": {
+        ".gitattributes": {
+          "type": "file",
+          "mode": 420,
+          "size": 81,
+          "sha256": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4"
+        },
+        ".github/ISSUE_TEMPLATE/other-issues.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 88,
+          "sha256": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e"
+        },
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 589,
+          "sha256": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3"
+        },
+        ".github/PULL_REQUEST_TEMPLATE.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 687,
+          "sha256": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4"
+        },
+        ".github/workflows/python-app.yml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1001,
+          "sha256": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5"
+        },
+        ".gitignore": {
+          "type": "file",
+          "mode": 420,
+          "size": 385,
+          "sha256": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0"
+        },
+        ".readthedocs.yaml": {
+          "type": "file",
+          "mode": 420,
+          "size": 200,
+          "sha256": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550"
+        },
+        "LICENSE": {
+          "type": "file",
+          "mode": 420,
+          "size": 1053,
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        },
+        "MANIFEST.in": {
+          "type": "file",
+          "mode": 420,
+          "size": 177,
+          "sha256": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4"
+        },
+        "Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 872,
+          "sha256": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db"
+        },
+        "README.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 41435,
+          "sha256": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f"
+        },
+        "docs/Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 5596,
+          "sha256": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28"
+        },
+        "docs/_static/theme_overrides.css": {
+          "type": "file",
+          "mode": 420,
+          "size": 437,
+          "sha256": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0"
+        },
+        "docs/api.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 7901,
+          "sha256": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8"
+        },
+        "docs/conf.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 9041,
+          "sha256": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08"
+        },
+        "docs/index.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 34,
+          "sha256": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908"
+        },
+        "docs/license.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 646,
+          "sha256": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18"
+        },
+        "docs/make.bat": {
+          "type": "file",
+          "mode": 420,
+          "size": 5112,
+          "sha256": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7"
+        },
+        "docs/requirements.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 24,
+          "sha256": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6"
+        },
+        "docs/testing.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 302,
+          "sha256": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c"
+        },
+        "docs/toctree.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 137,
+          "sha256": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7"
+        },
+        "docs/versions.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 39285,
+          "sha256": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45"
+        },
+        "more_itertools/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 149,
+          "sha256": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b"
+        },
+        "more_itertools/__init__.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 43,
+          "sha256": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0"
+        },
+        "more_itertools/more.py": {
+          "type": "file",
+          "mode": 493,
+          "size": 175151,
+          "sha256": "af1ef0713635b15ac63b4187f85cb8b62e101f71c75da55a5a89101a0ea48317"
+        },
+        "more_itertools/more.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 28838,
+          "sha256": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9"
+        },
+        "more_itertools/py.typed": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "more_itertools/recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 46585,
+          "sha256": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "more_itertools/recipes.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 7020,
+          "sha256": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583"
+        },
+        "pyproject.toml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1572,
+          "sha256": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a"
+        },
+        "requirements/development.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 122,
+          "sha256": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9"
+        },
+        "requirements/packaging.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 58,
+          "sha256": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282"
+        },
+        "requirements/testing.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 14,
+          "sha256": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f"
+        },
+        "requirements/typechecks.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 5,
+          "sha256": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e"
+        },
+        "setup.cfg": {
+          "type": "file",
+          "mode": 420,
+          "size": 601,
+          "sha256": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f"
+        },
+        "tests/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tests/test_more.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 255198,
+          "sha256": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510"
+        },
+        "tests/test_recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 58008,
+          "sha256": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4"
+        },
+        "tox.ini": {
+          "type": "file",
+          "mode": 420,
+          "size": 121,
+          "sha256": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+        }
+      },
+      "files_sha256": {
+        ".gitattributes": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4",
+        ".github/ISSUE_TEMPLATE/other-issues.md": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e",
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3",
+        ".github/PULL_REQUEST_TEMPLATE.md": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4",
+        ".github/workflows/python-app.yml": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5",
+        ".gitignore": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0",
+        ".readthedocs.yaml": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550",
+        "LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "MANIFEST.in": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4",
+        "Makefile": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db",
+        "README.rst": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f",
+        "docs/Makefile": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28",
+        "docs/_static/theme_overrides.css": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0",
+        "docs/api.rst": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8",
+        "docs/conf.py": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08",
+        "docs/index.rst": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908",
+        "docs/license.rst": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18",
+        "docs/make.bat": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7",
+        "docs/requirements.txt": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6",
+        "docs/testing.rst": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c",
+        "docs/toctree.rst": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7",
+        "docs/versions.rst": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45",
+        "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+        "more_itertools/__init__.pyi": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+        "more_itertools/more.py": "af1ef0713635b15ac63b4187f85cb8b62e101f71c75da55a5a89101a0ea48317",
+        "more_itertools/more.pyi": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9",
+        "more_itertools/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c",
+        "more_itertools/recipes.pyi": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583",
+        "pyproject.toml": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a",
+        "requirements/development.txt": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9",
+        "requirements/packaging.txt": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282",
+        "requirements/testing.txt": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f",
+        "requirements/typechecks.txt": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e",
+        "setup.cfg": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f",
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/test_more.py": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510",
+        "tests/test_recipes.py": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4",
+        "tox.ini": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+      },
+      "git_index": null,
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-negative-dev",
+      "visibility": "private",
+      "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+      "task_sha256": "327f1c85d4a657a20179f3ca927d7ebdcbab771a6fe18b03ee23d0682b7818cc",
+      "source_tree_sha256": "b6a2ee55e5f2cef8823ee9ddccb05a68c8cd32a3c8fb3014d53d3d8a50920c10",
+      "independent_copy": true,
+      "returncode": 0,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [],
+        "errors": [],
+        "successful": true
+      },
+      "timeout": false,
+      "timeout_seconds": 8,
+      "wall_seconds": 0.5234909639693797,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "a06e1565b834176192aee798bf07ff015a6110f15b6f99cec868259ab93cdba4",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    },
+    "elapsed_seconds": 21.41441400279291,
+    "generated_tokens": 334,
+    "peak_allocated_bytes": 18134074368,
+    "peak_reserved_bytes": 19348324352
+  },
+  {
+    "episode_id": "e005",
+    "task_id": "more-itertools-negative-dev",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "edit_function",
+      "run_tests",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "schema": "tc-repository-snapshot-v1",
+      "executor": "tc-repository-file-rpc-v1",
+      "files": {
+        ".gitattributes": {
+          "type": "file",
+          "mode": 420,
+          "size": 81,
+          "sha256": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4"
+        },
+        ".github/ISSUE_TEMPLATE/other-issues.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 88,
+          "sha256": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e"
+        },
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 589,
+          "sha256": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3"
+        },
+        ".github/PULL_REQUEST_TEMPLATE.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 687,
+          "sha256": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4"
+        },
+        ".github/workflows/python-app.yml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1001,
+          "sha256": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5"
+        },
+        ".gitignore": {
+          "type": "file",
+          "mode": 420,
+          "size": 385,
+          "sha256": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0"
+        },
+        ".readthedocs.yaml": {
+          "type": "file",
+          "mode": 420,
+          "size": 200,
+          "sha256": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550"
+        },
+        "LICENSE": {
+          "type": "file",
+          "mode": 420,
+          "size": 1053,
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        },
+        "MANIFEST.in": {
+          "type": "file",
+          "mode": 420,
+          "size": 177,
+          "sha256": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4"
+        },
+        "Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 872,
+          "sha256": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db"
+        },
+        "README.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 41435,
+          "sha256": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f"
+        },
+        "docs/Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 5596,
+          "sha256": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28"
+        },
+        "docs/_static/theme_overrides.css": {
+          "type": "file",
+          "mode": 420,
+          "size": 437,
+          "sha256": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0"
+        },
+        "docs/api.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 7901,
+          "sha256": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8"
+        },
+        "docs/conf.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 9041,
+          "sha256": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08"
+        },
+        "docs/index.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 34,
+          "sha256": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908"
+        },
+        "docs/license.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 646,
+          "sha256": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18"
+        },
+        "docs/make.bat": {
+          "type": "file",
+          "mode": 420,
+          "size": 5112,
+          "sha256": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7"
+        },
+        "docs/requirements.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 24,
+          "sha256": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6"
+        },
+        "docs/testing.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 302,
+          "sha256": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c"
+        },
+        "docs/toctree.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 137,
+          "sha256": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7"
+        },
+        "docs/versions.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 39285,
+          "sha256": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45"
+        },
+        "more_itertools/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 149,
+          "sha256": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b"
+        },
+        "more_itertools/__init__.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 43,
+          "sha256": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0"
+        },
+        "more_itertools/more.py": {
+          "type": "file",
+          "mode": 493,
+          "size": 175151,
+          "sha256": "af1ef0713635b15ac63b4187f85cb8b62e101f71c75da55a5a89101a0ea48317"
+        },
+        "more_itertools/more.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 28838,
+          "sha256": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9"
+        },
+        "more_itertools/py.typed": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "more_itertools/recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 46585,
+          "sha256": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "more_itertools/recipes.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 7020,
+          "sha256": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583"
+        },
+        "pyproject.toml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1572,
+          "sha256": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a"
+        },
+        "requirements/development.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 122,
+          "sha256": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9"
+        },
+        "requirements/packaging.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 58,
+          "sha256": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282"
+        },
+        "requirements/testing.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 14,
+          "sha256": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f"
+        },
+        "requirements/typechecks.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 5,
+          "sha256": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e"
+        },
+        "setup.cfg": {
+          "type": "file",
+          "mode": 420,
+          "size": 601,
+          "sha256": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f"
+        },
+        "tests/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tests/test_more.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 255198,
+          "sha256": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510"
+        },
+        "tests/test_recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 58008,
+          "sha256": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4"
+        },
+        "tox.ini": {
+          "type": "file",
+          "mode": 420,
+          "size": 121,
+          "sha256": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+        }
+      },
+      "files_sha256": {
+        ".gitattributes": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4",
+        ".github/ISSUE_TEMPLATE/other-issues.md": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e",
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3",
+        ".github/PULL_REQUEST_TEMPLATE.md": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4",
+        ".github/workflows/python-app.yml": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5",
+        ".gitignore": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0",
+        ".readthedocs.yaml": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550",
+        "LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "MANIFEST.in": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4",
+        "Makefile": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db",
+        "README.rst": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f",
+        "docs/Makefile": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28",
+        "docs/_static/theme_overrides.css": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0",
+        "docs/api.rst": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8",
+        "docs/conf.py": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08",
+        "docs/index.rst": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908",
+        "docs/license.rst": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18",
+        "docs/make.bat": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7",
+        "docs/requirements.txt": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6",
+        "docs/testing.rst": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c",
+        "docs/toctree.rst": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7",
+        "docs/versions.rst": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45",
+        "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+        "more_itertools/__init__.pyi": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+        "more_itertools/more.py": "af1ef0713635b15ac63b4187f85cb8b62e101f71c75da55a5a89101a0ea48317",
+        "more_itertools/more.pyi": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9",
+        "more_itertools/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c",
+        "more_itertools/recipes.pyi": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583",
+        "pyproject.toml": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a",
+        "requirements/development.txt": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9",
+        "requirements/packaging.txt": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282",
+        "requirements/testing.txt": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f",
+        "requirements/typechecks.txt": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e",
+        "setup.cfg": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f",
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/test_more.py": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510",
+        "tests/test_recipes.py": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4",
+        "tox.ini": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+      },
+      "git_index": null,
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-negative-dev",
+      "visibility": "private",
+      "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+      "task_sha256": "327f1c85d4a657a20179f3ca927d7ebdcbab771a6fe18b03ee23d0682b7818cc",
+      "source_tree_sha256": "b6a2ee55e5f2cef8823ee9ddccb05a68c8cd32a3c8fb3014d53d3d8a50920c10",
+      "independent_copy": true,
+      "returncode": 0,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [],
+        "errors": [],
+        "successful": true
+      },
+      "timeout": false,
+      "timeout_seconds": 8,
+      "wall_seconds": 0.5292830569669604,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "a06e1565b834176192aee798bf07ff015a6110f15b6f99cec868259ab93cdba4",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    },
+    "elapsed_seconds": 21.249060306930915,
+    "generated_tokens": 334,
+    "peak_allocated_bytes": 18134074368,
+    "peak_reserved_bytes": 19348324352
+  },
+  {
+    "episode_id": "e006",
+    "task_id": "more-itertools-negative-dev",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "edit_function",
+      "run_tests",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "schema": "tc-repository-snapshot-v1",
+      "executor": "tc-repository-file-rpc-v1",
+      "files": {
+        ".gitattributes": {
+          "type": "file",
+          "mode": 420,
+          "size": 81,
+          "sha256": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4"
+        },
+        ".github/ISSUE_TEMPLATE/other-issues.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 88,
+          "sha256": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e"
+        },
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 589,
+          "sha256": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3"
+        },
+        ".github/PULL_REQUEST_TEMPLATE.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 687,
+          "sha256": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4"
+        },
+        ".github/workflows/python-app.yml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1001,
+          "sha256": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5"
+        },
+        ".gitignore": {
+          "type": "file",
+          "mode": 420,
+          "size": 385,
+          "sha256": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0"
+        },
+        ".readthedocs.yaml": {
+          "type": "file",
+          "mode": 420,
+          "size": 200,
+          "sha256": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550"
+        },
+        "LICENSE": {
+          "type": "file",
+          "mode": 420,
+          "size": 1053,
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        },
+        "MANIFEST.in": {
+          "type": "file",
+          "mode": 420,
+          "size": 177,
+          "sha256": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4"
+        },
+        "Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 872,
+          "sha256": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db"
+        },
+        "README.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 41435,
+          "sha256": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f"
+        },
+        "docs/Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 5596,
+          "sha256": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28"
+        },
+        "docs/_static/theme_overrides.css": {
+          "type": "file",
+          "mode": 420,
+          "size": 437,
+          "sha256": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0"
+        },
+        "docs/api.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 7901,
+          "sha256": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8"
+        },
+        "docs/conf.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 9041,
+          "sha256": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08"
+        },
+        "docs/index.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 34,
+          "sha256": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908"
+        },
+        "docs/license.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 646,
+          "sha256": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18"
+        },
+        "docs/make.bat": {
+          "type": "file",
+          "mode": 420,
+          "size": 5112,
+          "sha256": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7"
+        },
+        "docs/requirements.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 24,
+          "sha256": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6"
+        },
+        "docs/testing.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 302,
+          "sha256": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c"
+        },
+        "docs/toctree.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 137,
+          "sha256": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7"
+        },
+        "docs/versions.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 39285,
+          "sha256": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45"
+        },
+        "more_itertools/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 149,
+          "sha256": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b"
+        },
+        "more_itertools/__init__.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 43,
+          "sha256": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0"
+        },
+        "more_itertools/more.py": {
+          "type": "file",
+          "mode": 493,
+          "size": 175151,
+          "sha256": "af1ef0713635b15ac63b4187f85cb8b62e101f71c75da55a5a89101a0ea48317"
+        },
+        "more_itertools/more.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 28838,
+          "sha256": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9"
+        },
+        "more_itertools/py.typed": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "more_itertools/recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 46585,
+          "sha256": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "more_itertools/recipes.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 7020,
+          "sha256": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583"
+        },
+        "pyproject.toml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1572,
+          "sha256": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a"
+        },
+        "requirements/development.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 122,
+          "sha256": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9"
+        },
+        "requirements/packaging.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 58,
+          "sha256": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282"
+        },
+        "requirements/testing.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 14,
+          "sha256": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f"
+        },
+        "requirements/typechecks.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 5,
+          "sha256": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e"
+        },
+        "setup.cfg": {
+          "type": "file",
+          "mode": 420,
+          "size": 601,
+          "sha256": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f"
+        },
+        "tests/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tests/test_more.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 255198,
+          "sha256": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510"
+        },
+        "tests/test_recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 58008,
+          "sha256": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4"
+        },
+        "tox.ini": {
+          "type": "file",
+          "mode": 420,
+          "size": 121,
+          "sha256": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+        }
+      },
+      "files_sha256": {
+        ".gitattributes": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4",
+        ".github/ISSUE_TEMPLATE/other-issues.md": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e",
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3",
+        ".github/PULL_REQUEST_TEMPLATE.md": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4",
+        ".github/workflows/python-app.yml": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5",
+        ".gitignore": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0",
+        ".readthedocs.yaml": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550",
+        "LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "MANIFEST.in": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4",
+        "Makefile": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db",
+        "README.rst": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f",
+        "docs/Makefile": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28",
+        "docs/_static/theme_overrides.css": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0",
+        "docs/api.rst": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8",
+        "docs/conf.py": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08",
+        "docs/index.rst": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908",
+        "docs/license.rst": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18",
+        "docs/make.bat": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7",
+        "docs/requirements.txt": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6",
+        "docs/testing.rst": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c",
+        "docs/toctree.rst": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7",
+        "docs/versions.rst": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45",
+        "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+        "more_itertools/__init__.pyi": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+        "more_itertools/more.py": "af1ef0713635b15ac63b4187f85cb8b62e101f71c75da55a5a89101a0ea48317",
+        "more_itertools/more.pyi": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9",
+        "more_itertools/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c",
+        "more_itertools/recipes.pyi": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583",
+        "pyproject.toml": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a",
+        "requirements/development.txt": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9",
+        "requirements/packaging.txt": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282",
+        "requirements/testing.txt": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f",
+        "requirements/typechecks.txt": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e",
+        "setup.cfg": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f",
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/test_more.py": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510",
+        "tests/test_recipes.py": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4",
+        "tox.ini": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+      },
+      "git_index": null,
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-negative-dev",
+      "visibility": "private",
+      "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+      "task_sha256": "327f1c85d4a657a20179f3ca927d7ebdcbab771a6fe18b03ee23d0682b7818cc",
+      "source_tree_sha256": "b6a2ee55e5f2cef8823ee9ddccb05a68c8cd32a3c8fb3014d53d3d8a50920c10",
+      "independent_copy": true,
+      "returncode": 0,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [],
+        "errors": [],
+        "successful": true
+      },
+      "timeout": false,
+      "timeout_seconds": 8,
+      "wall_seconds": 0.4721668011043221,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "a06e1565b834176192aee798bf07ff015a6110f15b6f99cec868259ab93cdba4",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    },
+    "elapsed_seconds": 21.40998275997117,
+    "generated_tokens": 338,
+    "peak_allocated_bytes": 18135286784,
+    "peak_reserved_bytes": 19348324352
+  },
+  {
+    "episode_id": "e007",
+    "task_id": "more-itertools-negative-dev",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "edit_function",
+      "run_tests",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "schema": "tc-repository-snapshot-v1",
+      "executor": "tc-repository-file-rpc-v1",
+      "files": {
+        ".gitattributes": {
+          "type": "file",
+          "mode": 420,
+          "size": 81,
+          "sha256": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4"
+        },
+        ".github/ISSUE_TEMPLATE/other-issues.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 88,
+          "sha256": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e"
+        },
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 589,
+          "sha256": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3"
+        },
+        ".github/PULL_REQUEST_TEMPLATE.md": {
+          "type": "file",
+          "mode": 420,
+          "size": 687,
+          "sha256": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4"
+        },
+        ".github/workflows/python-app.yml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1001,
+          "sha256": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5"
+        },
+        ".gitignore": {
+          "type": "file",
+          "mode": 420,
+          "size": 385,
+          "sha256": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0"
+        },
+        ".readthedocs.yaml": {
+          "type": "file",
+          "mode": 420,
+          "size": 200,
+          "sha256": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550"
+        },
+        "LICENSE": {
+          "type": "file",
+          "mode": 420,
+          "size": 1053,
+          "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+        },
+        "MANIFEST.in": {
+          "type": "file",
+          "mode": 420,
+          "size": 177,
+          "sha256": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4"
+        },
+        "Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 872,
+          "sha256": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db"
+        },
+        "README.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 41435,
+          "sha256": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f"
+        },
+        "docs/Makefile": {
+          "type": "file",
+          "mode": 420,
+          "size": 5596,
+          "sha256": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28"
+        },
+        "docs/_static/theme_overrides.css": {
+          "type": "file",
+          "mode": 420,
+          "size": 437,
+          "sha256": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0"
+        },
+        "docs/api.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 7901,
+          "sha256": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8"
+        },
+        "docs/conf.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 9041,
+          "sha256": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08"
+        },
+        "docs/index.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 34,
+          "sha256": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908"
+        },
+        "docs/license.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 646,
+          "sha256": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18"
+        },
+        "docs/make.bat": {
+          "type": "file",
+          "mode": 420,
+          "size": 5112,
+          "sha256": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7"
+        },
+        "docs/requirements.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 24,
+          "sha256": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6"
+        },
+        "docs/testing.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 302,
+          "sha256": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c"
+        },
+        "docs/toctree.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 137,
+          "sha256": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7"
+        },
+        "docs/versions.rst": {
+          "type": "file",
+          "mode": 420,
+          "size": 39285,
+          "sha256": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45"
+        },
+        "more_itertools/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 149,
+          "sha256": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b"
+        },
+        "more_itertools/__init__.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 43,
+          "sha256": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0"
+        },
+        "more_itertools/more.py": {
+          "type": "file",
+          "mode": 493,
+          "size": 175151,
+          "sha256": "af1ef0713635b15ac63b4187f85cb8b62e101f71c75da55a5a89101a0ea48317"
+        },
+        "more_itertools/more.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 28838,
+          "sha256": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9"
+        },
+        "more_itertools/py.typed": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "more_itertools/recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 46585,
+          "sha256": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c"
+        },
+        "more_itertools/recipes.pyi": {
+          "type": "file",
+          "mode": 420,
+          "size": 7020,
+          "sha256": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583"
+        },
+        "pyproject.toml": {
+          "type": "file",
+          "mode": 420,
+          "size": 1572,
+          "sha256": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a"
+        },
+        "requirements/development.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 122,
+          "sha256": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9"
+        },
+        "requirements/packaging.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 58,
+          "sha256": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282"
+        },
+        "requirements/testing.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 14,
+          "sha256": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f"
+        },
+        "requirements/typechecks.txt": {
+          "type": "file",
+          "mode": 420,
+          "size": 5,
+          "sha256": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e"
+        },
+        "setup.cfg": {
+          "type": "file",
+          "mode": 420,
+          "size": 601,
+          "sha256": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f"
+        },
+        "tests/__init__.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tests/test_more.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 255198,
+          "sha256": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510"
+        },
+        "tests/test_recipes.py": {
+          "type": "file",
+          "mode": 420,
+          "size": 58008,
+          "sha256": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4"
+        },
+        "tox.ini": {
+          "type": "file",
+          "mode": 420,
+          "size": 121,
+          "sha256": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+        }
+      },
+      "files_sha256": {
+        ".gitattributes": "8e0056260cb5f4479f0ab03770e7b8d43e3403462a12d665641ff5b99e3d6de4",
+        ".github/ISSUE_TEMPLATE/other-issues.md": "e21f2c602f76e451b79a728e394e5195ada112c0555ded517f5f758d5009f41e",
+        ".github/ISSUE_TEMPLATE/propose-a-new-itertool.md": "6f0f79660cbd5ef98afe03f80e4c281e5016e71ec4d65aed68b3cbe4009a78d3",
+        ".github/PULL_REQUEST_TEMPLATE.md": "8b82e360cd409afddd1f7f08a240f5c4f40e2e9f8d807f275efe7f33eb446ef4",
+        ".github/workflows/python-app.yml": "4ea7e8a67a75000bfdfc5c46a91f78cde96f5b0ef21d13ef504a124cce3578e5",
+        ".gitignore": "961f3588d7b5752df4ed52e61ab79e4046989268edf29462d89f2c0e143041d0",
+        ".readthedocs.yaml": "ccd84b50bf3b8792d7eeb2500470e0c3d0ead95c12fbca11bead3ae5ad01b550",
+        "LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+        "MANIFEST.in": "6994da7bced1d690bd5175528fdd79df0185c269c7b1dde739f719254d4e70d4",
+        "Makefile": "fd825cb050af1d7399fb28257b3591baf5d14f8ddd94d4d0bbcbc777690305db",
+        "README.rst": "6a5dad4de3ffc03544d72a70cc876e15565b250231557b566f967965d4dd1c5f",
+        "docs/Makefile": "95f4fa50d01692b423c545d9fad53fc977ce116433c67f627d003fc441486a28",
+        "docs/_static/theme_overrides.css": "b78b73585650d7960a0552c33c2d3220fd65217e8223c7701f35f1f778b1f6b0",
+        "docs/api.rst": "3136e73b774d9c33b15136e68ec9f40129a7153310d8f6296c3c3d198af9d1a8",
+        "docs/conf.py": "2d0c0ec85ded2644cd2f6b48997aa722c7f5e729c398ccc0163b6be3c7819c08",
+        "docs/index.rst": "9c4321710f0df7cb20f9a4f5d598e86309a82224fc166eb25b9b3fafebe85908",
+        "docs/license.rst": "f4a8d4c0f47ec36904fba4fb1f7be3fcaa045cc3fdd4766200ba755d892f0d18",
+        "docs/make.bat": "1e37476b6c285fb58fae433c13361f82f1720e43fcb499b42b9c718a7ae1d5d7",
+        "docs/requirements.txt": "7d9f9b3c25e96ddc47c2680ba57563df6a1ac3496bb6a2e5f9cfb01c76bff4c6",
+        "docs/testing.rst": "d6bce97abf158183c0f853a64b68b170a567474331f02b20bcd9797ae6f8a80c",
+        "docs/toctree.rst": "278cb4e971ef7920c9fff534c75eb847fd7ae2ee424e70347d1cef2fce367cd7",
+        "docs/versions.rst": "43ebc067602bfa7c81363d9d726be8b40c159eb3dee43004e0d50ab7ce994a45",
+        "more_itertools/__init__.py": "19cb2d318e8d45eb7d56136a55f1452c9469d21597571c31d752aa8232a2c07b",
+        "more_itertools/__init__.pyi": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+        "more_itertools/more.py": "af1ef0713635b15ac63b4187f85cb8b62e101f71c75da55a5a89101a0ea48317",
+        "more_itertools/more.pyi": "68a80754717728996043ad56500342dc06b07a4c0bf99051ab3200aca95a79c9",
+        "more_itertools/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "more_itertools/recipes.py": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c",
+        "more_itertools/recipes.pyi": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583",
+        "pyproject.toml": "cf131f8e1bffabdfdfc9f610ae08da753ed111c460188b5c221697bc0f526b4a",
+        "requirements/development.txt": "ea11594e2c832b2e83248bbb1626b61a42805b87dbcbcfe5fa8a20de5b71dcb9",
+        "requirements/packaging.txt": "6215d3e6c190b4f8e7c76fb03ae579b2419cea3a3ad742c4e52510ccd86e0282",
+        "requirements/testing.txt": "cd26741c111c100de91fa68c6e9ba865348645da9b70c0b6672ff0f17f87ec6f",
+        "requirements/typechecks.txt": "33eff4300845d30859eace31f902fc365134650e4521b5c9cd299db7d426133e",
+        "setup.cfg": "309de2d8409ea9c61b8cd1509a70ef7727184a549f8bd86562fd7ff8ff74b67f",
+        "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/test_more.py": "38047ab828e629e51312340084f1a2f6ee07505e037c54a4651ed05606724510",
+        "tests/test_recipes.py": "3bd29d44e99492ea8d720593fa0778b35edd933321de18dc6ebf8f24192a6dc4",
+        "tox.ini": "fc9173081557ba89093d617b5e082bd9cf278717dbf3e8cb8d50bf571aa1e9d2"
+      },
+      "git_index": null,
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-negative-dev",
+      "visibility": "private",
+      "harness_sha256": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+      "task_sha256": "327f1c85d4a657a20179f3ca927d7ebdcbab771a6fe18b03ee23d0682b7818cc",
+      "source_tree_sha256": "b6a2ee55e5f2cef8823ee9ddccb05a68c8cd32a3c8fb3014d53d3d8a50920c10",
+      "independent_copy": true,
+      "returncode": 0,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [],
+        "errors": [],
+        "successful": true
+      },
+      "timeout": false,
+      "timeout_seconds": 8,
+      "wall_seconds": 0.5200418177992105,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [], \"errors\": [], \"successful\": true}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "a06e1565b834176192aee798bf07ff015a6110f15b6f99cec868259ab93cdba4",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    },
+    "elapsed_seconds": 21.373302610823885,
+    "generated_tokens": 338,
+    "peak_allocated_bytes": 18135286784,
+    "peak_reserved_bytes": 19348324352
+  }
+]

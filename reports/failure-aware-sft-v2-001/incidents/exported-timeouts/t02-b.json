@@ -1,0 +1,9 @@
+{
+  "status": "blocked",
+  "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+  "arm": "B",
+  "reward": null,
+  "error_type": "ContinuationFailure",
+  "error": "Continuation phase result is missing budget state",
+  "seconds": 1517.1279859542847
+}

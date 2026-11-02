@@ -1,0 +1,99 @@
+{
+  "status": "completed",
+  "arm": "A",
+  "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "repository": "ansible__ansible",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t01-a",
+    "harbor_job": "tc-failure-recovery-v2-001-t01-a",
+    "incremental_calls": 18,
+    "incremental_cost": 0.009739134,
+    "regrade_reward": 1.0,
+    "termination_reason": "Submitted",
+    "restore_seconds": null,
+    "patch_sha256": "5b82146f4c15e9ef143475c42ad0aa24261901a6a7574509d630011d64686b20",
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/roots/t01-a/root.json",
+    "regrade_only_retry": true,
+    "timing": {
+      "rollout_wall_seconds": 119.21896041696891,
+      "regrade_wall_seconds": 71.494419,
+      "regrade_timing_kind": "sum of both observed trial wall durations; includes duplicate overhead, excludes unobserved host gaps"
+    }
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t01-a/instance_ansible__ansible-106909__CLD4uYF/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/regrade-views/t01-a-1",
+  "prefix_matches": true,
+  "tool_calls": 18,
+  "appended_cost": {
+    "model_usd": 0.009739134,
+    "model_calls": 18,
+    "usage": {}
+  },
+  "end_to_end_model_usd": 0.019515246,
+  "sandbox_reference_cny": 0.012396369662102981,
+  "sandbox_cost_kind": "reference estimate; both duplicate regrades included, not invoice",
+  "reconciliation": {
+    "no_new_model_calls": true,
+    "no_new_regrade_calls": true,
+    "views": [
+      "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/regrade-views/t01-a-1"
+    ],
+    "validated_rewards": [
+      1.0
+    ],
+    "incomplete_trials": [
+      {
+        "trial": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t01-a-regrade/instance_ansible__ansible-106909__gQJPube",
+        "reason": "missing replay artifact",
+        "unvalidated_reward": "1"
+      }
+    ],
+    "selected": "earliest started complete replay + scored trial, independent of reward"
+  },
+  "new_process_events": [
+    {
+      "message": 12,
+      "kind": "test_command"
+    },
+    {
+      "message": 16,
+      "kind": "test_command"
+    },
+    {
+      "message": 16,
+      "kind": "edit_command"
+    },
+    {
+      "message": 19,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"Traceback (most recent call last):\\n  File \\\"\\u003cstdin\\u003e\\\", line 43, in \\u003cmodule\\u003e\\nAssertionError\\n\"\n}"
+    },
+    {
+      "message": 22,
+      "kind": "edit_command"
+    },
+    {
+      "message": 24,
+      "kind": "edit_command"
+    },
+    {
+      "message": 30,
+      "kind": "test_command"
+    },
+    {
+      "message": 34,
+      "kind": "test_command"
+    },
+    {
+      "message": 34,
+      "kind": "edit_command"
+    },
+    {
+      "message": 37,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"action was not executed\"\n}"
+    }
+  ],
+  "finished_at_epoch": 1793109117.7638872
+}

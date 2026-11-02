@@ -1,0 +1,7 @@
+{
+  "gradient_l2": 0.0,
+  "parameter_layout_sha256": "e3c11a08b62de3f19a1ee49b6dfc4301145f7389a32b1f1276bc78fbc40e8499",
+  "categories": {},
+  "per_step": {},
+  "stage": "unclipped_gradient_before_optimizer_step"
+}

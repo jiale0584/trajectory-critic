@@ -1,0 +1,108 @@
+{
+  "status": "completed",
+  "arm": "B",
+  "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+  "repository": "internetarchive__openlibrary",
+  "reward": 0.0,
+  "summary": {
+    "branch_id": "t06-b",
+    "harbor_job": "tc-failure-recovery-v2-001-t06-b",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_internetarchive__openli__ZFGtkvs",
+    "first_resumed_api_call": 2,
+    "final_api_calls": 21,
+    "incremental_calls": 20,
+    "final_cost": 0.009566837999999998,
+    "incremental_cost": 0.009469343999999998,
+    "first_effective_modification": null,
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 0.858759461,
+    "timing": {
+      "rollout_wall_seconds": 75.58666362497024,
+      "restore_seconds": 0.858759461,
+      "agent_seconds": 51.870484663999996,
+      "model_seconds": 44.84717505199998,
+      "tool_seconds": 6.420363710999993,
+      "patch_export_seconds": 0.06637208303436637,
+      "sandbox_and_harbor_overhead_seconds": 22.791047416935875,
+      "regrade_wall_seconds": 13.647643917007372,
+      "checkpoint_seconds": 0.5354906509999999,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 75.58602529182099,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 73.808253,
+            "sandbox_create_ready_seconds": 1.736223,
+            "agent_setup_seconds": 0.718514,
+            "agent_execution_seconds": 61.69317,
+            "verifier_seconds": 3.317118,
+            "harbor_unattributed_seconds": 6.343227999999996,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 13.646574374986812,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 11.641726,
+            "sandbox_create_ready_seconds": 1.660879,
+            "agent_setup_seconds": 6.2e-05,
+            "agent_execution_seconds": 0.261754,
+            "verifier_seconds": 9.472117,
+            "harbor_unattributed_seconds": 0.2469140000000003,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t06-b/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t06-b/instance_internetarchive__openli__ZFGtkvs/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t06-b-regrade",
+  "prefix_matches": true,
+  "tool_calls": 20,
+  "appended_cost": {
+    "model_usd": 0.009469343999999998,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.0058002299902285455,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108710.015203,
+  "finished_at_epoch": 1793108799.258014,
+  "new_process_events": []
+}

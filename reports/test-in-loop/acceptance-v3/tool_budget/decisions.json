@@ -1,0 +1,8 @@
+[
+  {
+    "turn": 0,
+    "feedback_received": null,
+    "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'",
+    "context_chars": 100
+  }
+]

@@ -1,0 +1,895 @@
+{
+  "arms": {
+    "A": {
+      "planned_tasks": 8,
+      "completed": 8,
+      "successes": 4,
+      "blocked": 0,
+      "input_tokens": 3968049,
+      "output_tokens": 69900,
+      "cached_tokens": 3681536,
+      "model_calls": 156,
+      "tool_calls": 178,
+      "appended_model_usd": 0.09596155799999999,
+      "end_to_end_model_usd": 0.15834584999999998,
+      "end_to_end_cost_missing": 0,
+      "sandbox_reference_cny": 0.1637586623860975,
+      "blocked_paid_usage": [],
+      "success_rate_valid": 0.5,
+      "unexecuted": 0,
+      "end_to_end_input_tokens": 5591241,
+      "end_to_end_output_tokens": 102909,
+      "confirmed_success_per_admission": 0.5,
+      "all_attempts_observed_model_usd": 0.09596155799999999,
+      "all_attempts_observed_calls": 156,
+      "all_attempts_tool_calls": 178,
+      "all_attempts_sandbox_reference_cny": 0.1637586623860975,
+      "all_attempts_observed_input_tokens": 3968049,
+      "all_attempts_observed_output_tokens": 69900,
+      "all_attempts_end_to_end_model_usd": 0.15834584999999998
+    },
+    "B": {
+      "planned_tasks": 8,
+      "completed": 7,
+      "successes": 4,
+      "blocked": 1,
+      "input_tokens": 3722805,
+      "output_tokens": 64465,
+      "cached_tokens": 3463808,
+      "model_calls": 135,
+      "tool_calls": 166,
+      "appended_model_usd": 0.08791997399999998,
+      "end_to_end_model_usd": 0.13855394399999998,
+      "end_to_end_cost_missing": 0,
+      "sandbox_reference_cny": 0.11398504846905244,
+      "blocked_paid_usage": [
+        {
+          "calls": 17,
+          "model_usd": 0.01313025,
+          "tokens": {
+            "input_tokens": 608871,
+            "cached_tokens": 576000,
+            "output_tokens": 10786
+          },
+          "tool_calls": 24,
+          "end_to_end_model_usd": 0.024880572,
+          "evidence": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/agent_state.json",
+          "evidence_sha256": "f5dffb0e63d99601b6f732f9cef54717ae208c82581a87844226edb1e1b1d1d6",
+          "scope": "observed model-response cost; repository snapshot incomplete; no terminal grade",
+          "sandbox_reference_cny": 0.11019651801228525
+        }
+      ],
+      "success_rate_valid": 0.5714285714285714,
+      "unexecuted": 0,
+      "end_to_end_input_tokens": 4920118,
+      "end_to_end_output_tokens": 90029,
+      "confirmed_success_per_admission": 0.5,
+      "all_attempts_observed_model_usd": 0.10105022399999998,
+      "all_attempts_observed_calls": 152,
+      "all_attempts_tool_calls": 190,
+      "all_attempts_sandbox_reference_cny": 0.2241815664813377,
+      "all_attempts_observed_input_tokens": 4331676,
+      "all_attempts_observed_output_tokens": 75251,
+      "all_attempts_end_to_end_model_usd": 0.16343451599999997
+    },
+    "C": {
+      "planned_tasks": 8,
+      "completed": 8,
+      "successes": 5,
+      "blocked": 0,
+      "input_tokens": 5183938,
+      "output_tokens": 92202,
+      "cached_tokens": 4886016,
+      "model_calls": 160,
+      "tool_calls": 227,
+      "appended_model_usd": 0.11466754800000001,
+      "end_to_end_model_usd": 0.17705184,
+      "end_to_end_cost_missing": 0,
+      "sandbox_reference_cny": 0.15385151561524954,
+      "blocked_paid_usage": [],
+      "success_rate_valid": 0.625,
+      "unexecuted": 0,
+      "end_to_end_input_tokens": 6807130,
+      "end_to_end_output_tokens": 125211,
+      "confirmed_success_per_admission": 0.625,
+      "all_attempts_observed_model_usd": 0.11466754800000001,
+      "all_attempts_observed_calls": 160,
+      "all_attempts_tool_calls": 227,
+      "all_attempts_sandbox_reference_cny": 0.15385151561524954,
+      "all_attempts_observed_input_tokens": 5183938,
+      "all_attempts_observed_output_tokens": 92202,
+      "all_attempts_end_to_end_model_usd": 0.17705184
+    }
+  },
+  "records": [
+    {
+      "id": "t00-a",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "repository": "NodeBB__NodeBB",
+      "arm": "A",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 515942,
+        "cached_tokens": 472064,
+        "output_tokens": 4542
+      },
+      "original_failure_tokens": {
+        "input_tokens": 166648,
+        "cached_tokens": 149120,
+        "output_tokens": 1851
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 682590,
+        "cached_tokens": 621184,
+        "output_tokens": 6393
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.010723092,
+      "end_to_end_model_usd": 0.014910251999999999,
+      "original_cost_source": "checkpoint manifest + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t00-b",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "repository": "NodeBB__NodeBB",
+      "arm": "B",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 700320,
+        "cached_tokens": 648704,
+        "output_tokens": 8892
+      },
+      "original_failure_tokens": {
+        "input_tokens": 166648,
+        "cached_tokens": 149120,
+        "output_tokens": 1851
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 866968,
+        "cached_tokens": 797824,
+        "output_tokens": 10743
+      },
+      "model_calls": 20,
+      "tool_calls": 32,
+      "appended_model_usd": 0.015023711999999998,
+      "end_to_end_model_usd": 0.019210871999999997,
+      "original_cost_source": "checkpoint manifest + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t00-c",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "repository": "NodeBB__NodeBB",
+      "arm": "C",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 477933,
+        "cached_tokens": 445952,
+        "output_tokens": 6124
+      },
+      "original_failure_tokens": {
+        "input_tokens": 166648,
+        "cached_tokens": 149120,
+        "output_tokens": 1851
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 644581,
+        "cached_tokens": 595072,
+        "output_tokens": 7975
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.009809406,
+      "end_to_end_model_usd": 0.013996565999999998,
+      "original_cost_source": "checkpoint manifest + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true,
+      "failure_attribution": "undetermined_localization_vs_actor; repository/context restore passed; no oracle counterfactual"
+    },
+    {
+      "id": "t01-a",
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "repository": "ansible__ansible",
+      "arm": "A",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 305513,
+        "cached_tokens": 288128,
+        "output_tokens": 10445
+      },
+      "original_failure_tokens": {
+        "input_tokens": 184204,
+        "cached_tokens": 171904,
+        "output_tokens": 12359
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 489717,
+        "cached_tokens": 460032,
+        "output_tokens": 22804
+      },
+      "model_calls": 18,
+      "tool_calls": 18,
+      "appended_model_usd": 0.009739134,
+      "end_to_end_model_usd": 0.019515246,
+      "original_cost_source": "checkpoint manifest + suffix usage",
+      "termination": "Submitted",
+      "prefix_matches": true
+    },
+    {
+      "id": "t01-b",
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "repository": "ansible__ansible",
+      "arm": "B",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 398218,
+        "cached_tokens": 378368,
+        "output_tokens": 12804
+      },
+      "original_failure_tokens": {
+        "input_tokens": 184204,
+        "cached_tokens": 171904,
+        "output_tokens": 12359
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 582422,
+        "cached_tokens": 550272,
+        "output_tokens": 25163
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.011795003999999998,
+      "end_to_end_model_usd": 0.021571115999999994,
+      "original_cost_source": "checkpoint manifest + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t01-c",
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "repository": "ansible__ansible",
+      "arm": "C",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 401860,
+        "cached_tokens": 385152,
+        "output_tokens": 12897
+      },
+      "original_failure_tokens": {
+        "input_tokens": 184204,
+        "cached_tokens": 171904,
+        "output_tokens": 12359
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 586064,
+        "cached_tokens": 557056,
+        "output_tokens": 25256
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.011399855999999998,
+      "end_to_end_model_usd": 0.021175967999999996,
+      "original_cost_source": "checkpoint manifest + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t02-a",
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "repository": "element-hq__element-web",
+      "arm": "A",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 451568,
+        "cached_tokens": 423040,
+        "output_tokens": 9210
+      },
+      "original_failure_tokens": {
+        "input_tokens": 425879,
+        "cached_tokens": 385024,
+        "output_tokens": 7445
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 877447,
+        "cached_tokens": 808064,
+        "output_tokens": 16655
+      },
+      "model_calls": 20,
+      "tool_calls": 23,
+      "appended_model_usd": 0.011074319999999997,
+      "end_to_end_model_usd": 0.022824642,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t02-b",
+      "status": "blocked",
+      "arm": "B",
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "reward": null,
+      "error_type": "ContinuationFailure",
+      "error": "Canonical model patch export was not completed",
+      "stage": "artifact_retrieval_failure",
+      "partial": {},
+      "started_at_epoch": 1793109062.5026639,
+      "finished_at_epoch": 1793110757.8337102,
+      "paid_usage": {
+        "calls": 17,
+        "model_usd": 0.01313025,
+        "tokens": {
+          "input_tokens": 608871,
+          "cached_tokens": 576000,
+          "output_tokens": 10786
+        },
+        "tool_calls": 24,
+        "end_to_end_model_usd": 0.024880572,
+        "evidence": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/agent_state.json",
+        "evidence_sha256": "f5dffb0e63d99601b6f732f9cef54717ae208c82581a87844226edb1e1b1d1d6",
+        "scope": "observed model-response cost; repository snapshot incomplete; no terminal grade"
+      },
+      "prefix_matches": true,
+      "snapshot_export_attempt": {
+        "type": "FileNotFoundError",
+        "error": "[Errno 2] No such file or directory: '/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/manifest.json'"
+      },
+      "missing_final_snapshot_manifest": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/manifest.json",
+      "incomplete_archive": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/untracked.tar.gz",
+      "archive_check": "tar -tvzf returned 1: core expected 2248503296 bytes, truncated input",
+      "comparison_status": "retained in frozen 8-task admissions; excluded only from complete-case paired grading; reward remains null"
+    },
+    {
+      "id": "t02-c",
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "repository": "element-hq__element-web",
+      "arm": "C",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 690984,
+        "cached_tokens": 660224,
+        "output_tokens": 11788
+      },
+      "original_failure_tokens": {
+        "input_tokens": 425879,
+        "cached_tokens": 385024,
+        "output_tokens": 7445
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 1116863,
+        "cached_tokens": 1045248,
+        "output_tokens": 19233
+      },
+      "model_calls": 20,
+      "tool_calls": 25,
+      "appended_model_usd": 0.013667471999999996,
+      "end_to_end_model_usd": 0.025417793999999997,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t03-a",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "repository": "flipt-io__flipt",
+      "arm": "A",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 727906,
+        "cached_tokens": 673536,
+        "output_tokens": 5434
+      },
+      "original_failure_tokens": {
+        "input_tokens": 277010,
+        "cached_tokens": 249344,
+        "output_tokens": 2437
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 1004916,
+        "cached_tokens": 922880,
+        "output_tokens": 7871
+      },
+      "model_calls": 20,
+      "tool_calls": 33,
+      "appended_model_usd": 0.013436507999999996,
+      "end_to_end_model_usd": 0.019796639999999997,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t03-b",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "repository": "flipt-io__flipt",
+      "arm": "B",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 592262,
+        "cached_tokens": 542336,
+        "output_tokens": 5203
+      },
+      "original_failure_tokens": {
+        "input_tokens": 277010,
+        "cached_tokens": 249344,
+        "output_tokens": 2437
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 869272,
+        "cached_tokens": 791680,
+        "output_tokens": 7640
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.012237708,
+      "end_to_end_model_usd": 0.01859784,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t03-c",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "repository": "flipt-io__flipt",
+      "arm": "C",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 853559,
+        "cached_tokens": 793728,
+        "output_tokens": 8318
+      },
+      "original_failure_tokens": {
+        "input_tokens": 277010,
+        "cached_tokens": 249344,
+        "output_tokens": 2437
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 1130569,
+        "cached_tokens": 1043072,
+        "output_tokens": 10755
+      },
+      "model_calls": 20,
+      "tool_calls": 35,
+      "appended_model_usd": 0.016346634,
+      "end_to_end_model_usd": 0.022706766,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true,
+      "failure_attribution": "undetermined_localization_vs_actor; repository/context restore passed; no oracle counterfactual"
+    },
+    {
+      "id": "t04-a",
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "repository": "future-architect__vuls",
+      "arm": "A",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 295222,
+        "cached_tokens": 275840,
+        "output_tokens": 5302
+      },
+      "original_failure_tokens": {
+        "input_tokens": 19965,
+        "cached_tokens": 11008,
+        "output_tokens": 621
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 315187,
+        "cached_tokens": 286848,
+        "output_tokens": 5923
+      },
+      "model_calls": 18,
+      "tool_calls": 18,
+      "appended_model_usd": 0.00691602,
+      "end_to_end_model_usd": 0.021891365999999995,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "Submitted",
+      "prefix_matches": true
+    },
+    {
+      "id": "t04-b",
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "repository": "future-architect__vuls",
+      "arm": "B",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 390510,
+        "cached_tokens": 361216,
+        "output_tokens": 7568
+      },
+      "original_failure_tokens": {
+        "input_tokens": 19965,
+        "cached_tokens": 11008,
+        "output_tokens": 621
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 410475,
+        "cached_tokens": 372224,
+        "output_tokens": 8189
+      },
+      "model_calls": 15,
+      "tool_calls": 20,
+      "appended_model_usd": 0.010018548,
+      "end_to_end_model_usd": 0.024993893999999996,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "Submitted",
+      "prefix_matches": true
+    },
+    {
+      "id": "t04-c",
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "repository": "future-architect__vuls",
+      "arm": "C",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 669127,
+        "cached_tokens": 634880,
+        "output_tokens": 10310
+      },
+      "original_failure_tokens": {
+        "input_tokens": 19965,
+        "cached_tokens": 11008,
+        "output_tokens": 621
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 689092,
+        "cached_tokens": 645888,
+        "output_tokens": 10931
+      },
+      "model_calls": 20,
+      "tool_calls": 31,
+      "appended_model_usd": 0.013227690000000002,
+      "end_to_end_model_usd": 0.028203036,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t05-a",
+      "task_id": "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+      "repository": "gravitational__teleport",
+      "arm": "A",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 526306,
+        "cached_tokens": 489088,
+        "output_tokens": 13968
+      },
+      "original_failure_tokens": {
+        "input_tokens": 162844,
+        "cached_tokens": 137216,
+        "output_tokens": 4770
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 689150,
+        "cached_tokens": 626304,
+        "output_tokens": 18738
+      },
+      "model_calls": 20,
+      "tool_calls": 26,
+      "appended_model_usd": 0.015430763999999998,
+      "end_to_end_model_usd": 0.022548611999999996,
+      "original_cost_source": "checkpoint manifest + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t05-b",
+      "task_id": "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+      "repository": "gravitational__teleport",
+      "arm": "B",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 560833,
+        "cached_tokens": 526208,
+        "output_tokens": 14380
+      },
+      "original_failure_tokens": {
+        "input_tokens": 162844,
+        "cached_tokens": 137216,
+        "output_tokens": 4770
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 723677,
+        "cached_tokens": 663424,
+        "output_tokens": 19150
+      },
+      "model_calls": 20,
+      "tool_calls": 34,
+      "appended_model_usd": 0.015400374,
+      "end_to_end_model_usd": 0.022518221999999997,
+      "original_cost_source": "checkpoint manifest + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t05-c",
+      "task_id": "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+      "repository": "gravitational__teleport",
+      "arm": "C",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 732126,
+        "cached_tokens": 691072,
+        "output_tokens": 17515
+      },
+      "original_failure_tokens": {
+        "input_tokens": 162844,
+        "cached_tokens": 137216,
+        "output_tokens": 4770
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 894970,
+        "cached_tokens": 828288,
+        "output_tokens": 22285
+      },
+      "model_calls": 20,
+      "tool_calls": 33,
+      "appended_model_usd": 0.018740316000000003,
+      "end_to_end_model_usd": 0.025858164000000003,
+      "original_cost_source": "checkpoint manifest + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t06-a",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "repository": "internetarchive__openlibrary",
+      "arm": "A",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 508350,
+        "cached_tokens": 466048,
+        "output_tokens": 10534
+      },
+      "original_failure_tokens": {
+        "input_tokens": 223606,
+        "cached_tokens": 204416,
+        "output_tokens": 1939
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 731956,
+        "cached_tokens": 670464,
+        "output_tokens": 12473
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.014063843999999999,
+      "end_to_end_model_usd": 0.018718991999999997,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t06-b",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "repository": "internetarchive__openlibrary",
+      "arm": "B",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 447460,
+        "cached_tokens": 414848,
+        "output_tokens": 5555
+      },
+      "original_failure_tokens": {
+        "input_tokens": 223606,
+        "cached_tokens": 204416,
+        "output_tokens": 1939
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 671066,
+        "cached_tokens": 619264,
+        "output_tokens": 7494
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.009469343999999998,
+      "end_to_end_model_usd": 0.014124491999999997,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t06-c",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "repository": "internetarchive__openlibrary",
+      "arm": "C",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 830486,
+        "cached_tokens": 781696,
+        "output_tokens": 15283
+      },
+      "original_failure_tokens": {
+        "input_tokens": 223606,
+        "cached_tokens": 204416,
+        "output_tokens": 1939
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 1054092,
+        "cached_tokens": 986112,
+        "output_tokens": 17222
+      },
+      "model_calls": 20,
+      "tool_calls": 43,
+      "appended_model_usd": 0.018833388000000003,
+      "end_to_end_model_usd": 0.023488536000000004,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true,
+      "failure_attribution": "undetermined_localization_vs_actor; repository/context restore passed; no oracle counterfactual"
+    },
+    {
+      "id": "t07-a",
+      "task_id": "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+      "repository": "navidrome__navidrome",
+      "arm": "A",
+      "status": "completed",
+      "reward": 0.0,
+      "tokens": {
+        "input_tokens": 637242,
+        "cached_tokens": 593792,
+        "output_tokens": 10465
+      },
+      "original_failure_tokens": {
+        "input_tokens": 163036,
+        "cached_tokens": 148608,
+        "output_tokens": 1587
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 800278,
+        "cached_tokens": 742400,
+        "output_tokens": 12052
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.014577875999999998,
+      "end_to_end_model_usd": 0.0181401,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t07-b",
+      "task_id": "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+      "repository": "navidrome__navidrome",
+      "arm": "B",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 633202,
+        "cached_tokens": 592128,
+        "output_tokens": 10063
+      },
+      "original_failure_tokens": {
+        "input_tokens": 163036,
+        "cached_tokens": 148608,
+        "output_tokens": 1587
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 796238,
+        "cached_tokens": 740736,
+        "output_tokens": 11650
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.013975283999999998,
+      "end_to_end_model_usd": 0.017537507999999997,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    },
+    {
+      "id": "t07-c",
+      "task_id": "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+      "repository": "navidrome__navidrome",
+      "arm": "C",
+      "status": "completed",
+      "reward": 1.0,
+      "tokens": {
+        "input_tokens": 527863,
+        "cached_tokens": 493312,
+        "output_tokens": 9967
+      },
+      "original_failure_tokens": {
+        "input_tokens": 163036,
+        "cached_tokens": 148608,
+        "output_tokens": 1587
+      },
+      "end_to_end_tokens": {
+        "input_tokens": 690899,
+        "cached_tokens": 641920,
+        "output_tokens": 11554
+      },
+      "model_calls": 20,
+      "tool_calls": 20,
+      "appended_model_usd": 0.012642785999999998,
+      "end_to_end_model_usd": 0.01620501,
+      "original_cost_source": "canonical original prefix per-response extra.cost + suffix usage",
+      "termination": "LimitsExceeded",
+      "prefix_matches": true
+    }
+  ],
+  "new_successful_recoveries": 9,
+  "available_data": {
+    "failed_records_with_local_checkpoint": 381,
+    "unique_local_checkpoints_referenced_by_failures": 323,
+    "pilot_legal_checkpoints": 21,
+    "pilot_selected_unique_checkpoints": 15
+  },
+  "successful_recovery_tasks": 5,
+  "successful_recovery_repositories": 5,
+  "freeze_sha256": "fd492053821ee965547708889ec16afdd3650cd8010b3ee2e5636f09ddbdf686",
+  "all_admissions_match_freeze": true,
+  "cost_definition": "Appended=new run only; end-to-end=entire original failed trajectory (prefix+failed suffix) + appended run for every arm including Restart. Model USD is recorded API estimate, not provider invoice. Sandbox estimate excludes unavailable original sandbox cost.",
+  "paired_complete_tasks": 7,
+  "paired_results": {
+    "A": {
+      "successes": 3,
+      "tasks": 7,
+      "model_calls": 136,
+      "tool_calls": 155,
+      "appended_model_usd": 0.08488723799999999,
+      "end_to_end_model_usd": 0.13552120799999998,
+      "input_tokens": 3516481,
+      "output_tokens": 60690,
+      "end_to_end_input_tokens": 4713794,
+      "end_to_end_output_tokens": 86254
+    },
+    "B": {
+      "successes": 4,
+      "tasks": 7,
+      "model_calls": 135,
+      "tool_calls": 166,
+      "appended_model_usd": 0.08791997399999998,
+      "end_to_end_model_usd": 0.13855394399999998,
+      "input_tokens": 3722805,
+      "output_tokens": 64465,
+      "end_to_end_input_tokens": 4920118,
+      "end_to_end_output_tokens": 90029
+    },
+    "C": {
+      "successes": 4,
+      "tasks": 7,
+      "model_calls": 140,
+      "tool_calls": 202,
+      "appended_model_usd": 0.10100007600000001,
+      "end_to_end_model_usd": 0.151634046,
+      "input_tokens": 4492954,
+      "output_tokens": 80414,
+      "end_to_end_input_tokens": 5690267,
+      "end_to_end_output_tokens": 105978
+    }
+  },
+  "paired_task_ids": [
+    "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+    "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+    "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+    "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a"
+  ]
+}

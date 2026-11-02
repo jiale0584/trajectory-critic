@@ -1,0 +1,527 @@
+{
+  "posthoc_analysis_only": true,
+  "no_model_or_feature_changes": true,
+  "no_new_training_or_gpu": true,
+  "rows": [
+    {
+      "state_id": "s00",
+      "research_split": "train",
+      "feature_vectors_identical": false,
+      "nonidentical_feature_indices": [
+        12,
+        20,
+        23,
+        30,
+        31,
+        32,
+        36,
+        48,
+        50,
+        60,
+        63,
+        69,
+        70,
+        73,
+        86,
+        95,
+        102,
+        103,
+        105,
+        106,
+        110,
+        118,
+        119,
+        120,
+        125,
+        127
+      ],
+      "difference_l2": 0.0917664973390479,
+      "selected_model_reference_minus_mutation_logit": 0.8262928333966262,
+      "differing_features": [
+        {
+          "index": 12,
+          "delta": -0.0008222494055864782,
+          "coefficient": -0.005211365533273784,
+          "train_feature_std": 0.09764460528414183
+        },
+        {
+          "index": 20,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.005211365533273884,
+          "train_feature_std": 0.03254820176138061
+        },
+        {
+          "index": 23,
+          "delta": -0.0016444988111729564,
+          "coefficient": 0.055064405073672905,
+          "train_feature_std": 0.04274556134686961
+        },
+        {
+          "index": 30,
+          "delta": -0.000274083135195502,
+          "coefficient": 0.5103841189783302,
+          "train_feature_std": 0.02117420637394118
+        },
+        {
+          "index": 31,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.06891366763680021,
+          "train_feature_std": 0.018226657902551027
+        },
+        {
+          "index": 32,
+          "delta": -0.0008222494055864782,
+          "coefficient": -0.00404663172908811,
+          "train_feature_std": 0.09803589626037475
+        },
+        {
+          "index": 36,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.005211365533273884,
+          "train_feature_std": 0.03254820176138061
+        },
+        {
+          "index": 48,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.005211365533273884,
+          "train_feature_std": 0.03254820176138061
+        },
+        {
+          "index": 50,
+          "delta": -0.0008222494055864782,
+          "coefficient": -0.005211365533273784,
+          "train_feature_std": 0.09764460528414183
+        },
+        {
+          "index": 60,
+          "delta": -0.000274083135195502,
+          "coefficient": 0.6038814248880006,
+          "train_feature_std": 0.029399704646427542
+        },
+        {
+          "index": 63,
+          "delta": 0.06427220608482545,
+          "coefficient": 0.753014159797042,
+          "train_feature_std": 0.07883984668047543
+        },
+        {
+          "index": 69,
+          "delta": -0.06536853862560744,
+          "coefficient": -0.05061646251612758,
+          "train_feature_std": 0.048519065198597895
+        },
+        {
+          "index": 70,
+          "delta": -0.0016444988111729564,
+          "coefficient": -0.12018730118141763,
+          "train_feature_std": 0.08078462124957843
+        },
+        {
+          "index": 73,
+          "delta": -0.0008222494055864782,
+          "coefficient": -0.005211365533273784,
+          "train_feature_std": 0.09764460528414183
+        },
+        {
+          "index": 86,
+          "delta": -0.0019185819463684584,
+          "coefficient": 0.029029335812821935,
+          "train_feature_std": 0.07523900451458149
+        },
+        {
+          "index": 95,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.5746376167371939,
+          "train_feature_std": 0.0040765015108541825
+        },
+        {
+          "index": 102,
+          "delta": -0.0016444988111729564,
+          "coefficient": -0.028082314521030147,
+          "train_feature_std": 0.1523043715560939
+        },
+        {
+          "index": 103,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.5746376167371939,
+          "train_feature_std": 0.0040765015108541825
+        },
+        {
+          "index": 105,
+          "delta": -0.000548166270391004,
+          "coefficient": -0.005211365533273884,
+          "train_feature_std": 0.06509640352276122
+        },
+        {
+          "index": 106,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.5746376167371939,
+          "train_feature_std": 0.0040765015108541825
+        },
+        {
+          "index": 110,
+          "delta": -0.0008222494055864782,
+          "coefficient": -0.005211365533273784,
+          "train_feature_std": 0.09764460528414183
+        },
+        {
+          "index": 118,
+          "delta": -0.0008222494055864782,
+          "coefficient": -0.06891366763680004,
+          "train_feature_std": 0.054679973707653075
+        },
+        {
+          "index": 119,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.5746376167371939,
+          "train_feature_std": 0.0040765015108541825
+        },
+        {
+          "index": 120,
+          "delta": -0.000274083135195502,
+          "coefficient": 0.11970835873576323,
+          "train_feature_std": 0.06305025765075635
+        },
+        {
+          "index": 125,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.005211365533273884,
+          "train_feature_std": 0.03254820176138061
+        },
+        {
+          "index": 127,
+          "delta": -0.000274083135195502,
+          "coefficient": -0.005211365533273884,
+          "train_feature_std": 0.03254820176138061
+        }
+      ]
+    },
+    {
+      "state_id": "s01",
+      "research_split": "train",
+      "feature_vectors_identical": false,
+      "nonidentical_feature_indices": [
+        60,
+        71
+      ],
+      "difference_l2": 0.03966817518790096,
+      "selected_model_reference_minus_mutation_logit": 1.522717914364144,
+      "differing_features": [
+        {
+          "index": 60,
+          "delta": 0.02804963567266072,
+          "coefficient": 0.6038814248880006,
+          "train_feature_std": 0.029399704646427542
+        },
+        {
+          "index": 71,
+          "delta": -0.02804963567266072,
+          "coefficient": -0.35276485458065776,
+          "train_feature_std": 0.010453482018028735
+        }
+      ]
+    },
+    {
+      "state_id": "s02",
+      "research_split": "test",
+      "feature_vectors_identical": false,
+      "nonidentical_feature_indices": [
+        7,
+        9,
+        11,
+        13,
+        22,
+        23,
+        30,
+        31,
+        32,
+        36,
+        40,
+        45,
+        47,
+        48,
+        50,
+        51,
+        55,
+        56,
+        59,
+        67,
+        68,
+        70,
+        81,
+        82,
+        86,
+        91,
+        95,
+        97,
+        102,
+        103,
+        109,
+        115,
+        119,
+        120,
+        125,
+        128,
+        130,
+        132
+      ],
+      "difference_l2": 0.03454239071518728,
+      "selected_model_reference_minus_mutation_logit": -0.28875242476407503,
+      "differing_features": [
+        {
+          "index": 7,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.14753966375832475,
+          "train_feature_std": 0.06703386548489294
+        },
+        {
+          "index": 9,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 11,
+          "delta": 0.001028172966184071,
+          "coefficient": -0.07573473209069473,
+          "train_feature_std": 0.11476322559067914
+        },
+        {
+          "index": 13,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 22,
+          "delta": 0.00020563459323681005,
+          "coefficient": -0.07573473209069466,
+          "train_feature_std": 0.043036209596504685
+        },
+        {
+          "index": 23,
+          "delta": 0.0030845188985521577,
+          "coefficient": 0.055064405073672905,
+          "train_feature_std": 0.04274556134686961
+        },
+        {
+          "index": 30,
+          "delta": 0.0026732497120785514,
+          "coefficient": 0.5103841189783302,
+          "train_feature_std": 0.02117420637394118
+        },
+        {
+          "index": 31,
+          "delta": 0.001439442152657705,
+          "coefficient": -0.06891366763680021,
+          "train_feature_std": 0.018226657902551027
+        },
+        {
+          "index": 32,
+          "delta": 0.0032901534917889608,
+          "coefficient": -0.00404663172908811,
+          "train_feature_std": 0.09803589626037475
+        },
+        {
+          "index": 36,
+          "delta": -0.021709846508211006,
+          "coefficient": -0.005211365533273884,
+          "train_feature_std": 0.03254820176138061
+        },
+        {
+          "index": 40,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 45,
+          "delta": 0.00020563459323681005,
+          "coefficient": -0.07573473209069473,
+          "train_feature_std": 0.014345403198834893
+        },
+        {
+          "index": 47,
+          "delta": 0.0004112691864736201,
+          "coefficient": -0.07573473209069466,
+          "train_feature_std": 0.08607241919300937
+        },
+        {
+          "index": 48,
+          "delta": 0.00020563459323681005,
+          "coefficient": -0.005211365533273884,
+          "train_feature_std": 0.03254820176138061
+        },
+        {
+          "index": 50,
+          "delta": 0.00020563459323681005,
+          "coefficient": -0.005211365533273784,
+          "train_feature_std": 0.09764460528414183
+        },
+        {
+          "index": 51,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 55,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 56,
+          "delta": 0.0012338075594208742,
+          "coefficient": -0.07573473209069466,
+          "train_feature_std": 0.043036209596504685
+        },
+        {
+          "index": 59,
+          "delta": 0.00020563459323681005,
+          "coefficient": -0.07573473209069473,
+          "train_feature_std": 0.014345403198834893
+        },
+        {
+          "index": 67,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 68,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.14753966375832475,
+          "train_feature_std": 0.06703386548489294
+        },
+        {
+          "index": 70,
+          "delta": 0.002056345932368142,
+          "coefficient": -0.12018730118141763,
+          "train_feature_std": 0.08078462124957843
+        },
+        {
+          "index": 81,
+          "delta": 0.02582253837294725,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 82,
+          "delta": 0.001028172966184071,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 86,
+          "delta": 0.00287888430531541,
+          "coefficient": 0.029029335812821935,
+          "train_feature_std": 0.07523900451458149
+        },
+        {
+          "index": 91,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 95,
+          "delta": 0.0016450767458944804,
+          "coefficient": -0.5746376167371939,
+          "train_feature_std": 0.0040765015108541825
+        },
+        {
+          "index": 97,
+          "delta": 0.001439442152657705,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 102,
+          "delta": 0.0004112691864736201,
+          "coefficient": -0.028082314521030147,
+          "train_feature_std": 0.1523043715560939
+        },
+        {
+          "index": 103,
+          "delta": 0.0004112691864736201,
+          "coefficient": -0.5746376167371939,
+          "train_feature_std": 0.0040765015108541825
+        },
+        {
+          "index": 109,
+          "delta": 0.0004112691864736201,
+          "coefficient": -0.07573473209069473,
+          "train_feature_std": 0.028690806397669785
+        },
+        {
+          "index": 115,
+          "delta": 0.0008225383729472402,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 119,
+          "delta": 0.0004112691864736201,
+          "coefficient": -0.5746376167371939,
+          "train_feature_std": 0.0040765015108541825
+        },
+        {
+          "index": 120,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.11970835873576323,
+          "train_feature_std": 0.06305025765075635
+        },
+        {
+          "index": 125,
+          "delta": 0.0004112691864736201,
+          "coefficient": -0.005211365533273884,
+          "train_feature_std": 0.03254820176138061
+        },
+        {
+          "index": 128,
+          "delta": 0.00020563459323681005,
+          "coefficient": 0.14753966375832475,
+          "train_feature_std": 0.06703386548489294
+        },
+        {
+          "index": 130,
+          "delta": 0.0008225383729472402,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 132,
+          "delta": 0.0012338075594208742,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        }
+      ]
+    },
+    {
+      "state_id": "s03",
+      "research_split": "dev",
+      "feature_vectors_identical": false,
+      "nonidentical_feature_indices": [
+        13,
+        121
+      ],
+      "difference_l2": 0.062439054105446264,
+      "selected_model_reference_minus_mutation_logit": 0.0,
+      "differing_features": [
+        {
+          "index": 13,
+          "delta": 0.044151078568834795,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        },
+        {
+          "index": 121,
+          "delta": -0.044151078568834795,
+          "coefficient": 0.0,
+          "train_feature_std": 0.0
+        }
+      ]
+    }
+  ]
+}

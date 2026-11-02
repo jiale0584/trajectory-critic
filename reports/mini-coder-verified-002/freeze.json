@@ -1,0 +1,68 @@
+{
+  "experiment_id": "tc-mini-coder-verified-002",
+  "created_epoch": 1793209363.2649841,
+  "dataset": "princeton-nlp/SWE-bench_Verified",
+  "dataset_revision": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+  "split": "test",
+  "selection": "2 per preregistered repository, smallest sha256(tc-verified-002:instance_id)",
+  "model_id": "ricdomolm/mini-coder-4b",
+  "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+  "dtype": "bfloat16",
+  "max_model_len": 65536,
+  "max_new_tokens": 4096,
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "agent_workers": 4,
+  "max_tool_calls": 60,
+  "rollouts_per_task": 1,
+  "resampling": false,
+  "training": false,
+  "root_seed": 2026102902,
+  "vllm_scheduling_candidates": [
+    {
+      "max_num_seqs": 4,
+      "gpu_memory_utilization": 0.9,
+      "max_num_batched_tokens": 4096
+    },
+    {
+      "max_num_seqs": 1,
+      "gpu_memory_utilization": 0.9,
+      "max_num_batched_tokens": 2048
+    },
+    {
+      "max_num_seqs": 1,
+      "gpu_memory_utilization": 0.95,
+      "max_num_batched_tokens": 1024
+    }
+  ],
+  "context_fallback_allowed": false,
+  "precision_fallback_allowed": false,
+  "task_ids": [
+    "django__django-14559",
+    "django__django-16642",
+    "sympy__sympy-12481",
+    "sympy__sympy-23950",
+    "matplotlib__matplotlib-25122",
+    "matplotlib__matplotlib-14623",
+    "scikit-learn__scikit-learn-26194",
+    "scikit-learn__scikit-learn-14894",
+    "psf__requests-1724",
+    "psf__requests-6028",
+    "pytest-dev__pytest-7324",
+    "pytest-dev__pytest-6202"
+  ],
+  "evaluation_data_sha256": "c6abe34942c8d892270e5bc10679cc050d2d2f05bb7fd51bac3921225aa5bb81",
+  "agent_data_sha256": "97e639e6307a0ddbff9ad1107600ad43339c10084a861d8a9392c7a03bc377cd",
+  "budget": {
+    "project_incremental_limit_cny": 200,
+    "gpu_hourly_cny": 3.8,
+    "old_cpu_hourly_cny": 0.15,
+    "gpu_window_max_hours": 8,
+    "gpu_window_max_cny": 30.4,
+    "sandbox_backend": "local Docker amd64 (OrbStack)",
+    "new_purchases_allowed": false,
+    "coding_agent_relay_cost": "provider-billed; not available from local runtime"
+  },
+  "old_four_tasks_in_denominator": false
+}

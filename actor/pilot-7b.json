@@ -1,0 +1,20 @@
+{
+  "schema": "tc-7b-development-pilot-v1",
+  "split": "development_only_not_formal_test",
+  "task_manifest": "actor/repo_tasks.json",
+  "task_ids": ["boltons-addlist-iterators", "more-itertools-ichunked-boundaries"],
+  "budget": {
+    "samples_per_task": 4,
+    "max_steps": 16,
+    "max_new_tokens": 1024,
+    "max_episode_generated_tokens": 8192,
+    "episode_timeout_seconds": 900,
+    "tool_timeout_seconds": 8,
+    "max_tool_output_chars": 6000,
+    "max_file_bytes": 1048576
+  },
+  "session_timeout_seconds": 10800,
+  "reward": "binary_private_terminal_only",
+  "sampling": "unconstrained_full_support_categorical",
+  "budget_status": "initial_candidate_revise_from_development_resource_measurements_before_formal_freeze"
+}

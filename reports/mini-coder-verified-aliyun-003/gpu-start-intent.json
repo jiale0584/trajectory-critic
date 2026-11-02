@@ -1,0 +1,8 @@
+{
+  "epoch": 1793255231.887319,
+  "instance_id": "gpu-instance-38e4d58d",
+  "before_state": "Stopped",
+  "maximum_hours": 6,
+  "start_count_max": 1,
+  "automatic_restarts_allowed": false
+}

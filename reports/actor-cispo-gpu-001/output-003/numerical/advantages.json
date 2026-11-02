@@ -1,0 +1,10 @@
+{
+  "kind": "artificial_unit_test",
+  "values": [
+    1.0
+  ],
+  "episode_ids": [
+    "numerical-1-e1"
+  ],
+  "batch_hash": "0e9451e991249ee0d985c382988c3daddda93f0e5a3a7edd6fdd8b1459518ea6"
+}

@@ -1,0 +1,10 @@
+{
+ "task": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+ "patch": "jobs/tc-failure-aware-sft-v2-003-t00-b/instance_NodeBB__NodeBB-1ea9481a__ZVWB7Sj/agent/model.patch",
+ "apply_rc": 0,
+ "pre_apply_status": "HEAD is now at bbaf26ced chore: remove extraneous lines from changelog\n",
+ "normalize_rc": 0,
+ "normalize_out": "HEAD is now at bbaf26ced chore: remove extraneous lines from changelog\n",
+ "apply_out": "Checking patch src/api/v3/topics/createTopic.js...\nApplied patch src/api/v3/topics/createTopic.js cleanly.\n",
+ "post_apply_diffstat": "---\n1\n"
+}

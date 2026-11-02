@@ -1,0 +1,11 @@
+{
+  "epoch": 1793158249.952676,
+  "events": [
+    {
+      "sandboxID": "sbx-ab76b25b-c51a-4086-81c6-a5eccd9dab5c",
+      "status_code": 204,
+      "reason": "recipe revision abort, not a score-based rerun"
+    }
+  ],
+  "remaining": []
+}

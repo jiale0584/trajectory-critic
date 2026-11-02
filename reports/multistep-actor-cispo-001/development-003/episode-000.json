@@ -1,0 +1,57 @@
+{
+  "episode_id": "e000",
+  "task_id": "first_index",
+  "decisions": 4,
+  "dispatches": 2,
+  "tools": [
+    "read_file",
+    null,
+    "read_file",
+    null
+  ],
+  "termination": "decision_limit",
+  "final_environment": {
+    "executor": "tc-local-file-rpc-v1",
+    "files": {
+      "solution.py": "# Write Python function first_index(xs, target). xs is a sorted list of integers. Return the index of the FIRST occurrence of target, or -1 if absent. Duplicates and empty lists are possible.\ndef first_index(xs, target):\n    return -1\n"
+    },
+    "files_sha256": {
+      "solution.py": "3862c74f7155463c7a6dc62e8ddd8ae7ca3897fe10462fd236b6963721f48b10"
+    },
+    "pending_processes": []
+  },
+  "status": "graded",
+  "reward": 0.0,
+  "evidence": {
+    "kind": "pristine_terminal_python_tests",
+    "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+    "code_sha256": "3862c74f7155463c7a6dc62e8ddd8ae7ca3897fe10462fd236b6963721f48b10",
+    "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+    "timeout_seconds": 3.0,
+    "extraction": "exact file bytes",
+    "child_cpu_seconds": 0.02237,
+    "returncode": 0,
+    "stdout": "{\"passed\": [true, false, true, false, false, false]}\n",
+    "stderr": "",
+    "test_results": {
+      "passed": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "replayed_files": {
+      "solution.py": "3862c74f7155463c7a6dc62e8ddd8ae7ca3897fe10462fd236b6963721f48b10"
+    },
+    "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-mzyfqo3c",
+    "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-hb32q1jw",
+    "independent_directory": true,
+    "pristine_files": [
+      "solution.py"
+    ],
+    "full_test_count": 6
+  }
+}

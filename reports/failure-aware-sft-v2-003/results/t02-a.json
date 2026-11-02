@@ -1,0 +1,101 @@
+{
+  "status": "completed",
+  "arm": "A",
+  "repository": "internetarchive__openlibrary",
+  "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+  "probe": false,
+  "summary": {
+    "branch_id": "t02-a",
+    "harbor_job": "tc-failure-aware-sft-v2-003-t02-a",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_internetarchive__openli__JP7qCkT",
+    "first_resumed_api_call": 1,
+    "final_api_calls": 20,
+    "incremental_calls": 20,
+    "final_cost": 0.0,
+    "incremental_cost": 0.0,
+    "first_effective_modification": null,
+    "first_nonempty_checkpoint_patch": null,
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "494a0eda975c66e58d3bae3f3bc7c254e11dd7e566b951c680189e6fbd8bbd09",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 29995,
+      "sha256": "494a0eda975c66e58d3bae3f3bc7c254e11dd7e566b951c680189e6fbd8bbd09",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": null,
+    "timing": {
+      "rollout_wall_seconds": 91.63807395799085,
+      "restore_seconds": null,
+      "agent_seconds": 67.631556832,
+      "model_seconds": 67.38412320500001,
+      "tool_seconds": 0.1768736969999889,
+      "patch_export_seconds": 0.09110079100355506,
+      "sandbox_and_harbor_overhead_seconds": 23.9154163349873,
+      "regrade_wall_seconds": 14.746887875022367,
+      "checkpoint_seconds": 0.0,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 91.63750558299944,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 89.935538,
+            "sandbox_create_ready_seconds": 1.961332,
+            "agent_setup_seconds": 0.633143,
+            "agent_execution_seconds": 78.283719,
+            "verifier_seconds": 8.549253,
+            "harbor_unattributed_seconds": 0.5080909999999932,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 14.745521916076541,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 12.825379,
+            "sandbox_create_ready_seconds": 1.749337,
+            "agent_setup_seconds": 5e-05,
+            "agent_execution_seconds": 1.389059,
+            "verifier_seconds": 9.472826,
+            "harbor_unattributed_seconds": 0.21410700000000027,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-003/records/roots/t02-a/root.json"
+  },
+  "reward": 0.0,
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-003/harbor/jobs/tc-failure-aware-sft-v2-003-t02-a/instance_internetarchive__openli__JP7qCkT/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-003/harbor/jobs/tc-failure-aware-sft-v2-003-t02-a-regrade",
+  "model_calls": 20,
+  "tool_calls": 19,
+  "paired_tool_responses": 19,
+  "seconds": 106.38834261894226
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "tc-multifile-tasks-v1",
+  "tasks": [
+    {
+      "task_id": "boltons-addlist-iterators",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "d45cc414e33aa4e08a73e0993574df4397e2e9db",
+      "upstream_fix": "a1ea1030ed85137e999c0bd9b11d16368d3ab241",
+      "source_cache": "training/artifacts/multifile-source-boltons",
+      "package": "boltons",
+      "editable_paths": ["boltons/dictutils.py", "boltons/urlutils.py"],
+      "description": "Fix OrderedMultiDict.addlist accepting one-shot iterators/generators. Nonempty and empty iterators must behave like lists, preserving existing values and keeping getlist/get/keys/iteritems internally consistent. There are TWO separate implementations: boltons/dictutils.py and the vendored OrderedMultiDict in boltons/urlutils.py; fix both. Inspect their addlist methods and their helper methods if needed. Keep normal list/tuple inputs working. Do not modify tests."
+    },
+    {
+      "task_id": "more-itertools-ichunked-boundaries",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": ["more_itertools/more.py", "more_itertools/recipes.py"],
+      "description": "Fix ichunked(iterable, n) in more_itertools/more.py to agree with chunked for n=0 and negative n: zero must yield no chunks and must not consume the source, even for a nonempty source; negative n must raise ValueError with 'n must be at least 0'. Preserve positive-size lazy chunks and out-of-order chunk reading. Understand the existing chunked contract and its take helper in more_itertools/recipes.py, and package exports in more_itertools/__init__.py. Do not modify tests."
+    }
+  ],
+  "budget": {"samples_per_task": 4, "max_steps": 6, "max_new_tokens": 256, "tool_timeout_seconds": 8, "max_tool_output_chars": 6000, "max_file_bytes": 1048576},
+  "reward": "binary: all private regression methods pass in pristine independent checkout; infrastructure error null; no partial rewards",
+  "state_equivalence": "all archived files including untracked files, bytes SHA256/mode/symlink target, fixed repository revision, executor/harness/Python/sandbox identity, logical cwd; no git index because archive has no .git; no pending processes; no mtime (tools only read content; tests always fresh copy, bytecode/cache disabled)"
+}

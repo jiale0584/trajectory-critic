@@ -1,0 +1,8 @@
+{
+  "compared_fields": "All structured tool-feedback fields, removing only the two literal echo labels; no sorting or source-line removal.",
+  "label_removed_equal": true,
+  "chosen_chars": 3928,
+  "rejected_chars": 3913,
+  "chosen_line_count": 40,
+  "rejected_line_count": 40
+}

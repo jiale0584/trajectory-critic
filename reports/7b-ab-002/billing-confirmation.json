@@ -1,0 +1,65 @@
+{
+  "instance_id": "gpu-instance-1ca20d11",
+  "observed_utc": "2026-10-25T20:07:56.078309+00:00",
+  "source": "authenticated completed-order list filtered to this new instance and its disk, plus four order detail pages",
+  "orders": [
+    {
+      "detail_id": "D20261026052926501935363",
+      "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026052926501935363?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+      "amount_cny": 0.16,
+      "payment_status": "已完成",
+      "order_number": "20261026057226501919239",
+      "created_beijing": "2026-10-26 04:04:43",
+      "period_start_beijing": "2026-10-26 04:00:00",
+      "period_end_beijing": "2026-10-26 04:04:43",
+      "resource_id": "gpu-instance-1ca20d11",
+      "product_type": "容器实例"
+    },
+    {
+      "detail_id": "D20261026052926310997551",
+      "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026052926310997551?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+      "amount_cny": 2.15,
+      "payment_status": "已完成",
+      "order_number": "20261026057226310981534",
+      "created_beijing": "2026-10-26 04:01:32",
+      "period_start_beijing": "2026-10-26 03:00:00",
+      "period_end_beijing": "2026-10-26 04:00:00",
+      "resource_id": "gpu-instance-1ca20d11",
+      "product_type": "容器实例"
+    },
+    {
+      "detail_id": "D20261026052923276139210",
+      "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026052923276139210?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+      "amount_cny": 0.01,
+      "payment_status": "已完成",
+      "order_number": "20261026057123276124249",
+      "created_beijing": "2026-10-26 03:10:58",
+      "period_start_beijing": "2026-10-26 02:21:32",
+      "period_end_beijing": "2026-10-26 03:00:00",
+      "resource_id": "gpu-volume-373c8ec7",
+      "product_type": "容器磁盘"
+    },
+    {
+      "detail_id": "D20261026053022714298646",
+      "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026053022714298646?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+      "amount_cny": 1.38,
+      "payment_status": "已完成",
+      "order_number": "20261026057222714281591",
+      "created_beijing": "2026-10-26 03:01:36",
+      "period_start_beijing": "2026-10-26 02:21:35",
+      "period_end_beijing": "2026-10-26 03:00:00",
+      "resource_id": "gpu-instance-1ca20d11",
+      "product_type": "容器实例"
+    }
+  ],
+  "compute_paid_cny": 3.69,
+  "disk_paid_cny_as_observed": 0.01,
+  "total_paid_cny_as_observed": 3.7,
+  "instance_usage_seconds_console": 6189,
+  "compute_period_start_beijing": "2026-10-26 02:21:35",
+  "compute_period_end_beijing": "2026-10-26 04:04:43",
+  "compute_period_seconds_from_orders": 6188,
+  "running_compute_cny_hour": 2.15,
+  "retained_disk_cny_hour": 0.02,
+  "billing_note": "Compute orders are closed. Disk is retained and future disk orders continue; observed paid totals are not final lifetime storage fees."
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "new v2 maintainer validation failure, not historical reward change",
+  "only_dictutils_fixed": true,
+  "expected_reward": 0,
+  "observed": {
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "ab2-addlist-two-copy",
+      "visibility": "private",
+      "harness_sha256": "deeb37c616a656dc757ecd9125521529be5c29de1adf2e547736345bed2ddeb4",
+      "task_sha256": "9d181b3aa2d0c09ccce71d4a50236b065f49be2b2c920de9c92f2e9a0d7274c8",
+      "source_tree_sha256": "5ad27eccbd438616ebdafa4c3315b19ed0a6348771a76ef8327ab253c19116ce",
+      "independent_copy": true,
+      "returncode": 0,
+      "stdout": "{\"successful\": true, \"tests_run\": 1, \"failures\": [], \"errors\": []}\n",
+      "stderr": "",
+      "test_results": {
+        "successful": true,
+        "tests_run": 1,
+        "failures": [],
+        "errors": []
+      },
+      "timeout": false,
+      "timeout_seconds": 8.0,
+      "wall_seconds": 0.12165083410218358,
+      "logical_stdout": "{\"successful\": true, \"tests_run\": 1, \"failures\": [], \"errors\": []}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "2c3cb74e4b3de2a20ea22a49118fb8a53487ede42cf01bd3f7945bfec1ec67b1",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    }
+  },
+  "private_harness_sha256": "deeb37c616a656dc757ecd9125521529be5c29de1adf2e547736345bed2ddeb4",
+  "cause": "urlutils package import overwrites vendored class with dictutils class"
+}

@@ -1,0 +1,611 @@
+{
+  "view": "first_action",
+  "train_task_weighted_prior": 0.2855264949014949,
+  "models": {
+    "visible_shallow": {
+      "mean": [
+        10.137873058669435,
+        10.865561694290976,
+        1.0,
+        5.198895027624309,
+        6.629834254143646,
+        0.01841620626151013,
+        0.0,
+        0.11970534069981584,
+        10.0
+      ],
+      "std": [
+        0.7137486361357092,
+        8.032299667229063,
+        1.0,
+        5.064686417024546,
+        5.16230077852512,
+        0.13445091895722944,
+        1.0,
+        0.32461665408255963,
+        1.0
+      ],
+      "beta": [
+        -0.9292049317140031,
+        0.12644322373212566,
+        0.07671546771412693,
+        0.0,
+        0.268596879598931,
+        0.31809721346763375,
+        0.19613514425390638,
+        0.0,
+        0.42812845871206673,
+        0.0
+      ],
+      "posterior": false
+    },
+    "POSTERIOR_ORACLE_NOT_VALID_INPUT": {
+      "mean": [
+        10.137873058669435,
+        10.865561694290976,
+        1.0,
+        5.198895027624309,
+        6.629834254143646,
+        0.01841620626151013,
+        0.0,
+        0.11970534069981584,
+        10.0,
+        0.42357274401473294,
+        9.666666666666666,
+        0.0865561694290976
+      ],
+      "std": [
+        0.7137486361357092,
+        8.032299667229063,
+        1.0,
+        5.064686417024546,
+        5.16230077852512,
+        0.13445091895722944,
+        1.0,
+        0.32461665408255963,
+        1.0,
+        0.4941243512948556,
+        1.1897866985170402,
+        0.28118356808828354
+      ],
+      "beta": [
+        -1.1088454219422776,
+        -0.10311551297521365,
+        0.19633081661886947,
+        0.0,
+        0.3122223237056137,
+        0.38272498292191165,
+        0.1639354264644468,
+        0.0,
+        0.3183973438528258,
+        0.0,
+        1.810606721818348,
+        -0.3397230627279826,
+        0.5661415768104741
+      ],
+      "posterior": true
+    }
+  },
+  "evaluations": {
+    "validation": {
+      "constant_prior": {
+        "pooled": {
+          "n": 120,
+          "positives": 41,
+          "brier": 0.22808227444137855,
+          "log_loss": 0.6495898192399837,
+          "accuracy_at_0.5": 0.6583333333333333,
+          "auroc": 0.5,
+          "average_precision": 0.3416666666666667,
+          "ece_10": 0.056140171765171776
+        },
+        "per_task": {
+          "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0": {
+            "n": 48,
+            "positives": 9,
+            "brier": 0.1619529437026728,
+            "log_loss": 0.5081864431119576,
+            "accuracy_at_0.5": 0.8125,
+            "auroc": 0.5,
+            "average_precision": 0.1875,
+            "ece_10": 0.0980264949014949
+          },
+          "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.08152537929073339,
+            "log_loss": 0.3362093640373311,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.2855264949014949
+          },
+          "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26": {
+            "n": 48,
+            "positives": 32,
+            "brier": 0.3674900527554068,
+            "log_loss": 0.9476834229693365,
+            "accuracy_at_0.5": 0.3333333333333333,
+            "auroc": 0.5,
+            "average_precision": 0.6666666666666666,
+            "ece_10": 0.38114017176517173
+          }
+        },
+        "macro_task_brier": 0.20365612524960433,
+        "macro_task_log_loss": 0.5973597433728751,
+        "pairs": {
+          "n": 21,
+          "ties": 21,
+          "accuracy_ties_half": 0.5,
+          "mean_probability_margin": 0.0,
+          "by_task": {
+            "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0": {
+              "n": 7,
+              "accuracy_ties_half": 0.5
+            },
+            "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26": {
+              "n": 14,
+              "accuracy_ties_half": 0.5
+            }
+          },
+          "task_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "macro_brier_task_bootstrap_95": [
+          0.10833456742804652,
+          0.3674900527554068
+        ],
+        "uncertainty_note": "Task-cluster bootstrap descriptive only; few tasks and only two held-out repositories. No iid-trajectory significance claim."
+      },
+      "visible_shallow": {
+        "pooled": {
+          "n": 120,
+          "positives": 41,
+          "brier": 0.20540910346533314,
+          "log_loss": 0.610316761490028,
+          "accuracy_at_0.5": 0.7416666666666667,
+          "auroc": 0.6305958629206545,
+          "average_precision": 0.5367389430324349,
+          "ece_10": 0.10529547150622576
+        },
+        "per_task": {
+          "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0": {
+            "n": 48,
+            "positives": 9,
+            "brier": 0.15359896151764538,
+            "log_loss": 0.4860599764908831,
+            "accuracy_at_0.5": 0.8125,
+            "auroc": 0.51994301994302,
+            "average_precision": 0.21847950883793715,
+            "ece_10": 0.0352814236693218
+          },
+          "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.04396326521470264,
+            "log_loss": 0.22993694718708768,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.20387787143480662
+          },
+          "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26": {
+            "n": 48,
+            "positives": 32,
+            "brier": 0.3379421645383361,
+            "log_loss": 0.9247634536406432,
+            "accuracy_at_0.5": 0.5416666666666666,
+            "auroc": 0.578125,
+            "average_precision": 0.7316604826307257,
+            "ece_10": 0.3420472493603444
+          }
+        },
+        "macro_task_brier": 0.17850146375689468,
+        "macro_task_log_loss": 0.5469201257728713,
+        "pairs": {
+          "n": 21,
+          "ties": 0,
+          "accuracy_ties_half": 0.47619047619047616,
+          "mean_probability_margin": 0.0014601652845182913,
+          "by_task": {
+            "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0": {
+              "n": 7,
+              "accuracy_ties_half": 0.8571428571428571
+            },
+            "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26": {
+              "n": 14,
+              "accuracy_ties_half": 0.2857142857142857
+            }
+          },
+          "task_cluster_bootstrap_95": [
+            0.2857142857142857,
+            0.8571428571428571
+          ]
+        },
+        "macro_brier_task_bootstrap_95": [
+          0.08050849731568355,
+          0.3379421645383361
+        ],
+        "uncertainty_note": "Task-cluster bootstrap descriptive only; few tasks and only two held-out repositories. No iid-trajectory significance claim."
+      },
+      "POSTERIOR_ORACLE_NOT_VALID_INPUT": {
+        "pooled": {
+          "n": 120,
+          "positives": 41,
+          "brier": 0.06929543379526511,
+          "log_loss": 0.22536794308768623,
+          "accuracy_at_0.5": 0.925,
+          "auroc": 0.9595554183389935,
+          "average_precision": 0.9114424660560465,
+          "ece_10": 0.0952814988862902
+        },
+        "per_task": {
+          "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0": {
+            "n": 48,
+            "positives": 9,
+            "brier": 0.07872162792189795,
+            "log_loss": 0.23919470789408181,
+            "accuracy_at_0.5": 0.8958333333333334,
+            "auroc": 0.905982905982906,
+            "average_precision": 0.5996811830145163,
+            "ece_10": 0.11539825571807004
+          },
+          "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.0010881182672336264,
+            "log_loss": 0.032670588214180056,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.03211317712937215
+          },
+          "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26": {
+            "n": 48,
+            "positives": 32,
+            "brier": 0.09397289743264797,
+            "log_loss": 0.3078898557180438,
+            "accuracy_at_0.5": 0.9166666666666666,
+            "auroc": 0.951171875,
+            "average_precision": 0.970596584984481,
+            "ece_10": 0.17137504097608777
+          }
+        },
+        "macro_task_brier": 0.05792754787392651,
+        "macro_task_log_loss": 0.19325171727543522,
+        "pairs": {
+          "n": 21,
+          "ties": 0,
+          "accuracy_ties_half": 1.0,
+          "mean_probability_margin": 0.5572740002612474,
+          "by_task": {
+            "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0": {
+              "n": 7,
+              "accuracy_ties_half": 1.0
+            },
+            "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26": {
+              "n": 14,
+              "accuracy_ties_half": 1.0
+            }
+          },
+          "task_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "macro_brier_task_bootstrap_95": [
+          0.0269659548187884,
+          0.09397289743264797
+        ],
+        "uncertainty_note": "Task-cluster bootstrap descriptive only; few tasks and only two held-out repositories. No iid-trajectory significance claim."
+      }
+    },
+    "test": {
+      "constant_prior": {
+        "pooled": {
+          "n": 192,
+          "positives": 67,
+          "brier": 0.23121001305739838,
+          "log_loss": 0.6562778167595525,
+          "accuracy_at_0.5": 0.6510416666666666,
+          "auroc": 0.5,
+          "average_precision": 0.3489583333333333,
+          "ece_10": 0.06343183843183842
+        },
+        "per_task": {
+          "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.08152537929073339,
+            "log_loss": 0.3362093640373311,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.2855264949014949
+          },
+          "instance_navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.08152537929073339,
+            "log_loss": 0.3362093640373311,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.2855264949014949
+          },
+          "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013": {
+            "n": 48,
+            "positives": 21,
+            "brier": 0.26918969625192535,
+            "log_loss": 0.7374892152114597,
+            "accuracy_at_0.5": 0.5625,
+            "auroc": 0.5,
+            "average_precision": 0.4375,
+            "ece_10": 0.1519735050985051
+          },
+          "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.08152537929073339,
+            "log_loss": 0.3362093640373311,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.2855264949014949
+          },
+          "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+            "n": 48,
+            "positives": 46,
+            "brier": 0.49259959739620146,
+            "log_loss": 1.2152033237520887,
+            "accuracy_at_0.5": 0.041666666666666664,
+            "auroc": 0.5,
+            "average_precision": 0.9583333333333334,
+            "ece_10": 0.6728068384318384
+          },
+          "instance_qutebrowser__qutebrowser-8cd06741bb56cdca49f5cdc0542da97681154315-v5149fcda2a9a6fe1d35dfed1bade1444a11ef271": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.08152537929073339,
+            "log_loss": 0.3362093640373311,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.2855264949014949
+          }
+        },
+        "macro_task_brier": 0.18131513513517672,
+        "macro_task_log_loss": 0.5495883325188121,
+        "pairs": {
+          "n": 9,
+          "ties": 9,
+          "accuracy_ties_half": 0.5,
+          "mean_probability_margin": 0.0,
+          "by_task": {
+            "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013": {
+              "n": 7,
+              "accuracy_ties_half": 0.5
+            },
+            "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+              "n": 2,
+              "accuracy_ties_half": 0.5
+            }
+          },
+          "task_cluster_bootstrap_95": [
+            0.5,
+            0.5
+          ]
+        },
+        "macro_brier_task_bootstrap_95": [
+          0.08152537929073339,
+          0.3183398745036661
+        ],
+        "uncertainty_note": "Task-cluster bootstrap descriptive only; few tasks and only two held-out repositories. No iid-trajectory significance claim."
+      },
+      "visible_shallow": {
+        "pooled": {
+          "n": 192,
+          "positives": 67,
+          "brier": 0.196689532049664,
+          "log_loss": 0.5787857078957988,
+          "accuracy_at_0.5": 0.7083333333333334,
+          "auroc": 0.7214328358208956,
+          "average_precision": 0.5935134274219274,
+          "ece_10": 0.04001316387255022
+        },
+        "per_task": {
+          "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.03806039916441039,
+            "log_loss": 0.21274423363101289,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.1905222761251012
+          },
+          "instance_navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.0450154257855894,
+            "log_loss": 0.23084648524748586,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.20383424329749064
+          },
+          "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013": {
+            "n": 48,
+            "positives": 21,
+            "brier": 0.2891007281635956,
+            "log_loss": 0.7958686647696306,
+            "accuracy_at_0.5": 0.5625,
+            "auroc": 0.7601410934744268,
+            "average_precision": 0.7341662610685482,
+            "ece_10": 0.251903749035559
+          },
+          "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.25424744136160465,
+            "log_loss": 0.7031851306483695,
+            "accuracy_at_0.5": 0.5833333333333334,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.49597598375968166
+          },
+          "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+            "n": 48,
+            "positives": 46,
+            "brier": 0.22687410928379345,
+            "log_loss": 0.6458896792096224,
+            "accuracy_at_0.5": 0.625,
+            "auroc": 0.9021739130434783,
+            "average_precision": 0.9957522091864446,
+            "ece_10": 0.4355460450293113
+          },
+          "instance_qutebrowser__qutebrowser-8cd06741bb56cdca49f5cdc0542da97681154315-v5149fcda2a9a6fe1d35dfed1bade1444a11ef271": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.20424331519092942,
+            "log_loss": 0.5999931256810157,
+            "accuracy_at_0.5": 0.7083333333333334,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.4475669081252227
+          }
+        },
+        "macro_task_brier": 0.17625690315832052,
+        "macro_task_log_loss": 0.5314212198645228,
+        "pairs": {
+          "n": 9,
+          "ties": 0,
+          "accuracy_ties_half": 0.5555555555555556,
+          "mean_probability_margin": 0.00148259778764699,
+          "by_task": {
+            "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013": {
+              "n": 7,
+              "accuracy_ties_half": 0.5714285714285714
+            },
+            "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+              "n": 2,
+              "accuracy_ties_half": 0.5
+            }
+          },
+          "task_cluster_bootstrap_95": [
+            0.5,
+            0.5714285714285714
+          ]
+        },
+        "macro_brier_task_bootstrap_95": [
+          0.09954484572912041,
+          0.25217853759002934
+        ],
+        "uncertainty_note": "Task-cluster bootstrap descriptive only; few tasks and only two held-out repositories. No iid-trajectory significance claim."
+      },
+      "POSTERIOR_ORACLE_NOT_VALID_INPUT": {
+        "pooled": {
+          "n": 192,
+          "positives": 67,
+          "brier": 0.03808494302441096,
+          "log_loss": 0.15071882861818053,
+          "accuracy_at_0.5": 0.9739583333333334,
+          "auroc": 0.9885373134328358,
+          "average_precision": 0.9750166036426323,
+          "ece_10": 0.08300917300516925
+        },
+        "per_task": {
+          "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.0008598958863324886,
+            "log_loss": 0.029234029054637442,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.02879493385016259
+          },
+          "instance_navidrome__navidrome-55730514ea59d5f1d0b8e3f8745569c29bdbf7b4": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.017089444489786502,
+            "log_loss": 0.0741626542866683,
+            "accuracy_at_0.5": 0.9583333333333334,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.05933633604799852
+          },
+          "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013": {
+            "n": 48,
+            "positives": 21,
+            "brier": 0.0791831927636197,
+            "log_loss": 0.2615712827631613,
+            "accuracy_at_0.5": 0.9791666666666666,
+            "auroc": 0.9982363315696648,
+            "average_precision": 0.997835497835498,
+            "ece_10": 0.18350559332389332
+          },
+          "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.009775463646778226,
+            "log_loss": 0.09949060371014985,
+            "accuracy_at_0.5": 1.0,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.09419042898218155
+          },
+          "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+            "n": 48,
+            "positives": 46,
+            "brier": 0.030458544530122464,
+            "log_loss": 0.13816292442808145,
+            "accuracy_at_0.5": 0.9791666666666666,
+            "auroc": 0.9456521739130435,
+            "average_precision": 0.9975821514112508,
+            "ece_10": 0.0811433532976443
+          },
+          "instance_qutebrowser__qutebrowser-8cd06741bb56cdca49f5cdc0542da97681154315-v5149fcda2a9a6fe1d35dfed1bade1444a11ef271": {
+            "n": 24,
+            "positives": 0,
+            "brier": 0.057671265584906116,
+            "log_loss": 0.20339492751150323,
+            "accuracy_at_0.5": 0.9166666666666666,
+            "auroc": null,
+            "average_precision": null,
+            "ece_10": 0.1356907585486798
+          }
+        },
+        "macro_task_brier": 0.032506301150257585,
+        "macro_task_log_loss": 0.1343360702923669,
+        "pairs": {
+          "n": 9,
+          "ties": 0,
+          "accuracy_ties_half": 1.0,
+          "mean_probability_margin": 0.5371498243017275,
+          "by_task": {
+            "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013": {
+              "n": 7,
+              "accuracy_ties_half": 1.0
+            },
+            "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+              "n": 2,
+              "accuracy_ties_half": 1.0
+            }
+          },
+          "task_cluster_bootstrap_95": [
+            1.0,
+            1.0
+          ]
+        },
+        "macro_brier_task_bootstrap_95": [
+          0.011469784681021734,
+          0.054424957445790074
+        ],
+        "uncertainty_note": "Task-cluster bootstrap descriptive only; few tasks and only two held-out repositories. No iid-trajectory significance claim."
+      }
+    }
+  }
+}

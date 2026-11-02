@@ -1,0 +1,10 @@
+{
+ "task": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+ "patch": "jobs/tc-failure-aware-sft-v2-003-t03-b/instance_qutebrowser__qutebrowse__haqtxeS/agent/model.patch",
+ "apply_rc": 0,
+ "pre_apply_status": "HEAD is now at 21b20116f Go back to a normal setup.py\n",
+ "normalize_rc": 0,
+ "normalize_out": "HEAD is now at 21b20116f Go back to a normal setup.py\n",
+ "apply_out": "Checking patch qutebrowser/completion/models/__init__.py...\nChecking patch qutebrowser/completion/models/filepathcategory.py...\nChecking patch qutebrowser/config/configdata.yml...\nChecking patch tests/test_completion.py...\n/tmp/replay.patch:102: new blank line at EOF.\n+\nApplied patch qutebrowser/completion/models/__init__.py cleanly.\nApplied patch qutebrowser/completion/models/filepathcategory.py cleanly.\nApplied patch qutebrowser/config/configdata.yml cleanly.\nApplied patch tests/test_completion.py cleanly.\nwarning: 1 line adds whitespace errors.\n",
+ "post_apply_diffstat": " qutebrowser/completion/models/__init__.py | 2 ++\n qutebrowser/config/configdata.yml         | 9 +++++++++\n 2 files changed, 11 insertions(+)\n---\n4\n"
+}

@@ -1,0 +1,79 @@
+{
+  "passed": false,
+  "tasks": {
+    "ab2-addlist-two-copy": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "successes": 0.0,
+      "episodes": 8,
+      "mixed": false,
+      "real_read_change_test_episodes": 4
+    },
+    "ab2-indexed-slice": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "successes": 0.0,
+      "episodes": 8,
+      "mixed": false,
+      "real_read_change_test_episodes": 2
+    },
+    "ab2-iso-observable": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "successes": 1.0,
+      "episodes": 8,
+      "mixed": true,
+      "real_read_change_test_episodes": 5
+    },
+    "ab2-replace-observable": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "successes": 0.0,
+      "episodes": 8,
+      "mixed": false,
+      "real_read_change_test_episodes": 2
+    }
+  },
+  "semantic_failure_episodes": 5,
+  "parse_failure_fraction": 0.15759312320916904,
+  "budget_exhaustion_fraction": 0.9375,
+  "noninitial_fork_is_gate": false,
+  "no_replacement_sampling": true,
+  "analysis_only": true,
+  "not_a_calibration_pass_receipt": true,
+  "probability_admission_passed": false,
+  "optimizer_steps": 0,
+  "generated_tokens": 43159
+}

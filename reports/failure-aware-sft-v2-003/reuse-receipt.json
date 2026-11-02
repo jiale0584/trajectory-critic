@@ -1,0 +1,16 @@
+{
+  "epoch": 1793127182.0746112,
+  "checkpoint_identities": {
+    "A": {
+      "sha256": "0415c81cd750c6bdd46c07f149a96d2510788aef4e9fbe45554d74c7aab8a334",
+      "unchanged_from_41c435b": true
+    },
+    "B": {
+      "sha256": "c9dd007e01894929aaff7d2a50adcbb54070bbb1431b7f9ba2880aaeb2bcf240",
+      "unchanged_from_41c435b": true
+    }
+  },
+  "optimizer_steps_this_run": 0,
+  "tokenizer_chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "native_tags_decode": "<tool_call></tool_call>"
+}

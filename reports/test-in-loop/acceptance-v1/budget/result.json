@@ -1,0 +1,177 @@
+{
+  "name": "budget",
+  "configuration": {
+    "enabled": true,
+    "source_globs": [
+      "calc.py"
+    ],
+    "tests": [
+      {
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+        "paths": [
+          "calc.py"
+        ],
+        "source": "public local task configuration"
+      }
+    ],
+    "max_tests": 1,
+    "timeout_seconds": 3,
+    "max_total_seconds": 6
+  },
+  "exit": {
+    "exit_status": "Submitted",
+    "submission": ""
+  },
+  "actor_calls": 5,
+  "test_attempts": 1,
+  "completed_test_executions": 1,
+  "statuses": {
+    "passed": 1
+  },
+  "feedback_delivered": 1,
+  "total_seconds": 0.5785026659723371,
+  "automatic_test_seconds": 0.03546520904637873,
+  "state": {
+    "version": "tc-test-in-loop-v1",
+    "config_sha256": "411b81bb1a553a8c0eea580cb250f7a3fe06ebc6b453a63445790d9373ef00bc",
+    "tests_used": 1,
+    "test_seconds": 0.03546520904637873,
+    "probe_calls": 9,
+    "probe_seconds": 0.4517167906742543,
+    "actor_actions": 5,
+    "tested": [
+      "62d14ea94f89117acf94ee1299f62081d18fa76963fcef8bb46eb3be6ea5c506"
+    ],
+    "last_test": {
+      "source_fingerprint": "151bb23e9107a20e494549e55c422ba5643d6f47ba22682a6a638c8e0b62c0a6",
+      "status": "passed",
+      "returncode": 0,
+      "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v"
+    }
+  },
+  "final_source": "def add(a, b):\n    return a + b\n# changed again\n",
+  "wash": {
+    "rubric_version": "trajectory-wash-v1.1",
+    "score": 70.833333,
+    "dimension_coverage": 0.5,
+    "feedback_coverage": 0.8333333333333334,
+    "dimensions": {
+      "tool_execution": {
+        "score": 1.0,
+        "support": {
+          "actions": 6,
+          "invalid_actions": 0,
+          "unavailable": 0,
+          "timeouts": 0
+        }
+      },
+      "edit_evidence": {
+        "score": null,
+        "support": {
+          "prior_read_supported": 0,
+          "assessable_edits": 0
+        },
+        "limitation": "Lexical prior-read proxy; does not certify task relevance or patch correctness."
+      },
+      "test_feedback": {
+        "score": null,
+        "support": [],
+        "limitation": "Same-command rc0 is not full-suite verification; read/edit is only a response attempt."
+      },
+      "verifiability": {
+        "score": 0.4166666666666667,
+        "support": {
+          "known_feedback": 5,
+          "actions": 6,
+          "independent_grade_available": false
+        }
+      }
+    },
+    "unknown_dimensions": [
+      "edit_evidence",
+      "test_feedback"
+    ],
+    "semantic_consistency": "unknown",
+    "causal_root_cause": "unknown",
+    "failure_onset": null,
+    "onset_is_causal": false,
+    "diagnostics": [],
+    "action_evidence": [
+      {
+        "event": 0,
+        "message": 2,
+        "origin": "actor",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": true,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "origin": "test_in_loop",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": true,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 2,
+        "message": 4,
+        "origin": "actor",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n# changed\\n'\"'\"')'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": true,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 3,
+        "message": 6,
+        "origin": "actor",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n# changed again\\n'\"'\"')'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": true,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 4,
+        "message": 8,
+        "origin": "actor",
+        "command": "cat calc.py",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 5,
+        "message": 10,
+        "origin": "actor",
+        "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      }
+    ],
+    "event_count": 6,
+    "error_types": [],
+    "content_fingerprint": "d05c9ce07b3a47687d658315b4609d604128edaea132a56fec9334ca953ba055"
+  },
+  "boundary_reasons": {
+    "source_content_changed": 1,
+    "test_or_tool_budget_exhausted": 2,
+    "unchanged": 1
+  },
+  "feedback_max_chars": 1182
+}

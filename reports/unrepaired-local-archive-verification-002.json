@@ -1,0 +1,10 @@
+{
+  "archive": "/Users/Apple/Projects/trajectory-critic-local-credit/training/artifacts/project2-unrepaired-controlled-002-complete.tar.gz",
+  "sha256": "b69ba46ae304de56cbb474be98dbe31cb597fb90fd76759ff863be73267c47fa",
+  "bytes": 92369128,
+  "all_payload_sha256_verified": true,
+  "payload_files": 3095,
+  "gzip_crc_verified": true,
+  "raw_common_checkpoint_included": true,
+  "verified_before_gpu_shutdown": true
+}

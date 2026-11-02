@@ -1,0 +1,79 @@
+{
+  "protocol_frozen_hashes_match": true,
+  "formal_rollouts": 256,
+  "train_seed_policy_schedule_checks_passed": true,
+  "evaluation_rows_equal_raw": true,
+  "mechanism_rollouts": 24,
+  "mechanism_valid": 24,
+  "mechanism_successes": 19,
+  "mechanism_excluded_from_formal": true,
+  "training_checks": [
+    {
+      "batch": "A-1",
+      "before": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+      "after": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+      "optimizer_sha": "6012d31cdefb4874b14dfffb95bd4ca9a806457b60bcd48a1a7a51d68091edd0",
+      "reload_error": 0.0,
+      "archived_manifest_canonical_digest_matches_receipt": true
+    },
+    {
+      "batch": "A-2",
+      "before": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+      "after": "fadb57c9bbd60e34d6706475df5cb279ccbb858139f6c54d1986ed299141d644",
+      "optimizer_sha": "ed32de8607125dada86e4589cbac4baef9b0493921e672d106a0d4d66cd71051",
+      "reload_error": 0.0,
+      "archived_manifest_canonical_digest_matches_receipt": true
+    },
+    {
+      "batch": "A-3",
+      "before": "fadb57c9bbd60e34d6706475df5cb279ccbb858139f6c54d1986ed299141d644",
+      "after": "493e542ac620e79c871895bae52edff612a066ba7d0c7c7b983e9420b6a283a0",
+      "optimizer_sha": "e23d75186d011f12e3c75067f886c5d9beff2d985662c651a7287d73cce4e35e",
+      "reload_error": 0.0,
+      "archived_manifest_canonical_digest_matches_receipt": true
+    },
+    {
+      "batch": "A-4",
+      "before": "493e542ac620e79c871895bae52edff612a066ba7d0c7c7b983e9420b6a283a0",
+      "after": "a970897aee30b346bdc5d26a6a000ddc67d419fc6383a4460a9025215cb7bcd3",
+      "optimizer_sha": "4e756b08b38170d870c1542c363a3771c59377e9609c4b657290ff51c398a04d",
+      "reload_error": 0.0,
+      "archived_manifest_canonical_digest_matches_receipt": true
+    },
+    {
+      "batch": "B-1",
+      "before": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+      "after": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+      "optimizer_sha": "6012d31cdefb4874b14dfffb95bd4ca9a806457b60bcd48a1a7a51d68091edd0",
+      "reload_error": 0.0,
+      "archived_manifest_canonical_digest_matches_receipt": true
+    },
+    {
+      "batch": "B-2",
+      "before": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+      "after": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc",
+      "optimizer_sha": "351a736787d90473448ec67303e2550043080449f360150d9d72357e393f74bb",
+      "reload_error": 0.0,
+      "archived_manifest_canonical_digest_matches_receipt": true
+    },
+    {
+      "batch": "B-3",
+      "before": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc",
+      "after": "dad90d8ee3b2b55ad4d94ccd08168fe98d1a90413a8b390e0e077d1fa360d4b6",
+      "optimizer_sha": "63e2aa48d7eefa7d15d6ae76e39390f0f78b58de2b7231e9f286741daebc4e7a",
+      "reload_error": 0.0,
+      "archived_manifest_canonical_digest_matches_receipt": true
+    },
+    {
+      "batch": "B-4",
+      "before": "dad90d8ee3b2b55ad4d94ccd08168fe98d1a90413a8b390e0e077d1fa360d4b6",
+      "after": "559516cdcaeec386367ab9cb5ce9ef84e88bfb4845fc203fa0f4f37e2e40f8f5",
+      "optimizer_sha": "61718410513e2e01d8773dc019f5718d803036ebd219084c8978b21680efef4c",
+      "reload_error": 0.0,
+      "archived_manifest_canonical_digest_matches_receipt": true
+    }
+  ],
+  "common_actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+  "common_payloads_equal_across_three_archives": true,
+  "shutdown_evidence": "User confirmed both GPUs stopped; local final receipts request manual console stop, not final provider-state proof. No cloud API called."
+}

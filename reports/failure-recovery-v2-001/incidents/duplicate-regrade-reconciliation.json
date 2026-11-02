@@ -1,0 +1,24 @@
+{
+  "identity": "t01-a",
+  "source_patch_sha256": "5b82146f4c15e9ef143475c42ad0aa24261901a6a7574509d630011d64686b20",
+  "raw_rollout_trials": 1,
+  "regrade_trials": [
+    "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t01-a-regrade/instance_ansible__ansible-106909__gQJPube",
+    "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t01-a-regrade/instance_ansible__ansible-106909__G53xgXx"
+  ],
+  "validated_rewards": [
+    1.0
+  ],
+  "incomplete_trials": [
+    {
+      "trial": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t01-a-regrade/instance_ansible__ansible-106909__gQJPube",
+      "reason": "missing replay artifact",
+      "unvalidated_reward": "1"
+    }
+  ],
+  "model_calls": 18,
+  "new_model_calls_for_reconciliation": 0,
+  "new_regrade_calls_for_reconciliation": 0,
+  "duplicate_regrade_seconds": 71.494419,
+  "fix": "default coordinator now takes the same per-task lock as a task worker"
+}

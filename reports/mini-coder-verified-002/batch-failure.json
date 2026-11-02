@@ -1,0 +1,37 @@
+{
+  "epoch": 1793212324.309197,
+  "failures": [
+    {
+      "instance_id": "matplotlib__matplotlib-25122",
+      "type": "TimeoutExpired"
+    },
+    {
+      "instance_id": "psf__requests-1724",
+      "type": "RuntimeError"
+    },
+    {
+      "instance_id": "psf__requests-6028",
+      "type": "RuntimeError"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7324",
+      "type": "RuntimeError"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-6202",
+      "type": "RuntimeError"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-14623",
+      "type": "TimeoutExpired"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-26194",
+      "type": "TimeoutExpired"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14894",
+      "type": "TimeoutExpired"
+    }
+  ]
+}

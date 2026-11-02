@@ -1,0 +1,32 @@
+{
+  "scope": "pretrained 1.5B cuda/bfloat16 cache vs full-prefix numerical calibration; no sampling/update",
+  "source_run": "/workspace/trajectory-actor-gpu-001/output-003/reward",
+  "source_steps_sha256": "f6869221fd0c8738b906e694ccd7b90b39b8f35d29c5754282c75ab12e4ba511",
+  "behavior_version": "f0363391432e694f03f382f4698fa131c78f5b9566a0254000b12cefb953d9f0",
+  "token_count": 532,
+  "chunk_results": {
+    "16": {
+      "max_abs_logprob_error": 0.23225903511047363,
+      "mean_abs_logprob_error": 0.00458501353921271,
+      "max_absolute_ratio_deviation_from_one": 0.261446475982666
+    },
+    "1": {
+      "max_abs_logprob_error": 0.23225903511047363,
+      "mean_abs_logprob_error": 0.004584935094542468,
+      "max_absolute_ratio_deviation_from_one": 0.261446475982666
+    },
+    "fp32_head_forced_replay": {
+      "max_abs_logprob_error": 0.1334221363067627,
+      "mean_abs_logprob_error": 0.003054090071138072,
+      "max_absolute_ratio_deviation_from_one": 0.14273226261138916,
+      "note": "Different reference computation; diagnostic only, NOT replacement behavior logprobs"
+    },
+    "fp32_residual_and_head_forced_replay": {
+      "max_abs_logprob_error": 0.05215048789978027,
+      "mean_abs_logprob_error": 0.0021312850748638383,
+      "max_absolute_ratio_deviation_from_one": 0.05353426933288574,
+      "note": "BF16 matmul, FP32 residual/head; different reference computation, no sampling/update"
+    }
+  },
+  "original_atol": 0.1
+}

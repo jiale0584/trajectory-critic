@@ -1,0 +1,256 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.13",
+  "gpu_used": false,
+  "pretrained_model_loaded": false,
+  "checks": [
+    {
+      "command": [
+        "/Users/Apple/Projects/trajectory-critic/.venv-prep/bin/python",
+        "-m",
+        "unittest",
+        "actor.ab_tests",
+        "actor.preparation_tests",
+        "actor.repo_tests",
+        "actor.gigpo_scope_tests"
+      ],
+      "returncode": 0,
+      "stdout": "{\"episode\": \"fixture\", \"step\": 0, \"tool\": null, \"status\": \"invalid_action\", \"tokens\": 3, \"generation_seconds\": 0.0022787090856581926}\n{\"episode\": \"fixture\", \"step\": 1, \"tool\": null, \"status\": \"invalid_action\", \"tokens\": 2, \"generation_seconds\": 0.001990583958104253}\n",
+      "stderr": "...../Users/Apple/Projects/trajectory-critic/.venv-prep/lib/python3.12/site-packages/peft/utils/save_and_load.py:246: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.\n  warnings.warn(\n....................\n----------------------------------------------------------------------\nRan 25 tests in 0.434s\n\nOK\n"
+    },
+    {
+      "command": [
+        "bash",
+        "-n",
+        "actor/ab_run.sh"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "code_sha256": {
+    "__init__.py": "4c9a02280a44e2ffcdf0cd7db9f80e4fc5a12660f77e1f00490cbd3fc073ab09",
+    "ab_archive_audit.py": "86a221baba925a14613a5674c074175ba342e405ee6aff6988f3755179772253",
+    "ab_local_verify.py": "722d273f71aa537541857dede6b1fda9a9ff2a367b9473665c7fbd111c5961c4",
+    "ab_prepare.py": "b9f601e2da50e0fcc41402216f764f385d4ce59c878782cd87d7c1b419330b63",
+    "ab_private_harness.py": "b1cf027519c2238c3bbbe56f7731a37e939aafa70ff94d4a6a59b27c2a6e2566",
+    "ab_public_harness.py": "bbaf887fbad60a4558aa68b1a3890d096978880b2cf76947b08660e447c692c7",
+    "ab_report.py": "33011821f31b2046512d11236bf3f8e3cbb011159e3cf5093d910f80eeea3c7d",
+    "ab_tasks.py": "04af4c14771f6d473d8fe3c442435ec27f40f2695b36c775cad80d4cbb77cf50",
+    "ab_tests.py": "31714bea7ce1ac47a66cb4cbf532c2accc66de411ebd82868e46b243db3e87a8",
+    "ab_train.py": "87d0e7858e1535a743a005e2587046426916bc8edb724218fc34fa464c5d99eb",
+    "anchors.py": "c1e208f3841f9621af3100766a5a9e717c910ec1a2b0edaa031225dcc5ec723b",
+    "audit_numerics.py": "6d0f71565a3175132e45eca65c1ef35a0f3c1d707faca262d5444ef01c18854d",
+    "checkpoint.py": "92b6d9781efaa81482b7c822641e10365a8f521d75591e576b8adb02cbaec76b",
+    "chroot_seccomp.py": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500",
+    "cispo.py": "cf39c11cd5a9a41cb799e3ba748ca702883fa96fb012f45b6cd89b1a4acba1ff",
+    "gigpo.py": "467db935f9ff21aedddf219e55bc3fe7d8dd58458438582251facfc57da98fd8",
+    "gigpo_scope_tests.py": "05040c7ba5f46cef1d4244cda9dd5120b6c863553c1a9aa93528179761aa1fcc",
+    "gigpo_scopes.py": "54e3069b9bf0fa5c052264d8f0c348816ce2ed9084b25ea2023662c8cf019e46",
+    "gigpo_tests.py": "f2b471dc60490cebc688ccf1eb8f147c603af79bf67b503df6d52561d90d5f10",
+    "gpu_acceptance.py": "96a22c8e0571fa52a73adf0af8050ff6de09f02214ca06dff8b434c1c1befd54",
+    "gpu_report.py": "1a3dc85d0b0b27b93f971ec20ea5c918f94c98bded5117355619fba078d92178",
+    "gradient_compare.py": "d496c6827fc4de40568a46a21d8a8c9e36062c30ecb98a06cf75d5ee7567d08f",
+    "model_identity.py": "58f802aafe5cbfab44cbd26829ad7aaedcc18859b70439c71936e406f48f2184",
+    "multifile.py": "fd8f5a387ea47bd2748518dd2c7f5969ec41968d4945f85e2de791ddefd8cd3a",
+    "multifile_report.py": "a206b1f8eeabee6d44443c7c21f69807e8be6e22d6b69204f28646a13f95f73b",
+    "multistep.py": "1ee3d40a59f07f49d84d4d7d65cbc2d0708514327f5fcb39441043941ef87c32",
+    "multistep_report.py": "145e82838b694b20cb34d4980df19e72b8ccfa7a63f5f945bad136abf7f774bc",
+    "multistep_tests.py": "e5f9692604065ef573a818e648cf33673fa63837f5cad1c59b82570293d9d31d",
+    "pilot_7b.py": "35190f558b242a1b8acd9376b3b85caad466b5740baeded483ce6eea3ac57dfb",
+    "preparation_tests.py": "b6c6edf8f4167ca72be59315818f3d3008d0f222493a770e9bff20280288961b",
+    "protocol_audit.py": "8f879ad1f9d7b27ab4b29bbd94399f21575287d37fd300b5de622a5e9206f9e4",
+    "repo_development_harness.py": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+    "repo_environment.py": "b9285db300230b83859f528a57b4193011c873cd131f6147a1b1db7591c3463f",
+    "repo_harness.py": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+    "repo_prepare.py": "f1281bf73391c1d7133b6779c81158af7024f8424860f45e7303a5873d5458a5",
+    "repo_public_harness.py": "db798127c0492d092432dccbb8576168123396bbb0e1b39008cd533ba92cb11c",
+    "repo_tests.py": "2d116d1d9724e9b4cfc3c6aaba04657c284ac146293cc7ab0fda10fe6c42f2b2",
+    "report.py": "641daad5c34471a83bc1269605e1b7988ef97a2a9a85e4b69081e1138380d957",
+    "rewards.py": "7a470c65dc8240e056cf12dc367e1427dfc84370f0d0d26b49e8f9e2894b5d3a",
+    "sandbox_probe.py": "3ca1ced3737019870a592dae02bea3f2c2384dcaaa0444f3a643ee9319c84705",
+    "schema.py": "aea4ea09d7c18d718dae718d0d54b4834d9c4dadca03e7d88d44c4f73e98cc89",
+    "smoke.py": "0cb14b8f693fd0ee97d3248950c66b16156638a9e63d992e0e60d907acddaa03",
+    "stress.py": "2353f088fe9eba68579ca9a460ca0feed14c6591cc7ed68025907e838d63b603",
+    "tests.py": "b9ec9b62fb5e926b4b3a8cbe7af062138e4411323cf89a67bd571d3bc78462f8",
+    "train_step.py": "c8681aefde02e14dab78f4efc7713618e0207f9e2c951cf5f41517a0c54e6233",
+    "transport.py": "335ac20b69cdacbf05412e77065aca18c9480e85592734bda4fde5405f76bfe2"
+  },
+  "protocol_sha256": "c6ae0f7e26cc35dc5b577518eeaea92da09992d77b589926eb7f9d36bea744f2",
+  "task_manifest_sha256": "30ceaf0b39695f8f2289e3e892c58b5246b2bdd5b3cedc1c73ed571ae20c1117",
+  "tasks": [
+    {
+      "task_id": "ab-replace-empty",
+      "split": "train",
+      "preflight_sha256": "8de24cfa2370f0ab5562b7ca36b6549a78d65e8008bb140096a812985b55fb09",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "ab-iso-fraction",
+      "split": "train",
+      "preflight_sha256": "bc97beaba637882e856f1280d7653a64841591154eaa1bc706b32e1de0a14e0e",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "ab-backoff-unit",
+      "split": "train",
+      "preflight_sha256": "b4de82b69ddd9bceddcd82dd3b9a6d9592a8a9cbe161b356a383aed61f59d2a0",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "ab-indexed-dead-slots",
+      "split": "train",
+      "preflight_sha256": "aef73ecf45a52e308f0a8dddf525603b0d20df2a1b9a7eecd5b4c9509d802591",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "ab-jsonl-seek",
+      "split": "train",
+      "preflight_sha256": "993619559b444c52f2983447487455af3b3e2246e67ff00c4ccaae8d6c2bc97d",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "boltons-addlist-iterators",
+      "split": "train",
+      "preflight_sha256": "1d266ea3206d57ee9c35fd2db38503817d2c411c126d4d2e872a627ff446bfc2",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "more-itertools-zero-dev",
+      "split": "dev",
+      "preflight_sha256": "bcadca263241befbacdd5bafa698e168e1497feedb13b35a45b2736282bfb378",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "more-itertools-negative-dev",
+      "split": "dev",
+      "preflight_sha256": "0f18fbaaecb950965b5666a116cc15abb50c5223bb5056e6bca37e06dd9de51a",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "more-itertools-ichunked-boundaries",
+      "split": "dev",
+      "preflight_sha256": "be0007b8c6d13ee1d896fe1f922322bfa53d53ce464cbacf5e8e3b724caef1c7",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "ab-interpose-empty",
+      "split": "test",
+      "preflight_sha256": "3855146192cf72af3923af192c9daa73f4fb321ecbaa1dbec9c787ca6dda7b65",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    },
+    {
+      "task_id": "ab-iterable-protocol",
+      "split": "test",
+      "preflight_sha256": "4144bbdad99638ee706e0f80e2e9c1751615765196d39bc8a24779000ade87c6",
+      "rewards": {
+        "buggy": {
+          "public": 1.0,
+          "private": 0.0
+        },
+        "upstream_reference": {
+          "public": 1.0,
+          "private": 1.0
+        }
+      }
+    }
+  ],
+  "remaining_gpu_measurements": [
+    "new task reward variance",
+    "new protocol rollout reliability",
+    "multi-round 7B learning curves",
+    "noninitial local advantage coverage",
+    "5120-token total upper-bound memory and timing"
+  ]
+}

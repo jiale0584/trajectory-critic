@@ -1,0 +1,27 @@
+Running selected tests: tests/unit/completion/test_models.py
+ImportError while loading conftest '/app/tests/conftest.py'.
+tests/conftest.py:38: in <module>
+    from helpers.fixtures import *  # noqa: F403
+tests/helpers/fixtures.py:44: in <module>
+    import helpers.stubs as stubsmod
+tests/helpers/stubs.py:36: in <module>
+    from qutebrowser.browser import browsertab, downloads
+qutebrowser/browser/browsertab.py:41: in <module>
+    from qutebrowser.keyinput import modeman
+qutebrowser/keyinput/modeman.py:29: in <module>
+    from qutebrowser.commands import runners
+qutebrowser/commands/runners.py:31: in <module>
+    from qutebrowser.api import cmdutils
+qutebrowser/api/cmdutils.py:56: in <module>
+    from qutebrowser.commands import command, cmdexc
+qutebrowser/commands/command.py:35: in <module>
+    from qutebrowser.completion.models import completionmodel
+qutebrowser/completion/models/__init__.py:21: in <module>
+    from qutebrowser.completion.models.filepathcategory import FilePathCategory
+qutebrowser/completion/models/filepathcategory.py:2: in <module>
+    from qutebrowser.completion.models.urlmodel import UrlCompletionModel
+qutebrowser/completion/models/urlmodel.py:28: in <module>
+    from qutebrowser.browser import history
+qutebrowser/browser/history.py:415: in <module>
+    ???
+E   AttributeError: partially initialized module 'qutebrowser.api.cmdutils' has no attribute 'register' (most likely due to a circular import)

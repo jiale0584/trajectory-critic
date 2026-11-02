@@ -1,0 +1,44 @@
+{
+  "parent_commit": "41c435b",
+  "epoch": 1793124555.304956,
+  "original_freeze_sha256": "d33879e97d593c60a9da8adad1aa45a5a609b65bf4a8860cce7b6c98292ed530",
+  "tasks": [
+    {
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516"
+    },
+    {
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15"
+    },
+    {
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a"
+    },
+    {
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171"
+    }
+  ],
+  "evaluation_repositories": [
+    "NodeBB__NodeBB",
+    "flipt-io__flipt",
+    "internetarchive__openlibrary",
+    "qutebrowser__qutebrowser"
+  ],
+  "checkpoint_sha256": {
+    "A": "0415c81cd750c6bdd46c07f149a96d2510788aef4e9fbe45554d74c7aab8a334",
+    "B": "c9dd007e01894929aaff7d2a50adcbb54070bbb1431b7f9ba2880aaeb2bcf240"
+  },
+  "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "max_calls": 20,
+  "max_new_tokens": 2048,
+  "temperature": 0.0,
+  "actor_wall_seconds": 1500,
+  "total_wall_seconds": 1800,
+  "protocol_fix": "aligned example plus mandatory sole-bash native schema prefix; map complete JSON independent of terminal presentation closing tag",
+  "probe": "separately numbered first-task execution probes, excluded from performance denominators",
+  "execution": "sequential on shared GPU to remove queue contention; task-internal arm rotation unchanged",
+  "transport": "JSON whitespace heartbeat; identical request SHA cache on server; no outcome-dependent Actor reruns",
+  "training_or_collection": false
+}

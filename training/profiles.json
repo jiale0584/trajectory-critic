@@ -1,0 +1,4 @@
+{
+  "economy": {"micro_batch_size": 1, "gradient_accumulation_steps": 16},
+  "roomy": {"micro_batch_size": 2, "gradient_accumulation_steps": 8}
+}

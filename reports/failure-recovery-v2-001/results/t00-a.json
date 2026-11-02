@@ -1,0 +1,109 @@
+{
+  "status": "completed",
+  "arm": "A",
+  "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+  "repository": "NodeBB__NodeBB",
+  "reward": 0.0,
+  "summary": {
+    "branch_id": "t00-a",
+    "harbor_job": "tc-failure-recovery-v2-001-t00-a",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_NodeBB__NodeBB-1ea9481a__wL6hafK",
+    "first_resumed_api_call": 1,
+    "final_api_calls": 20,
+    "incremental_calls": 20,
+    "final_cost": 0.010723092,
+    "incremental_cost": 0.010723092,
+    "first_effective_modification": null,
+    "first_nonempty_checkpoint_patch": null,
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": null,
+    "timing": {
+      "rollout_wall_seconds": 307.3241533751134,
+      "restore_seconds": null,
+      "agent_seconds": 48.340870873,
+      "model_seconds": 41.41510382800001,
+      "tool_seconds": 6.784523859000005,
+      "patch_export_seconds": 0.092934750020504,
+      "sandbox_and_harbor_overhead_seconds": 258.8903477520929,
+      "regrade_wall_seconds": 39.39132966706529,
+      "checkpoint_seconds": 0.0,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 307.32327400008217,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 305.220767,
+            "sandbox_create_ready_seconds": 200.830911,
+            "agent_setup_seconds": 2.491139,
+            "agent_execution_seconds": 59.406885,
+            "verifier_seconds": 41.867684,
+            "harbor_unattributed_seconds": 0.6241480000000479,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 39.38997158315033,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 37.859356,
+            "sandbox_create_ready_seconds": 1.62977,
+            "agent_setup_seconds": 5.4e-05,
+            "agent_execution_seconds": 0.263888,
+            "verifier_seconds": 35.721255,
+            "harbor_unattributed_seconds": 0.2443889999999982,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/roots/t00-a/root.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t00-a/instance_NodeBB__NodeBB-1ea9481a__wL6hafK/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t00-a-regrade",
+  "prefix_matches": true,
+  "tool_calls": 20,
+  "appended_cost": {
+    "model_usd": 0.010723092,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": 0.014910251999999999,
+  "sandbox_reference_cny": 0.022536506397741615,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108201.6332002,
+  "finished_at_epoch": 1793108548.348526,
+  "new_process_events": []
+}

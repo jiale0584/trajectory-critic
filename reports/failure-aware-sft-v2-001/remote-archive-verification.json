@@ -1,0 +1,9 @@
+{
+  "remote_path": "/workspace/project2-failure-aware-sft-v2-001-gpu.tar.gz",
+  "bytes": 908964401,
+  "sha256": "19d73d5a828fda3d295860f16e4cf48d42e75b234d83034c97b455782e3be603",
+  "payload_files": 51,
+  "all_payload_hashes_match": true,
+  "gzip_crc_verified": true,
+  "verified_epoch": 1793119070.5502987
+}

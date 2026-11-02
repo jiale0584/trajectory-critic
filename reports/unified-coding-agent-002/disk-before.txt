@@ -1,0 +1,81 @@
+Wed Oct 28 10:03:57 UTC 2026
+gpu-instance-f7cfb46e
+Filesystem                         Size  Used Avail Use% Mounted on
+overlay                             50G   41G  9.3G  82% /
+tmpfs                               64M     0   64M   0% /dev
+UPFS:cfs-models                     50T   27T   24T  54% /model
+/dev/mapper/ubuntu--vg-ubuntu--lv   98G   43G   50G  47% /entrypoint.sh
+/dev/loop72                         50G   41G  9.3G  82% /run/write
+tmpfs                               32G     0   32G   0% /dev/shm
+tmpfs                              4.0K  4.0K     0 100% /run/nvidia-ctk-hook6dfd3dc5-1f1b-4edc-92b1-c569ba61df22
+tmpfs                              4.0K     0  4.0K   0% /proc/acpi
+Filesystem       1B-blocks        Used  Available Use% Mounted on
+overlay        53619982336 43669377024 9950605312  82% /
+14G	/workspace/trajectory-critic
+142M	/workspace/p2-v2-jail
+804K	/workspace/p2-v2-ops
+5.6G	/workspace/p2-v2-venv
+15G	/workspace/models
+4.2M	/workspace/p2-ac-001-ops
+4.3M	/workspace/p2-v3-001-ops
+62M	/workspace/trajectory-critic-credit-001
+58M	/workspace/trajectory-critic-unrepaired-002
+960M	/workspace/trajectory-critic-sft-v2-001
+160K	/workspace/trajectory-critic-sft-v2-002
+188K	/workspace/trajectory-critic-sft-v2-003
+958M	/workspace/trajectory-critic-sft-v2-004
+958M	/workspace/trajectory-critic-sft-v2-005
+40G	/workspace
+8.0K	/root/.cache/conda-anaconda-tos
+4.7G	/root/.cache/pip
+4.0K	/root/.cache/huggingface
+0	/root/.cache/conda
+4.7G	/root/.cache
+4.0K	/tmp/tmpaw_rb2lj
+4.0K	/tmp/tmpi_so9qvw
+4.0K	/tmp/tmpdsvjbkk5
+4.0K	/tmp/tmp7rj8hafj
+4.0K	/tmp/tmp8b9fqn3h
+4.0K	/tmp/tmprzumhtad
+4.0K	/tmp/tmpyly4inkw
+4.0K	/tmp/tmpe_sm4n7u
+0	/tmp/tmpbth0_6rq_kernels
+0	/tmp/tmpv5sk18dr_kernels
+32K	/tmp
+4.0K	/run/write/fs/root/.jupyter
+36K	/run/write/fs/root/.local
+48K	/run/write/fs/root/.npm
+4.0K	/run/write/fs/root/.ssh
+67M	/run/write/fs/root/.cache
+28K	/run/write/fs/root/.triton
+67M	/run/write/fs/root
+14G	/run/write/fs/workspace/trajectory-critic
+142M	/run/write/fs/workspace/p2-v2-jail
+804K	/run/write/fs/workspace/p2-v2-ops
+5.6G	/run/write/fs/workspace/p2-v2-venv
+15G	/run/write/fs/workspace/models
+4.2M	/run/write/fs/workspace/p2-ac-001-ops
+4.3M	/run/write/fs/workspace/p2-v3-001-ops
+62M	/run/write/fs/workspace/trajectory-critic-credit-001
+58M	/run/write/fs/workspace/trajectory-critic-unrepaired-002
+960M	/run/write/fs/workspace/trajectory-critic-sft-v2-001
+160K	/run/write/fs/workspace/trajectory-critic-sft-v2-002
+188K	/run/write/fs/workspace/trajectory-critic-sft-v2-003
+958M	/run/write/fs/workspace/trajectory-critic-sft-v2-004
+958M	/run/write/fs/workspace/trajectory-critic-sft-v2-005
+40G	/run/write/fs/workspace
+3.5M	/workspace/trajectory-critic/training/artifacts/ab-source-boltons
+3.5M	/workspace/trajectory-critic/training/artifacts/multifile-source-boltons
+4.0M	/workspace/trajectory-critic/training/artifacts/multifile-source-more-itertools
+2.0M	/workspace/trajectory-critic/training/artifacts/ab-source-toolz
+324M	/workspace/trajectory-critic/training/artifacts/ab-v2-numeric-inputs
+188K	/workspace/trajectory-critic/training/artifacts/ab-v2-linux-freeze
+464M	/workspace/trajectory-critic/training/artifacts/ab-v2
+89M	/workspace/trajectory-critic/training/artifacts/agent-protocol-ac-001
+108K	/workspace/trajectory-critic/training/artifacts/local-v3-linux-freeze-001
+56M	/workspace/trajectory-critic/training/artifacts/local-v3-001-calibration
+8.0K	/workspace/trajectory-critic/training/artifacts/local-v3.1-001-ops
+454M	/workspace/trajectory-critic/training/artifacts/local-v3.1-001-paired
+48K	/workspace/trajectory-critic/training/artifacts/local-v31-001-recovery-1
+7.5G	/workspace/trajectory-critic/training/artifacts/local-v31-001-recovery-2
+14G	/workspace/trajectory-critic/training/artifacts

@@ -1,0 +1,100 @@
+{
+  "instance_id": "gpu-instance-f7cfb46e",
+  "source_commit": "93de390320fe88edf91d6ebbf85124c881433508",
+  "source_actor_code_matches_linux_freeze": true,
+  "checkpoint_payload_hashes_verified": true,
+  "common_update_index": 0,
+  "common_optimizer_empty": true,
+  "optimizer_steps": 0,
+  "completed_training_rounds": 0,
+  "calibration_episodes": 32,
+  "calibration_decisions": 349,
+  "generated_tokens": 43159,
+  "episode_wall_seconds": 2621.8224411020055,
+  "formal_session_seconds": 2993.4626314640045,
+  "deployment_through_stop_seconds": 4064.512078523636,
+  "telemetry_peak_disk_used_bytes": 23354003456,
+  "disk_free_bytes": 30287376384,
+  "dev_episodes": 0,
+  "test_episodes": 0,
+  "formal_train_episodes": 0,
+  "calibration_distribution_metrics": {
+    "passed": false,
+    "tasks": {
+      "ab2-addlist-two-copy": {
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "successes": 0.0,
+        "episodes": 8,
+        "mixed": false,
+        "real_read_change_test_episodes": 4
+      },
+      "ab2-indexed-slice": {
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "successes": 0.0,
+        "episodes": 8,
+        "mixed": false,
+        "real_read_change_test_episodes": 2
+      },
+      "ab2-iso-observable": {
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "successes": 1.0,
+        "episodes": 8,
+        "mixed": true,
+        "real_read_change_test_episodes": 5
+      },
+      "ab2-replace-observable": {
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "successes": 0.0,
+        "episodes": 8,
+        "mixed": false,
+        "real_read_change_test_episodes": 2
+      }
+    },
+    "semantic_failure_episodes": 5,
+    "parse_failure_fraction": 0.15759312320916904,
+    "budget_exhaustion_fraction": 0.9375,
+    "noninitial_fork_is_gate": false,
+    "no_replacement_sampling": true,
+    "analysis_only": true,
+    "not_a_calibration_pass_receipt": true,
+    "probability_admission_passed": false,
+    "optimizer_steps": 0,
+    "generated_tokens": 43159
+  }
+}

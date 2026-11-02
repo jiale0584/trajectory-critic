@@ -1,0 +1,11 @@
+{
+  "actor_version": "559516cdcaeec386367ab9cb5ce9ef84e88bfb4845fc203fa0f4f37e2e40f8f5",
+  "adapter_sha256": "74be5feccf482902886b46e06e29d052dc61f6bebf2cc0daa4850ca56d7687ce",
+  "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+  "model_id": "ricdomolm/mini-coder-4b",
+  "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+  "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+  "served_name": "tc-B-4-checkpoint",
+  "update_index": 3,
+  "logprobs_mode": "processed_logprobs"
+}

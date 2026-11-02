@@ -1,0 +1,19 @@
+{
+  "instance_id": "gpu-instance-654f1120",
+  "source": "authenticated completed order detail",
+  "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026053017315795393?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+  "detail_id": "D20261026053017315795393",
+  "amount_cny": 1.09,
+  "payment_status": "已完成",
+  "order_number": "20261026057017315777707",
+  "period_start_beijing": "2026-10-26 01:01:11",
+  "period_end_beijing": "2026-10-26 01:31:37",
+  "resource_id": "gpu-instance-654f1120",
+  "product_type": "容器实例",
+  "measured_instance_usage_seconds": 1826,
+  "training_gpu_seconds": 0,
+  "retained_disk_resource_id": "gpu-volume-a82e7519",
+  "retained_disk_rate_cny_hour": 0.02,
+  "disk_orders_settled_for_this_instance_at_observation": false,
+  "billing_note": "1.09 CNY is the actual completed compute order. Disk is still retained/billable; later disk debits are not included."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "offline_validated",
+  "batch_id": "counterfactual-002",
+  "queue_digest": "771857ab3b033b80a515dce7db97adb29c20c1b5c72b9b475dc17a0ca90d7b9a",
+  "checkpoint_states_verified": 126,
+  "model_calls": 0,
+  "sandbox_creates": 0,
+  "reused_chain_acceptance": "/Users/Apple/Projects/trajectory-critic/runs/night-001/recovery-acceptance.json",
+  "prior_chain_acceptance_sha256": "62c377dc5a7c605cb4005f70ce3523bf69914181cea33cc9b13534b4bcdbf0ea",
+  "checks_digest": "f2aadef704601bf7830ffba2deec8a28339814104b41a535603a81942a2399c8",
+  "admission_review_digest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+  "execution_policy_digest": "72deb35741f35e613e9218f1f8b5989656df66bd2e7f8c8c44738977c3720486"
+}

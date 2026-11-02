@@ -1,0 +1,513 @@
+{
+  "experiment": "tc-failure-recovery-v2-001",
+  "base_commit": "8f529691400258d90dd1bb5839d70121ac0a2450",
+  "frozen_at_epoch": 1793108170.184948,
+  "model": "deepseek/deepseek-flash",
+  "sampling": {
+    "temperature": 0.7,
+    "max_tokens": 8192
+  },
+  "budget": {
+    "remaining_api_calls": 20,
+    "remaining_cost_usd": 0.1,
+    "remaining_wall_seconds": 1500,
+    "total_wall_seconds": 1800
+  },
+  "arms": {
+    "A": "pristine Restart",
+    "B": "uniform random from legal checkpoints",
+    "C": "latest legal checkpoint before first failed tool action; else before first edit; else latest; earliest if none before"
+  },
+  "seed_rule": "random.Random(int(sha256(\"20261027:\" + task_id)[:16],16)).choice(ordered_legal_checkpoints)",
+  "cohort_rule": "smallest failed sample_id with >=2 prefix-verified local checkpoints and process evidence per task; repository round-robin, 8 tasks",
+  "stop_rule": "one execution per arm/task, all results retained; infrastructure failure stops new admissions; no result-based replacement or expansion",
+  "budget_caveat": "equal appended API/cost/wall caps, not equal consumed tokens; restored history gives different input lengths; service revision and server sampling RNG unavailable",
+  "state_scope": "validated Git staged/unstaged/untracked tree + exact model-visible messages + serialized runtime counters; fresh original task environment; no live-process snapshot",
+  "tasks": [
+    {
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "repository": "NodeBB__NodeBB",
+      "sample_id": "bd998cd9a28354d1ffbe22972c535772344e1a28e0b252bed91475f28231bd08",
+      "parent_run_id": "v0.7-b03-v0.7.1-trace_contrastive-seed-20261009-root-task-03-004",
+      "original_rollout_job": "/Users/Apple/Projects/SWE-bench_Pro-os/jobs/v0.7-b03-v0.7.1-trace_contrastive-seed-20261009-prefix-root-action-004_step-0004-011-action-011",
+      "original_messages_sha256": "5a0dc118d8c0736609a05144ee30651956d206e8533636f15833b0f0549889cc",
+      "legal_checkpoints": [
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0001",
+          "step": 1,
+          "message_count": 4,
+          "fingerprint": "87192a9246e27246d648a56abfb7a0647c9a6a0ba89f88e16faa441db771c6ba"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0002",
+          "step": 2,
+          "message_count": 6,
+          "fingerprint": "9b37aa01209a449c8d3ce7d8fb669099de2ffcea0dd03839a05809e410f57f38"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0003",
+          "step": 3,
+          "message_count": 8,
+          "fingerprint": "499292b1392abfdcc50c9e0d315c3201cbc68fd0c96d02118cdb593479e44094"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0004",
+          "step": 4,
+          "message_count": 10,
+          "fingerprint": "19b1319ec9eb385348da59eec582e2daafc629336415f9401f5a0204cf8ec06f"
+        }
+      ],
+      "B": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0001",
+        "step": 1,
+        "message_count": 4,
+        "fingerprint": "87192a9246e27246d648a56abfb7a0647c9a6a0ba89f88e16faa441db771c6ba"
+      },
+      "C": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0004",
+        "step": 4,
+        "message_count": 10,
+        "fingerprint": "19b1319ec9eb385348da59eec582e2daafc629336415f9401f5a0204cf8ec06f"
+      },
+      "random_seed": 14791868258785879163,
+      "localization_event": {
+        "message": 11,
+        "kind": "tool_failure",
+        "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"bookmarks.js\\ncreate.js\\ndata.js\\ndelete.js\\nevents.js\\nfollow.js\\nfork.js\\nindex.js\\nmerge.js\\nposts.js\\nrecent.js\\nscheduled.js\\nsorted.js\\nsuggested.js\\ntags.js\\nteaser.js\\nthumbs.js\\ntools.js\\nunread.js\\nuser.js\\n---\\n\"\n}"
+      },
+      "rollback_boundary_message": 10,
+      "original_failure_cost": {
+        "calls": 14,
+        "model_usd": 0.004187159999999999,
+        "suffix_usage": {
+          "calls": 10,
+          "model_usd": 0.0031812779999999988,
+          "tokens": {
+            "cached_tokens": 139776,
+            "input_tokens": 152249,
+            "output_tokens": 1485
+          },
+          "request_ledger": null
+        },
+        "prefix_tokens": {
+          "input_tokens": 14399,
+          "cached_tokens": 9344,
+          "output_tokens": 366
+        }
+      }
+    },
+    {
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "repository": "ansible__ansible",
+      "sample_id": "0cc0b32038ebe3302f3477781ac8cd543a8a27d75b7fc4d7219822b5f63b9b63",
+      "parent_run_id": "v0.7-b01-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-01-001",
+      "original_rollout_job": "/Users/Apple/Projects/SWE-bench_Pro-os/jobs/v0.7-b01-v0.7.1-cost_aware_contrastive-seed-20261009-prefix-root-action-001_step-0004-003-action-003",
+      "original_messages_sha256": "df0e7e84b36655fc1962e61ca96d3625e689d89df0399a800c379d0f49296bc0",
+      "legal_checkpoints": [
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0001",
+          "step": 1,
+          "message_count": 4,
+          "fingerprint": "10d4a61c8d7927c50c0d35e4c73d577f663df4fd64e4d6de108c8ec8351e4c04"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0002",
+          "step": 2,
+          "message_count": 6,
+          "fingerprint": "eee1e33ba39f0555a81b1a4b0182224f0ad63a33d4faeed1bceacc6fb70df84b"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0003",
+          "step": 3,
+          "message_count": 8,
+          "fingerprint": "8e6d6b139ca072f2205e271edb5de9ab49c5f3b6c3dc85568b6a7526dd5eab53"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0004",
+          "step": 4,
+          "message_count": 10,
+          "fingerprint": "7eed9e475ca3e184288e5e345a7787a9529ba905cd729fdfa385688d2f1f74bf"
+        }
+      ],
+      "B": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0001",
+        "step": 1,
+        "message_count": 4,
+        "fingerprint": "10d4a61c8d7927c50c0d35e4c73d577f663df4fd64e4d6de108c8ec8351e4c04"
+      },
+      "C": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0004",
+        "step": 4,
+        "message_count": 10,
+        "fingerprint": "7eed9e475ca3e184288e5e345a7787a9529ba905cd729fdfa385688d2f1f74bf"
+      },
+      "random_seed": 10380851874835108332,
+      "localization_event": {
+        "message": 16,
+        "kind": "edit_command"
+      },
+      "rollback_boundary_message": 16,
+      "original_failure_cost": {
+        "calls": 14,
+        "model_usd": 0.009776111999999998,
+        "suffix_usage": {
+          "calls": 10,
+          "model_usd": 0.009051101999999998,
+          "tokens": {
+            "cached_tokens": 163584,
+            "input_tokens": 172721,
+            "output_tokens": 11983
+          },
+          "request_ledger": null
+        },
+        "prefix_tokens": {
+          "input_tokens": 11483,
+          "cached_tokens": 8320,
+          "output_tokens": 376
+        }
+      }
+    },
+    {
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "repository": "element-hq__element-web",
+      "sample_id": "4a25bc84365b3d0ba25691f1d13f0bdc83fb323e6f15478906ba340aebe6c0b9",
+      "parent_run_id": "v0.7-b09-v0.7.1-trace_contrastive-seed-20261009-root-task-03-005",
+      "original_rollout_job": "/Users/Apple/Projects/SWE-bench_Pro-os/jobs/v0.7-b09-v0.7.1-trace_contrastive-seed-20261009-prefix-root-action-005_step-0004-011-action-011",
+      "original_messages_sha256": "c0607eec131921db50ef580ed8ab2085928748bacf2eb13cfa1b97df8446db24",
+      "legal_checkpoints": [
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-005/step-0001",
+          "step": 1,
+          "message_count": 4,
+          "fingerprint": "286c8aea1b2030b4f71dadab49486dd6b70f8328045d2712c478cb8d71f4ff9f"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-005/step-0002",
+          "step": 2,
+          "message_count": 7,
+          "fingerprint": "2d073ac857a56e6395bbe5452e68035abceb40e1df579a2f779a73e4e5fdacda"
+        }
+      ],
+      "B": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-005/step-0002",
+        "step": 2,
+        "message_count": 7,
+        "fingerprint": "2d073ac857a56e6395bbe5452e68035abceb40e1df579a2f779a73e4e5fdacda"
+      },
+      "C": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-005/step-0002",
+        "step": 2,
+        "message_count": 7,
+        "fingerprint": "2d073ac857a56e6395bbe5452e68035abceb40e1df579a2f779a73e4e5fdacda"
+      },
+      "random_seed": 4329372114866944839,
+      "localization_event": {
+        "message": 38,
+        "kind": "tool_failure",
+        "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 yarn jest test/components/views/settings/tabs/user/GeneralUserSettingsTab-test.tsx --runInBand --silent 2\\u003e\\u00261 | tail -80\\u0027 timed out after 30 seconds\"\n}"
+      },
+      "rollback_boundary_message": 37,
+      "original_failure_cost": {
+        "calls": 14,
+        "model_usd": null,
+        "suffix_usage": {
+          "calls": 10,
+          "model_usd": 0.009461844,
+          "tokens": {
+            "cached_tokens": 370048,
+            "input_tokens": 398810,
+            "output_tokens": 6729
+          },
+          "request_ledger": null
+        },
+        "prefix_tokens": null
+      }
+    },
+    {
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "repository": "flipt-io__flipt",
+      "sample_id": "2cd03ede55cb5f356fd843d44a02484796c199e14dfa2d7979c67401e5f4a1cb",
+      "parent_run_id": "v0.7-b06-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-02-002",
+      "original_rollout_job": "/Users/Apple/Projects/SWE-bench_Pro-os/jobs/v0.7-b06-v0.7.1-cost_aware_contrastive-seed-20261009-prefix-root-action-002_step-0004-007-action-007",
+      "original_messages_sha256": "9c19e7ab278b7027854736e85c9bc8e8cc794c54d20244e2c2260a6337ee4f51",
+      "legal_checkpoints": [
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b06/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-002/step-0001",
+          "step": 1,
+          "message_count": 4,
+          "fingerprint": "3decebcefe383d2efc4a997ceaf74a7179966738c382822c5d73a87e38dda616"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b06/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-002/step-0002",
+          "step": 2,
+          "message_count": 7,
+          "fingerprint": "180a44e3aa728dc364356cc2bf7aa3cdba3c02f4ffe3f26792d76f68f74d5268"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b06/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-002/step-0003",
+          "step": 3,
+          "message_count": 10,
+          "fingerprint": "328c950f74228124584012e603c988f3f117bda3c659801800e4a0515c1a871c"
+        }
+      ],
+      "B": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b06/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-002/step-0001",
+        "step": 1,
+        "message_count": 4,
+        "fingerprint": "3decebcefe383d2efc4a997ceaf74a7179966738c382822c5d73a87e38dda616"
+      },
+      "C": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b06/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-002/step-0003",
+        "step": 3,
+        "message_count": 10,
+        "fingerprint": "328c950f74228124584012e603c988f3f117bda3c659801800e4a0515c1a871c"
+      },
+      "random_seed": 9091338238946919042,
+      "localization_event": {
+        "message": 24,
+        "kind": "tool_failure",
+        "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"\"\n}"
+      },
+      "rollback_boundary_message": 23,
+      "original_failure_cost": {
+        "calls": 14,
+        "model_usd": null,
+        "suffix_usage": {
+          "calls": 10,
+          "model_usd": 0.005052738,
+          "tokens": {
+            "cached_tokens": 237696,
+            "input_tokens": 259155,
+            "output_tokens": 1868
+          },
+          "request_ledger": null
+        },
+        "prefix_tokens": null
+      }
+    },
+    {
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "repository": "future-architect__vuls",
+      "sample_id": "2707396806094234e9202c0fc9fa1d0769c43e02e6a6a150ec1d95ab08fcb0d4",
+      "parent_run_id": "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261011-root-task-02-002",
+      "original_rollout_job": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-060",
+      "original_messages_sha256": "21e6304206eb49a91055b4b4ae70a48f6b3a0bdb3a733095cdd56eb7d0e1b577",
+      "legal_checkpoints": [
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b07/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0001",
+          "step": 1,
+          "message_count": 4,
+          "fingerprint": "fb03d9ea2bf4f4be396ee6a9ed23b2fe7338ca46eb065f1687edc783bdb37de1"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b07/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0002",
+          "step": 2,
+          "message_count": 7,
+          "fingerprint": "b4b138136fd4ba7e0ba2e777358a8e7f4d32816e88945c20ac01e04e6543afb0"
+        }
+      ],
+      "B": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b07/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0001",
+        "step": 1,
+        "message_count": 4,
+        "fingerprint": "fb03d9ea2bf4f4be396ee6a9ed23b2fe7338ca46eb065f1687edc783bdb37de1"
+      },
+      "C": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b07/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0002",
+        "step": 2,
+        "message_count": 7,
+        "fingerprint": "b4b138136fd4ba7e0ba2e777358a8e7f4d32816e88945c20ac01e04e6543afb0"
+      },
+      "random_seed": 12529264822680948300,
+      "localization_event": {
+        "message": 25,
+        "kind": "tool_failure",
+        "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 go test ./config/... ./gost/... ./oval/... 2\\u003e\\u00261 | tail -40\\u0027 timed out after 30 seconds\"\n}"
+      },
+      "rollback_boundary_message": 23,
+      "original_failure_cost": {
+        "calls": 14,
+        "model_usd": null,
+        "suffix_usage": {
+          "calls": 10,
+          "model_usd": 0.013226171999999998,
+          "tokens": null,
+          "request_ledger": null
+        },
+        "prefix_tokens": null
+      }
+    },
+    {
+      "task_id": "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+      "repository": "gravitational__teleport",
+      "sample_id": "0c728691c6dc828fa7872f200db0f11e8ca24cad40c1e958f876dcad8a25a91f",
+      "parent_run_id": "v0.7-b01-v0.7.1-trace_contrastive-seed-20261011-root-task-02-002",
+      "original_rollout_job": "/Users/Apple/Projects/SWE-bench_Pro-os/jobs/v0.7-b01-v0.7.1-trace_contrastive-seed-20261011-prefix-root-action-002_step-0002-005-action-005",
+      "original_messages_sha256": "46a497c958fe1eb8df182fc217cc097a999e781638a40b5967de503aeacc679c",
+      "legal_checkpoints": [
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/trace_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0001",
+          "step": 1,
+          "message_count": 5,
+          "fingerprint": "06c3760d650c7f9579c847f3c8c14257b26d1c00153b39009fd3de59f0013e1d"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/trace_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0002",
+          "step": 2,
+          "message_count": 9,
+          "fingerprint": "0b15d09d84b9c6a7eec9c5e4ba5dad420c2bf600eb335376bdede8e30c336ce6"
+        }
+      ],
+      "B": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/trace_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0001",
+        "step": 1,
+        "message_count": 5,
+        "fingerprint": "06c3760d650c7f9579c847f3c8c14257b26d1c00153b39009fd3de59f0013e1d"
+      },
+      "C": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/trace_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0002",
+        "step": 2,
+        "message_count": 9,
+        "fingerprint": "0b15d09d84b9c6a7eec9c5e4ba5dad420c2bf600eb335376bdede8e30c336ce6"
+      },
+      "random_seed": 998243471378312100,
+      "localization_event": {
+        "message": 35,
+        "kind": "tool_failure",
+        "excerpt": "{\n  \"returncode\": 2,\n  \"output\": \"\"\n}"
+      },
+      "rollback_boundary_message": 34,
+      "original_failure_cost": {
+        "calls": 12,
+        "model_usd": 0.0071178479999999995,
+        "suffix_usage": {
+          "calls": 10,
+          "model_usd": 0.006658949999999999,
+          "tokens": {
+            "cached_tokens": 134400,
+            "input_tokens": 158625,
+            "output_tokens": 4370
+          },
+          "request_ledger": null
+        },
+        "prefix_tokens": {
+          "input_tokens": 4219,
+          "cached_tokens": 2816,
+          "output_tokens": 400
+        }
+      }
+    },
+    {
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "repository": "internetarchive__openlibrary",
+      "sample_id": "7e4bbc2ebeaac0d6b4323278a243da0ae58146f494f537944b314c4771692573",
+      "parent_run_id": "v0.7-b05-v0.7.1-cost_aware_contrastive-seed-20261011-root-task-01-001",
+      "original_rollout_job": "/Users/Apple/Projects/SWE-bench_Pro-os/jobs/v0.7-b05-v0.7.1-cost_aware_contrastive-seed-20261011-prefix-root-action-001_step-0004-003-action-003",
+      "original_messages_sha256": "ba3f84e550b34abfccb1aced6529cc9ad7231fc50327c475010df40ff0fe66d3",
+      "legal_checkpoints": [
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b05/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-001/step-0001",
+          "step": 1,
+          "message_count": 4,
+          "fingerprint": "24185a38f23c14a13e8f658b82f601ae61b7639f5c56f598c7df72b8c060f0b2"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b05/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-001/step-0002",
+          "step": 2,
+          "message_count": 7,
+          "fingerprint": "c62f78b7d676471cc6e0bb4a21c9a1f481fd6a257f1863466d88b5875841167d"
+        }
+      ],
+      "B": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b05/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-001/step-0001",
+        "step": 1,
+        "message_count": 4,
+        "fingerprint": "24185a38f23c14a13e8f658b82f601ae61b7639f5c56f598c7df72b8c060f0b2"
+      },
+      "C": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b05/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-001/step-0002",
+        "step": 2,
+        "message_count": 7,
+        "fingerprint": "c62f78b7d676471cc6e0bb4a21c9a1f481fd6a257f1863466d88b5875841167d"
+      },
+      "random_seed": 11383867907844572978,
+      "localization_event": {
+        "message": 35,
+        "kind": "tool_failure",
+        "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"\"\n}"
+      },
+      "rollback_boundary_message": 33,
+      "original_failure_cost": {
+        "calls": 14,
+        "model_usd": null,
+        "suffix_usage": {
+          "calls": 10,
+          "model_usd": 0.0033616139999999997,
+          "tokens": {
+            "cached_tokens": 191488,
+            "input_tokens": 204181,
+            "output_tokens": 1472
+          },
+          "request_ledger": null
+        },
+        "prefix_tokens": null
+      }
+    },
+    {
+      "task_id": "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+      "repository": "navidrome__navidrome",
+      "sample_id": "314cc5683887d39c7da3f608c5f96766735d93acc32b4f10b6440b67b5a5d12c",
+      "parent_run_id": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261011-root-task-02-002",
+      "original_rollout_job": "/Users/Apple/Projects/SWE-bench_Pro-os/jobs/v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261011-prefix-root-action-002_step-0003-006-action-006",
+      "original_messages_sha256": "6fdf5c1ded312d3e856646a35896d9f1b4a943ea960fe378b094ed56e834a339",
+      "legal_checkpoints": [
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0001",
+          "step": 1,
+          "message_count": 4,
+          "fingerprint": "872efcb22635ce714ca32d34037b7981faa5bdf16468b183865471f5f3b9f926"
+        },
+        {
+          "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0002",
+          "step": 2,
+          "message_count": 6,
+          "fingerprint": "e72702973f73ba6e7f9e6ffe264d21935bd3a287a811b99286acc830f37b0b56"
+        }
+      ],
+      "B": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0001",
+        "step": 1,
+        "message_count": 4,
+        "fingerprint": "872efcb22635ce714ca32d34037b7981faa5bdf16468b183865471f5f3b9f926"
+      },
+      "C": {
+        "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0002",
+        "step": 2,
+        "message_count": 6,
+        "fingerprint": "e72702973f73ba6e7f9e6ffe264d21935bd3a287a811b99286acc830f37b0b56"
+      },
+      "random_seed": 14404097992203696911,
+      "localization_event": {
+        "message": 23,
+        "kind": "tool_failure",
+        "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"./cmd/wire_injectors.go\\n=== db.Init usages ===\\n./persistence/persistence_suite_test.go:25:\\tdefer db.Init()()\\n./cmd/root.go:71:\\tdefer db.Init()()\\n./scanner/scanner_suite_test.go:17:\\tdefer db.Init()()\\n=== db.Driver usages ===\\n./persistence/dbx_builder.go:15:\\tb.Builder = dbx.NewFromDB(d.ReadDB(), db.Driver)\\n./persistence/dbx_builder.go:16:\\tb.wdb = dbx.NewFromDB(d.WriteDB(), db.Driver)\\n=== db.Path usages ===\\n\"\n}"
+      },
+      "rollback_boundary_message": 22,
+      "original_failure_cost": {
+        "calls": 13,
+        "model_usd": null,
+        "suffix_usage": {
+          "calls": 10,
+          "model_usd": 0.003062112,
+          "tokens": {
+            "cached_tokens": 139904,
+            "input_tokens": 152556,
+            "output_tokens": 1241
+          },
+          "request_ledger": null
+        },
+        "prefix_tokens": null
+      }
+    }
+  ]
+}

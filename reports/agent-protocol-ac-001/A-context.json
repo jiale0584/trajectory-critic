@@ -1,0 +1,8 @@
+{
+  "decisions_checked": 94,
+  "exact_prompt_reconstruction": true,
+  "tool_feedback_in_next_context": true,
+  "prompt_history_tool_loss_mask_zero": true,
+  "action_tokens": 12022,
+  "later_step_action_tokens": 11915
+}

@@ -1,0 +1,31 @@
+{
+  "epoch": 1793255229.370282,
+  "passed": true,
+  "simultaneously_live_independent_sandboxes": 4,
+  "workers": [
+    {
+      "worker": 0,
+      "sandbox_id": "sbx-34ecf4f9-9908-4d66-b385-77dc897afb4a",
+      "bash_verified": true
+    },
+    {
+      "worker": 1,
+      "sandbox_id": "sbx-3d930f84-4901-4bbe-a1bb-660a784806a6",
+      "bash_verified": true
+    },
+    {
+      "worker": 2,
+      "sandbox_id": "sbx-a62e9c25-0825-4eda-8f24-eaf7dc663c04",
+      "bash_verified": true
+    },
+    {
+      "worker": 3,
+      "sandbox_id": "sbx-d7c0ccad-10a1-47ee-97ea-f537749c789e",
+      "bash_verified": true
+    }
+  ],
+  "model_calls": 0,
+  "gpu_started": false,
+  "account_global_maximum_quota": null,
+  "meaning": "observed minimum available concurrency, not an inferred unlimited quota"
+}

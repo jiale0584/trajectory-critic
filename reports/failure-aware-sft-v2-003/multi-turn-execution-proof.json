@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "arms": [
+    {
+      "arm": "base",
+      "actual_executions": 2,
+      "returncodes": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "A",
+      "actual_executions": 2,
+      "returncodes": [
+        0,
+        2
+      ]
+    },
+    {
+      "arm": "B",
+      "actual_executions": 2,
+      "returncodes": [
+        0,
+        2
+      ]
+    }
+  ],
+  "scope": "two consecutive actual bash executions with observations, no task-success inference"
+}

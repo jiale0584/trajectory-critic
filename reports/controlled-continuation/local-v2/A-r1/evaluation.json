@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "reward": 1,
+  "returncode": 0,
+  "output": ".\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n",
+  "grading_source": "independent local unittest after canonical patch replay",
+  "synthetic": true
+}

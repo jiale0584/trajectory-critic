@@ -1,0 +1,127 @@
+{
+  "name": "unconfigured",
+  "configuration": {
+    "enabled": true,
+    "source_globs": [
+      "calc.py"
+    ],
+    "tests": [],
+    "max_tests": 3,
+    "timeout_seconds": 3,
+    "max_total_seconds": 6
+  },
+  "exit": {
+    "exit_status": "Submitted",
+    "submission": ""
+  },
+  "actor_calls": 3,
+  "test_attempts": 0,
+  "completed_test_executions": 0,
+  "statuses": {},
+  "feedback_delivered": 0,
+  "feedback_available": 0,
+  "total_seconds": 0.28765820898115635,
+  "automatic_test_seconds": 0,
+  "state": {
+    "version": "tc-test-in-loop-v1",
+    "config_sha256": "1dfb52cf08da801e39c3d0d7fc965b4dbfa51d8eb49b245b9623c955b2907e71",
+    "tests_used": 0,
+    "test_seconds": 0.0,
+    "probe_calls": 5,
+    "probe_seconds": 0.24940950004383922,
+    "actor_actions": 3,
+    "tested": [],
+    "last_test": null
+  },
+  "final_source": "def add(a, b):\n    return a + b\n",
+  "wash": {
+    "rubric_version": "trajectory-wash-v1.1",
+    "score": 66.666667,
+    "dimension_coverage": 0.5,
+    "feedback_coverage": 0.6666666666666666,
+    "dimensions": {
+      "tool_execution": {
+        "score": 1.0,
+        "support": {
+          "actions": 3,
+          "invalid_actions": 0,
+          "unavailable": 0,
+          "timeouts": 0
+        }
+      },
+      "edit_evidence": {
+        "score": null,
+        "support": {
+          "prior_read_supported": 0,
+          "assessable_edits": 0
+        },
+        "limitation": "Lexical prior-read proxy; does not certify task relevance or patch correctness."
+      },
+      "test_feedback": {
+        "score": null,
+        "support": [],
+        "limitation": "Same-command rc0 is not full-suite verification; read/edit is only a response attempt."
+      },
+      "verifiability": {
+        "score": 0.3333333333333333,
+        "support": {
+          "known_feedback": 2,
+          "actions": 3,
+          "independent_grade_available": false
+        }
+      }
+    },
+    "unknown_dimensions": [
+      "edit_evidence",
+      "test_feedback"
+    ],
+    "semantic_consistency": "unknown",
+    "causal_root_cause": "unknown",
+    "failure_onset": null,
+    "onset_is_causal": false,
+    "diagnostics": [],
+    "action_evidence": [
+      {
+        "event": 0,
+        "message": 2,
+        "origin": "actor",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": true,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 1,
+        "message": 4,
+        "origin": "actor",
+        "command": "cat calc.py",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 2,
+        "message": 6,
+        "origin": "actor",
+        "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      }
+    ],
+    "event_count": 3,
+    "error_types": [],
+    "content_fingerprint": "13cb77d9f052743515620abd15705e239e334b57c6ca33febbc3ab823270ce85"
+  },
+  "boundary_reasons": {
+    "no_configured_relevant_test": 1,
+    "unchanged": 1
+  },
+  "feedback_max_chars": 0
+}

@@ -1,0 +1,21 @@
+{
+  "phase": "calibration",
+  "start_utc": "2026-10-26T14:20:35.478481+00:00",
+  "command": [
+    "/workspace/p2-v2-venv/bin/python",
+    "-u",
+    "-B",
+    "-m",
+    "actor.local_v3",
+    "calibrate",
+    "--freeze",
+    "training/artifacts/local-v3-linux-freeze-001/freeze.json",
+    "--model-path",
+    "/workspace/models/Qwen2.5-Coder-7B-Instruct",
+    "--output",
+    "training/artifacts/local-v3-001-calibration"
+  ],
+  "end_utc": "2026-10-26T14:40:57.587463+00:00",
+  "elapsed_seconds": 1222.1090171672404,
+  "returncode": 0
+}

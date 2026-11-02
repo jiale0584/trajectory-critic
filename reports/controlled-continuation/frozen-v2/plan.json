@@ -1,0 +1,521 @@
+{
+  "schema": "tc-controlled-verified-v1",
+  "experiment_id": "tc-controlled-verified-001",
+  "source_inventory": [
+    {
+      "id": "D1",
+      "episode": "B-3-django__django-14539-s1",
+      "step": 20,
+      "checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s1/sandbox/checkpoints/query-020",
+      "selected": true,
+      "valid": true,
+      "manifest_sha256": "23fc7eb786c364f42184efb2133e72d33de7f13edc364275a3319e46ab79f71f",
+      "checkpoint_fingerprint": "3c834707f4186e2cf3f5ff4aff9953e7ff030a6de278213cc26caaf5a0f9c104",
+      "prefix_hash": "44ae74e6b86a8f327978ba27e08740d70366ea1144313fcdb5dedb22cff9be4d",
+      "messages": 42,
+      "repository_projection": "477155bbbb8c7a651a72638cfe022717daf7b0be5c5f11bc68a2536dd5abc40c",
+      "source_budget": {
+        "context_tokens_max": 65536,
+        "elapsed_wall_seconds": 220,
+        "generation_tokens_max": 4096,
+        "model_calls_max": 60,
+        "model_calls_used": 20,
+        "tool_calls_max": 60,
+        "tool_calls_used": 20,
+        "wall_seconds_limit": 3600
+      },
+      "changed_repository_files": [
+        " M django/utils/html.py"
+      ],
+      "feedback": "<returncode>0</returncode>\n<output>\n</output>",
+      "full_process_snapshot": false
+    },
+    {
+      "id": "D2",
+      "episode": "B-3-django__django-14539-s3",
+      "step": 22,
+      "checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s3/sandbox/checkpoints/query-022",
+      "selected": false,
+      "valid": true,
+      "manifest_sha256": "0f754c5ea662f262314a70c8d52b45c77c89bed4196542029b031151a8df2d63",
+      "checkpoint_fingerprint": "af18069239d8e1bcfb42a7b1f3cea61037e90035470e20bf59246fe90a613c04",
+      "prefix_hash": "93189533583bd0145e352e277b201ee06d920fa48492d302be0e811703b8a136",
+      "messages": 46,
+      "repository_projection": "477155bbbb8c7a651a72638cfe022717daf7b0be5c5f11bc68a2536dd5abc40c",
+      "source_budget": {
+        "context_tokens_max": 65536,
+        "elapsed_wall_seconds": 324,
+        "generation_tokens_max": 4096,
+        "model_calls_max": 60,
+        "model_calls_used": 22,
+        "tool_calls_max": 60,
+        "tool_calls_used": 22,
+        "wall_seconds_limit": 3600
+      },
+      "changed_repository_files": [
+        " M django/utils/html.py"
+      ],
+      "feedback": "<returncode>0</returncode>\n<output>\n</output>",
+      "full_process_snapshot": false
+    },
+    {
+      "id": "S1",
+      "episode": "B-3-sympy__sympy-21596-s1",
+      "step": 17,
+      "checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-sympy__sympy-21596-s1/sandbox/checkpoints/query-017",
+      "selected": false,
+      "valid": true,
+      "manifest_sha256": "210c5eb369e9f63217de3bc343e3164978d56b5db9a66401fea360ab1f2b77db",
+      "checkpoint_fingerprint": "719341b4c791bbc3e05b2bbb80634f212ac6cd01533400ff113bb82d483f8eff",
+      "prefix_hash": "c8e9edcabe5db840af0ace0e775586c3e63e2c195d8c9055d28cb7aeeb145a3c",
+      "messages": 36,
+      "repository_projection": "5226c1d0499e066a36288d5fbe14e2890a317e76d785f3a16feb5f940027c56e",
+      "source_budget": {
+        "context_tokens_max": 65536,
+        "elapsed_wall_seconds": 112,
+        "generation_tokens_max": 4096,
+        "model_calls_max": 60,
+        "model_calls_used": 17,
+        "tool_calls_max": 60,
+        "tool_calls_used": 17,
+        "wall_seconds_limit": 3600
+      },
+      "changed_repository_files": [],
+      "feedback": "<returncode>0</returncode>\n<output>\nS1: ImageSet(Lambda(n, n + (n - 1)*(n + 1)), Integers)\n2 in S1: False\n2 in S1.intersect(Reals): False\nS1.intersect(Reals): ImageSet(Lambda(n, n + (n - 1)*(n + 1)), Integers)\nReals: Reals\nS1.intersect(Reals) is subset of Reals: True\n</output>",
+      "full_process_snapshot": false
+    },
+    {
+      "id": "S2",
+      "episode": "B-3-sympy__sympy-21596-s3",
+      "step": 17,
+      "checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-sympy__sympy-21596-s3/sandbox/checkpoints/query-017",
+      "selected": true,
+      "valid": true,
+      "manifest_sha256": "fcf4d0bb2fd5407333b42de6e14258c240b8a1759de6091a7c475513a6d70014",
+      "checkpoint_fingerprint": "2bafc581dff71f15e7a7a27f97085816d64c1084139b90bb3e262bf46406b7ca",
+      "prefix_hash": "2fd2b11aeabe83c7cbf2b40cd2394424a91833fb4166c501e15be0c56e0c351d",
+      "messages": 36,
+      "repository_projection": "214154cd4fa083874e2fdbd8ebe15512c83bb6056ed7e058452856c67620cb30",
+      "source_budget": {
+        "context_tokens_max": 65536,
+        "elapsed_wall_seconds": 102,
+        "generation_tokens_max": 4096,
+        "model_calls_max": 60,
+        "model_calls_used": 17,
+        "tool_calls_max": 60,
+        "tool_calls_used": 17,
+        "wall_seconds_limit": 3600
+      },
+      "changed_repository_files": [
+        "?? reproduce_issue.py"
+      ],
+      "feedback": "<returncode>1</returncode>\n<output>\nTraceback (most recent call last):\n  File \"/testbed/reproduce_issue.py\", line 6, in <module>\n    S1 = imageset(Lambda(n, n + (n - 1)*(n + 1)*I), S.Integers)\nNameError: name 'n' is not defined\n</output>",
+      "full_process_snapshot": false
+    }
+  ],
+  "states": [
+    {
+      "id": "D1",
+      "episode": "B-3-django__django-14539-s1",
+      "step": 20,
+      "checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s1/sandbox/checkpoints/query-020",
+      "selected": true,
+      "valid": true,
+      "manifest_sha256": "23fc7eb786c364f42184efb2133e72d33de7f13edc364275a3319e46ab79f71f",
+      "checkpoint_fingerprint": "3c834707f4186e2cf3f5ff4aff9953e7ff030a6de278213cc26caaf5a0f9c104",
+      "prefix_hash": "44ae74e6b86a8f327978ba27e08740d70366ea1144313fcdb5dedb22cff9be4d",
+      "messages": 42,
+      "repository_projection": "477155bbbb8c7a651a72638cfe022717daf7b0be5c5f11bc68a2536dd5abc40c",
+      "source_budget": {
+        "context_tokens_max": 65536,
+        "elapsed_wall_seconds": 220,
+        "generation_tokens_max": 4096,
+        "model_calls_max": 60,
+        "model_calls_used": 20,
+        "tool_calls_max": 60,
+        "tool_calls_used": 20,
+        "wall_seconds_limit": 3600
+      },
+      "changed_repository_files": [
+        " M django/utils/html.py"
+      ],
+      "feedback": "<returncode>0</returncode>\n<output>\n</output>",
+      "full_process_snapshot": false,
+      "task": {
+        "instance_id": "django__django-14539",
+        "repo": "django/django",
+        "base_commit": "6a5ef557f80a8eb6a758ebe99c8bb477ca47459e",
+        "problem_statement": "urlize() does not handle html escaped string and trailing punctuation correctly\nDescription\n\t\nExample:\nurlize('Search for google.com/?q=1&lt! and see.')\n# expected output\n'Search for <a href=\"http://google.com/?q=1%3C\">google.com/?q=1&lt</a>! and see.'\n# actual output\n'Search for <a href=\"http://google.com/?q=1%3C\">google.com/?q=1&lt</a>lt! and see.'\n",
+        "version": "4.0"
+      },
+      "candidates": [
+        {
+          "id": "A",
+          "meaning": "execute_public_reproducer",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"python3 -c \\\\\\\"from django.utils.html import urlize; print(repr(urlize('Search for google.com/?q=1&lt! and see.')))\\\\\\\"\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "8ba0065adc933f27c8207834bf5a923a69da94023dc64fc49ea4c9d44757d2be",
+          "native_message": {
+            "role": "assistant",
+            "content": "THOUGHT: Execute the frozen candidate action.\n```bash\npython3 -c \"from django.utils.html import urlize; print(repr(urlize('Search for google.com/?q=1&lt! and see.')))\"\n```",
+            "extra": {
+              "actions": [
+                {
+                  "command": "python3 -c \"from django.utils.html import urlize; print(repr(urlize('Search for google.com/?q=1&lt! and see.')))\""
+                }
+              ],
+              "origin": "controlled_first_action",
+              "executable_hash": "8ba0065adc933f27c8207834bf5a923a69da94023dc64fc49ea4c9d44757d2be",
+              "cost": 0
+            }
+          }
+        },
+        {
+          "id": "B",
+          "meaning": "inspect_modified_implementation",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"sed -n '240,310p' django/utils/html.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "ca74e8f539b9e8629779fe45249762ffdc03b9b742568c6c35cbc4b1919a11fa",
+          "native_message": {
+            "role": "assistant",
+            "content": "THOUGHT: Execute the frozen candidate action.\n```bash\nsed -n '240,310p' django/utils/html.py\n```",
+            "extra": {
+              "actions": [
+                {
+                  "command": "sed -n '240,310p' django/utils/html.py"
+                }
+              ],
+              "origin": "controlled_first_action",
+              "executable_hash": "ca74e8f539b9e8629779fe45249762ffdc03b9b742568c6c35cbc4b1919a11fa",
+              "cost": 0
+            }
+          }
+        }
+      ],
+      "controlled_state_id": "57d1a7e4da8654a538b7dafd3b857410c5e066c2e24e6988cc68f7686820217e",
+      "template_admission": {
+        "alias": "are-5df8adca-60e44187-v7",
+        "template_id": "kxvdxm0c4yt4yjydcegg",
+        "build_id": "d09c0585-40a3-4feb-a829-99bc556913a7",
+        "status": "ready",
+        "build": {
+          "buildID": "d09c0585-40a3-4feb-a829-99bc556913a7"
+        }
+      },
+      "critic_split": "validation",
+      "source_environment": {
+        "base_commit": "6a5ef557f80a8eb6a758ebe99c8bb477ca47459e",
+        "build_id": "d09c0585-40a3-4feb-a829-99bc556913a7",
+        "cwd": "/testbed",
+        "sandbox_id": "sbx-256b511e-6e8e-4c92-a12d-51ac97853195",
+        "template_id": "kxvdxm0c4yt4yjydcegg"
+      },
+      "source_prompt_tokens": 10436
+    },
+    {
+      "id": "S2",
+      "episode": "B-3-sympy__sympy-21596-s3",
+      "step": 17,
+      "checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-sympy__sympy-21596-s3/sandbox/checkpoints/query-017",
+      "selected": true,
+      "valid": true,
+      "manifest_sha256": "fcf4d0bb2fd5407333b42de6e14258c240b8a1759de6091a7c475513a6d70014",
+      "checkpoint_fingerprint": "2bafc581dff71f15e7a7a27f97085816d64c1084139b90bb3e262bf46406b7ca",
+      "prefix_hash": "2fd2b11aeabe83c7cbf2b40cd2394424a91833fb4166c501e15be0c56e0c351d",
+      "messages": 36,
+      "repository_projection": "214154cd4fa083874e2fdbd8ebe15512c83bb6056ed7e058452856c67620cb30",
+      "source_budget": {
+        "context_tokens_max": 65536,
+        "elapsed_wall_seconds": 102,
+        "generation_tokens_max": 4096,
+        "model_calls_max": 60,
+        "model_calls_used": 17,
+        "tool_calls_max": 60,
+        "tool_calls_used": 17,
+        "wall_seconds_limit": 3600
+      },
+      "changed_repository_files": [
+        "?? reproduce_issue.py"
+      ],
+      "feedback": "<returncode>1</returncode>\n<output>\nTraceback (most recent call last):\n  File \"/testbed/reproduce_issue.py\", line 6, in <module>\n    S1 = imageset(Lambda(n, n + (n - 1)*(n + 1)*I), S.Integers)\nNameError: name 'n' is not defined\n</output>",
+      "full_process_snapshot": false,
+      "task": {
+        "instance_id": "sympy__sympy-21596",
+        "repo": "sympy/sympy",
+        "base_commit": "110997fe18b9f7d5ba7d22f624d156a29bf40759",
+        "problem_statement": "bug in is_subset(Reals)\nSolving issue #19513 has given rise to another bug.\r\nNow:\r\n```\r\nIn [8]: S1 = imageset(Lambda(n, n + (n - 1)*(n + 1)*I), S.Integers)\r\n\r\nIn [9]: S1\r\nOut[9]: {n + ⅈ⋅(n - 1)⋅(n + 1) │ n ∊ ℤ}\r\n\r\nIn [10]: 2 in S1\r\nOut[10]: False\r\n\r\nIn [11]: 2 in S1.intersect(Reals)\r\nOut[11]: True\r\n```\r\nThis output is incorrect.\r\n\r\nCorrect output is:\r\n```\r\nIn [4]: S1\r\nOut[4]: {n + ⅈ⋅(n - 1)⋅(n + 1) │ n ∊ ℤ}\r\n\r\nIn [5]: 2 in S1\r\nOut[5]: False\r\n\r\nIn [6]: 2 in S1.intersect(Reals)\r\nOut[6]: False\r\n\r\nIn [7]: S2 = Reals\r\n\r\nIn [8]: S1.intersect(S2)\r\nOut[8]: {-1, 1}\r\n```\n",
+        "version": "1.9"
+      },
+      "candidates": [
+        {
+          "id": "A",
+          "meaning": "repair_reproducer_name_binding",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"python3 -c \\\\\\\"from pathlib import Path; p=Path('reproduce_issue.py'); s=p.read_text(); p.write_text(s.replace('from sympy import S, I, imageset, Lambda', 'from sympy import S, I, imageset, Lambda, symbols\\\\\\\\nn = symbols(\\\\\\\\\\\\\\\"n\\\\\\\\\\\\\\\", integer=True)', 1))\\\\\\\"\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "d3163827c32d1ba5e75411c7489c9615959f4764c10e92542c0f06658e055a8d",
+          "native_message": {
+            "role": "assistant",
+            "content": "THOUGHT: Execute the frozen candidate action.\n```bash\npython3 -c \"from pathlib import Path; p=Path('reproduce_issue.py'); s=p.read_text(); p.write_text(s.replace('from sympy import S, I, imageset, Lambda', 'from sympy import S, I, imageset, Lambda, symbols\\nn = symbols(\\\"n\\\", integer=True)', 1))\"\n```",
+            "extra": {
+              "actions": [
+                {
+                  "command": "python3 -c \"from pathlib import Path; p=Path('reproduce_issue.py'); s=p.read_text(); p.write_text(s.replace('from sympy import S, I, imageset, Lambda', 'from sympy import S, I, imageset, Lambda, symbols\\nn = symbols(\\\"n\\\", integer=True)', 1))\""
+                }
+              ],
+              "origin": "controlled_first_action",
+              "executable_hash": "d3163827c32d1ba5e75411c7489c9615959f4764c10e92542c0f06658e055a8d",
+              "cost": 0
+            }
+          }
+        },
+        {
+          "id": "B",
+          "meaning": "inspect_intersection_implementation",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"sed -n '240,310p' sympy/sets/handlers/intersection.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "323d5a004b167eff5eb92ef0660c04e00a33211e68954e970b0c523f9d702222",
+          "native_message": {
+            "role": "assistant",
+            "content": "THOUGHT: Execute the frozen candidate action.\n```bash\nsed -n '240,310p' sympy/sets/handlers/intersection.py\n```",
+            "extra": {
+              "actions": [
+                {
+                  "command": "sed -n '240,310p' sympy/sets/handlers/intersection.py"
+                }
+              ],
+              "origin": "controlled_first_action",
+              "executable_hash": "323d5a004b167eff5eb92ef0660c04e00a33211e68954e970b0c523f9d702222",
+              "cost": 0
+            }
+          }
+        }
+      ],
+      "controlled_state_id": "58b59fd20760a502135cdafe3dc23f103656264412224410038430909b7ad03f",
+      "template_admission": {
+        "alias": "are-6351ce34-104d4414-v7",
+        "template_id": "6144heeitnh4onivam6t",
+        "build_id": "41067a5d-fd4e-4824-87e4-8da58f3d21b7",
+        "status": "ready",
+        "build": {
+          "buildID": "41067a5d-fd4e-4824-87e4-8da58f3d21b7"
+        }
+      },
+      "critic_split": "train",
+      "source_environment": {
+        "base_commit": "110997fe18b9f7d5ba7d22f624d156a29bf40759",
+        "build_id": "41067a5d-fd4e-4824-87e4-8da58f3d21b7",
+        "cwd": "/testbed",
+        "sandbox_id": "sbx-2c1613d1-3962-4979-bbbd-92ea1393b6a6",
+        "template_id": "6144heeitnh4onivam6t"
+      },
+      "source_prompt_tokens": 10288
+    }
+  ],
+  "policy": {
+    "actor_version": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc",
+    "adapter_sha256": "10c116417402157f630736d177a3d94cbf168e6f3ad5f1cf344b06cba2a400c2",
+    "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+    "model_id": "ricdomolm/mini-coder-4b",
+    "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+    "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+    "served_name": "tc-B-2-checkpoint",
+    "update_index": 1,
+    "logprobs_mode": "processed_logprobs"
+  },
+  "model_archive": {
+    "archive": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/gpu-B-evidence.tar.gz",
+    "archive_bytes": 1536384921,
+    "prior_full_archive_sha256": "299ba95b1df94de4bfd3f829d63a513f2d9a3972023aad15e8e22c5071189db2",
+    "current_selected_member_sha256": {
+      "B-2-checkpoint/adapters/adapter_config.json": "2d478ce1f27418bcff0c6f291539191410a89d2c7735cae0f55cf80b9f4a026d",
+      "B-2-checkpoint/adapters/adapter_model.safetensors": "d4740c3250c32682149475e29c070e0318fb886f313f4b37a93d3466b675e75e",
+      "B-2-checkpoint/manifest.json": "80b4b0f7cf12ebf38da4b2bdfc01d1701f5aa3a35dd37ccd3fb9ff25d53ce7fb"
+    },
+    "full_archive_rehashed_this_round": false,
+    "manifest": {
+      "schema": "tc-actor-checkpoint-v1",
+      "config": {
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_files_sha256": {
+          "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+          "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+        },
+        "metadata_git_blobs": {
+          "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+          "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+          "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+          "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+          "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+          "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+          "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+          "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+          "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+          "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        },
+        "metadata_sha256": {
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        "learning_rate": 1e-05,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "adam_eps": 1e-08,
+        "weight_decay": 0.0,
+        "max_grad_norm": 1.0,
+        "epsilon_low": 1.0,
+        "epsilon_high": 0.2,
+        "normalization": "all_valid_action_tokens",
+        "seed": 2026103104,
+        "lora_r": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.0,
+        "target_modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ],
+        "max_context_tokens": 65536,
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "max_new_tokens": 4096
+        },
+        "logit_chunk_tokens": 16,
+        "bf16_logprob_parity_atol": 0.1,
+        "fp32_logprob_parity_atol": 0.001
+      },
+      "base_identity": {
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+        "dtype": "bfloat16"
+      },
+      "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+      "update_index": 1,
+      "behavior_update_index": 1,
+      "actor_version": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc",
+      "behavior_version": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc",
+      "cursor": {
+        "phase": "formal",
+        "stage": 2,
+        "arm": "B"
+      },
+      "files": {
+        "training.pt": "4b95a733831ef88130a0f359975449143627c01dd539d4c2f7feafad0d535f6f",
+        "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+        "adapters/adapter_model.safetensors": "d4740c3250c32682149475e29c070e0318fb886f313f4b37a93d3466b675e75e",
+        "adapters/adapter_config.json": "2d478ce1f27418bcff0c6f291539191410a89d2c7735cae0f55cf80b9f4a026d",
+        "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+        "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+        "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+        "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+        "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "adapters/behavior/adapter_model.safetensors": "d4740c3250c32682149475e29c070e0318fb886f313f4b37a93d3466b675e75e",
+        "adapters/behavior/adapter_config.json": "2d478ce1f27418bcff0c6f291539191410a89d2c7735cae0f55cf80b9f4a026d"
+      },
+      "boundary": "after_optimizer_step_or_explicit_skip"
+    },
+    "base_weights_remote_path": "/workspace/models/mini-coder-4b-c87892d",
+    "stopped_gpu_disk_not_contacted": true
+  },
+  "queue": [
+    {
+      "id": "D1-A-r1",
+      "state_id": "D1",
+      "action_id": "A",
+      "repeat": 1,
+      "seed": 60705556,
+      "critic_split": "validation"
+    },
+    {
+      "id": "S2-A-r1",
+      "state_id": "S2",
+      "action_id": "A",
+      "repeat": 1,
+      "seed": 4031183137,
+      "critic_split": "train"
+    },
+    {
+      "id": "D1-B-r1",
+      "state_id": "D1",
+      "action_id": "B",
+      "repeat": 1,
+      "seed": 60705556,
+      "critic_split": "validation"
+    },
+    {
+      "id": "S2-B-r1",
+      "state_id": "S2",
+      "action_id": "B",
+      "repeat": 1,
+      "seed": 4031183137,
+      "critic_split": "train"
+    },
+    {
+      "id": "D1-B-r2",
+      "state_id": "D1",
+      "action_id": "B",
+      "repeat": 2,
+      "seed": 1451545024,
+      "critic_split": "validation"
+    },
+    {
+      "id": "S2-B-r2",
+      "state_id": "S2",
+      "action_id": "B",
+      "repeat": 2,
+      "seed": 3952263000,
+      "critic_split": "train"
+    },
+    {
+      "id": "D1-A-r2",
+      "state_id": "D1",
+      "action_id": "A",
+      "repeat": 2,
+      "seed": 1451545024,
+      "critic_split": "validation"
+    },
+    {
+      "id": "S2-A-r2",
+      "state_id": "S2",
+      "action_id": "A",
+      "repeat": 2,
+      "seed": 3952263000,
+      "critic_split": "train"
+    }
+  ],
+  "queue_hash": "038c345715cc6d0c849b2a6b056afd0522fa0dcf3b5b223f6709594eaaefc9f2",
+  "budget": {
+    "decision_slots": 12,
+    "model_calls": 11,
+    "tool_calls": 12,
+    "wall_seconds": 900,
+    "tool_timeout": 60,
+    "context_tokens": 65536,
+    "output_tokens": 4096
+  },
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 4096
+  },
+  "source_sampling_turn_preserved": true,
+  "seed_pairing": "same suffix root seed within state/repeat, independent across repeats",
+  "test_in_loop": false,
+  "automatic_retries": false,
+  "independent_grading": true,
+  "source_public_tasks_sha256": "57f0cf720c1a32919dcf600782348537702f97ac0d427b15b1ac3f23d0506795",
+  "source_verifier_tasks_sha256": "ebc18de7c28423c4d1f961547ddf5e8fbe5765d4df6c292749f2e98b9c97f091",
+  "verifier_tasks_path": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/frozen-evaluation-data.json",
+  "declared_minimum_exploratory_runs": 4,
+  "planned_runs": 8,
+  "model_requests_max": 88,
+  "source_snapshot_scope": "Git tracked/nonignored untracked files and full recorded messages; not OS/process state"
+}

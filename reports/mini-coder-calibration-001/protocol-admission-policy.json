@@ -1,0 +1,20 @@
+{
+  "primary": "mini-SWE-agent 2.4.6 native bash tool calls; unmodified task instruction; pinned Qwen3 chat template; no JSON prefill or premature-EOS suppression",
+  "official_example": "Pinned mini-coder model card recommends mini-SWE-agent swebench.yaml and vLLM; the author does not pin mini-SWE-agent version. Current 2.4.6 swebench.yaml uses native tools. Training trajectory examples alone do not determine the supported protocol.",
+  "inference_engine": "HF generate, to retain same-generation raw logits and actual sampling scores; not a claimed vLLM reproduction",
+  "primary_probe": {
+    "task": "T1",
+    "root_seed": 2026102800,
+    "max_calls": 3,
+    "actor_wall_seconds": 180,
+    "total_wall_seconds": 600,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "included_in_16_root_denominator": false
+  },
+  "gate": "Confirm legal bash execution, matched real feedback and subsequent generation; inspect raw output for any format failure. Repair success is not a protocol-selection criterion.",
+  "fallback": "Only on an evidenced native-format incompatibility, test the existing mini-SWE-agent LitellmTextbasedModel with exactly one bash code block, using the same small probe budget. No broad comparison or output rewriting.",
+  "formal_freeze": "After protocol admission and before any of the 16 formal roots; tasks and seeds already prespecified in source.",
+  "training": false
+}

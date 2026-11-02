@@ -1,0 +1,10 @@
+{
+  "epoch": 1793210591.693011,
+  "archive_path": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-002/local-evidence.tar.gz",
+  "sha256": "77e2d0993706d756878a3eef71b4b58b7ef89d7325333915796f6d39064b92b5",
+  "bytes": 240861,
+  "payload_files": 122,
+  "all_sha256_verified": true,
+  "gzip_crc_verified": true,
+  "secret_scan_matches": []
+}

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "summary.json": "ae9bcb7fbb5d50a26fe16c0d51908a2e679cdd9b30d36dfb517ee811e379237d",
+    "early-successes.json": "b1bf7b7b5cabfe5811482efe9b4b6860e996ef5c6b5139f475e410ae7c7f7c63",
+    "source-contracts.json": "65c0aae9da0e6bdb449d28cb4cf8b6eebcd7ff1a25f875f070067f1ad7d2568c",
+    "trajectory-evidence.json": "16c957b8a1078ad1c1c0477261f1c9f56687fd9138532b38a9471187227a5f1e",
+    "frozen-conditions.json": "9960cc0e3fc17dcc4ba7f85842eb7458363435f0e2b3c87663b6d14f795a4104",
+    "run-identities.json": "295e5c66f293f3959c64d460fa6684dfca4c482de61aff1d9d5a6dc1b5f0291a",
+    "proposed-contracts.json": "408f635c819ca183d7e734775ac3017cbd6e98f5ed456d70963642da50f164c4",
+    "early-harness-source.json": "e1499856c3e9a163b31ac5fc991cc4502b7fb49e1bff88e4ca62d0f1fc626684"
+  },
+  "analysis_source_sha256": "7bf93870afb17587b3b39e7871a47fc83717f2228e4ab39abbf3153fdc1452d0"
+}

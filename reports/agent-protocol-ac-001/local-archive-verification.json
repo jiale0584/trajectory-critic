@@ -1,0 +1,16 @@
+{
+  "remote_archive": "/workspace/project2-agent-protocol-ac-001.tar.gz",
+  "bytes": 84384893,
+  "sha256": "7edb7ba753680f7688918790fa5afe5996be65c5de609e431b68a17112ed0b83",
+  "payload_files": 3066,
+  "manifest_member": "p2-ac-001-ops/archive-manifest.json",
+  "local_archive": "training/artifacts/project2-agent-protocol-ac-001.tar.gz",
+  "local_sha256": "7edb7ba753680f7688918790fa5afe5996be65c5de609e431b68a17112ed0b83",
+  "gzip_crc_verified": true,
+  "all_payload_hashes_match": true,
+  "extracted_runner_manifest_verified": true,
+  "verified_utc": "2026-10-26T11:30:38.775898+00:00",
+  "all_16_episodes_included": true,
+  "before_platform_shutdown": true,
+  "optimizer_steps": 0
+}

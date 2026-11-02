@@ -1,0 +1,167 @@
+{
+  "status": "completed",
+  "arm": "C",
+  "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "repository": "ansible__ansible",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t01-c",
+    "harbor_job": "tc-failure-recovery-v2-001-t01-c",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_ansible__ansible-106909__GDoMZ4o",
+    "first_resumed_api_call": 5,
+    "final_api_calls": 24,
+    "incremental_calls": 20,
+    "final_cost": 0.012124865999999998,
+    "incremental_cost": 0.011399855999999998,
+    "first_effective_modification": {
+      "absolute_api_call": 13,
+      "suffix_api_call": 9,
+      "git_status": [
+        "M lib/ansible/module_utils/urls.py"
+      ]
+    },
+    "rollout_reward": 1.0,
+    "regrade_reward": 1.0,
+    "resolved": true,
+    "patch_sha256": "c9bb75439d9133b132e6594909da321f6e86206d0a4d58fcf3249c11214354ab",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 2784,
+      "sha256": "c9bb75439d9133b132e6594909da321f6e86206d0a4d58fcf3249c11214354ab",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 1.6516046650000007,
+    "timing": {
+      "rollout_wall_seconds": 140.87287724995986,
+      "restore_seconds": 1.6516046650000007,
+      "agent_seconds": 86.719049981,
+      "model_seconds": 80.84964574199996,
+      "tool_seconds": 4.148214061000047,
+      "patch_export_seconds": 0.11375691602006555,
+      "sandbox_and_harbor_overhead_seconds": 52.388465687939785,
+      "regrade_wall_seconds": 36.755676666041836,
+      "checkpoint_seconds": 1.6121224640000023,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 140.8723084158264,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 139.296797,
+            "sandbox_create_ready_seconds": 1.871246,
+            "agent_setup_seconds": 2.189889,
+            "agent_execution_seconds": 99.517806,
+            "verifier_seconds": 29.414913,
+            "harbor_unattributed_seconds": 6.302942999999999,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 36.754247250035405,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 35.204006,
+            "sandbox_create_ready_seconds": 2.300642,
+            "agent_setup_seconds": 7.8e-05,
+            "agent_execution_seconds": 3.185452,
+            "verifier_seconds": 29.39409,
+            "harbor_unattributed_seconds": 0.3237439999999978,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t01-c/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t01-c/instance_ansible__ansible-106909__GDoMZ4o/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t01-c-regrade",
+  "prefix_matches": true,
+  "tool_calls": 20,
+  "appended_cost": {
+    "model_usd": 0.011399855999999998,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": 0.021175967999999996,
+  "sandbox_reference_cny": 0.011545856004540112,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108549.423748,
+  "finished_at_epoch": 1793108727.056134,
+  "new_process_events": [
+    {
+      "message": 8,
+      "kind": "test_command"
+    },
+    {
+      "message": 12,
+      "kind": "edit_command"
+    },
+    {
+      "message": 13,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"DEFAULT BODY:\\n--===============4371989188721492767==\\nContent-Transfer-Encoding: base64\\nContent-Type: text/plain\\nContent-Disposition: form-data; name=\\\"file1\\\"; filename=\\\"tmp4ugeopvv.txt\\\"\\n\\naGVsbG8gbXVsdGlwYXJ0IGZpbGUK\\n\\n--===============4371989188721492767==--\\n\\n7or8bit BODY:\\n--===============5240825233965265008==\\nContent-Transfer-Encoding: base64\\nContent-Type: text/plain\\nContent-Disposition: form-data; name=\\\"file1\\\"; filename=\\\"tmp4ugeopvv.txt\\\"\\n\\naGVsbG8gbXVsdGlwYXJ0IGZpbGUK\\n\\n--===============5240825233965265008==--\\n\\nTraceback (most recent"
+    },
+    {
+      "message": 16,
+      "kind": "edit_command"
+    },
+    {
+      "message": 18,
+      "kind": "test_command"
+    },
+    {
+      "message": 19,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"DEFAULT BODY:\\n--===============6542569501773954728==\\nContent-Transfer-Encoding: base64\\nContent-Type: text/plain\\nContent-Disposition: form-data; name=\\\"file1\\\"; filename=\\\"tmp8jcgmb8h.txt\\\"\\n\\naGVsbG8gbXVsdGlwYXJ0IGZpbGUK\\n\\n--===============6542569501773954728==--\\n\\n7or8bit BODY:\\n--===============2621843119655418076==\\nContent-Transfer-Encoding: 7bit\\nContent-Type: text/plain\\nContent-Disposition: form-data; name=\\\"file1\\\"; filename=\\\"tmp8jcgmb8h.txt\\\"\\n\\nhello multipart file\\n\\n--===============2621843119655418076==--\\n\\nTraceback (most recent call last"
+    },
+    {
+      "message": 20,
+      "kind": "test_command"
+    },
+    {
+      "message": 22,
+      "kind": "edit_command"
+    },
+    {
+      "message": 23,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"Traceback (most recent call last):\\n  File \\\"/tmp/verify.py\\\", line 32, in \\u003cmodule\\u003e\\n    assert msg.get_payload() == b\\u0027caf\\\\xc3\\\\xa9\\u0027\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nAssertionError\\n\"\n}"
+    },
+    {
+      "message": 26,
+      "kind": "edit_command"
+    },
+    {
+      "message": 27,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"Traceback (most recent call last):\\n  File \\\"/tmp/verify.py\\\", line 92, in \\u003cmodule\\u003e\\n    assert binary in body\\n           ^^^^^^^^^^^^^^\\nAssertionError\\n\"\n}"
+    },
+    {
+      "message": 36,
+      "kind": "test_command"
+    }
+  ]
+}

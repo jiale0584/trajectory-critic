@@ -1,0 +1,8 @@
+{
+  "epoch": 1793210966.915908,
+  "syntax_files": 6,
+  "native_config_validated": true,
+  "step_limit": 60,
+  "upstream_sha256": "fdc45d1310b045814a0bca7fa4c9e0ed42d86142b5b5f6139d204fd4a0546677",
+  "real_gpu_acceptance_file": "gpu-acceptance.json"
+}

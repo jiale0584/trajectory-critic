@@ -1,0 +1,551 @@
+{
+  "passed": true,
+  "effective_steps": 2,
+  "updated_policy": {
+    "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+    "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+    "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+    "model_id": "ricdomolm/mini-coder-4b",
+    "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+    "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+    "served_name": "tc-M-2-checkpoint",
+    "update_index": 2,
+    "logprobs_mode": "processed_logprobs"
+  },
+  "post_update_rows": [
+    {
+      "entry": {
+        "instance_id": "sympy__sympy-12481",
+        "batch_id": "M-3",
+        "run_id": "M-3-sympy__sympy-12481-s0",
+        "root_seed": 3072109729
+      },
+      "policy": {
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-2-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "reward": 1,
+      "evaluation": {
+        "valid": true,
+        "reward": 1,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": true,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [
+                "test_args"
+              ],
+              "failure": []
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_Permutation",
+                "test_josephus",
+                "test_ranking",
+                "test_mul",
+                "test_Cycle",
+                "test_from_sequence",
+                "test_printing_cyclic"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "test_script_sha256": "1d35f04d761c29dc62671ef974e9cb446f8fbcf906ee1a716ee8ba50f9ca389e"
+      },
+      "status": "scored",
+      "model_calls": 28,
+      "tool_calls": 28,
+      "seconds": 331.5039610862732,
+      "terminal_patch_sha256": "2f27edc0e6d7d66ce474ee44199a4f3f2b682014ad8280ae62ad56d5b153ef3d",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/sympy/combinatorics/permutations.py b/sympy/combinatorics/permutations.py\nindex 136ed5a47..72b503c35 100644\n--- a/sympy/combinatorics/permutations.py\n+++ b/sympy/combinatorics/permutations.py\n@@ -895,7 +895,7 @@ def __new__(cls, *args, **kwargs):\n         # counting starts from 1.\n \n         temp = flatten(args)\n-        if has_dups(temp):\n+        if has_dups(temp) and not is_cycle:\n             if is_cycle:\n                 raise ValueError('there were repeated elements; to resolve '\n                 'cycles use Cycle%s.' % ''.join([str(tuple(c)) for c in args]))\n"
+      }
+    },
+    {
+      "entry": {
+        "instance_id": "sympy__sympy-12481",
+        "batch_id": "M-3",
+        "run_id": "M-3-sympy__sympy-12481-s1",
+        "root_seed": 3797322852
+      },
+      "policy": {
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-2-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "reward": 1,
+      "evaluation": {
+        "valid": true,
+        "reward": 1,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": true,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [
+                "test_args"
+              ],
+              "failure": []
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_Permutation",
+                "test_josephus",
+                "test_ranking",
+                "test_mul",
+                "test_Cycle",
+                "test_from_sequence",
+                "test_printing_cyclic"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "test_script_sha256": "1d35f04d761c29dc62671ef974e9cb446f8fbcf906ee1a716ee8ba50f9ca389e"
+      },
+      "status": "scored",
+      "model_calls": 35,
+      "tool_calls": 35,
+      "seconds": 396.399955034256,
+      "terminal_patch_sha256": "2f27edc0e6d7d66ce474ee44199a4f3f2b682014ad8280ae62ad56d5b153ef3d",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/sympy/combinatorics/permutations.py b/sympy/combinatorics/permutations.py\nindex 136ed5a47..72b503c35 100644\n--- a/sympy/combinatorics/permutations.py\n+++ b/sympy/combinatorics/permutations.py\n@@ -895,7 +895,7 @@ def __new__(cls, *args, **kwargs):\n         # counting starts from 1.\n \n         temp = flatten(args)\n-        if has_dups(temp):\n+        if has_dups(temp) and not is_cycle:\n             if is_cycle:\n                 raise ValueError('there were repeated elements; to resolve '\n                 'cycles use Cycle%s.' % ''.join([str(tuple(c)) for c in args]))\n"
+      }
+    },
+    {
+      "entry": {
+        "instance_id": "sympy__sympy-12481",
+        "batch_id": "M-3",
+        "run_id": "M-3-sympy__sympy-12481-s2",
+        "root_seed": 2661200521
+      },
+      "policy": {
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-2-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "reward": 0,
+      "evaluation": {
+        "valid": true,
+        "reward": 0,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": false,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [],
+              "failure": [
+                "test_args"
+              ]
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_Permutation",
+                "test_josephus",
+                "test_ranking",
+                "test_mul",
+                "test_Cycle",
+                "test_from_sequence",
+                "test_printing_cyclic"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "test_script_sha256": "1d35f04d761c29dc62671ef974e9cb446f8fbcf906ee1a716ee8ba50f9ca389e"
+      },
+      "status": "scored",
+      "model_calls": 60,
+      "tool_calls": 60,
+      "seconds": 689.5936558246613,
+      "terminal_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exit": {
+        "exit_status": "LimitsExceeded",
+        "submission": ""
+      }
+    },
+    {
+      "entry": {
+        "instance_id": "sympy__sympy-12481",
+        "batch_id": "M-3",
+        "run_id": "M-3-sympy__sympy-12481-s3",
+        "root_seed": 3722042853
+      },
+      "policy": {
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-2-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "reward": 1,
+      "evaluation": {
+        "valid": true,
+        "reward": 1,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": true,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [
+                "test_args"
+              ],
+              "failure": []
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_Permutation",
+                "test_josephus",
+                "test_ranking",
+                "test_mul",
+                "test_Cycle",
+                "test_from_sequence",
+                "test_printing_cyclic"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "test_script_sha256": "1d35f04d761c29dc62671ef974e9cb446f8fbcf906ee1a716ee8ba50f9ca389e"
+      },
+      "status": "scored",
+      "model_calls": 50,
+      "tool_calls": 50,
+      "seconds": 634.2839360237122,
+      "terminal_patch_sha256": "2f27edc0e6d7d66ce474ee44199a4f3f2b682014ad8280ae62ad56d5b153ef3d",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/sympy/combinatorics/permutations.py b/sympy/combinatorics/permutations.py\nindex 136ed5a47..72b503c35 100644\n--- a/sympy/combinatorics/permutations.py\n+++ b/sympy/combinatorics/permutations.py\n@@ -895,7 +895,7 @@ def __new__(cls, *args, **kwargs):\n         # counting starts from 1.\n \n         temp = flatten(args)\n-        if has_dups(temp):\n+        if has_dups(temp) and not is_cycle:\n             if is_cycle:\n                 raise ValueError('there were repeated elements; to resolve '\n                 'cycles use Cycle%s.' % ''.join([str(tuple(c)) for c in args]))\n"
+      }
+    },
+    {
+      "entry": {
+        "instance_id": "sympy__sympy-23950",
+        "batch_id": "M-3",
+        "run_id": "M-3-sympy__sympy-23950-s0",
+        "root_seed": 729503669
+      },
+      "policy": {
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-2-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "reward": 1,
+      "evaluation": {
+        "valid": true,
+        "reward": 1,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": true,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [
+                "test_as_set"
+              ],
+              "failure": []
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_contains_basic",
+                "test_issue_6194",
+                "test_issue_10326",
+                "test_binary_symbols"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "test_script_sha256": "230db17321aa7547933e2896985b067da71ad3acc64c13e2d07f7387164e5047"
+      },
+      "status": "scored",
+      "model_calls": 36,
+      "tool_calls": 36,
+      "seconds": 411.10114002227783,
+      "terminal_patch_sha256": "2454171df166bfc494e863c9efd5d9fe9305e16f67c4665efe65fa00430f9790",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/sympy/sets/contains.py b/sympy/sets/contains.py\nindex b2d4268d12..20272483dd 100644\n--- a/sympy/sets/contains.py\n+++ b/sympy/sets/contains.py\n@@ -45,4 +45,15 @@ def binary_symbols(self):\n             isinstance(i, (Eq, Ne))])\n \n     def as_set(self):\n+        \"\"\"\n+        Return the set that contains the element.\n+        \n+        Examples\n+        ========\n+        \n+        >>> from sympy import Symbol, Reals\n+        >>> Contains(Symbol(\"x\"), Reals).as_set()\n+        Reals\n+        \"\"\"\n+        return self.args[1]\n         raise NotImplementedError()\ndiff --git a/sympy/sets/tests/test_contains.py b/sympy/sets/tests/test_contains.py\nindex 1973fed19c..134941c719 100644\n--- a/sympy/sets/tests/test_contains.py\n+++ b/sympy/sets/tests/test_contains.py\n@@ -43,8 +43,12 @@ def test_as_set():\n     y = Symbol('y')\n     # Contains is a BooleanFunction whose value depends on an arg's\n     # containment in a Set -- rewriting as a Set is not yet implemented\n-    raises(NotImplementedError, lambda:\n-           Contains(x, FiniteSet(y)).as_set())\n+    # This is now properly implemented to return the set that contains the element\n+    result = Contains(x, FiniteSet(y)).as_set()\n+    assert result == FiniteSet(y)\n+    assert result is not S.false\n+    assert result is not S.true\n+\n \n def test_type_error():\n     # Pass in a parameter not of type \"set\"\n"
+      }
+    },
+    {
+      "entry": {
+        "instance_id": "sympy__sympy-23950",
+        "batch_id": "M-3",
+        "run_id": "M-3-sympy__sympy-23950-s1",
+        "root_seed": 86502537
+      },
+      "policy": {
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-2-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "reward": 1,
+      "evaluation": {
+        "valid": true,
+        "reward": 1,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": true,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [
+                "test_as_set"
+              ],
+              "failure": []
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_contains_basic",
+                "test_issue_6194",
+                "test_issue_10326",
+                "test_binary_symbols"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "test_script_sha256": "230db17321aa7547933e2896985b067da71ad3acc64c13e2d07f7387164e5047"
+      },
+      "status": "scored",
+      "model_calls": 32,
+      "tool_calls": 32,
+      "seconds": 336.02145195007324,
+      "terminal_patch_sha256": "8f9bff65d5e7a2a03b8d2595e4872e2ac85aee4e3a96ca09bca3300705651c49",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/sympy/sets/contains.py b/sympy/sets/contains.py\nindex b2d4268d12..997a4d8e16 100644\n--- a/sympy/sets/contains.py\n+++ b/sympy/sets/contains.py\n@@ -45,4 +45,4 @@ def binary_symbols(self):\n             isinstance(i, (Eq, Ne))])\n \n     def as_set(self):\n-        raise NotImplementedError()\n+        return self.args[1]\n"
+      }
+    },
+    {
+      "entry": {
+        "instance_id": "sympy__sympy-23950",
+        "batch_id": "M-3",
+        "run_id": "M-3-sympy__sympy-23950-s2",
+        "root_seed": 1215207635
+      },
+      "policy": {
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-2-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "reward": 1,
+      "evaluation": {
+        "valid": true,
+        "reward": 1,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": true,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [
+                "test_as_set"
+              ],
+              "failure": []
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_contains_basic",
+                "test_issue_6194",
+                "test_issue_10326",
+                "test_binary_symbols"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "test_script_sha256": "230db17321aa7547933e2896985b067da71ad3acc64c13e2d07f7387164e5047"
+      },
+      "status": "scored",
+      "model_calls": 27,
+      "tool_calls": 27,
+      "seconds": 358.3926627635956,
+      "terminal_patch_sha256": "4b714a1711578928c9b7776d160de1cffb294d03bf0d75e5d4576269d4b997f2",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/sympy/sets/contains.py b/sympy/sets/contains.py\nindex b2d4268d12..0b32be4655 100644\n--- a/sympy/sets/contains.py\n+++ b/sympy/sets/contains.py\n@@ -44,5 +44,8 @@ def binary_symbols(self):\n             if i.is_Boolean or i.is_Symbol or\n             isinstance(i, (Eq, Ne))])\n \n-    def as_set(self):\n         raise NotImplementedError()\n+\n+    def as_set(self):\n+        # Return the set that contains the element - for Contains(x, S), this is S\n+        return self.args[1]\n"
+      }
+    },
+    {
+      "entry": {
+        "instance_id": "sympy__sympy-23950",
+        "batch_id": "M-3",
+        "run_id": "M-3-sympy__sympy-23950-s3",
+        "root_seed": 14059988
+      },
+      "policy": {
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-2-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "reward": 1,
+      "evaluation": {
+        "valid": true,
+        "reward": 1,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": true,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [
+                "test_as_set"
+              ],
+              "failure": []
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_contains_basic",
+                "test_issue_6194",
+                "test_issue_10326",
+                "test_binary_symbols"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "test_script_sha256": "230db17321aa7547933e2896985b067da71ad3acc64c13e2d07f7387164e5047"
+      },
+      "status": "scored",
+      "model_calls": 39,
+      "tool_calls": 39,
+      "seconds": 571.5601570606232,
+      "terminal_patch_sha256": "a8fb9815de4a0aebec2c1c06cee9e4bcdfac1c231604be307d235773f21f8ee9",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/sympy/sets/contains.py b/sympy/sets/contains.py\nindex b2d4268d12..3818a53965 100644\n--- a/sympy/sets/contains.py\n+++ b/sympy/sets/contains.py\n@@ -44,5 +44,11 @@ def binary_symbols(self):\n             if i.is_Boolean or i.is_Symbol or\n             isinstance(i, (Eq, Ne))])\n \n+\n     def as_set(self):\n-        raise NotImplementedError()\n+        \"\"\"\n+        Return the set representation of the membership test.\n+        \n+        For Contains(x, S), this returns the set S since x is in S.\n+        \"\"\"\n+        return self.args[1]\ndiff --git a/sympy/sets/tests/test_contains.py b/sympy/sets/tests/test_contains.py\nindex 1973fed19c..42d5529a47 100644\n--- a/sympy/sets/tests/test_contains.py\n+++ b/sympy/sets/tests/test_contains.py\n@@ -20,7 +20,7 @@ def test_issue_6194():\n     x = Symbol('x')\n     assert unchanged(Contains, x, Interval(0, 1))\n     assert Interval(0, 1).contains(x) == (S.Zero <= x) & (x <= 1)\n-    assert Contains(x, FiniteSet(0)) != S.false\n+    assert Contains(x, FiniteSet(y)) != S.false\n     assert Contains(x, Interval(1, 1)) != S.false\n     assert Contains(x, S.Integers) != S.false\n \n@@ -34,7 +34,7 @@ def test_binary_symbols():\n     x = Symbol('x')\n     y = Symbol('y')\n     z = Symbol('z')\n-    assert Contains(x, FiniteSet(y, Eq(z, True))\n+    assert Contains(x, FiniteSet(y, Eq(z, True)))\n         ).binary_symbols == {y, z}\n \n \n@@ -42,9 +42,10 @@ def test_as_set():\n     x = Symbol('x')\n     y = Symbol('y')\n     # Contains is a BooleanFunction whose value depends on an arg's\n-    # containment in a Set -- rewriting as a Set is not yet implemented\n-    raises(NotImplementedError, lambda:\n-           Contains(x, FiniteSet(y)).as_set())\n+    # containment in a Set -- rewriting as a Set is now implemented\n+    result = Contains(x, FiniteSet(y)).as_set()\n+    assert result == FiniteSet(y)\n+\n \n def test_type_error():\n     # Pass in a parameter not of type \"set\"\n"
+      }
+    }
+  ],
+  "official_scores": true,
+  "common_initialization_for_formal_arms": "common; mechanism weights excluded"
+}

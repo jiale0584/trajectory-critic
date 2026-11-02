@@ -1,0 +1,7 @@
+diff --git a/src/api/v3/topics/createTopic.js b/src/api/v3/topics/createTopic.js
+new file mode 100644
+index 000000000..942b0c087
+--- /dev/null
++++ b/src/api/v3/topics/createTopic.js
+@@ -0,0 +1 @@
++console.log('createTopic endpoint called');

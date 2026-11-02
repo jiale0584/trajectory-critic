@@ -1,0 +1,57 @@
+{
+  "episode_id": "e003",
+  "task_id": "second_largest",
+  "decisions": 4,
+  "dispatches": 2,
+  "tools": [
+    "read_file",
+    null,
+    null,
+    "read_file"
+  ],
+  "termination": "decision_limit",
+  "final_environment": {
+    "executor": "tc-local-file-rpc-v1",
+    "files": {
+      "solution.py": "# Write Python function second_largest(xs). Return the second-largest DISTINCT integer in xs, or None when there are fewer than two distinct values. xs may contain negatives, duplicates, or be empty.\ndef second_largest(xs):\n    return None\n"
+    },
+    "files_sha256": {
+      "solution.py": "4dd8d74eb9d6d6492488012aed0b2c56be3980ae5f4d44e030638d5eb515bec2"
+    },
+    "pending_processes": []
+  },
+  "status": "graded",
+  "reward": 0.0,
+  "evidence": {
+    "kind": "pristine_terminal_python_tests",
+    "task_sha256": "ae16681864d14acee91c70f07ecbb573e475116df1e92439a7e9a2d3019131ab",
+    "code_sha256": "4dd8d74eb9d6d6492488012aed0b2c56be3980ae5f4d44e030638d5eb515bec2",
+    "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+    "timeout_seconds": 3.0,
+    "extraction": "exact file bytes",
+    "child_cpu_seconds": 0.024210999999999986,
+    "returncode": 0,
+    "stdout": "{\"passed\": [true, true, false, false, false, false]}\n",
+    "stderr": "",
+    "test_results": {
+      "passed": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "replayed_files": {
+      "solution.py": "4dd8d74eb9d6d6492488012aed0b2c56be3980ae5f4d44e030638d5eb515bec2"
+    },
+    "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-wz80ywor",
+    "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-jv90gnqe",
+    "independent_directory": true,
+    "pristine_files": [
+      "solution.py"
+    ],
+    "full_test_count": 6
+  }
+}

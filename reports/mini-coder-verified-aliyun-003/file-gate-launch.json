@@ -1,0 +1,11 @@
+{
+  "epoch": 1793254720.081509,
+  "pid": 52178,
+  "replaced_controller": 49100,
+  "kept_preparation_workers": [
+    49107,
+    51607
+  ],
+  "real_model_rollouts_started": false,
+  "frozen_rollout_count": 24
+}

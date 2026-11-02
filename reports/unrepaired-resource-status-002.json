@@ -1,0 +1,14 @@
+{
+  "instance_id": "gpu-instance-f7cfb46e",
+  "last_observed_state": "Stopped",
+  "last_observed_utc": "2026-10-27T07:46:06.265Z",
+  "start_failure": {"code": 226604, "message": "当前资源不足，请稍后再试"},
+  "new_7b_continuations": 0,
+  "new_actor_optimizer_steps": 0,
+  "new_instance_created": false,
+  "user_instruction": "Complete offline work first; explicitly request user to start GPU when real 7B work is needed; no new instance or unrelated repeated checks while waiting.",
+  "automatic_start_or_retry_enabled": false,
+  "existing_platform_shutdown_setting_beijing": "2026-10-27 19:00",
+  "session_status": "ended_at_user_request_no_GPU_waiting_or_polling",
+  "next_action": "After the user obtains and starts the original RTX4090, a NEW session resumes the saved controls and commands. No further preparation, alternative instance, or polling in this session."
+}

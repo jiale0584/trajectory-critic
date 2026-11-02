@@ -1,0 +1,149 @@
+{
+  "status": "completed",
+  "arm": "C",
+  "task_id": "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+  "repository": "gravitational__teleport",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t05-c",
+    "harbor_job": "tc-failure-recovery-v2-001-t05-c",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_gravitational__teleport__qdnCzXK",
+    "first_resumed_api_call": 3,
+    "final_api_calls": 22,
+    "incremental_calls": 20,
+    "final_cost": 0.019199214000000003,
+    "incremental_cost": 0.018740316000000003,
+    "first_effective_modification": {
+      "absolute_api_call": 15,
+      "suffix_api_call": 13,
+      "git_status": [
+        "M lib/multiplexer/multiplexer.go",
+        " M lib/multiplexer/wrappers.go"
+      ]
+    },
+    "rollout_reward": 1.0,
+    "regrade_reward": 1.0,
+    "resolved": true,
+    "patch_sha256": "aec1bba6d3d4547b79b034c2f6a66b3777670cbca9289c1218b926571c635360",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 9516,
+      "sha256": "aec1bba6d3d4547b79b034c2f6a66b3777670cbca9289c1218b926571c635360",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 4.733749077999999,
+    "timing": {
+      "rollout_wall_seconds": 715.0142728330102,
+      "restore_seconds": 4.733749077999999,
+      "agent_seconds": 193.94539162899997,
+      "model_seconds": 104.95699116300003,
+      "tool_seconds": 87.83103522299997,
+      "patch_export_seconds": 0.10761575005017221,
+      "sandbox_and_harbor_overhead_seconds": 516.22751637596,
+      "regrade_wall_seconds": 119.55723454197869,
+      "checkpoint_seconds": 1.00476169100002,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 715.0131054171361,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 712.327821,
+            "sandbox_create_ready_seconds": 378.327679,
+            "agent_setup_seconds": 3.354023,
+            "agent_execution_seconds": 213.116964,
+            "verifier_seconds": 111.125551,
+            "harbor_unattributed_seconds": 6.403603999999973,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 119.55543491709977,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 118.005154,
+            "sandbox_create_ready_seconds": 1.941793,
+            "agent_setup_seconds": 7.5e-05,
+            "agent_execution_seconds": 2.564118,
+            "verifier_seconds": 113.203213,
+            "harbor_unattributed_seconds": 0.2959549999999922,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t05-c/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t05-c/instance_gravitational__teleport__qdnCzXK/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t05-c-regrade",
+  "prefix_matches": true,
+  "tool_calls": 33,
+  "appended_cost": {
+    "model_usd": 0.018740316000000003,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": 0.025858164000000003,
+  "sandbox_reference_cny": 0.054247147979374286,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108381.660197,
+  "finished_at_epoch": 1793109216.225891,
+  "new_process_events": [
+    {
+      "message": 35,
+      "kind": "test_command"
+    },
+    {
+      "message": 36,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"go version go1.23.1 linux/amd64\\n\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 go version \\u0026\\u0026 go test ./lib/multiplexer/... 2\\u003e\\u00261 | tail -30\\u0027 timed out after 30 seconds\"\n}"
+    },
+    {
+      "message": 37,
+      "kind": "edit_command"
+    },
+    {
+      "message": 39,
+      "kind": "test_command"
+    },
+    {
+      "message": 43,
+      "kind": "test_command"
+    },
+    {
+      "message": 43,
+      "kind": "edit_command"
+    },
+    {
+      "message": 47,
+      "kind": "test_command"
+    },
+    {
+      "message": 47,
+      "kind": "edit_command"
+    }
+  ]
+}

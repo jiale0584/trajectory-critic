@@ -1,0 +1,56 @@
+[
+  {
+    "turn": 0,
+    "feedback_received": null,
+    "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a - b\\n'\"'\"')'",
+    "context_chars": 100
+  },
+  {
+    "turn": 1,
+    "feedback_received": {
+      "version": "tc-test-in-loop-v1",
+      "reason": "source_content_changed",
+      "tests": [
+        {
+          "origin": "test_in_loop",
+          "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+          "returncode": 1,
+          "status": "failed",
+          "seconds": 0.03614566591568291,
+          "timeout_seconds": 3,
+          "trigger": "source_content_changed",
+          "source_fingerprint": "ecdaf4f7a3d259ee472eeef83524029fda86cfb089a5bea4f9ebd1855cb9a499",
+          "changed_paths": [
+            "calc.py"
+          ],
+          "previous_test": null,
+          "output": "test_add (test_calc.AddTest.test_add) ... FAIL\n\n======================================================================\nFAIL: test_add (test_calc.AddTest.test_add)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/opencode/tc-til-ev8myf2c/wrong/test_calc.py\", line 5, in test_add\n    self.assertEqual(add(2, 3), 5)\nAssertionError: -1 != 5\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n",
+          "output_sha256": "046720fff2fd9495e2efd938c923192f87b0cbae587192cdb413b6a6996ff71c",
+          "output_chars": 573,
+          "exception_info": "",
+          "remaining": {
+            "tests": 2,
+            "test_seconds": 5.963854334084317,
+            "tool_calls": 58
+          },
+          "command_sha256": "4db4bb69f7227ab0d5d93672750c4b7baa41453804903b5191e4e3288f8acd2b",
+          "command_truncated": false
+        }
+      ],
+      "recovery": "Use this feedback for the next action; inspect/edit before another automatic test. This is not independent grading.",
+      "remaining": {
+        "tests": 2,
+        "test_seconds": 5.963854334084317,
+        "tool_calls": 58
+      }
+    },
+    "command": "cat calc.py",
+    "context_chars": 2019
+  },
+  {
+    "turn": 2,
+    "feedback_received": null,
+    "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+    "context_chars": 2157
+  }
+]

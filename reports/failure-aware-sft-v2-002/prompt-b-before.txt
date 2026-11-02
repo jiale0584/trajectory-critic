@@ -1,0 +1,143 @@
+<|im_start|>system
+You are a helpful assistant that can interact with a computer.
+
+# Tools
+
+You may call one or more functions to assist with the user query.
+
+You are provided with function signatures within <tools></tools> XML tags:
+<tools>
+{"type": "function", "function": {"name": "bash", "description": "Execute a bash command in the task environment.", "parameters": {"type": "object", "properties": {"command": {"type": "string"}}, "required": ["command"]}}}
+</tools>
+
+For each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:
+<tool_call>
+{"name": <function-name>, "arguments": <args-json-object>}
+</tool_call><|im_end|>
+<|im_start|>user
+Please solve this issue: A code repository is available in the `/app` directory. Your task is to implement the changes necessary to satisfy the following Pull Request (PR) description:
+
+<pr_description>
+# Title: Support dual-format segment targeting in feature flag rules
+
+
+## Description
+The `segment` field in feature flag rule definitions currently only supports a single string key for segment targeting. This limits rule expressiveness when users need to target multiple segments with logical operators (e.g., AND/OR) within a single rule.
+Rules that require multi-segment targeting have no unified way to represent both a simple single-segment reference and a compound multi-segment grouping within the same configuration field. This inconsistency affects import, export, and persistence of rule configurations across environments.
+
+## Requirements
+- The rule configuration must support a unified `segment` field that accepts two formats: a plain string for a single segment key, or an object containing a list of keys and a logical operator.
+
+- The system must correctly serialize the `segment` field to YAML in both formats: a string value when a single segment key is used, and a nested object with `keys` (list) and `operator` (string) when multiple segments are used.
+
+- The system must correctly deserialize the `segment` field from YAML, distinguishing between a plain string and an object with `keys` and `operator`.
+
+- When creating or updating a rule with a single segment, the segment operator must default to `OR_SEGMENT_OPERATOR`.
+
+- When creating or updating a rollout with a single segment, the segment operator must default to `OR_SEGMENT_OPERATOR`.
+
+- Exporting a rule with a single segment must produce the string format for the `segment` field. Exporting a rule with multiple segments must produce the object format with `keys` and `operator`.
+
+- Importing a configuration that uses the object format for the `segment` field must correctly map the keys and operator to the internal rule representation, including support for operators such as `AND_SEGMENT_OPERATOR` and `OR_SEGMENT_OPERATOR`.
+
+- Configuration snapshot logic must correctly read and persist both segment representations, extracting keys and operator when the object format is used.
+
+- When exactly one segment key is supplied, the stored/returned operator must be OR_SEGMENT_OPERATOR regardless of any operator in the request.
+
+- The dual string/object `segment` format applies to rule definitions only. Rollout YAML keeps its existing `segment: {key: <segmentKey>, value: <bool>}` shape unchanged on import and export.
+
+## New Interfaces
+No new interfaces are introduced.
+</pr_description>
+
+Constraints:
+* Do not reference, look up, or copy existing solutions, external PRs, or online workarounds. The implementation must be entirely your own independent work.
+
+
+You can execute bash commands and edit files to implement the necessary changes.
+
+## Recommended Workflow
+
+This workflow should be done step-by-step so that you can iterate on your changes and any possible problems.
+
+1. Analyze the codebase by finding and reading relevant files
+2. Create a script to reproduce the issue
+3. Edit the source code to resolve the issue
+4. Verify your fix works by running your script again
+5. Test edge cases to ensure your fix is robust
+6. Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.
+   Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>
+
+## Command Execution Rules
+
+You are operating in an environment where
+
+1. You issue at least one command
+2. The system executes the command(s) in a subshell
+3. You see the result(s)
+4. You write your next command(s)
+
+Each response should include:
+
+1. **Reasoning text** where you explain your analysis and plan
+2. At least one tool call with your command
+
+**CRITICAL REQUIREMENTS:**
+
+- Your response SHOULD include reasoning text explaining what you're doing
+- Your response MUST include AT LEAST ONE bash tool call
+- Directory or environment variable changes are not persistent. Every action is executed in a new subshell.
+- However, you can prefix any action with `MY_ENV_VAR=MY_VALUE cd /path/to/working/dir && ...` or write/load environment variables from files
+- Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.
+  Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>
+
+Example of a CORRECT response:
+<example_response>
+I need to understand the structure of the repository first. Let me check what files are in the current directory to get a better understanding of the codebase.
+
+[Makes bash tool call with {"command": "ls -la"} as arguments]
+</example_response>
+
+<system_information>
+Linux 5.10.134-013.15.kangaroo.al8.x86_64 #1 SMP Thu Jul 30 12:54:59 UTC 2026 x86_64
+</system_information>
+
+## Useful command examples
+
+### Create a new file:
+
+```bash
+cat <<'EOF' > newfile.py
+import numpy as np
+hello = "world"
+print(hello)
+EOF
+```
+
+### Edit files with sed:```bash
+# Replace all occurrences
+sed -i 's/old_string/new_string/g' filename.py
+
+# Replace only first occurrence
+sed -i 's/old_string/new_string/' filename.py
+
+# Replace first occurrence on line 1
+sed -i '1s/old_string/new_string/' filename.py
+
+# Replace all occurrences in lines 1-10
+sed -i '1,10s/old_string/new_string/g' filename.py
+```
+
+### View file content:
+
+```bash
+# View specific lines with numbers
+nl -ba filename.py | sed -n '10,20p'
+```
+
+### Any other command you want to run
+
+```bash
+anything
+```<|im_end|>
+<|im_start|>assistant

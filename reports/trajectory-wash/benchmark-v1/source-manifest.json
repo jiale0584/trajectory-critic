@@ -1,0 +1,10 @@
+{
+  "/Users/Apple/Projects/trajectory-critic/reports/trajectory-wash/run-v1/evaluation.jsonl": {
+    "sha256": "d1d657c9148d9863ee38d84e439921897f898c875335fc8fda25841f9d3ed4e8",
+    "bytes": 10547747
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/trajectory-wash/run-v1/preferences.jsonl": {
+    "sha256": "9c53fca135bdb9f08830f9f4e5e97902a0ae8150b314a1e8e75fea19ae9a8c11",
+    "bytes": 41064
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "name": "timeout",
+  "configuration": {
+    "enabled": true,
+    "source_globs": [
+      "calc.py"
+    ],
+    "tests": [
+      {
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'",
+        "paths": [
+          "calc.py"
+        ]
+      }
+    ],
+    "max_tests": 3,
+    "timeout_seconds": 0.15,
+    "max_total_seconds": 6
+  },
+  "exit": {
+    "exit_status": "Submitted",
+    "submission": ""
+  },
+  "actor_calls": 3,
+  "test_attempts": 1,
+  "completed_test_executions": 0,
+  "statuses": {
+    "timeout": 1
+  },
+  "feedback_delivered": 1,
+  "feedback_available": 1,
+  "total_seconds": 0.45303983287885785,
+  "automatic_test_seconds": 0.15439391694962978,
+  "state": {
+    "version": "tc-test-in-loop-v1",
+    "config_sha256": "be214bf0869a5addf48b60c944417204ad81f7987592271b3e2cb8697108dd9d",
+    "tests_used": 1,
+    "test_seconds": 0.15439391694962978,
+    "probe_calls": 5,
+    "probe_seconds": 0.2582526239566505,
+    "actor_actions": 3,
+    "tested": [
+      "acd0fb8da0dd9809c4005df1e58463b8f66c506b11973701a558305595bcb17e"
+    ],
+    "last_test": {
+      "source_fingerprint": "151bb23e9107a20e494549e55c422ba5643d6f47ba22682a6a638c8e0b62c0a6",
+      "status": "timeout",
+      "returncode": -1,
+      "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'"
+    }
+  },
+  "final_source": "def add(a, b):\n    return a + b\n",
+  "wash": {
+    "rubric_version": "trajectory-wash-v1.1",
+    "score": 58.333333,
+    "dimension_coverage": 0.75,
+    "feedback_coverage": 0.75,
+    "dimensions": {
+      "tool_execution": {
+        "score": 0.875,
+        "support": {
+          "actions": 4,
+          "invalid_actions": 0,
+          "unavailable": 0,
+          "timeouts": 1
+        }
+      },
+      "edit_evidence": {
+        "score": null,
+        "support": {
+          "prior_read_supported": 0,
+          "assessable_edits": 0
+        },
+        "limitation": "Lexical prior-read proxy; does not certify task relevance or patch correctness."
+      },
+      "test_feedback": {
+        "score": 0.5,
+        "support": [
+          {
+            "event": 1,
+            "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'",
+            "feedback_message": 3,
+            "attempts": [
+              2
+            ],
+            "pass_event": null
+          }
+        ],
+        "limitation": "Same-command rc0 is not full-suite verification; read/edit is only a response attempt."
+      },
+      "verifiability": {
+        "score": 0.375,
+        "support": {
+          "known_feedback": 3,
+          "actions": 4,
+          "independent_grade_available": false
+        }
+      }
+    },
+    "unknown_dimensions": [
+      "edit_evidence"
+    ],
+    "semantic_consistency": "unknown",
+    "causal_root_cause": "unknown",
+    "failure_onset": {
+      "event": 1,
+      "message": 3,
+      "as_of_message": 3,
+      "kind": "tool_nonzero",
+      "certainty": "observed",
+      "attribution": "unknown",
+      "evidence": "returncode=-1; started\n",
+      "prior_event": null
+    },
+    "onset_is_causal": false,
+    "diagnostics": [
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": 3,
+        "kind": "tool_nonzero",
+        "certainty": "observed",
+        "attribution": "unknown",
+        "evidence": "returncode=-1; started\n",
+        "prior_event": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": 3,
+        "kind": "tool_exception",
+        "certainty": "observed",
+        "attribution": "mixed_or_unknown",
+        "evidence": "An error occurred while executing the command: Command '/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'' timed out after 0.15 seconds",
+        "prior_event": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": 3,
+        "kind": "tool_timeout",
+        "certainty": "observed",
+        "attribution": "mixed_or_unknown",
+        "evidence": "An error occurred while executing the command: Command '/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'' timed out after 0.15 seconds",
+        "prior_event": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": 3,
+        "kind": "test_or_probe_nonzero",
+        "certainty": "observed",
+        "attribution": "unknown",
+        "evidence": "started\n",
+        "prior_event": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": "trajectory_end",
+        "kind": "unresolved_test_feedback",
+        "certainty": "observed",
+        "attribution": "unknown",
+        "prior_event": null,
+        "evidence": "No later zero-return rerun of the same exact test/probe command; intervening inspection/edit attempts=1"
+      }
+    ],
+    "action_evidence": [
+      {
+        "event": 0,
+        "message": 2,
+        "origin": "actor",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": true,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "origin": "test_in_loop",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": true,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 2,
+        "message": 4,
+        "origin": "actor",
+        "command": "cat calc.py",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 3,
+        "message": 6,
+        "origin": "actor",
+        "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      }
+    ],
+    "event_count": 4,
+    "error_types": [
+      "test_or_probe_nonzero",
+      "tool_exception",
+      "tool_nonzero",
+      "tool_timeout",
+      "unresolved_test_feedback"
+    ],
+    "content_fingerprint": "a24a6ae6fb70070ac935c0306f1c7f8479bac9f6ba4356b4840c0ad4a1bfeeb2"
+  },
+  "boundary_reasons": {
+    "source_content_changed": 1,
+    "unchanged": 1
+  },
+  "feedback_max_chars": 1299
+}

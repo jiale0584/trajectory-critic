@@ -1,0 +1,1580 @@
+{
+  "gpu-evidence.tar.gz": {
+    "sha256": "c7d29a44518ebbae201c90ee5d400f933757eaece5f0d9ff8b8dbcf06c0be726",
+    "bytes": 2313277896,
+    "receipt_hash_equal": true,
+    "gzip_crc_verified": true,
+    "files": 208,
+    "payload_entries_verified": 207,
+    "failures": [],
+    "manifest_sha256": {
+      "A-1-checkpoint/manifest.json": "a0807e47a50de82b363127638694629e3810c236be6bcce76618fa17e3f958d2",
+      "A-2-checkpoint/manifest.json": "9d77db5d9bed51e304222c786543f0c6d52ee6716274a1181117481582e01ea7",
+      "A-3-checkpoint/manifest.json": "5bf112253a74c92d9ad923a081c9cb9c06dab24ac5c16f3f95579d7ad8633c87",
+      "A-4-checkpoint/manifest.json": "d53e021ced9df7d9f1945ff99e4bd6cde9b85f3233bf793113db3a840ea9d21d",
+      "M-1-checkpoint/manifest.json": "c3c9678c08f2123f8be671a8d54acc5a9c85257ef2eeac22f89b2c23396e3727",
+      "M-2-checkpoint/manifest.json": "93355cd74a6da3311ceefbc1d74caa625786f2d37a5a531c608acf68b810c5a4",
+      "common/manifest.json": "0e4068d1b819c24a8b146e7889d0026a64da84208711f14afbfbc677353c5e32",
+      "payload-manifest.json": "fc86f23eb2c0ba16995761a0a99c6e7f7c88a7e47a3753425ec2a92ce606dbb5"
+    },
+    "checkpoint_manifests": {
+      "A-1-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 0,
+        "behavior_update_index": 0,
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "behavior_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "cursor": {
+          "phase": "formal",
+          "stage": 1,
+          "arm": "A"
+        },
+        "files": {
+          "training.pt": "cd4889f937f274c38d443bb23d87bdc031949c840a2fa4b043efe23be6d6c29e",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/adapter_config.json": "3715a53be11efc27eea3e2ee538b562080b7202a73a54a3a2d944cfbc577b6c2",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/behavior/adapter_config.json": "3715a53be11efc27eea3e2ee538b562080b7202a73a54a3a2d944cfbc577b6c2"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "A-2-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 1,
+        "behavior_update_index": 1,
+        "actor_version": "fadb57c9bbd60e34d6706475df5cb279ccbb858139f6c54d1986ed299141d644",
+        "behavior_version": "fadb57c9bbd60e34d6706475df5cb279ccbb858139f6c54d1986ed299141d644",
+        "cursor": {
+          "phase": "formal",
+          "stage": 2,
+          "arm": "A"
+        },
+        "files": {
+          "training.pt": "589837e8f04cad775905c7571fecfcdd66f3845e5ecec16fc5f39bdcce1ff561",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "e632c3807560eb83f2c3fc98b1bb1c482082b784f1d08228bb3206fd904cb76f",
+          "adapters/adapter_config.json": "e5bed72051557f117ad56609eb63a5e1d76e14e654acc92bbb61b97a9bda4528",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "e632c3807560eb83f2c3fc98b1bb1c482082b784f1d08228bb3206fd904cb76f",
+          "adapters/behavior/adapter_config.json": "e5bed72051557f117ad56609eb63a5e1d76e14e654acc92bbb61b97a9bda4528"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "A-3-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 2,
+        "behavior_update_index": 2,
+        "actor_version": "493e542ac620e79c871895bae52edff612a066ba7d0c7c7b983e9420b6a283a0",
+        "behavior_version": "493e542ac620e79c871895bae52edff612a066ba7d0c7c7b983e9420b6a283a0",
+        "cursor": {
+          "phase": "formal",
+          "stage": 3,
+          "arm": "A"
+        },
+        "files": {
+          "training.pt": "034fa614147566af98ff4f9459584aad8c9a7a4e31d84fb31147ef93482cbec6",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "119c7a95c993ed6d36f13f5b22ccdcc578c6203f5da9f3a0df67315475b87f4d",
+          "adapters/adapter_config.json": "ed3b3f6ce83e3869dfc6ed96c6b5fe9a532e2e22843acd9df0cdc1ea4fb3656d",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "119c7a95c993ed6d36f13f5b22ccdcc578c6203f5da9f3a0df67315475b87f4d",
+          "adapters/behavior/adapter_config.json": "ed3b3f6ce83e3869dfc6ed96c6b5fe9a532e2e22843acd9df0cdc1ea4fb3656d"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "A-4-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 3,
+        "behavior_update_index": 3,
+        "actor_version": "a970897aee30b346bdc5d26a6a000ddc67d419fc6383a4460a9025215cb7bcd3",
+        "behavior_version": "a970897aee30b346bdc5d26a6a000ddc67d419fc6383a4460a9025215cb7bcd3",
+        "cursor": {
+          "phase": "formal",
+          "stage": 4,
+          "arm": "A"
+        },
+        "files": {
+          "training.pt": "21b527b58c9fa5ad8d01144a0d3fa1592a369be5cb01e129455b0bc2dc27ddba",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "8343ae1478b823361d06897dab97d7010af6eca6fb02e0ed09a02c73169bc9bc",
+          "adapters/adapter_config.json": "dc885dd6582c24eb383d9548eafb5053ffd4ae6a1cd5131f5366a1a9768017d1",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "8343ae1478b823361d06897dab97d7010af6eca6fb02e0ed09a02c73169bc9bc",
+          "adapters/behavior/adapter_config.json": "dc885dd6582c24eb383d9548eafb5053ffd4ae6a1cd5131f5366a1a9768017d1"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "M-1-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 1,
+        "behavior_update_index": 1,
+        "actor_version": "98dcccc3c92b07b2d7a095c901dac639cda9985c8e05057835bb3a4ba2a3bde8",
+        "behavior_version": "98dcccc3c92b07b2d7a095c901dac639cda9985c8e05057835bb3a4ba2a3bde8",
+        "cursor": {
+          "phase": "mechanism",
+          "iteration": 1
+        },
+        "files": {
+          "training.pt": "d4efed351b669e1a8f4c49c3fa07e3fb8ef5bc5b648a32d02688306707a4e7cc",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "bc0beed86d67419d581536b2fe536efc985cc6d6a37757242459c43fa934ce4d",
+          "adapters/adapter_config.json": "a0296d842d5757a4355f9ddecc809f04ae1e6b36149f916f5d7f1c4a3836b105",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "bc0beed86d67419d581536b2fe536efc985cc6d6a37757242459c43fa934ce4d",
+          "adapters/behavior/adapter_config.json": "a0296d842d5757a4355f9ddecc809f04ae1e6b36149f916f5d7f1c4a3836b105"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "M-2-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 2,
+        "behavior_update_index": 2,
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "behavior_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "cursor": {
+          "phase": "mechanism",
+          "iteration": 2
+        },
+        "files": {
+          "training.pt": "37e243cf28558a50b3bf7616c7c29a1581e4bd8abcb2f80ba3209fa5056427e8",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "2121e4322a554c551dfee544f04aba49fc72cb50a1d007e6a79271f67edfc35b",
+          "adapters/adapter_config.json": "1aadd0b40ef6bd7ec6b914dc435f18c1a6e1170a1cc77807598ad2432e43e102",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "2121e4322a554c551dfee544f04aba49fc72cb50a1d007e6a79271f67edfc35b",
+          "adapters/behavior/adapter_config.json": "1aadd0b40ef6bd7ec6b914dc435f18c1a6e1170a1cc77807598ad2432e43e102"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "common/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 0,
+        "behavior_update_index": 0,
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "behavior_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "cursor": {
+          "stage": 0,
+          "arm": "common"
+        },
+        "files": {
+          "training.pt": "cd4889f937f274c38d443bb23d87bdc031949c840a2fa4b043efe23be6d6c29e",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/adapter_config.json": "b2ed20549fb5b29c09c5c4038f4175b5c8e9c6c33abca1e9466a5a4ccbc23317",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/behavior/adapter_config.json": "cbdd8f1ceea63bc9debe36890f709f9e7ab04f6ebd47aa9fd15e279fb8a48971"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      }
+    },
+    "identities": {
+      "A-1-checkpoint/identity.json": {
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "adapter_sha256": "31735eea852e3778bd759edddf636860314a5163247fae4199cecd5120c9d214",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-A-1-checkpoint",
+        "update_index": 0,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "A-2-checkpoint/identity.json": {
+        "actor_version": "fadb57c9bbd60e34d6706475df5cb279ccbb858139f6c54d1986ed299141d644",
+        "adapter_sha256": "1608eaa969ba4fc51071b6f3aeeb2c436660ae3439357115526ee3de124afb92",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-A-2-checkpoint",
+        "update_index": 1,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "A-3-checkpoint/identity.json": {
+        "actor_version": "493e542ac620e79c871895bae52edff612a066ba7d0c7c7b983e9420b6a283a0",
+        "adapter_sha256": "1f87703549b5528d836ed1b77b77510e97efedd71873a78a98d39672123a01ba",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-A-3-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "A-4-checkpoint/identity.json": {
+        "actor_version": "a970897aee30b346bdc5d26a6a000ddc67d419fc6383a4460a9025215cb7bcd3",
+        "adapter_sha256": "c4ddb91c9b439ed60bee9bc7eb1abbdc6063aaefde1508c8a6f7fc34e0407d48",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-A-4-checkpoint",
+        "update_index": 3,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "M-1-checkpoint/identity.json": {
+        "actor_version": "98dcccc3c92b07b2d7a095c901dac639cda9985c8e05057835bb3a4ba2a3bde8",
+        "adapter_sha256": "b0aac727a9a95d7c5b9d6f47a7a701f42ab8aecd6098a1d527db0b04e568af3b",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-1-checkpoint",
+        "update_index": 1,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "M-2-checkpoint/identity.json": {
+        "actor_version": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+        "adapter_sha256": "85bcc8e309f74145bfb7bd8dc97b36977130416504f11e22caf57ce21faf2983",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-M-2-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "actor-config.json": {
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_files_sha256": {
+          "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+          "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+        },
+        "metadata_git_blobs": {
+          "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+          "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+          "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+          "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+          "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+          "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+          "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+          "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+          "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+          "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        },
+        "metadata_sha256": {
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        "learning_rate": 1e-05,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "adam_eps": 1e-08,
+        "weight_decay": 0.0,
+        "max_grad_norm": 1.0,
+        "epsilon_low": 1.0,
+        "epsilon_high": 0.2,
+        "normalization": "all_valid_action_tokens",
+        "seed": 2026103104,
+        "lora_r": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.0,
+        "target_modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ],
+        "max_context_tokens": 65536,
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "max_new_tokens": 4096
+        },
+        "logit_chunk_tokens": 16,
+        "bf16_logprob_parity_atol": 0.1,
+        "fp32_logprob_parity_atol": 0.001
+      },
+      "common-identity.json": {
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "adapter_sha256": "31735eea852e3778bd759edddf636860314a5163247fae4199cecd5120c9d214",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-common",
+        "update_index": 0,
+        "logprobs_mode": "processed_logprobs"
+      }
+    }
+  },
+  "gpu-B-evidence.tar.gz": {
+    "sha256": "299ba95b1df94de4bfd3f829d63a513f2d9a3972023aad15e8e22c5071189db2",
+    "bytes": 1536384921,
+    "receipt_hash_equal": true,
+    "gzip_crc_verified": true,
+    "files": 157,
+    "payload_entries_verified": 156,
+    "failures": [],
+    "manifest_sha256": {
+      "B-1-checkpoint/manifest.json": "fb080dffd82ee75d35de4fd72e26c42d28ca7de67d521d438a48b57ec9c5add7",
+      "B-2-checkpoint/manifest.json": "80b4b0f7cf12ebf38da4b2bdfc01d1701f5aa3a35dd37ccd3fb9ff25d53ce7fb",
+      "B-3-checkpoint/manifest.json": "b5bec9b4aa3e52b2bdc2bfd2341e085f374ec1a7c14cf564b4f77420518f0912",
+      "B-4-checkpoint/manifest.json": "35eb180caa37907c771855249f575fe45f839363c7435c88764ab92de764480a",
+      "common/manifest.json": "0e4068d1b819c24a8b146e7889d0026a64da84208711f14afbfbc677353c5e32",
+      "payload-manifest.json": "d9ea56435fbb7d6ee98744111ec1596c4da238c7b2550b972db83e6660a05a2f"
+    },
+    "checkpoint_manifests": {
+      "B-1-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 0,
+        "behavior_update_index": 0,
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "behavior_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "cursor": {
+          "phase": "formal",
+          "stage": 1,
+          "arm": "B"
+        },
+        "files": {
+          "training.pt": "cd4889f937f274c38d443bb23d87bdc031949c840a2fa4b043efe23be6d6c29e",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/adapter_config.json": "bfc0f4d7e3d425fcf891b63513ed87af56211fd358de501db13499ff88a5fa1b",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/behavior/adapter_config.json": "bfc0f4d7e3d425fcf891b63513ed87af56211fd358de501db13499ff88a5fa1b"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "B-2-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 1,
+        "behavior_update_index": 1,
+        "actor_version": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc",
+        "behavior_version": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc",
+        "cursor": {
+          "phase": "formal",
+          "stage": 2,
+          "arm": "B"
+        },
+        "files": {
+          "training.pt": "4b95a733831ef88130a0f359975449143627c01dd539d4c2f7feafad0d535f6f",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "d4740c3250c32682149475e29c070e0318fb886f313f4b37a93d3466b675e75e",
+          "adapters/adapter_config.json": "2d478ce1f27418bcff0c6f291539191410a89d2c7735cae0f55cf80b9f4a026d",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "d4740c3250c32682149475e29c070e0318fb886f313f4b37a93d3466b675e75e",
+          "adapters/behavior/adapter_config.json": "2d478ce1f27418bcff0c6f291539191410a89d2c7735cae0f55cf80b9f4a026d"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "B-3-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 2,
+        "behavior_update_index": 2,
+        "actor_version": "dad90d8ee3b2b55ad4d94ccd08168fe98d1a90413a8b390e0e077d1fa360d4b6",
+        "behavior_version": "dad90d8ee3b2b55ad4d94ccd08168fe98d1a90413a8b390e0e077d1fa360d4b6",
+        "cursor": {
+          "phase": "formal",
+          "stage": 3,
+          "arm": "B"
+        },
+        "files": {
+          "training.pt": "d50413255c9ae423306e5380ea23c4d061b6862b33a5f646b5caccbdd6abbf4c",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "2e8e870dcd6bbd7fd464295fe74f06a2a4b1c7bcaf0c7d44b3d336865a20b093",
+          "adapters/adapter_config.json": "b2da7feecdc85ae5ced68986475f1483f17539068ae5b99241900f925821c015",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "2e8e870dcd6bbd7fd464295fe74f06a2a4b1c7bcaf0c7d44b3d336865a20b093",
+          "adapters/behavior/adapter_config.json": "b2da7feecdc85ae5ced68986475f1483f17539068ae5b99241900f925821c015"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "B-4-checkpoint/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 3,
+        "behavior_update_index": 3,
+        "actor_version": "559516cdcaeec386367ab9cb5ce9ef84e88bfb4845fc203fa0f4f37e2e40f8f5",
+        "behavior_version": "559516cdcaeec386367ab9cb5ce9ef84e88bfb4845fc203fa0f4f37e2e40f8f5",
+        "cursor": {
+          "phase": "formal",
+          "stage": 4,
+          "arm": "B"
+        },
+        "files": {
+          "training.pt": "77619adbb9bfe11207ec4b49c7affff3166a746c9a19b89b25c0049e4816bff0",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "f453f1c04e3dab3f4ede00b271420bdabaaaa5605e8b9419b0782f09f9c7042c",
+          "adapters/adapter_config.json": "fe33e20acbdaf315bc7ce606182ec7b1555ffe54094e802e03d2893aef4e4acb",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "f453f1c04e3dab3f4ede00b271420bdabaaaa5605e8b9419b0782f09f9c7042c",
+          "adapters/behavior/adapter_config.json": "fe33e20acbdaf315bc7ce606182ec7b1555ffe54094e802e03d2893aef4e4acb"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      },
+      "common/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 0,
+        "behavior_update_index": 0,
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "behavior_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "cursor": {
+          "stage": 0,
+          "arm": "common"
+        },
+        "files": {
+          "training.pt": "cd4889f937f274c38d443bb23d87bdc031949c840a2fa4b043efe23be6d6c29e",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/adapter_config.json": "b2ed20549fb5b29c09c5c4038f4175b5c8e9c6c33abca1e9466a5a4ccbc23317",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/behavior/adapter_config.json": "cbdd8f1ceea63bc9debe36890f709f9e7ab04f6ebd47aa9fd15e279fb8a48971"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      }
+    },
+    "identities": {
+      "B-1-checkpoint/identity.json": {
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "adapter_sha256": "31735eea852e3778bd759edddf636860314a5163247fae4199cecd5120c9d214",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-B-1-checkpoint",
+        "update_index": 0,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "B-2-checkpoint/identity.json": {
+        "actor_version": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc",
+        "adapter_sha256": "10c116417402157f630736d177a3d94cbf168e6f3ad5f1cf344b06cba2a400c2",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-B-2-checkpoint",
+        "update_index": 1,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "B-3-checkpoint/identity.json": {
+        "actor_version": "dad90d8ee3b2b55ad4d94ccd08168fe98d1a90413a8b390e0e077d1fa360d4b6",
+        "adapter_sha256": "36d213f114b4476abeb444e2f6d806085599d9cd7a1c5073c6728ae7a2ced3d5",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-B-3-checkpoint",
+        "update_index": 2,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "B-4-checkpoint/identity.json": {
+        "actor_version": "559516cdcaeec386367ab9cb5ce9ef84e88bfb4845fc203fa0f4f37e2e40f8f5",
+        "adapter_sha256": "74be5feccf482902886b46e06e29d052dc61f6bebf2cc0daa4850ca56d7687ce",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-B-4-checkpoint",
+        "update_index": 3,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "actor-config.json": {
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_files_sha256": {
+          "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+          "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+        },
+        "metadata_git_blobs": {
+          "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+          "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+          "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+          "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+          "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+          "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+          "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+          "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+          "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+          "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        },
+        "metadata_sha256": {
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        "learning_rate": 1e-05,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "adam_eps": 1e-08,
+        "weight_decay": 0.0,
+        "max_grad_norm": 1.0,
+        "epsilon_low": 1.0,
+        "epsilon_high": 0.2,
+        "normalization": "all_valid_action_tokens",
+        "seed": 2026103104,
+        "lora_r": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.0,
+        "target_modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ],
+        "max_context_tokens": 65536,
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "max_new_tokens": 4096
+        },
+        "logit_chunk_tokens": 16,
+        "bf16_logprob_parity_atol": 0.1,
+        "fp32_logprob_parity_atol": 0.001
+      },
+      "common-identity.json": {
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "adapter_sha256": "31735eea852e3778bd759edddf636860314a5163247fae4199cecd5120c9d214",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-common",
+        "update_index": 0,
+        "logprobs_mode": "processed_logprobs"
+      }
+    }
+  },
+  "original-common-for-B.tar.gz": {
+    "sha256": "07465376bd7bb91a57ca173ed8bfaf2b7f211c221a740369fa7ffd0bd7ac1a4e",
+    "bytes": 57346358,
+    "receipt_hash_equal": null,
+    "gzip_crc_verified": true,
+    "files": 16,
+    "payload_entries_verified": 0,
+    "failures": [],
+    "manifest_sha256": {
+      "common/manifest.json": "0e4068d1b819c24a8b146e7889d0026a64da84208711f14afbfbc677353c5e32"
+    },
+    "checkpoint_manifests": {
+      "common/manifest.json": {
+        "schema": "tc-actor-checkpoint-v1",
+        "config": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "base_files_sha256": {
+            "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+            "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+          },
+          "metadata_git_blobs": {
+            "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+            "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+            "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+            "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+            "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+            "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+            "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+            "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+            "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+            "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+          },
+          "metadata_sha256": {
+            "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+          },
+          "learning_rate": 1e-05,
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "adam_eps": 1e-08,
+          "weight_decay": 0.0,
+          "max_grad_norm": 1.0,
+          "epsilon_low": 1.0,
+          "epsilon_high": 0.2,
+          "normalization": "all_valid_action_tokens",
+          "seed": 2026103104,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.0,
+          "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "gate_proj",
+            "up_proj",
+            "down_proj"
+          ],
+          "max_context_tokens": 65536,
+          "sampling": {
+            "temperature": 0.7,
+            "top_p": 0.8,
+            "top_k": 20,
+            "max_new_tokens": 4096
+          },
+          "logit_chunk_tokens": 16,
+          "bf16_logprob_parity_atol": 0.1,
+          "fp32_logprob_parity_atol": 0.001
+        },
+        "base_identity": {
+          "model_id": "ricdomolm/mini-coder-4b",
+          "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+          "weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+          "config_sha256": "fdbc9e0615fcb88b2cc37aa2b23fa332b3863068d50092aa6bd1e628fd187c92",
+          "dtype": "bfloat16"
+        },
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "update_index": 0,
+        "behavior_update_index": 0,
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "behavior_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "cursor": {
+          "stage": 0,
+          "arm": "common"
+        },
+        "files": {
+          "training.pt": "cd4889f937f274c38d443bb23d87bdc031949c840a2fa4b043efe23be6d6c29e",
+          "adapters/README.md": "eb169a23ea0bfdb63fe0120e5ad82598566b0e65609546d9aa7adf43886479ab",
+          "adapters/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/adapter_config.json": "b2ed20549fb5b29c09c5c4038f4175b5c8e9c6c33abca1e9466a5a4ccbc23317",
+          "tokenizer/chat_template.jinja": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+          "tokenizer/tokenizer_config.json": "355f2b4e5bad7b01f11ef6cb68ebc176f61b95c3276092ea225b1bea0e01e95c",
+          "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer/added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "tokenizer/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "adapters/behavior/adapter_model.safetensors": "572f3cf091b94bcf81667e512b6d41d4eab42b51e838adca059c7d7dd58bdd09",
+          "adapters/behavior/adapter_config.json": "cbdd8f1ceea63bc9debe36890f709f9e7ab04f6ebd47aa9fd15e279fb8a48971"
+        },
+        "boundary": "after_optimizer_step_or_explicit_skip"
+      }
+    },
+    "identities": {
+      "common-identity.json": {
+        "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+        "adapter_sha256": "31735eea852e3778bd759edddf636860314a5163247fae4199cecd5120c9d214",
+        "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+        "served_name": "tc-common",
+        "update_index": 0,
+        "logprobs_mode": "processed_logprobs"
+      },
+      "actor-config.json": {
+        "model_id": "ricdomolm/mini-coder-4b",
+        "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+        "base_files_sha256": {
+          "model-00001-of-00002.safetensors": "55695e10327eeb5937ca505712bd7876568eaedf701b699df2b23e291d3df634",
+          "model-00002-of-00002.safetensors": "3c5163229d645f0e38a308fb6d13507d1b39dcfb2e6858f560a5bd85415c88af"
+        },
+        "metadata_git_blobs": {
+          "README.md": "9287ede90f55c568e2055073e7034fa92f468fa7",
+          "added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
+          "chat_template.jinja": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+          "config.json": "3d0893bd7a904896ec4054b69c54bc79c3b85ab6",
+          "generation_config.json": "2a11efcaf3295f91f9925de38fc2e6c2b733e499",
+          "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+          "model.safetensors.index.json": "b65d8063815c8679d85bb919337b36fae8de75cf",
+          "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+          "tokenizer_config.json": "1d4fba2de0e94e8f97e08927cfb7d084160c2880",
+          "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+        },
+        "metadata_sha256": {
+          "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        "learning_rate": 1e-05,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "adam_eps": 1e-08,
+        "weight_decay": 0.0,
+        "max_grad_norm": 1.0,
+        "epsilon_low": 1.0,
+        "epsilon_high": 0.2,
+        "normalization": "all_valid_action_tokens",
+        "seed": 2026103104,
+        "lora_r": 16,
+        "lora_alpha": 32,
+        "lora_dropout": 0.0,
+        "target_modules": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ],
+        "max_context_tokens": 65536,
+        "sampling": {
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "max_new_tokens": 4096
+        },
+        "logit_chunk_tokens": 16,
+        "bf16_logprob_parity_atol": 0.1,
+        "fp32_logprob_parity_atol": 0.001
+      }
+    }
+  }
+}

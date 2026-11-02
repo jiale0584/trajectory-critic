@@ -1,0 +1,226 @@
+[
+  {
+    "run_id": "til4b-A-astropy__astropy-14369-s0",
+    "pair_id": "astropy__astropy-14369-s0",
+    "arm": "A",
+    "instance_id": "astropy__astropy-14369",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-B-astropy__astropy-14369-s0",
+    "pair_id": "astropy__astropy-14369-s0",
+    "arm": "B",
+    "instance_id": "astropy__astropy-14369",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-B-astropy__astropy-14369-s1",
+    "pair_id": "astropy__astropy-14369-s1",
+    "arm": "B",
+    "instance_id": "astropy__astropy-14369",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-A-astropy__astropy-14369-s1",
+    "pair_id": "astropy__astropy-14369-s1",
+    "arm": "A",
+    "instance_id": "astropy__astropy-14369",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-B-sphinx-doc__sphinx-9698-s0",
+    "pair_id": "sphinx-doc__sphinx-9698-s0",
+    "arm": "B",
+    "instance_id": "sphinx-doc__sphinx-9698",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-A-sphinx-doc__sphinx-9698-s0",
+    "pair_id": "sphinx-doc__sphinx-9698-s0",
+    "arm": "A",
+    "instance_id": "sphinx-doc__sphinx-9698",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-A-sphinx-doc__sphinx-9698-s1",
+    "pair_id": "sphinx-doc__sphinx-9698-s1",
+    "arm": "A",
+    "instance_id": "sphinx-doc__sphinx-9698",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-B-sphinx-doc__sphinx-9698-s1",
+    "pair_id": "sphinx-doc__sphinx-9698-s1",
+    "arm": "B",
+    "instance_id": "sphinx-doc__sphinx-9698",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-A-pylint-dev__pylint-8898-s0",
+    "pair_id": "pylint-dev__pylint-8898-s0",
+    "arm": "A",
+    "instance_id": "pylint-dev__pylint-8898",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-B-pylint-dev__pylint-8898-s0",
+    "pair_id": "pylint-dev__pylint-8898-s0",
+    "arm": "B",
+    "instance_id": "pylint-dev__pylint-8898",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-B-pylint-dev__pylint-8898-s1",
+    "pair_id": "pylint-dev__pylint-8898-s1",
+    "arm": "B",
+    "instance_id": "pylint-dev__pylint-8898",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-A-pylint-dev__pylint-8898-s1",
+    "pair_id": "pylint-dev__pylint-8898-s1",
+    "arm": "A",
+    "instance_id": "pylint-dev__pylint-8898",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-B-pydata__xarray-6938-s0",
+    "pair_id": "pydata__xarray-6938-s0",
+    "arm": "B",
+    "instance_id": "pydata__xarray-6938",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-A-pydata__xarray-6938-s0",
+    "pair_id": "pydata__xarray-6938-s0",
+    "arm": "A",
+    "instance_id": "pydata__xarray-6938",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-A-pydata__xarray-6938-s1",
+    "pair_id": "pydata__xarray-6938-s1",
+    "arm": "A",
+    "instance_id": "pydata__xarray-6938",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-B-pydata__xarray-6938-s1",
+    "pair_id": "pydata__xarray-6938-s1",
+    "arm": "B",
+    "instance_id": "pydata__xarray-6938",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-A-astropy__astropy-14365-s0",
+    "pair_id": "astropy__astropy-14365-s0",
+    "arm": "A",
+    "instance_id": "astropy__astropy-14365",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-B-astropy__astropy-14365-s0",
+    "pair_id": "astropy__astropy-14365-s0",
+    "arm": "B",
+    "instance_id": "astropy__astropy-14365",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-B-astropy__astropy-14365-s1",
+    "pair_id": "astropy__astropy-14365-s1",
+    "arm": "B",
+    "instance_id": "astropy__astropy-14365",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-A-astropy__astropy-14365-s1",
+    "pair_id": "astropy__astropy-14365-s1",
+    "arm": "A",
+    "instance_id": "astropy__astropy-14365",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-B-pylint-dev__pylint-4970-s0",
+    "pair_id": "pylint-dev__pylint-4970-s0",
+    "arm": "B",
+    "instance_id": "pylint-dev__pylint-4970",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-A-pylint-dev__pylint-4970-s0",
+    "pair_id": "pylint-dev__pylint-4970-s0",
+    "arm": "A",
+    "instance_id": "pylint-dev__pylint-4970",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-A-pylint-dev__pylint-4970-s1",
+    "pair_id": "pylint-dev__pylint-4970-s1",
+    "arm": "A",
+    "instance_id": "pylint-dev__pylint-4970",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-B-pylint-dev__pylint-4970-s1",
+    "pair_id": "pylint-dev__pylint-4970-s1",
+    "arm": "B",
+    "instance_id": "pylint-dev__pylint-4970",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-A-pydata__xarray-3095-s0",
+    "pair_id": "pydata__xarray-3095-s0",
+    "arm": "A",
+    "instance_id": "pydata__xarray-3095",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-B-pydata__xarray-3095-s0",
+    "pair_id": "pydata__xarray-3095-s0",
+    "arm": "B",
+    "instance_id": "pydata__xarray-3095",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-B-pydata__xarray-3095-s1",
+    "pair_id": "pydata__xarray-3095-s1",
+    "arm": "B",
+    "instance_id": "pydata__xarray-3095",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-A-pydata__xarray-3095-s1",
+    "pair_id": "pydata__xarray-3095-s1",
+    "arm": "A",
+    "instance_id": "pydata__xarray-3095",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-B-astropy__astropy-13977-s0",
+    "pair_id": "astropy__astropy-13977-s0",
+    "arm": "B",
+    "instance_id": "astropy__astropy-13977",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-A-astropy__astropy-13977-s0",
+    "pair_id": "astropy__astropy-13977-s0",
+    "arm": "A",
+    "instance_id": "astropy__astropy-13977",
+    "root_seed": 2026103101
+  },
+  {
+    "run_id": "til4b-A-astropy__astropy-13977-s1",
+    "pair_id": "astropy__astropy-13977-s1",
+    "arm": "A",
+    "instance_id": "astropy__astropy-13977",
+    "root_seed": 2026103102
+  },
+  {
+    "run_id": "til4b-B-astropy__astropy-13977-s1",
+    "pair_id": "astropy__astropy-13977-s1",
+    "arm": "B",
+    "instance_id": "astropy__astropy-13977",
+    "root_seed": 2026103102
+  }
+]

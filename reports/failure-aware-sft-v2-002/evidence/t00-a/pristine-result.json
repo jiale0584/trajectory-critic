@@ -1,0 +1,124 @@
+{
+    "id": "76391c8f-cc9d-4d6f-9379-9101923d7e36",
+    "task_name": "swebench-pro/instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+    "trial_name": "instance_NodeBB__NodeBB-1ea9481a__3D4foav",
+    "trial_uri": "file:///Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t00-a-regrade/instance_NodeBB__NodeBB-1ea9481a__3D4foav",
+    "task_id": {
+        "path": "v2/tasks/instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516"
+    },
+    "source": "tasks",
+    "task_checksum": "a2195edb41e7e4c2f558d818fd94fcde4e691f93e41592e745e6f3f9bfc73968",
+    "config": {
+        "task": {
+            "path": "v2/tasks/instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks"
+        },
+        "trial_name": "instance_NodeBB__NodeBB-1ea9481a__3D4foav",
+        "trials_dir": "jobs/tc-failure-aware-sft-v2-002-t00-a-regrade",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "patch_replay:PatchReplayAgent",
+            "import_path": null,
+            "model_name": "replay",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [
+                "api.deepseek.com",
+                "model-service-99b460b2.example.invalid"
+            ],
+            "kwargs": {
+                "source_job": "jobs/tc-failure-aware-sft-v2-002-t00-a"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": null,
+            "import_path": "template_ready:ReadyAlibabaEnvironment",
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "652f283c-c735-4fed-b20e-563cb9fd90f4",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "patch-replay-agent",
+        "version": "1.0.0",
+        "model_info": {
+            "name": "replay",
+            "provider": null
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-10-27T17:45:20.360343Z",
+    "finished_at": "2026-10-27T17:45:58.425673Z",
+    "environment_setup": {
+        "started_at": "2026-10-27T17:45:20.383009Z",
+        "finished_at": "2026-10-27T17:45:22.190564Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-27T17:45:22.190608Z",
+        "finished_at": "2026-10-27T17:45:22.190654Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-10-27T17:45:22.190715Z",
+        "finished_at": "2026-10-27T17:45:22.434998Z"
+    },
+    "verifier": {
+        "started_at": "2026-10-27T17:45:22.561054Z",
+        "finished_at": "2026-10-27T17:45:58.280223Z"
+    },
+    "step_results": null
+}

@@ -1,0 +1,9 @@
+{
+  "instance": "gpu-instance-654f1120",
+  "started_epoch": 1792948214.320589,
+  "source_commit": "0b31e91",
+  "compute_cny_hour": 2.15,
+  "disk_cny_hour": 0.02,
+  "disk_gb_console": 100,
+  "protocol_changed": false
+}

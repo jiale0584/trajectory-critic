@@ -1,0 +1,135 @@
+{
+  "archive_sha256": "dcb443784646d8dcb4b145573e399a9490109f90c1307419120398c4b29e27c1",
+  "raw_schema_and_behavior_hashes_validated": 284,
+  "frozen_actor_code_matches": true,
+  "raw_common_checkpoint_update_index": 0,
+  "raw_common_optimizer_empty": true,
+  "A_initial_actor_optimizer_matches_common": true,
+  "rejected_batch_has_no_consumed_checkpoint": true,
+  "counts": {
+    "train": {
+      "decisions": 208,
+      "generated_tokens": 20868,
+      "tool_statuses": {
+        "ok": 136,
+        "tool_error": 35,
+        "invalid_action": 37
+      },
+      "by_tool_status": [
+        {
+          "tool": "edit_function",
+          "status": "ok",
+          "count": 51
+        },
+        {
+          "tool": "edit_function",
+          "status": "tool_error",
+          "count": 34
+        },
+        {
+          "tool": "finish",
+          "status": "ok",
+          "count": 10
+        },
+        {
+          "tool": "list_files",
+          "status": "ok",
+          "count": 1
+        },
+        {
+          "tool": "parse_failure",
+          "status": "invalid_action",
+          "count": 37
+        },
+        {
+          "tool": "read_file",
+          "status": "ok",
+          "count": 37
+        },
+        {
+          "tool": "read_file",
+          "status": "tool_error",
+          "count": 1
+        },
+        {
+          "tool": "read_files",
+          "status": "ok",
+          "count": 2
+        },
+        {
+          "tool": "run_tests",
+          "status": "ok",
+          "count": 35
+        }
+      ],
+      "blank_line_single_complete_fence_errors": 0
+    },
+    "dev": {
+      "decisions": 76,
+      "generated_tokens": 8616,
+      "tool_statuses": {
+        "ok": 43,
+        "tool_error": 31,
+        "invalid_action": 2
+      },
+      "by_tool_status": [
+        {
+          "tool": "edit_function",
+          "status": "ok",
+          "count": 10
+        },
+        {
+          "tool": "edit_function",
+          "status": "tool_error",
+          "count": 31
+        },
+        {
+          "tool": "finish",
+          "status": "ok",
+          "count": 9
+        },
+        {
+          "tool": "parse_failure",
+          "status": "invalid_action",
+          "count": 2
+        },
+        {
+          "tool": "read_file",
+          "status": "ok",
+          "count": 13
+        },
+        {
+          "tool": "run_tests",
+          "status": "ok",
+          "count": 11
+        }
+      ],
+      "blank_line_single_complete_fence_errors": 21
+    }
+  },
+  "original_training_rewards_all_zero": true,
+  "numerical_rejection_reproduced_read_only": true,
+  "no_pretrained_model_loaded_on_Mac": true,
+  "new_samples": 0,
+  "optimizer_steps": 0,
+  "syntax_examples": [
+    {
+      "split": "dev",
+      "episode_id": "e003",
+      "step_id": 1,
+      "raw_assistant_text": "EDIT more_itertools/more.py ichunked\n\n```python\ndef ichunked(iterable, n):\n    \"\"\"Break *iterable* into sub-iterables with *n* elements each.\n    :func:`ichunked` is like :func:`chunked`, but it yields iterables\n    instead of lists.\n\n    If the sub-iterables are read in order, the elements of *iterable*\n    won't be stored in memory.\n    If they are read out of order, :func:`itertools.tee` is used to cache\n    elements as necessary.\n\n    >>> from itertools import count\n    >>> all_chunks = ichunked(count(), 4)\n    >>> c_1, c_2, c_3 = next(all_chunks), next(all_chunks), next(all_chunks)\n    >>> list(c_2)  # c_1's elements have been cached; c_3's haven't been\n    [4, 5, 6, 7]\n    >>> list(c_1)\n    [0, 1, 2, 3]\n    >>> list(c_3)\n    [8, 9, 10, 11]\n    \"\"\"\n    if n == 0:\n        return\n    iterator = iter(iterable)\n    for first in iterator:\n        rest = islice(iterator, n - 1)\n        cache, cacher = tee(rest)\n        yield chain([first], rest, cache)\n        consume(cacher)\n```<|im_end|>",
+      "original_error": "invalid syntax (<unknown>, line 1)",
+      "offline_syntax_inspection_only": true,
+      "not_executed_or_regraded": true
+    },
+    {
+      "split": "dev",
+      "episode_id": "e003",
+      "step_id": 2,
+      "raw_assistant_text": "EDIT more_itertools/more.py ichunked\n\n```python\ndef ichunked(iterable, n):\n    \"\"\"Break *iterable* into sub-iterables with *n* elements each.\n    :func:`ichunked` is like :func:`chunked`, but it yields iterables\n    instead of lists.\n\n    If the sub-iterables are read in order, the elements of *iterable*\n    won't be stored in memory.\n    If they are read out of order, :func:`itertools.tee` is used to cache\n    elements as necessary.\n\n    >>> from itertools import count\n    >>> all_chunks = ichunked(count(), 4)\n    >>> c_1, c_2, c_3 = next(all_chunks), next(all_chunks), next(all_chunks)\n    >>> list(c_2)  # c_1's elements have been cached; c_3's haven't been\n    [4, 5, 6, 7]\n    >>> list(c_1)\n    [0, 1, 2, 3]\n    >>> list(c_3)\n    [8, 9, 10, 11]\n    \"\"\"\n    if n == 0:\n        return\n    iterator = iter(iterable)\n    for first in iterator:\n        rest = islice(iterator, n - 1)\n        cache, cacher = tee(rest)\n        yield chain([first], rest, cache)\n        consume(cacher)\n```<|im_end|>",
+      "original_error": "invalid syntax (<unknown>, line 1)",
+      "offline_syntax_inspection_only": true,
+      "not_executed_or_regraded": true
+    }
+  ]
+}

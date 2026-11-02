@@ -1,0 +1,221 @@
+{
+  "name": "paired_on",
+  "configuration": {
+    "enabled": true,
+    "source_globs": [
+      "calc.py"
+    ],
+    "tests": [
+      {
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+        "paths": [
+          "calc.py"
+        ],
+        "source": "public local task configuration"
+      }
+    ],
+    "max_tests": 3,
+    "timeout_seconds": 3,
+    "max_total_seconds": 6
+  },
+  "exit": {
+    "exit_status": "Submitted",
+    "submission": ""
+  },
+  "actor_calls": 4,
+  "test_attempts": 2,
+  "completed_test_executions": 2,
+  "statuses": {
+    "failed": 1,
+    "passed": 1
+  },
+  "feedback_delivered": 2,
+  "feedback_available": 2,
+  "total_seconds": 0.49110700003802776,
+  "automatic_test_seconds": 0.0695681250654161,
+  "state": {
+    "version": "tc-test-in-loop-v1",
+    "config_sha256": "a96401387d5322fad4faa0739282cefef4fc64cb8e18aaaddc7f8ba0ca9fec53",
+    "tests_used": 2,
+    "test_seconds": 0.0695681250654161,
+    "probe_calls": 7,
+    "probe_seconds": 0.3532942908350378,
+    "actor_actions": 4,
+    "tested": [
+      "c4a86a7ce9f5745fe6d59d70af7aa052a84775ac46ad4c484b842c12a172c93e",
+      "62d14ea94f89117acf94ee1299f62081d18fa76963fcef8bb46eb3be6ea5c506"
+    ],
+    "last_test": {
+      "source_fingerprint": "151bb23e9107a20e494549e55c422ba5643d6f47ba22682a6a638c8e0b62c0a6",
+      "status": "passed",
+      "returncode": 0,
+      "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v"
+    }
+  },
+  "final_source": "def add(a, b):\n    return a + b\n",
+  "wash": {
+    "rubric_version": "trajectory-wash-v1.1",
+    "score": 80.555556,
+    "dimension_coverage": 0.75,
+    "feedback_coverage": 0.8333333333333334,
+    "dimensions": {
+      "tool_execution": {
+        "score": 1.0,
+        "support": {
+          "actions": 6,
+          "invalid_actions": 0,
+          "unavailable": 0,
+          "timeouts": 0
+        }
+      },
+      "edit_evidence": {
+        "score": null,
+        "support": {
+          "prior_read_supported": 0,
+          "assessable_edits": 0
+        },
+        "limitation": "Lexical prior-read proxy; does not certify task relevance or patch correctness."
+      },
+      "test_feedback": {
+        "score": 1,
+        "support": [
+          {
+            "event": 1,
+            "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+            "feedback_message": 3,
+            "attempts": [
+              2
+            ],
+            "pass_event": 3
+          }
+        ],
+        "limitation": "Same-command rc0 is not full-suite verification; read/edit is only a response attempt."
+      },
+      "verifiability": {
+        "score": 0.4166666666666667,
+        "support": {
+          "known_feedback": 5,
+          "actions": 6,
+          "independent_grade_available": false
+        }
+      }
+    },
+    "unknown_dimensions": [
+      "edit_evidence"
+    ],
+    "semantic_consistency": "unknown",
+    "causal_root_cause": "unknown",
+    "failure_onset": {
+      "event": 1,
+      "message": 3,
+      "as_of_message": 3,
+      "kind": "tool_nonzero",
+      "certainty": "observed",
+      "attribution": "unknown",
+      "evidence": "returncode=1; test_add (test_calc.AddTest.test_add) ... FAIL\n\n======================================================================\nFAIL: test_add (test_calc.AddTest.test_add)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/opencode/tc-til-ld644aw8/paired_on/test_calc.py\", line 5, in test_add\n    self.assertEqual(add(2, 3), 5)\nAssertionError: -1 != 5\n\n----------------------",
+      "prior_event": null
+    },
+    "onset_is_causal": false,
+    "diagnostics": [
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": 3,
+        "kind": "tool_nonzero",
+        "certainty": "observed",
+        "attribution": "unknown",
+        "evidence": "returncode=1; test_add (test_calc.AddTest.test_add) ... FAIL\n\n======================================================================\nFAIL: test_add (test_calc.AddTest.test_add)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/opencode/tc-til-ld644aw8/paired_on/test_calc.py\", line 5, in test_add\n    self.assertEqual(add(2, 3), 5)\nAssertionError: -1 != 5\n\n----------------------",
+        "prior_event": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": 3,
+        "kind": "test_or_probe_nonzero",
+        "certainty": "observed",
+        "attribution": "unknown",
+        "evidence": "test_add (test_calc.AddTest.test_add) ... FAIL\n\n======================================================================\nFAIL: test_add (test_calc.AddTest.test_add)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/opencode/tc-til-ld644aw8/paired_on/test_calc.py\", line 5, in test_add\n    self.assertEqual(add(2, 3), 5)\nAssertionError: -1 != 5\n\n------------------------------------",
+        "prior_event": null
+      }
+    ],
+    "action_evidence": [
+      {
+        "event": 0,
+        "message": 2,
+        "origin": "actor",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a - b\\n'\"'\"')'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": true,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "origin": "test_in_loop",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": true,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 2,
+        "message": 4,
+        "origin": "actor",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": true,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 3,
+        "message": 5,
+        "origin": "test_in_loop",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -m unittest test_calc -v",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": true,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 4,
+        "message": 6,
+        "origin": "actor",
+        "command": "cat calc.py",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 5,
+        "message": 8,
+        "origin": "actor",
+        "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      }
+    ],
+    "event_count": 6,
+    "error_types": [
+      "test_or_probe_nonzero",
+      "tool_nonzero"
+    ],
+    "content_fingerprint": "45bff005c50f30bf7134fc835eec11b669ffa82a96e2ef02fc26cf83ab7f20eb"
+  },
+  "boundary_reasons": {
+    "source_content_changed": 2,
+    "unchanged": 1
+  },
+  "feedback_max_chars": 1625
+}

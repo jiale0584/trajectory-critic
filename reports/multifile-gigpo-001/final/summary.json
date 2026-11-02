@@ -1,0 +1,43 @@
+{
+  "episodes": 8,
+  "decisions": 46,
+  "generated_tokens": 2616,
+  "input_tokens_total": 50504,
+  "max_prompt_tokens": 7377,
+  "generation_wall_seconds_total": 1054.5496710070875,
+  "truncated_tool_observations": 4,
+  "dispatched_tools": {
+    "read_file": 13,
+    "list_files": 2,
+    "run_tests": 2,
+    "edit_function": 3,
+    "finish": 1
+  },
+  "episode_file_reads": {
+    "e003": [
+      "boltons/dictutils.py",
+      "boltons/urlutils.py"
+    ],
+    "e007": [
+      "more_itertools/more.py"
+    ]
+  },
+  "episode_modified_files": {
+    "e000": [],
+    "e001": [],
+    "e002": [],
+    "e003": [
+      "boltons/urlutils.py"
+    ],
+    "e004": [],
+    "e005": [],
+    "e006": [],
+    "e007": []
+  },
+  "tool_status_counts": {
+    "invalid_action": 25,
+    "tool_error": 8,
+    "ok": 13
+  },
+  "changed_source_blobs_exported": 1
+}

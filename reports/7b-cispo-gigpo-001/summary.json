@@ -1,0 +1,681 @@
+{
+  "7b-boundary-reference-001": {
+    "episodes": [
+      {
+        "episode_id": "e000",
+        "task_id": "more-itertools-zero-dev",
+        "reward": 0.0,
+        "status": "graded",
+        "decisions": 16,
+        "dispatches": 0,
+        "termination": "decision_limit",
+        "elapsed_seconds": 40.33031737897545,
+        "generated_tokens": 552,
+        "peak_allocated_bytes": 18311418368,
+        "peak_reserved_bytes": 18446548992,
+        "round_directory": "round-000",
+        "successful_reads": 0,
+        "successful_edits": 0,
+        "changed_paths": [],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [
+            [
+              "test_zero (__main__.BoundaryDevelopmentCases.test_zero)",
+              "Traceback (most recent call last):\n  File \"<string>\", line 22, in test_zero\n  File \"/workspace/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+            ]
+          ],
+          "successful": false
+        }
+      },
+      {
+        "episode_id": "e001",
+        "task_id": "more-itertools-zero-dev",
+        "reward": 0.0,
+        "status": "graded",
+        "decisions": 16,
+        "dispatches": 8,
+        "termination": "decision_limit",
+        "elapsed_seconds": 23.13509259885177,
+        "generated_tokens": 176,
+        "peak_allocated_bytes": 19119620608,
+        "peak_reserved_bytes": 19348324352,
+        "round_directory": "round-000",
+        "successful_reads": 8,
+        "successful_edits": 0,
+        "changed_paths": [],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [
+            [
+              "test_zero (__main__.BoundaryDevelopmentCases.test_zero)",
+              "Traceback (most recent call last):\n  File \"<string>\", line 22, in test_zero\n  File \"/workspace/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+            ]
+          ],
+          "successful": false
+        }
+      },
+      {
+        "episode_id": "e002",
+        "task_id": "more-itertools-zero-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 20.673563866876066,
+        "generated_tokens": 325,
+        "peak_allocated_bytes": 18129526272,
+        "peak_reserved_bytes": 19348324352,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e003",
+        "task_id": "more-itertools-zero-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 20.690223610028625,
+        "generated_tokens": 325,
+        "peak_allocated_bytes": 18129526272,
+        "peak_reserved_bytes": 19348324352,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e004",
+        "task_id": "more-itertools-negative-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 21.41441400279291,
+        "generated_tokens": 334,
+        "peak_allocated_bytes": 18134074368,
+        "peak_reserved_bytes": 19348324352,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e005",
+        "task_id": "more-itertools-negative-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 21.249060306930915,
+        "generated_tokens": 334,
+        "peak_allocated_bytes": 18134074368,
+        "peak_reserved_bytes": 19348324352,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e006",
+        "task_id": "more-itertools-negative-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 21.40998275997117,
+        "generated_tokens": 338,
+        "peak_allocated_bytes": 18135286784,
+        "peak_reserved_bytes": 19348324352,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e007",
+        "task_id": "more-itertools-negative-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 21.373302610823885,
+        "generated_tokens": 338,
+        "peak_allocated_bytes": 18135286784,
+        "peak_reserved_bytes": 19348324352,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      }
+    ],
+    "sampled_decisions_including_ungraded_partial": 56,
+    "completed_episodes": 8,
+    "ungraded_decisions": 0,
+    "generated_tokens_including_partial": 2722,
+    "parse_failures": 24,
+    "tool_errors": 0,
+    "max_actual_prompt_tokens": 4540,
+    "generation_wall_seconds": 180.40205991989933
+  },
+  "7b-boundary-train-001": {
+    "episodes": [
+      {
+        "episode_id": "e000",
+        "task_id": "more-itertools-zero-dev",
+        "reward": 0.0,
+        "status": "graded",
+        "decisions": 16,
+        "dispatches": 12,
+        "termination": "decision_limit",
+        "elapsed_seconds": 292.77519072103314,
+        "generated_tokens": 5003,
+        "peak_allocated_bytes": 19558888448,
+        "peak_reserved_bytes": 19788726272,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 0,
+        "changed_paths": [],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [
+            [
+              "test_zero (__main__.BoundaryDevelopmentCases.test_zero)",
+              "Traceback (most recent call last):\n  File \"<string>\", line 22, in test_zero\n  File \"/workspace/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+            ]
+          ],
+          "successful": false
+        }
+      },
+      {
+        "episode_id": "e001",
+        "task_id": "more-itertools-zero-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 23.944668411044404,
+        "generated_tokens": 363,
+        "peak_allocated_bytes": 18141046272,
+        "peak_reserved_bytes": 19788726272,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e002",
+        "task_id": "more-itertools-zero-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 21.786446345038712,
+        "generated_tokens": 325,
+        "peak_allocated_bytes": 18129526272,
+        "peak_reserved_bytes": 19788726272,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e003",
+        "task_id": "more-itertools-zero-dev",
+        "reward": 0.0,
+        "status": "graded",
+        "decisions": 7,
+        "dispatches": 5,
+        "termination": "actor_finish",
+        "elapsed_seconds": 40.044787486083806,
+        "generated_tokens": 605,
+        "peak_allocated_bytes": 18278677504,
+        "peak_reserved_bytes": 19788726272,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 0,
+        "changed_paths": [],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [
+            [
+              "test_zero (__main__.BoundaryDevelopmentCases.test_zero)",
+              "Traceback (most recent call last):\n  File \"<string>\", line 22, in test_zero\n  File \"/workspace/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+            ]
+          ],
+          "successful": false
+        }
+      },
+      {
+        "episode_id": "e004",
+        "task_id": "more-itertools-negative-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 22.213221557904035,
+        "generated_tokens": 334,
+        "peak_allocated_bytes": 18134074368,
+        "peak_reserved_bytes": 19788726272,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e005",
+        "task_id": "more-itertools-negative-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 22.236355709144846,
+        "generated_tokens": 334,
+        "peak_allocated_bytes": 18134074368,
+        "peak_reserved_bytes": 19788726272,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e006",
+        "task_id": "more-itertools-negative-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 22.959657554049045,
+        "generated_tokens": 349,
+        "peak_allocated_bytes": 18138621440,
+        "peak_reserved_bytes": 19788726272,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      },
+      {
+        "episode_id": "e007",
+        "task_id": "more-itertools-negative-dev",
+        "reward": 1.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 22.372680824948475,
+        "generated_tokens": 334,
+        "peak_allocated_bytes": 18134074368,
+        "peak_reserved_bytes": 19788726272,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [],
+          "errors": [],
+          "successful": true
+        }
+      }
+    ],
+    "sampled_decisions_including_ungraded_partial": 47,
+    "completed_episodes": 8,
+    "ungraded_decisions": 0,
+    "generated_tokens_including_partial": 7647,
+    "parse_failures": 6,
+    "tool_errors": 11,
+    "max_actual_prompt_tokens": 5989,
+    "generation_wall_seconds": 457.5743394647725
+  },
+  "7b-capability-001": {
+    "episodes": [
+      {
+        "episode_id": "e000",
+        "task_id": "boltons-addlist-iterators",
+        "reward": 0.0,
+        "status": "graded",
+        "decisions": 16,
+        "dispatches": 16,
+        "termination": "decision_limit",
+        "elapsed_seconds": 296.4394774569664,
+        "generated_tokens": 4972,
+        "peak_allocated_bytes": 19582837248,
+        "peak_reserved_bytes": 19809697792,
+        "round_directory": "round-000",
+        "successful_reads": 2,
+        "successful_edits": 0,
+        "changed_paths": [],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+            ],
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+            ],
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+            ],
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+            ],
+            [
+              "test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)",
+              "Traceback (most recent call last):\n  File \"<string>\", line 41, in test_boltons_empty\nAssertionError: 1 != 0\n"
+            ]
+          ],
+          "errors": [],
+          "successful": false
+        }
+      }
+    ],
+    "sampled_decisions_including_ungraded_partial": 17,
+    "completed_episodes": 1,
+    "ungraded_decisions": 1,
+    "generated_tokens_including_partial": 4985,
+    "parse_failures": 0,
+    "tool_errors": 14,
+    "max_actual_prompt_tokens": 6068,
+    "generation_wall_seconds": 296.0298528270796
+  },
+  "7b-train-attempt-001": {
+    "episodes": [
+      {
+        "episode_id": "e000",
+        "task_id": "boltons-addlist-iterators",
+        "reward": 0.0,
+        "status": "graded",
+        "decisions": 8,
+        "dispatches": 7,
+        "termination": "actor_finish",
+        "elapsed_seconds": 45.39964109193534,
+        "generated_tokens": 703,
+        "peak_allocated_bytes": 18325969920,
+        "peak_reserved_bytes": 18467520512,
+        "round_directory": "round-000",
+        "successful_reads": 2,
+        "successful_edits": 2,
+        "changed_paths": [
+          "boltons/dictutils.py",
+          "boltons/urlutils.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 35, in test_boltons_iterators\nAssertionError: Lists differ: [('a', -1)] != [('a', -1), ('a', 1), ('a', 2), ('a', 3)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n('a', 1)\n\n- [('a', -1)]\n+ [('a', -1), ('a', 1), ('a', 2), ('a', 3)]\n"
+            ],
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 35, in test_boltons_iterators\nAssertionError: Lists differ: [('a', -1)] != [('a', -1), ('a', 1), ('a', 2), ('a', 3)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n('a', 1)\n\n- [('a', -1)]\n+ [('a', -1), ('a', 1), ('a', 2), ('a', 3)]\n"
+            ],
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 35, in test_boltons_iterators\nAssertionError: Lists differ: [('a', -1)] != [('a', -1), ('a', 1), ('a', 2), ('a', 3)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n('a', 1)\n\n- [('a', -1)]\n+ [('a', -1), ('a', 1), ('a', 2), ('a', 3)]\n"
+            ],
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 35, in test_boltons_iterators\nAssertionError: Lists differ: [('a', -1)] != [('a', -1), ('a', 1), ('a', 2), ('a', 3)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n('a', 1)\n\n- [('a', -1)]\n+ [('a', -1), ('a', 1), ('a', 2), ('a', 3)]\n"
+            ],
+            [
+              "test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)",
+              "Traceback (most recent call last):\n  File \"<string>\", line 41, in test_boltons_empty\nAssertionError: 1 != 0\n"
+            ]
+          ],
+          "errors": [],
+          "successful": false
+        }
+      },
+      {
+        "episode_id": "e001",
+        "task_id": "boltons-addlist-iterators",
+        "reward": 0.0,
+        "status": "graded",
+        "decisions": 6,
+        "dispatches": 6,
+        "termination": "actor_finish",
+        "elapsed_seconds": 25.50185187999159,
+        "generated_tokens": 373,
+        "peak_allocated_bytes": 18194704896,
+        "peak_reserved_bytes": 18467520512,
+        "round_directory": "round-000",
+        "successful_reads": 2,
+        "successful_edits": 2,
+        "changed_paths": [
+          "boltons/dictutils.py",
+          "boltons/urlutils.py"
+        ],
+        "private_test_results": {
+          "tests_run": 3,
+          "expected_tests": 3,
+          "failures": [
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+            ],
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+            ],
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+            ],
+            [
+              "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+              "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+            ],
+            [
+              "test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)",
+              "Traceback (most recent call last):\n  File \"<string>\", line 41, in test_boltons_empty\nAssertionError: 1 != 0\n"
+            ]
+          ],
+          "errors": [],
+          "successful": false
+        }
+      },
+      {
+        "episode_id": "e002",
+        "task_id": "more-itertools-ichunked-boundaries",
+        "reward": 0.0,
+        "status": "graded",
+        "decisions": 4,
+        "dispatches": 4,
+        "termination": "actor_finish",
+        "elapsed_seconds": 21.93720492697321,
+        "generated_tokens": 332,
+        "peak_allocated_bytes": 18141349888,
+        "peak_reserved_bytes": 18467520512,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 1,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 4,
+          "expected_tests": 4,
+          "failures": [],
+          "errors": [
+            [
+              "test_more_zero (__main__.RepositoryCases.test_more_zero)",
+              "Traceback (most recent call last):\n  File \"<string>\", line 54, in test_more_zero\n  File \"/workspace/more_itertools/more.py\", line 3726, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+            ]
+          ],
+          "successful": false
+        }
+      },
+      {
+        "episode_id": "e003",
+        "task_id": "more-itertools-ichunked-boundaries",
+        "reward": 0.0,
+        "status": "graded",
+        "decisions": 11,
+        "dispatches": 11,
+        "termination": "actor_finish",
+        "elapsed_seconds": 119.68961794301867,
+        "generated_tokens": 1977,
+        "peak_allocated_bytes": 18822532096,
+        "peak_reserved_bytes": 18991808512,
+        "round_directory": "round-000",
+        "successful_reads": 1,
+        "successful_edits": 4,
+        "changed_paths": [
+          "more_itertools/more.py"
+        ],
+        "private_test_results": {
+          "tests_run": 4,
+          "expected_tests": 4,
+          "failures": [
+            [
+              "test_more_zero (__main__.RepositoryCases.test_more_zero)",
+              "Traceback (most recent call last):\n  File \"<string>\", line 54, in test_more_zero\nAssertionError: Lists differ: [[]] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n[]\n\n- [[]]\n+ []\n"
+            ]
+          ],
+          "errors": [],
+          "successful": false
+        }
+      }
+    ],
+    "sampled_decisions_including_ungraded_partial": 29,
+    "completed_episodes": 4,
+    "ungraded_decisions": 0,
+    "generated_tokens_including_partial": 3385,
+    "parse_failures": 1,
+    "tool_errors": 2,
+    "max_actual_prompt_tokens": 3560,
+    "generation_wall_seconds": 204.75907737738453
+  }
+}

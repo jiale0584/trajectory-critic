@@ -1,0 +1,17 @@
+{
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "coverage": [
+    "future-label/feedback mutation isolation on all 855 rows",
+    "prefix3 temporal boundary",
+    "actual tokenizer/collator label alignment and truncation",
+    "metric ties/task macro",
+    "tiny random Qwen LoRA score head, accumulation loss, Trainer checkpoint/resume and reload"
+  ],
+  "real_pretrained_model_weights_downloaded": false,
+  "real_1_5b_gpu_backward_verified": false,
+  "gpu_memory_peak_measured": false,
+  "gpu_acceptance_required": "training/README.md sections 3 and 5"
+}

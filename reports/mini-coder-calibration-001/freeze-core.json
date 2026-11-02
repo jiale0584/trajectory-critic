@@ -1,0 +1,137 @@
+{
+  "model_id": "ricdomolm/mini-coder-4b",
+  "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+  "created_epoch": 1793203383.470212,
+  "protocol": "text",
+  "tasks": [
+    {
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "family": "lifecycle_metadata",
+      "base_commit": "fd18df1dd4e4360f8932bc4b894bd8b40d654e7c",
+      "contamination": "unknown",
+      "files_sha256": {
+        "environment/Dockerfile": "5057ebc43a0cdbb4e49e4ec3471c3cfe16d38506ea68e7eb76ed9a2bb8c4a3cd",
+        "instruction.md": "c1d9451cb34c06e07b809632527806850963a56e03e45b538f22848463c5efa6",
+        "solution/gold_patch.diff": "c4683e47fb96d949e71ff1d03a139d5fb1ecc8c835eb4fc03fc17783b7e5a4ad",
+        "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+        "task.toml": "b563633185c6359e274cf3ff94f969e86ce3e3f03ecd43b4fdd3e601b857605a",
+        "tests/config.json": "a06041ed1911ae32472b847ec51d04b1a6b60983cf42d113e47e5650ae409476",
+        "tests/parser.py": "bfd3ba2ec189b525d683cfaedf80ac597395a956a3413ef1369ae49a7e830fc5",
+        "tests/run_script.sh": "21ff91e0a4ca43978e34b02c4603d410b6aa639ba58fd016e6c1b656d633a519",
+        "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+        "tests/test_patch.patch": "ec108019e0379bd229f7334a5b8142099c4b8889091b33aa077248751b6b4113"
+      }
+    },
+    {
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "family": "concurrent_topic_creation",
+      "base_commit": "bbaf26cedc3462ef928906dc90db5cb98a3ec22e",
+      "contamination": "unknown",
+      "files_sha256": {
+        "environment/Dockerfile": "c126a43b01f5a21b8c50850b18393df394f60183e2f6004522cf103431c86e8d",
+        "instruction.md": "dda83b1e3f32a8ff96bc44fe4c981858602d31c8515acbe3f5b1b4955f72c954",
+        "solution/gold_patch.diff": "1495849d8b4d80449a5d34dff350568b2ff62ac40f98573897cb1278e9794188",
+        "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+        "task.toml": "b51002020ef1e7980c55e51d85e33c918f8f514b2241b2d8e8f92d48488bb800",
+        "tests/config.json": "c4913a184c0395dd7609397f34596ae1556c83de2ec05c8f32817bbdc1a411c8",
+        "tests/parser.py": "b9988675ff86bad71fc88729109ce3516f6df9189dc0052188d13aa24b877558",
+        "tests/run_script.sh": "aac4e739db2e04d4463555319080e5f8d87dfffc64bff2b6da46cb8ee586a501",
+        "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+        "tests/test_patch.patch": "09c6396f18111c58dabaeac28dbb17a3a52a1d3ee2a4795500d1f84cee150a59"
+      }
+    },
+    {
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "family": "segment_serialization",
+      "base_commit": "190b3cdc8e354d1b4d1d2811cb8a29f62cab8488",
+      "contamination": "unknown",
+      "files_sha256": {
+        "environment/Dockerfile": "3c6bc1a4f21462c29d3e991df3081d717e99972f2886b21ec75fe6afb2d9f988",
+        "instruction.md": "2d4722ba7655e8d0ca06b89aff9ec597976324aea86b43dbd7af046b10658bbe",
+        "solution/gold_patch.diff": "446191e2babd0e7e8a3d77bec2d18fc96a83a9c07f0c71563a955859835b8d33",
+        "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+        "task.toml": "0efaf742f4ea48b5adc022ac17ebe33ad2d34246a619e8ca4c2c87b1f1fece27",
+        "tests/config.json": "316b08147db64abb32cba88dc3e5d465cff2ec583e96327e1898ed751c5240d0",
+        "tests/parser.py": "fedec88f7bb3094f8c694a517fc4894d26cc508a5e932fd2099a0355dbcbd81a",
+        "tests/run_script.sh": "e4ac04709cc0e37a765c12aedc5c87c76d7e6b3a52eb5347635d2ca2cfb3639c",
+        "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+        "tests/test_patch.patch": "d0eb516405300e254616724a29745e850b17d89281bd4317ba434c9f2108b9a9"
+      }
+    },
+    {
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "family": "filesystem_completion",
+      "base_commit": "21b20116f5872490bfbba4cf9cbdc8410a8a1d7d",
+      "contamination": "unknown",
+      "files_sha256": {
+        "environment/Dockerfile": "f2fdd0df135e353a7b2774b94b131e74e7b055b1e9a4686cf7c169f087d431e4",
+        "instruction.md": "2b6404790b98a54e4f7dfa2e0ac0c4e368ef5aff8d4880ba7794716fa5952887",
+        "solution/gold_patch.diff": "cdda522fd63410f552d72e368afc5a991482f5946939d0c259bcab71a82c031f",
+        "solution/solve.sh": "6d7497394937410135791cc64ba2f32ad48a94daf6308f0f4c64c74d24c50f97",
+        "task.toml": "787449a53fa8670e567a857beda8ede1cd6f847828ef4d755ea60da77debd23b",
+        "tests/config.json": "fbc9d37adda3ebdec92166800e23821651dc87e49d7a00c51a0f0354ffc9533f",
+        "tests/parser.py": "eedbb04d9f71f140c4af38043d3bddb0fc6374799d2b84c95c5b8c8214efd4d6",
+        "tests/run_script.sh": "3d56cf4e07b5f0fe2f78edc6c759fa2bcb9d2422af64d51b91dc0d676c8f1505",
+        "tests/test.sh": "b6f26eecd87c1696a3702ee115d31f9d42f4704cf2116419cd879f66b60976d0",
+        "tests/test_patch.patch": "8db9949a1d9a0ffd66c515b6c21e9acb1ed1fe3aaad1aca6925885d6d15d933a"
+      }
+    }
+  ],
+  "seeds": [
+    2026102801,
+    2026102802,
+    2026102803,
+    2026102804
+  ],
+  "seed_derivation": "sha256(root_seed:assistant_message_count)[:8] modulo 2**63; independent per-turn stream, restored turn count retained",
+  "max_length": 16384,
+  "evaluation_max_new_tokens": 2048,
+  "max_calls": 24,
+  "actor_wall_seconds": 600,
+  "total_wall_seconds": 1200,
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "budget": {
+    "hard_cny": 200,
+    "admission_ceiling_cny": 150,
+    "gpu_hours_max": 7,
+    "sandbox_hours_reserved": 12,
+    "reserved_cny": 99.37,
+    "quote": {
+      "observed_epoch": 1793199342.980024,
+      "gpu_cny_hour": 2.15,
+      "sandbox_cny_hour": 0.36,
+      "sandbox_rate_source": "https://help.aliyun.com/zh/functioncompute/pay-as-you-go-of-fc-agent-sandbox",
+      "sandbox_rate_kind": "conservative published Pro 1 vCPU + 4 GiB; actual plan invoice unavailable",
+      "other_reserve_cny": 80,
+      "existing_templates_only": true,
+      "gpu_disk_cny_hour": 0,
+      "instance_id": "gpu-instance-f7cfb46e",
+      "instance_already_running": true,
+      "start_epoch": 1793198885,
+      "gpu_quote_source": "authenticated console ChargeInfo 2026-10-28",
+      "max_total_cny": 200,
+      "admission_ceiling_cny": 150
+    }
+  },
+  "training": false,
+  "outcome_dependent_resampling": false,
+  "success_gate": {
+    "valid_scored_roots": 16,
+    "minimum_successful_families": 2,
+    "minimum_mixed_reward_tasks": 1,
+    "training_ready": false,
+    "meaning": "research signal only; subsequent numerical/training compatibility acceptance required"
+  },
+  "restore_diagnostic": {
+    "source": "first nonterminal nonempty T1/s1 checkpoint at step<=8; else earliest nonterminal step>=3; else skip",
+    "seeds": [
+      2026102891,
+      2026102892
+    ],
+    "max_calls": 4,
+    "actor_wall_seconds": 180,
+    "total_wall_seconds": 600
+  }
+}

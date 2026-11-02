@@ -1,0 +1,12 @@
+{
+  "status": "blocked",
+  "arm": "B",
+  "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+  "reward": null,
+  "error_type": "ContinuationFailure",
+  "error": "Canonical model patch export was not completed",
+  "stage": "artifact_retrieval_failure",
+  "partial": {},
+  "started_at_epoch": 1793109062.5026639,
+  "finished_at_epoch": 1793110757.8337102
+}

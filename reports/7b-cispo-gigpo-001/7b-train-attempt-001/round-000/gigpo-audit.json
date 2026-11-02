@@ -1,0 +1,5198 @@
+{
+  "schema": "tc-gigpo-scope-audit-v2",
+  "specification": {
+    "version": "tc-gigpo-environment-terminal-v2",
+    "paper": "https://arxiv.org/html/2505.10978v3#S4.E7",
+    "normalization": "mean_centered_F_norm_1_paper_v3_wo_std",
+    "gamma": 1.0,
+    "omega": 1.0,
+    "grouping": "exact_environment_all_occurrences",
+    "initial_exclusion": "none",
+    "local_group_requirements": "same_batch_behavior_task_initial_repository_environment; all_occurrences_including_same_episode; no_action_diversity_gate",
+    "noninitial_diagnostic": "exclude_step_zero_and_environment_equal_to_task_initial",
+    "strict_diagnostic": "full_prompt_environment_budget_policy; never_gate_paper_advantage"
+  },
+  "batch_id": "7b-train-attempt-001-0",
+  "behavior_version": "c70f0cf2300bf72c14d2daac5171d365d19710fde3044c55ca2bbdd95d519a93",
+  "step_file_semantic_hash": "0b79f563ec55a06ef80596290d41a3fa4d52c7dad6a1a16a7f008d26141ed5b6",
+  "episodes": 4,
+  "decisions": 29,
+  "noninitial_decisions": 18,
+  "noninitial_tokens": 1932,
+  "state_equivalence": "exact environment_only_sha256 inside one task/initial-repository group; full file contents and executor identity; excludes prompt, budget, policy RNG seed and temporary root",
+  "scopes": {
+    "paper_environment": {
+      "key": "environment_only_sha256",
+      "eligible_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "group_count": 11,
+      "size_distribution": {
+        "2": 7,
+        "7": 1,
+        "1": 1,
+        "4": 1,
+        "3": 1
+      },
+      "matched_groups": 10,
+      "matched_size_distribution": {
+        "2": 7,
+        "7": 1,
+        "4": 1,
+        "3": 1
+      },
+      "cross_episode_groups": 2,
+      "same_episode_only_matched_groups": 8,
+      "signal_groups": 0,
+      "statistics": {
+        "decisions": 29,
+        "tokens": 3385,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0,
+        "sum": 0.0,
+        "absolute_sum": 0.0,
+        "decision_coverage": 0.0,
+        "token_coverage": 0.0
+      },
+      "A_S": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contributions": {
+        "step_zero": {
+          "decisions": 4,
+          "tokens": 48,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "initial_environment_revisit": {
+          "decisions": 7,
+          "tokens": 1405,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "noninitial_environment": {
+          "decisions": 18,
+          "tokens": 1932,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 18,
+          "tokens": 1932,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 11,
+          "tokens": 1453,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        }
+      },
+      "within_episode_pairs": 23,
+      "cross_episode_pairs": 14,
+      "within_episode_max_return_difference": 0.0,
+      "attribution": "single-episode vs cross-episode GROUPS partition decisions; mixed groups can contain within-episode visits; pair counts are not additive advantage sources",
+      "groups": [
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "121a5300ee6b47b07392d2120653b8112d2af6759f08a7b23decc42fe58f4879",
+          "members": [
+            10,
+            11
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e001",
+              "step_id": 3
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e001": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "c175c01c70e9e07247bcde70c3c14a36d2640e2b51bd93b9b7b6919441c6d2cf": 1,
+            "df54bebdf12dd1baa4798bc4e93653eda9eab1941cb07c7945069f2043a3720d": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 183,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "5251b7690c74d5650164c6e656fd93aab7748505247d2e9596d5fdff5160b4ad",
+          "members": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            8,
+            9
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 0
+            },
+            {
+              "episode_id": "e000",
+              "step_id": 1
+            },
+            {
+              "episode_id": "e000",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e000",
+              "step_id": 3
+            },
+            {
+              "episode_id": "e000",
+              "step_id": 4
+            },
+            {
+              "episode_id": "e001",
+              "step_id": 0
+            },
+            {
+              "episode_id": "e001",
+              "step_id": 1
+            }
+          ],
+          "size": 7,
+          "episode_occurrences": {
+            "e000": 5,
+            "e001": 2
+          },
+          "distinct_actions": 6,
+          "action_counts": {
+            "e0b847cae36df5b3a4c6de2f3059b7d9e474055f390273a13fdf06049f16d525": 2,
+            "c175c01c70e9e07247bcde70c3c14a36d2640e2b51bd93b9b7b6919441c6d2cf": 1,
+            "30315c148b91ab5d9a424689ebe04dfffac4cbccb61ef570e15b617fc09c6013": 1,
+            "edae2806ec6e66c0522bc6f31060dbeb0946cd9130a0c745f55716bb9dd4598c": 1,
+            "9256b24df674256116fccf1e3ce04888da8a196f242e85cb4bdede793acd5820": 1,
+            "7bb84830c7435694a7e01def8df2f140284b2745c87f9497b812c4a08adc9db2": 1
+          },
+          "returns": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": true,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 11,
+          "cross_episode_pairs": 10,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 1,
+          "cross_episode_different_action_pairs": 9,
+          "A_S": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 7,
+            "tokens": 726,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "5b62922c49b2065fe19b7f60a65a8a0fc49c218d85a81716fa9f96a131af0acc",
+          "members": [
+            12,
+            13
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 4
+            },
+            {
+              "episode_id": "e001",
+              "step_id": 5
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e001": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 5,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "86844a7753fbbd5784d0503751bace3ec5daf2d21172641dd2b3b6da842cd7d2",
+          "members": [
+            6,
+            7
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 6
+            },
+            {
+              "episode_id": "e000",
+              "step_id": 7
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e000": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 5,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "c832679236003c1c5adb8cede64cb71a3804aaecd52e889d6af6c673d769d72a",
+          "members": [
+            5
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 5
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "a5cad5287b8bed27e12e4ffe95ba7ec393fffb87f89a7bf235ea2c181a98ffd3": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 157,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "23a1c748a16142a62a16ced8f9634a97227532ab365ace70205b4792ba403185",
+          "members": [
+            16,
+            17
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e002",
+              "step_id": 3
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e002": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 5,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "45e741bcdd615f6347db620fd63dc65c493cd86b24b4016f30502d23a217db93",
+          "members": [
+            14,
+            15,
+            18,
+            19
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 0
+            },
+            {
+              "episode_id": "e002",
+              "step_id": 1
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 0
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 1
+            }
+          ],
+          "size": 4,
+          "episode_occurrences": {
+            "e002": 2,
+            "e003": 2
+          },
+          "distinct_actions": 3,
+          "action_counts": {
+            "d65a9b7b738f3b0f7f251ef3ea4bec1021c635346f4eff1dc3d84ecd1fdb9291": 2,
+            "fe3cc159bbec212d5638ac02d9646ff71cb401945da3e214e31a42b499afc1d0": 1,
+            "d58997773a19be88644758459de58b1271b629a64119587d905f604159b7cfb9": 1
+          },
+          "returns": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": true,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 2,
+          "cross_episode_pairs": 4,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 1,
+          "cross_episode_different_action_pairs": 3,
+          "A_S": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 4,
+            "tokens": 727,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "72a772578b984fba2ac1e4d7a2d398b8377d71f574ab9d5ccbdd80f3daec54ef",
+          "members": [
+            25,
+            26
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 7
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 8
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e003": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "5814e389534b326f8425efbba6b67e5674d6713a23d0229af4df6612adab530c": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 401,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "803fc777b681e6767123d81550f88d9922a8bf4f1b8383836465f94b4acf7ef4",
+          "members": [
+            20,
+            21
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 3
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e003": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "951bf56b4055512138389673f1add7a3e20780796ee94620af2a11b0948b256d": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 395,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "cfefb50fc30e8bfd2c5bf727869a9761924d9125073a3922cf1b766ff407fc3b",
+          "members": [
+            22,
+            23,
+            24
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 4
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 5
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 6
+            }
+          ],
+          "size": 3,
+          "episode_occurrences": {
+            "e003": 3
+          },
+          "distinct_actions": 3,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "2e305161137c2df9c54670d55c9cc4a7b7c3e991e9440c778a24784b5761dba7": 1,
+            "56a87df7059f8a3aff03dbca2f8558739a38500b9230fe8f1539c3f8bcafdbed": 1
+          },
+          "returns": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 3,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 3,
+            "tokens": 776,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "ddb22b6e1f48ff3ac2279b339ac139fc0ae3a69a1e72796506fa9940a44f2e07",
+          "members": [
+            27,
+            28
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 9
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 10
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e003": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 5,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        }
+      ]
+    },
+    "noninitial_environment": {
+      "key": "environment_only_sha256",
+      "eligible_indices": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "group_count": 9,
+      "size_distribution": {
+        "2": 7,
+        "1": 1,
+        "3": 1
+      },
+      "matched_groups": 8,
+      "matched_size_distribution": {
+        "2": 7,
+        "3": 1
+      },
+      "cross_episode_groups": 0,
+      "same_episode_only_matched_groups": 8,
+      "signal_groups": 0,
+      "statistics": {
+        "decisions": 18,
+        "tokens": 1932,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0,
+        "sum": 0.0,
+        "absolute_sum": 0.0,
+        "decision_coverage": 0.0,
+        "token_coverage": 0.0
+      },
+      "A_S": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contributions": {
+        "step_zero": {
+          "decisions": 0,
+          "tokens": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0,
+          "absolute_sum": 0
+        },
+        "initial_environment_revisit": {
+          "decisions": 0,
+          "tokens": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0,
+          "absolute_sum": 0
+        },
+        "noninitial_environment": {
+          "decisions": 18,
+          "tokens": 1932,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 18,
+          "tokens": 1932,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 0,
+          "tokens": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0,
+          "absolute_sum": 0
+        }
+      },
+      "within_episode_pairs": 10,
+      "cross_episode_pairs": 0,
+      "within_episode_max_return_difference": 0.0,
+      "attribution": "single-episode vs cross-episode GROUPS partition decisions; mixed groups can contain within-episode visits; pair counts are not additive advantage sources",
+      "groups": [
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "121a5300ee6b47b07392d2120653b8112d2af6759f08a7b23decc42fe58f4879",
+          "members": [
+            10,
+            11
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e001",
+              "step_id": 3
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e001": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "c175c01c70e9e07247bcde70c3c14a36d2640e2b51bd93b9b7b6919441c6d2cf": 1,
+            "df54bebdf12dd1baa4798bc4e93653eda9eab1941cb07c7945069f2043a3720d": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 183,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "5b62922c49b2065fe19b7f60a65a8a0fc49c218d85a81716fa9f96a131af0acc",
+          "members": [
+            12,
+            13
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 4
+            },
+            {
+              "episode_id": "e001",
+              "step_id": 5
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e001": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 5,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "86844a7753fbbd5784d0503751bace3ec5daf2d21172641dd2b3b6da842cd7d2",
+          "members": [
+            6,
+            7
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 6
+            },
+            {
+              "episode_id": "e000",
+              "step_id": 7
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e000": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 5,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "c832679236003c1c5adb8cede64cb71a3804aaecd52e889d6af6c673d769d72a",
+          "members": [
+            5
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 5
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "a5cad5287b8bed27e12e4ffe95ba7ec393fffb87f89a7bf235ea2c181a98ffd3": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 157,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "23a1c748a16142a62a16ced8f9634a97227532ab365ace70205b4792ba403185",
+          "members": [
+            16,
+            17
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e002",
+              "step_id": 3
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e002": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 5,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "72a772578b984fba2ac1e4d7a2d398b8377d71f574ab9d5ccbdd80f3daec54ef",
+          "members": [
+            25,
+            26
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 7
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 8
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e003": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "5814e389534b326f8425efbba6b67e5674d6713a23d0229af4df6612adab530c": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 401,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "803fc777b681e6767123d81550f88d9922a8bf4f1b8383836465f94b4acf7ef4",
+          "members": [
+            20,
+            21
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 3
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e003": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "951bf56b4055512138389673f1add7a3e20780796ee94620af2a11b0948b256d": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 395,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "cfefb50fc30e8bfd2c5bf727869a9761924d9125073a3922cf1b766ff407fc3b",
+          "members": [
+            22,
+            23,
+            24
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 4
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 5
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 6
+            }
+          ],
+          "size": 3,
+          "episode_occurrences": {
+            "e003": 3
+          },
+          "distinct_actions": 3,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "2e305161137c2df9c54670d55c9cc4a7b7c3e991e9440c778a24784b5761dba7": 1,
+            "56a87df7059f8a3aff03dbca2f8558739a38500b9230fe8f1539c3f8bcafdbed": 1
+          },
+          "returns": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 3,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 3,
+            "tokens": 776,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "ddb22b6e1f48ff3ac2279b339ac139fc0ae3a69a1e72796506fa9940a44f2e07",
+          "members": [
+            27,
+            28
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 9
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 10
+            }
+          ],
+          "size": 2,
+          "episode_occurrences": {
+            "e003": 2
+          },
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": true,
+          "within_episode_pairs": 1,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0,
+            0.0
+          ],
+          "statistics": {
+            "decisions": 2,
+            "tokens": 5,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        }
+      ]
+    },
+    "strict_all_diagnostic": {
+      "key": "decision_anchor_sha256",
+      "eligible_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "group_count": 29,
+      "size_distribution": {
+        "1": 29
+      },
+      "matched_groups": 0,
+      "matched_size_distribution": {},
+      "cross_episode_groups": 0,
+      "same_episode_only_matched_groups": 0,
+      "signal_groups": 0,
+      "statistics": {
+        "decisions": 29,
+        "tokens": 3385,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0,
+        "sum": 0.0,
+        "absolute_sum": 0.0,
+        "decision_coverage": 0.0,
+        "token_coverage": 0.0
+      },
+      "A_S": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contributions": {
+        "step_zero": {
+          "decisions": 4,
+          "tokens": 48,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "initial_environment_revisit": {
+          "decisions": 7,
+          "tokens": 1405,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "noninitial_environment": {
+          "decisions": 18,
+          "tokens": 1932,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 29,
+          "tokens": 3385,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 0,
+          "tokens": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0,
+          "absolute_sum": 0
+        }
+      },
+      "within_episode_pairs": 0,
+      "cross_episode_pairs": 0,
+      "within_episode_max_return_difference": 0.0,
+      "attribution": "single-episode vs cross-episode GROUPS partition decisions; mixed groups can contain within-episode visits; pair counts are not additive advantage sources",
+      "groups": [
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "076f6e3804b17ef796cb061cb3ee743a3d0cd8dee125312a6bb9f464085916c4",
+          "members": [
+            12
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 4
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e001": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 2,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "0d03b2b44e27b094399b636d5ad0f0abee1e3e508e4e4d767486bf128bab4228",
+          "members": [
+            2
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 2
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "30315c148b91ab5d9a424689ebe04dfffac4cbccb61ef570e15b617fc09c6013": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 348,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "1776da4752211fd0a70948e69e6ac1af9b371039862bf6576f20d53be0e90c1e",
+          "members": [
+            1
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 1
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "c175c01c70e9e07247bcde70c3c14a36d2640e2b51bd93b9b7b6919441c6d2cf": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 12,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "17e17b7786504a202f82a29393ff6db174e3ca6fb44f6786f97cc6b8775964b8",
+          "members": [
+            13
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 5
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e001": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 3,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "2722ae029c9a9786e0be9260d0d153876ee0cd556754ad5534aeb55cdb8cf550",
+          "members": [
+            8
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 0
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e001": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "e0b847cae36df5b3a4c6de2f3059b7d9e474055f390273a13fdf06049f16d525": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 13,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "62c50133565aa247cb889daf442fbfa5ab2ba7b56a699233a2cad92d2abb0312",
+          "members": [
+            10
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 2
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e001": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "c175c01c70e9e07247bcde70c3c14a36d2640e2b51bd93b9b7b6919441c6d2cf": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 12,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "645917d604493cf378f2c761fa3eb376b226cbd3480f01c36e7c42d1b3e92168",
+          "members": [
+            11
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 3
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e001": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "df54bebdf12dd1baa4798bc4e93653eda9eab1941cb07c7945069f2043a3720d": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 171,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "7666f7e0f8797568c8a30743fc308e6cf143920d59eb83a39041a84ebae495bd",
+          "members": [
+            4
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 4
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "9256b24df674256116fccf1e3ce04888da8a196f242e85cb4bdede793acd5820": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 156,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "7a1823701ed66e05ecca4f725d105f6762074d945d240041526926647612bc22",
+          "members": [
+            3
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 3
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "edae2806ec6e66c0522bc6f31060dbeb0946cd9130a0c745f55716bb9dd4598c": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 12,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "9151bc38e055ed29aeea4f9c31fa9268f57b4a5796cd4109d64b0e4f12e7f45c",
+          "members": [
+            9
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 1
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e001": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "7bb84830c7435694a7e01def8df2f140284b2745c87f9497b812c4a08adc9db2": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 172,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "99e279c301cdf0b57019a030cfc457ad4a589f85b367dd84dc1c9d47eb1c049f",
+          "members": [
+            7
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 7
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 3,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "c8c122ae98b72b4b60020a82bf73b769ea291591b3047bd297b8f1d671ac27ca",
+          "members": [
+            6
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 6
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 2,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "e4e1376f70b34a3870b7bed1bfd8a8c2c1c9e28553dd90e8e9025f6601fbf7be",
+          "members": [
+            5
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 5
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "a5cad5287b8bed27e12e4ffe95ba7ec393fffb87f89a7bf235ea2c181a98ffd3": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 157,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "boltons-addlist-iterators",
+          "anchor": "e815799cc9c6b7438ade3141a7325a333e5574e2715bd6fc4b7cde4f82d1558b",
+          "members": [
+            0
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 0
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e000": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "e0b847cae36df5b3a4c6de2f3059b7d9e474055f390273a13fdf06049f16d525": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 13,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "15b47f5c214178fb3bc627c77863657a54522ea5bd79980ac73dca7082b024c9",
+          "members": [
+            14
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 0
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e002": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "d65a9b7b738f3b0f7f251ef3ea4bec1021c635346f4eff1dc3d84ecd1fdb9291": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 11,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "1dedfff4d740f6ec2e518c86f96a7c0402c9f955852bf00cc253b8e14c0627fc",
+          "members": [
+            16
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 2
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e002": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 2,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "210bfc72a56ba2c22d6ed65dbdef720f565d4e44e6dd931e544e28b8140ddbe1",
+          "members": [
+            24
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 6
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "56a87df7059f8a3aff03dbca2f8558739a38500b9230fe8f1539c3f8bcafdbed": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 382,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "4503ac45aae20e21a59f53982e6aadc00fee11e94f37a6ee0cacf0ca9bfb92d8",
+          "members": [
+            28
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 10
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 3,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "4fb415d9758ba077abb4a250229e05c067d9ea56dbe98d7ef46e7b56a2a9b78e",
+          "members": [
+            15
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 1
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e002": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "fe3cc159bbec212d5638ac02d9646ff71cb401945da3e214e31a42b499afc1d0": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 316,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "5c160e41da260b052d1df5060bad78fdd78b11867bbbb128f7f8ae152d055025",
+          "members": [
+            21
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 3
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "951bf56b4055512138389673f1add7a3e20780796ee94620af2a11b0948b256d": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 393,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "6ad5e75c7e7a59ffc52dd8f4857b95d4eda29c4824f48117612b9011b9975b40",
+          "members": [
+            18
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 0
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "d65a9b7b738f3b0f7f251ef3ea4bec1021c635346f4eff1dc3d84ecd1fdb9291": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 11,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "6cf7f70609582438d5dbd1df90afdd42bb862d132155d42bde67bb16b4f0d6d9",
+          "members": [
+            23
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 5
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "2e305161137c2df9c54670d55c9cc4a7b7c3e991e9440c778a24784b5761dba7": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 392,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "7686dcb866c1253eab32d9db46000b3fd108f55c5c61dc36a2c3e70b90c8ca47",
+          "members": [
+            22
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 4
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 2,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "ae709c3e9b04089b59881701c4ed6f75f36b6b0339ce1a1aec49d01d6b3ea2d0",
+          "members": [
+            27
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 9
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 2,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "b825c3e29c6b7762fd4430aa5f0bb7bef888b7731ec5b1cd8bd9ff89b0be0bcc",
+          "members": [
+            20
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 2
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 2,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "c0781bb290064417d7ec28c736947b82fed4c741f9b17780e01760e073cec7b7",
+          "members": [
+            26
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 8
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "5814e389534b326f8425efbba6b67e5674d6713a23d0229af4df6612adab530c": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 399,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "d3fc53463d260a1deb01bb65d4a4228027caab8eb04cbed76ba5cf26c5975501",
+          "members": [
+            19
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 1
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "d58997773a19be88644758459de58b1271b629a64119587d905f604159b7cfb9": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": true,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 389,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "d7b6b353d125dfbac09e05f2593a4ce1041e421133330de6275e9b31e2dcdcc7",
+          "members": [
+            25
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 7
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e003": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 2,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        },
+        {
+          "task_group_id": "more-itertools-ichunked-boundaries",
+          "anchor": "ff0c6504123fe0d1c86f0fb982781ee28232153892c567a04f2f3d3a2523e6c3",
+          "members": [
+            17
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 3
+            }
+          ],
+          "size": 1,
+          "episode_occurrences": {
+            "e002": 1
+          },
+          "distinct_actions": 1,
+          "action_counts": {
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "initial_environment": false,
+          "cross_episode": false,
+          "same_episode_revisit": false,
+          "within_episode_pairs": 0,
+          "cross_episode_pairs": 0,
+          "within_episode_max_return_difference": 0.0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "A_S": [
+            0.0
+          ],
+          "statistics": {
+            "decisions": 1,
+            "tokens": 3,
+            "min": 0.0,
+            "max": 0.0,
+            "mean": 0.0,
+            "nonzero_decisions": 0,
+            "nonzero_tokens": 0,
+            "sum": 0.0,
+            "absolute_sum": 0.0
+          }
+        }
+      ],
+      "diagnostic_only": true,
+      "cross_episode_different_action_positive_variance_groups": 0
+    }
+  },
+  "legacy_strict_noninitial": {
+    "schema": "tc-gigpo-audit-v1",
+    "specification": {
+      "version": "tc-gigpo-strict-terminal-v1",
+      "paper": "https://arxiv.org/html/2505.10978v1#S4.E7",
+      "normalization": "mean_centered_F_norm_1_paper_v1_wo_std",
+      "gamma": 1.0,
+      "omega": 1.0,
+      "initial_exclusion": "step_zero_or_environment_equal_to_task_initial",
+      "local_group_requirements": "same_batch_behavior_task_initial_repository_strict_state; at_least_two_episodes; different_raw_action_token_ids; positive_return_variance"
+    },
+    "batch_id": "7b-train-attempt-001-0",
+    "behavior_version": "c70f0cf2300bf72c14d2daac5171d365d19710fde3044c55ca2bbdd95d519a93",
+    "step_file_semantic_hash": "0b79f563ec55a06ef80596290d41a3fa4d52c7dad6a1a16a7f008d26141ed5b6",
+    "episodes": 4,
+    "decisions": 29,
+    "step_zero_excluded": 4,
+    "initial_environment_replays_excluded": 7,
+    "initial_replay_indices": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      15,
+      19
+    ],
+    "eligible_indices": [
+      5,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "noninitial_decisions": 18,
+    "noninitial_tokens": 1932,
+    "strict": {
+      "group_count": 18,
+      "size_distribution": {
+        "1": 18
+      },
+      "singleton_groups": 18,
+      "cross_episode_same_action_groups": 0,
+      "cross_episode_different_action_groups": 0,
+      "cross_episode": {
+        "groups": 0,
+        "decisions": 0,
+        "tokens": 0,
+        "decision_coverage": 0.0,
+        "token_coverage": 0.0
+      },
+      "effective": {
+        "groups": 0,
+        "decisions": 0,
+        "tokens": 0,
+        "decision_coverage": 0.0,
+        "token_coverage": 0.0
+      },
+      "effective_group_fraction_all": 0.0,
+      "effective_group_fraction_cross_episode": 0.0,
+      "groups": [
+        {
+          "anchor": "076f6e3804b17ef796cb061cb3ee743a3d0cd8dee125312a6bb9f464085916c4",
+          "members": [
+            12
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 4
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e001"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 2
+        },
+        {
+          "anchor": "17e17b7786504a202f82a29393ff6db174e3ca6fb44f6786f97cc6b8775964b8",
+          "members": [
+            13
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 5
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e001"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 3
+        },
+        {
+          "anchor": "1dedfff4d740f6ec2e518c86f96a7c0402c9f955852bf00cc253b8e14c0627fc",
+          "members": [
+            16
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 2
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e002"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 2
+        },
+        {
+          "anchor": "210bfc72a56ba2c22d6ed65dbdef720f565d4e44e6dd931e544e28b8140ddbe1",
+          "members": [
+            24
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 6
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "56a87df7059f8a3aff03dbca2f8558739a38500b9230fe8f1539c3f8bcafdbed": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 382
+        },
+        {
+          "anchor": "4503ac45aae20e21a59f53982e6aadc00fee11e94f37a6ee0cacf0ca9bfb92d8",
+          "members": [
+            28
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 10
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 3
+        },
+        {
+          "anchor": "5c160e41da260b052d1df5060bad78fdd78b11867bbbb128f7f8ae152d055025",
+          "members": [
+            21
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 3
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "951bf56b4055512138389673f1add7a3e20780796ee94620af2a11b0948b256d": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 393
+        },
+        {
+          "anchor": "62c50133565aa247cb889daf442fbfa5ab2ba7b56a699233a2cad92d2abb0312",
+          "members": [
+            10
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 2
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e001"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "c175c01c70e9e07247bcde70c3c14a36d2640e2b51bd93b9b7b6919441c6d2cf": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 12
+        },
+        {
+          "anchor": "645917d604493cf378f2c761fa3eb376b226cbd3480f01c36e7c42d1b3e92168",
+          "members": [
+            11
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 3
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e001"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "df54bebdf12dd1baa4798bc4e93653eda9eab1941cb07c7945069f2043a3720d": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 171
+        },
+        {
+          "anchor": "6cf7f70609582438d5dbd1df90afdd42bb862d132155d42bde67bb16b4f0d6d9",
+          "members": [
+            23
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 5
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "2e305161137c2df9c54670d55c9cc4a7b7c3e991e9440c778a24784b5761dba7": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 392
+        },
+        {
+          "anchor": "7686dcb866c1253eab32d9db46000b3fd108f55c5c61dc36a2c3e70b90c8ca47",
+          "members": [
+            22
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 4
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 2
+        },
+        {
+          "anchor": "99e279c301cdf0b57019a030cfc457ad4a589f85b367dd84dc1c9d47eb1c049f",
+          "members": [
+            7
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 7
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e000"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 3
+        },
+        {
+          "anchor": "ae709c3e9b04089b59881701c4ed6f75f36b6b0339ce1a1aec49d01d6b3ea2d0",
+          "members": [
+            27
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 9
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 2
+        },
+        {
+          "anchor": "b825c3e29c6b7762fd4430aa5f0bb7bef888b7731ec5b1cd8bd9ff89b0be0bcc",
+          "members": [
+            20
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 2
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 2
+        },
+        {
+          "anchor": "c0781bb290064417d7ec28c736947b82fed4c741f9b17780e01760e073cec7b7",
+          "members": [
+            26
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 8
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "5814e389534b326f8425efbba6b67e5674d6713a23d0229af4df6612adab530c": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 399
+        },
+        {
+          "anchor": "c8c122ae98b72b4b60020a82bf73b769ea291591b3047bd297b8f1d671ac27ca",
+          "members": [
+            6
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 6
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e000"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 2
+        },
+        {
+          "anchor": "d7b6b353d125dfbac09e05f2593a4ce1041e421133330de6275e9b31e2dcdcc7",
+          "members": [
+            25
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 7
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 2
+        },
+        {
+          "anchor": "e4e1376f70b34a3870b7bed1bfd8a8c2c1c9e28553dd90e8e9025f6601fbf7be",
+          "members": [
+            5
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 5
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e000"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "a5cad5287b8bed27e12e4ffe95ba7ec393fffb87f89a7bf235ea2c181a98ffd3": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 157
+        },
+        {
+          "anchor": "ff0c6504123fe0d1c86f0fb982781ee28232153892c567a04f2f3d3a2523e6c3",
+          "members": [
+            17
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 3
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e002"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 3
+        }
+      ]
+    },
+    "environment_only": {
+      "group_count": 9,
+      "size_distribution": {
+        "2": 7,
+        "1": 1,
+        "3": 1
+      },
+      "singleton_groups": 1,
+      "cross_episode_same_action_groups": 0,
+      "cross_episode_different_action_groups": 0,
+      "cross_episode": {
+        "groups": 0,
+        "decisions": 0,
+        "tokens": 0,
+        "decision_coverage": 0.0,
+        "token_coverage": 0.0
+      },
+      "effective": {
+        "groups": 0,
+        "decisions": 0,
+        "tokens": 0,
+        "decision_coverage": 0.0,
+        "token_coverage": 0.0
+      },
+      "effective_group_fraction_all": 0.0,
+      "effective_group_fraction_cross_episode": 0.0,
+      "groups": [
+        {
+          "anchor": "121a5300ee6b47b07392d2120653b8112d2af6759f08a7b23decc42fe58f4879",
+          "members": [
+            10,
+            11
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e001",
+              "step_id": 3
+            }
+          ],
+          "size": 2,
+          "episodes": [
+            "e001"
+          ],
+          "distinct_actions": 2,
+          "action_counts": {
+            "c175c01c70e9e07247bcde70c3c14a36d2640e2b51bd93b9b7b6919441c6d2cf": 1,
+            "df54bebdf12dd1baa4798bc4e93653eda9eab1941cb07c7945069f2043a3720d": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 1,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 183
+        },
+        {
+          "anchor": "23a1c748a16142a62a16ced8f9634a97227532ab365ace70205b4792ba403185",
+          "members": [
+            16,
+            17
+          ],
+          "decisions": [
+            {
+              "episode_id": "e002",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e002",
+              "step_id": 3
+            }
+          ],
+          "size": 2,
+          "episodes": [
+            "e002"
+          ],
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 1,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 5
+        },
+        {
+          "anchor": "5b62922c49b2065fe19b7f60a65a8a0fc49c218d85a81716fa9f96a131af0acc",
+          "members": [
+            12,
+            13
+          ],
+          "decisions": [
+            {
+              "episode_id": "e001",
+              "step_id": 4
+            },
+            {
+              "episode_id": "e001",
+              "step_id": 5
+            }
+          ],
+          "size": 2,
+          "episodes": [
+            "e001"
+          ],
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 1,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 5
+        },
+        {
+          "anchor": "72a772578b984fba2ac1e4d7a2d398b8377d71f574ab9d5ccbdd80f3daec54ef",
+          "members": [
+            25,
+            26
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 7
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 8
+            }
+          ],
+          "size": 2,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "5814e389534b326f8425efbba6b67e5674d6713a23d0229af4df6612adab530c": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 1,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 401
+        },
+        {
+          "anchor": "803fc777b681e6767123d81550f88d9922a8bf4f1b8383836465f94b4acf7ef4",
+          "members": [
+            20,
+            21
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 2
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 3
+            }
+          ],
+          "size": 2,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "951bf56b4055512138389673f1add7a3e20780796ee94620af2a11b0948b256d": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 1,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 395
+        },
+        {
+          "anchor": "86844a7753fbbd5784d0503751bace3ec5daf2d21172641dd2b3b6da842cd7d2",
+          "members": [
+            6,
+            7
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 6
+            },
+            {
+              "episode_id": "e000",
+              "step_id": 7
+            }
+          ],
+          "size": 2,
+          "episodes": [
+            "e000"
+          ],
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 1,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 5
+        },
+        {
+          "anchor": "c832679236003c1c5adb8cede64cb71a3804aaecd52e889d6af6c673d769d72a",
+          "members": [
+            5
+          ],
+          "decisions": [
+            {
+              "episode_id": "e000",
+              "step_id": 5
+            }
+          ],
+          "size": 1,
+          "episodes": [
+            "e000"
+          ],
+          "distinct_actions": 1,
+          "action_counts": {
+            "a5cad5287b8bed27e12e4ffe95ba7ec393fffb87f89a7bf235ea2c181a98ffd3": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 0,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 157
+        },
+        {
+          "anchor": "cfefb50fc30e8bfd2c5bf727869a9761924d9125073a3922cf1b766ff407fc3b",
+          "members": [
+            22,
+            23,
+            24
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 4
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 5
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 6
+            }
+          ],
+          "size": 3,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 3,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "2e305161137c2df9c54670d55c9cc4a7b7c3e991e9440c778a24784b5761dba7": 1,
+            "56a87df7059f8a3aff03dbca2f8558739a38500b9230fe8f1539c3f8bcafdbed": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 3,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 776
+        },
+        {
+          "anchor": "ddb22b6e1f48ff3ac2279b339ac139fc0ae3a69a1e72796506fa9940a44f2e07",
+          "members": [
+            27,
+            28
+          ],
+          "decisions": [
+            {
+              "episode_id": "e003",
+              "step_id": 9
+            },
+            {
+              "episode_id": "e003",
+              "step_id": 10
+            }
+          ],
+          "size": 2,
+          "episodes": [
+            "e003"
+          ],
+          "distinct_actions": 2,
+          "action_counts": {
+            "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1,
+            "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+          },
+          "same_action_pairs": 0,
+          "different_action_pairs": 1,
+          "cross_episode_same_action_pairs": 0,
+          "cross_episode_different_action_pairs": 0,
+          "returns": [
+            0.0,
+            0.0
+          ],
+          "return_mean": 0.0,
+          "return_variance": 0.0,
+          "cross_episode": false,
+          "effective": false,
+          "tokens": 5
+        }
+      ]
+    },
+    "environment_groups_never_used_for_advantages": true,
+    "A_E": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "A_S": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "combined": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "statistics": {
+      "A_E": {
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0
+      },
+      "A_S": {
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0
+      },
+      "combined": {
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0
+      }
+    },
+    "fallback_exact": true,
+    "identities": [
+      {
+        "episode_id": "e000",
+        "step_id": 0,
+        "decision_anchor_sha256": "e815799cc9c6b7438ade3141a7325a333e5574e2715bd6fc4b7cde4f82d1558b",
+        "environment_only_sha256": "5251b7690c74d5650164c6e656fd93aab7748505247d2e9596d5fdff5160b4ad"
+      },
+      {
+        "episode_id": "e000",
+        "step_id": 1,
+        "decision_anchor_sha256": "1776da4752211fd0a70948e69e6ac1af9b371039862bf6576f20d53be0e90c1e",
+        "environment_only_sha256": "5251b7690c74d5650164c6e656fd93aab7748505247d2e9596d5fdff5160b4ad"
+      },
+      {
+        "episode_id": "e000",
+        "step_id": 2,
+        "decision_anchor_sha256": "0d03b2b44e27b094399b636d5ad0f0abee1e3e508e4e4d767486bf128bab4228",
+        "environment_only_sha256": "5251b7690c74d5650164c6e656fd93aab7748505247d2e9596d5fdff5160b4ad"
+      },
+      {
+        "episode_id": "e000",
+        "step_id": 3,
+        "decision_anchor_sha256": "7a1823701ed66e05ecca4f725d105f6762074d945d240041526926647612bc22",
+        "environment_only_sha256": "5251b7690c74d5650164c6e656fd93aab7748505247d2e9596d5fdff5160b4ad"
+      },
+      {
+        "episode_id": "e000",
+        "step_id": 4,
+        "decision_anchor_sha256": "7666f7e0f8797568c8a30743fc308e6cf143920d59eb83a39041a84ebae495bd",
+        "environment_only_sha256": "5251b7690c74d5650164c6e656fd93aab7748505247d2e9596d5fdff5160b4ad"
+      },
+      {
+        "episode_id": "e000",
+        "step_id": 5,
+        "decision_anchor_sha256": "e4e1376f70b34a3870b7bed1bfd8a8c2c1c9e28553dd90e8e9025f6601fbf7be",
+        "environment_only_sha256": "c832679236003c1c5adb8cede64cb71a3804aaecd52e889d6af6c673d769d72a"
+      },
+      {
+        "episode_id": "e000",
+        "step_id": 6,
+        "decision_anchor_sha256": "c8c122ae98b72b4b60020a82bf73b769ea291591b3047bd297b8f1d671ac27ca",
+        "environment_only_sha256": "86844a7753fbbd5784d0503751bace3ec5daf2d21172641dd2b3b6da842cd7d2"
+      },
+      {
+        "episode_id": "e000",
+        "step_id": 7,
+        "decision_anchor_sha256": "99e279c301cdf0b57019a030cfc457ad4a589f85b367dd84dc1c9d47eb1c049f",
+        "environment_only_sha256": "86844a7753fbbd5784d0503751bace3ec5daf2d21172641dd2b3b6da842cd7d2"
+      },
+      {
+        "episode_id": "e001",
+        "step_id": 0,
+        "decision_anchor_sha256": "2722ae029c9a9786e0be9260d0d153876ee0cd556754ad5534aeb55cdb8cf550",
+        "environment_only_sha256": "5251b7690c74d5650164c6e656fd93aab7748505247d2e9596d5fdff5160b4ad"
+      },
+      {
+        "episode_id": "e001",
+        "step_id": 1,
+        "decision_anchor_sha256": "9151bc38e055ed29aeea4f9c31fa9268f57b4a5796cd4109d64b0e4f12e7f45c",
+        "environment_only_sha256": "5251b7690c74d5650164c6e656fd93aab7748505247d2e9596d5fdff5160b4ad"
+      },
+      {
+        "episode_id": "e001",
+        "step_id": 2,
+        "decision_anchor_sha256": "62c50133565aa247cb889daf442fbfa5ab2ba7b56a699233a2cad92d2abb0312",
+        "environment_only_sha256": "121a5300ee6b47b07392d2120653b8112d2af6759f08a7b23decc42fe58f4879"
+      },
+      {
+        "episode_id": "e001",
+        "step_id": 3,
+        "decision_anchor_sha256": "645917d604493cf378f2c761fa3eb376b226cbd3480f01c36e7c42d1b3e92168",
+        "environment_only_sha256": "121a5300ee6b47b07392d2120653b8112d2af6759f08a7b23decc42fe58f4879"
+      },
+      {
+        "episode_id": "e001",
+        "step_id": 4,
+        "decision_anchor_sha256": "076f6e3804b17ef796cb061cb3ee743a3d0cd8dee125312a6bb9f464085916c4",
+        "environment_only_sha256": "5b62922c49b2065fe19b7f60a65a8a0fc49c218d85a81716fa9f96a131af0acc"
+      },
+      {
+        "episode_id": "e001",
+        "step_id": 5,
+        "decision_anchor_sha256": "17e17b7786504a202f82a29393ff6db174e3ca6fb44f6786f97cc6b8775964b8",
+        "environment_only_sha256": "5b62922c49b2065fe19b7f60a65a8a0fc49c218d85a81716fa9f96a131af0acc"
+      },
+      {
+        "episode_id": "e002",
+        "step_id": 0,
+        "decision_anchor_sha256": "15b47f5c214178fb3bc627c77863657a54522ea5bd79980ac73dca7082b024c9",
+        "environment_only_sha256": "45e741bcdd615f6347db620fd63dc65c493cd86b24b4016f30502d23a217db93"
+      },
+      {
+        "episode_id": "e002",
+        "step_id": 1,
+        "decision_anchor_sha256": "4fb415d9758ba077abb4a250229e05c067d9ea56dbe98d7ef46e7b56a2a9b78e",
+        "environment_only_sha256": "45e741bcdd615f6347db620fd63dc65c493cd86b24b4016f30502d23a217db93"
+      },
+      {
+        "episode_id": "e002",
+        "step_id": 2,
+        "decision_anchor_sha256": "1dedfff4d740f6ec2e518c86f96a7c0402c9f955852bf00cc253b8e14c0627fc",
+        "environment_only_sha256": "23a1c748a16142a62a16ced8f9634a97227532ab365ace70205b4792ba403185"
+      },
+      {
+        "episode_id": "e002",
+        "step_id": 3,
+        "decision_anchor_sha256": "ff0c6504123fe0d1c86f0fb982781ee28232153892c567a04f2f3d3a2523e6c3",
+        "environment_only_sha256": "23a1c748a16142a62a16ced8f9634a97227532ab365ace70205b4792ba403185"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 0,
+        "decision_anchor_sha256": "6ad5e75c7e7a59ffc52dd8f4857b95d4eda29c4824f48117612b9011b9975b40",
+        "environment_only_sha256": "45e741bcdd615f6347db620fd63dc65c493cd86b24b4016f30502d23a217db93"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 1,
+        "decision_anchor_sha256": "d3fc53463d260a1deb01bb65d4a4228027caab8eb04cbed76ba5cf26c5975501",
+        "environment_only_sha256": "45e741bcdd615f6347db620fd63dc65c493cd86b24b4016f30502d23a217db93"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 2,
+        "decision_anchor_sha256": "b825c3e29c6b7762fd4430aa5f0bb7bef888b7731ec5b1cd8bd9ff89b0be0bcc",
+        "environment_only_sha256": "803fc777b681e6767123d81550f88d9922a8bf4f1b8383836465f94b4acf7ef4"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 3,
+        "decision_anchor_sha256": "5c160e41da260b052d1df5060bad78fdd78b11867bbbb128f7f8ae152d055025",
+        "environment_only_sha256": "803fc777b681e6767123d81550f88d9922a8bf4f1b8383836465f94b4acf7ef4"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 4,
+        "decision_anchor_sha256": "7686dcb866c1253eab32d9db46000b3fd108f55c5c61dc36a2c3e70b90c8ca47",
+        "environment_only_sha256": "cfefb50fc30e8bfd2c5bf727869a9761924d9125073a3922cf1b766ff407fc3b"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 5,
+        "decision_anchor_sha256": "6cf7f70609582438d5dbd1df90afdd42bb862d132155d42bde67bb16b4f0d6d9",
+        "environment_only_sha256": "cfefb50fc30e8bfd2c5bf727869a9761924d9125073a3922cf1b766ff407fc3b"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 6,
+        "decision_anchor_sha256": "210bfc72a56ba2c22d6ed65dbdef720f565d4e44e6dd931e544e28b8140ddbe1",
+        "environment_only_sha256": "cfefb50fc30e8bfd2c5bf727869a9761924d9125073a3922cf1b766ff407fc3b"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 7,
+        "decision_anchor_sha256": "d7b6b353d125dfbac09e05f2593a4ce1041e421133330de6275e9b31e2dcdcc7",
+        "environment_only_sha256": "72a772578b984fba2ac1e4d7a2d398b8377d71f574ab9d5ccbdd80f3daec54ef"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 8,
+        "decision_anchor_sha256": "c0781bb290064417d7ec28c736947b82fed4c741f9b17780e01760e073cec7b7",
+        "environment_only_sha256": "72a772578b984fba2ac1e4d7a2d398b8377d71f574ab9d5ccbdd80f3daec54ef"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 9,
+        "decision_anchor_sha256": "ae709c3e9b04089b59881701c4ed6f75f36b6b0339ce1a1aec49d01d6b3ea2d0",
+        "environment_only_sha256": "ddb22b6e1f48ff3ac2279b339ac139fc0ae3a69a1e72796506fa9940a44f2e07"
+      },
+      {
+        "episode_id": "e003",
+        "step_id": 10,
+        "decision_anchor_sha256": "4503ac45aae20e21a59f53982e6aadc00fee11e94f37a6ee0cacf0ca9bfb92d8",
+        "environment_only_sha256": "ddb22b6e1f48ff3ac2279b339ac139fc0ae3a69a1e72796506fa9940a44f2e07"
+      }
+    ]
+  },
+  "strict": {
+    "group_count": 18,
+    "size_distribution": {
+      "1": 18
+    },
+    "singleton_groups": 18,
+    "cross_episode_same_action_groups": 0,
+    "cross_episode_different_action_groups": 0,
+    "cross_episode": {
+      "groups": 0,
+      "decisions": 0,
+      "tokens": 0,
+      "decision_coverage": 0.0,
+      "token_coverage": 0.0
+    },
+    "effective": {
+      "groups": 0,
+      "decisions": 0,
+      "tokens": 0,
+      "decision_coverage": 0.0,
+      "token_coverage": 0.0
+    },
+    "effective_group_fraction_all": 0.0,
+    "effective_group_fraction_cross_episode": 0.0,
+    "groups": [
+      {
+        "anchor": "076f6e3804b17ef796cb061cb3ee743a3d0cd8dee125312a6bb9f464085916c4",
+        "members": [
+          12
+        ],
+        "decisions": [
+          {
+            "episode_id": "e001",
+            "step_id": 4
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e001"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 2
+      },
+      {
+        "anchor": "17e17b7786504a202f82a29393ff6db174e3ca6fb44f6786f97cc6b8775964b8",
+        "members": [
+          13
+        ],
+        "decisions": [
+          {
+            "episode_id": "e001",
+            "step_id": 5
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e001"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 3
+      },
+      {
+        "anchor": "1dedfff4d740f6ec2e518c86f96a7c0402c9f955852bf00cc253b8e14c0627fc",
+        "members": [
+          16
+        ],
+        "decisions": [
+          {
+            "episode_id": "e002",
+            "step_id": 2
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e002"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 2
+      },
+      {
+        "anchor": "210bfc72a56ba2c22d6ed65dbdef720f565d4e44e6dd931e544e28b8140ddbe1",
+        "members": [
+          24
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 6
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "56a87df7059f8a3aff03dbca2f8558739a38500b9230fe8f1539c3f8bcafdbed": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 382
+      },
+      {
+        "anchor": "4503ac45aae20e21a59f53982e6aadc00fee11e94f37a6ee0cacf0ca9bfb92d8",
+        "members": [
+          28
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 10
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 3
+      },
+      {
+        "anchor": "5c160e41da260b052d1df5060bad78fdd78b11867bbbb128f7f8ae152d055025",
+        "members": [
+          21
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 3
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "951bf56b4055512138389673f1add7a3e20780796ee94620af2a11b0948b256d": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 393
+      },
+      {
+        "anchor": "62c50133565aa247cb889daf442fbfa5ab2ba7b56a699233a2cad92d2abb0312",
+        "members": [
+          10
+        ],
+        "decisions": [
+          {
+            "episode_id": "e001",
+            "step_id": 2
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e001"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "c175c01c70e9e07247bcde70c3c14a36d2640e2b51bd93b9b7b6919441c6d2cf": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 12
+      },
+      {
+        "anchor": "645917d604493cf378f2c761fa3eb376b226cbd3480f01c36e7c42d1b3e92168",
+        "members": [
+          11
+        ],
+        "decisions": [
+          {
+            "episode_id": "e001",
+            "step_id": 3
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e001"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "df54bebdf12dd1baa4798bc4e93653eda9eab1941cb07c7945069f2043a3720d": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 171
+      },
+      {
+        "anchor": "6cf7f70609582438d5dbd1df90afdd42bb862d132155d42bde67bb16b4f0d6d9",
+        "members": [
+          23
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 5
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "2e305161137c2df9c54670d55c9cc4a7b7c3e991e9440c778a24784b5761dba7": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 392
+      },
+      {
+        "anchor": "7686dcb866c1253eab32d9db46000b3fd108f55c5c61dc36a2c3e70b90c8ca47",
+        "members": [
+          22
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 4
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 2
+      },
+      {
+        "anchor": "99e279c301cdf0b57019a030cfc457ad4a589f85b367dd84dc1c9d47eb1c049f",
+        "members": [
+          7
+        ],
+        "decisions": [
+          {
+            "episode_id": "e000",
+            "step_id": 7
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e000"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 3
+      },
+      {
+        "anchor": "ae709c3e9b04089b59881701c4ed6f75f36b6b0339ce1a1aec49d01d6b3ea2d0",
+        "members": [
+          27
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 9
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 2
+      },
+      {
+        "anchor": "b825c3e29c6b7762fd4430aa5f0bb7bef888b7731ec5b1cd8bd9ff89b0be0bcc",
+        "members": [
+          20
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 2
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 2
+      },
+      {
+        "anchor": "c0781bb290064417d7ec28c736947b82fed4c741f9b17780e01760e073cec7b7",
+        "members": [
+          26
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 8
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "5814e389534b326f8425efbba6b67e5674d6713a23d0229af4df6612adab530c": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 399
+      },
+      {
+        "anchor": "c8c122ae98b72b4b60020a82bf73b769ea291591b3047bd297b8f1d671ac27ca",
+        "members": [
+          6
+        ],
+        "decisions": [
+          {
+            "episode_id": "e000",
+            "step_id": 6
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e000"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 2
+      },
+      {
+        "anchor": "d7b6b353d125dfbac09e05f2593a4ce1041e421133330de6275e9b31e2dcdcc7",
+        "members": [
+          25
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 7
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "e60d2b28cfc033e8cc3802eaf3bbe9bb2612f3ab46cd8bedf83b2eadba47e20e": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 2
+      },
+      {
+        "anchor": "e4e1376f70b34a3870b7bed1bfd8a8c2c1c9e28553dd90e8e9025f6601fbf7be",
+        "members": [
+          5
+        ],
+        "decisions": [
+          {
+            "episode_id": "e000",
+            "step_id": 5
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e000"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "a5cad5287b8bed27e12e4ffe95ba7ec393fffb87f89a7bf235ea2c181a98ffd3": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 157
+      },
+      {
+        "anchor": "ff0c6504123fe0d1c86f0fb982781ee28232153892c567a04f2f3d3a2523e6c3",
+        "members": [
+          17
+        ],
+        "decisions": [
+          {
+            "episode_id": "e002",
+            "step_id": 3
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e002"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 3
+      }
+    ]
+  },
+  "A_E": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "A_S": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "combined": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "B_minus_A": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "statistics": {
+    "A_E": {
+      "decisions": 29,
+      "tokens": 3385,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "nonzero_decisions": 0,
+      "nonzero_tokens": 0,
+      "sum": 0.0,
+      "absolute_sum": 0.0
+    },
+    "A_S": {
+      "decisions": 29,
+      "tokens": 3385,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "nonzero_decisions": 0,
+      "nonzero_tokens": 0,
+      "sum": 0.0,
+      "absolute_sum": 0.0
+    },
+    "combined": {
+      "decisions": 29,
+      "tokens": 3385,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "nonzero_decisions": 0,
+      "nonzero_tokens": 0,
+      "sum": 0.0,
+      "absolute_sum": 0.0
+    },
+    "B_minus_A": {
+      "decisions": 29,
+      "tokens": 3385,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "nonzero_decisions": 0,
+      "nonzero_tokens": 0,
+      "sum": 0.0,
+      "absolute_sum": 0.0
+    }
+  },
+  "reweighting": {
+    "first_action": {
+      "decisions": 4,
+      "tokens": 48,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "nonzero_decisions": 0,
+      "nonzero_tokens": 0,
+      "sum": 0.0,
+      "absolute_sum": 0.0
+    },
+    "later_actions": {
+      "decisions": 25,
+      "tokens": 3337,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "nonzero_decisions": 0,
+      "nonzero_tokens": 0,
+      "sum": 0.0,
+      "absolute_sum": 0.0
+    },
+    "first_action_identical_input_action_old_probability_groups": [
+      {
+        "members": [
+          14,
+          18
+        ],
+        "size": 2,
+        "additional_advantage_sum": 0.0,
+        "equal_condition_action_behavior_probability": true,
+        "extra_CISPO_gradient_cancels_in_exact_arithmetic": true
+      },
+      {
+        "members": [
+          0,
+          8
+        ],
+        "size": 2,
+        "additional_advantage_sum": 0.0,
+        "equal_condition_action_behavior_probability": true,
+        "extra_CISPO_gradient_cancels_in_exact_arithmetic": true
+      }
+    ],
+    "actual_gradient_recomputed_on_historical_batch": false
+  },
+  "fallback_exact": true,
+  "noninitial_fallback_exact": true,
+  "same_episode_only_groups_zero": true
+}

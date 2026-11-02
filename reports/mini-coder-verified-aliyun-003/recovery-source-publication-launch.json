@@ -1,0 +1,12 @@
+{
+  "epoch": 1793253001.0585852,
+  "pid": 49382,
+  "sources": {
+    "training/aliyun_resume_preparation.py": "95805da4e1144a582b545b6ddc5fab04f4ebf2de5ef13e2f5a7ad4478078c1dc",
+    "training/test_aliyun_resume_preparation.py": "b94c846d10879d2e8eedf22c818522d45a63c00f6efce9dd03a7b613e2872be6",
+    "training/aliyun_recovery_publish.py": "c61f276a086c2b63b4ef61fac16bbd427b7b95517b2b2955091bcd1581e38ece"
+  },
+  "waits_for_original_report_publisher": true,
+  "training_steps": 0,
+  "cloud_actions": 0
+}

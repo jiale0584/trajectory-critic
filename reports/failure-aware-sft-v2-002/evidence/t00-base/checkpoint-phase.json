@@ -1,0 +1,24 @@
+{
+  "exit_status": "Submitted",
+  "api_calls": 7,
+  "cost_usd": 0.0,
+  "message_count": 16,
+  "restore_seconds": null,
+  "agent_seconds": 45.316327121,
+  "model_seconds": 15.815807499999993,
+  "tool_seconds": 28.833226587000006,
+  "checkpoint_seconds": 0.0,
+  "failure_stage": null,
+  "termination_kind": "completed",
+  "termination_reason": "Submitted",
+  "artifact_provenance": {
+    "status": "completed",
+    "source": "live_repository_after_agent_exit",
+    "path": "/logs/agent/model.patch",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "truncated": false
+  },
+  "request_budget": null,
+  "patch_export_seconds": 0.13048620894551277
+}

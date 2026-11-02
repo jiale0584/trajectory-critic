@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "manifest_sha256": "f659bfb11ae543c59ffb1f136e619fabcf52452706372b4dd09676c39ac6bfd3",
+  "tests_used_restored": 1,
+  "no_duplicate_test_after_restore": true,
+  "messages_preserved": true,
+  "source_restored": true,
+  "additional_probe_calls": 2,
+  "additional_probe_seconds": 0.11479133181273937,
+  "base_commit": "f6bea1128803a0231940b596b753e42a4c2a50da"
+}

@@ -1,0 +1,10 @@
+{
+ "task": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+ "patch": "jobs/tc-failure-aware-sft-v2-002-t03-base/instance_qutebrowser__qutebrowse__KRU9mfB/agent/model.patch",
+ "apply_rc": 0,
+ "pre_apply_status": "HEAD is now at 21b20116f Go back to a normal setup.py\n",
+ "normalize_rc": 0,
+ "normalize_out": "HEAD is now at 21b20116f Go back to a normal setup.py\n",
+ "apply_out": "Checking patch qutebrowser/completion/models/filepathcategory.py...\nChecking patch qutebrowser/qutebrowser/config/configdata.yml...\nApplied patch qutebrowser/completion/models/filepathcategory.py cleanly.\nApplied patch qutebrowser/qutebrowser/config/configdata.yml cleanly.\n",
+ "post_apply_diffstat": "---\n2\n"
+}

@@ -1,0 +1,3 @@
+-r requirements-verified-local.txt
+harbor==0.24.0
+e2b==2.31.0

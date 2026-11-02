@@ -1,0 +1,67 @@
+{
+  "epoch": 1792955389.7186956,
+  "reason": "all four final model shards match frozen SHA256",
+  "removed_only_download_fragments": [
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/model-00001-of-00004.safetensors.ranged-incomplete",
+      "logical_bytes": 4877660776,
+      "allocated_bytes": 2273316864
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/model-00001-of-00004.safetensors.ranged-head-incomplete",
+      "logical_bytes": 4877660776,
+      "allocated_bytes": 3800043520
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/.cache/huggingface/download/IO4xwqmZYzFmxznkwkiNSBwO1H0=.0b6f069918b07c064cbba8ae4f00f529aa9bbf84b7cdfcb7fc2694a40f6aa8ef.incomplete",
+      "logical_bytes": 1163919360,
+      "allocated_bytes": 1163919360
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/model-00002-of-00004.safetensors.ranged-incomplete",
+      "logical_bytes": 4932751008,
+      "allocated_bytes": 134152192
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/model-00002-of-00004.safetensors.ranged-head-incomplete",
+      "logical_bytes": 4932751008,
+      "allocated_bytes": 134152192
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/.cache/huggingface/download/t9msAuTjAZjuQnmzGOwTjiptvIU=.c3d46733e7aa054ea7b063fbccd0a5a08446e7bd1814bef26936c5aa1331da62.incomplete",
+      "logical_bytes": 73400320,
+      "allocated_bytes": 73400320
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/model-00003-of-00004.safetensors.ranged-incomplete",
+      "logical_bytes": 4330865200,
+      "allocated_bytes": 1073676288
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/model-00003-of-00004.safetensors.ranged-head-incomplete",
+      "logical_bytes": 4330865200,
+      "allocated_bytes": 1073676288
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/.cache/huggingface/download/DaGOU-KRMVrY0aYktrsE34tL0Bs=.9fe45dacee087385b3d2d6dd27a7413a8a56d95f145772facc148fa86fc73446.incomplete",
+      "logical_bytes": 608174080,
+      "allocated_bytes": 608174080
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/model-00004-of-00004.safetensors.ranged-incomplete",
+      "logical_bytes": 1089994880,
+      "allocated_bytes": 1073676288
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/model-00004-of-00004.safetensors.ranged-head-incomplete",
+      "logical_bytes": 1089994880,
+      "allocated_bytes": 1073676288
+    },
+    {
+      "path": "/workspace/models/Qwen2.5-Coder-7B-Instruct/.cache/huggingface/download/-dFtyT7kcgbTHt1cy9JKqruJCR4=.5aa6e5cbe642377fd441fb4e60e83cca96b2bcd9820e245b9ea06d94653f17f2.incomplete",
+      "logical_bytes": 629145600,
+      "allocated_bytes": 629145600
+    }
+  ],
+  "research_evidence_deleted": false
+}

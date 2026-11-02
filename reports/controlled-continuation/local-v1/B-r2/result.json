@@ -1,0 +1,25 @@
+{
+  "id": "B-r2",
+  "state_id": "fixture",
+  "action_id": "B",
+  "repeat": 2,
+  "status": "scored",
+  "reward": 0,
+  "synthetic": true,
+  "real_model_api_calls": 0,
+  "deterministic_suffix_queries": 2,
+  "checkpoint_fingerprint": "fe75a74f84097108ac10219b9ff01a2f01c25d58ab1379b85a500daa6ea4c455",
+  "prefix_hash": "81af8542cf852315bb1c24956f10a54f958a6b0152d11f18cd31729f5cdbc2cb",
+  "initial_repository": "82a0b07520a8fdeca0b96dfeefc41c39c649799b732092e7cb49f299c6a5aa0f",
+  "budget": {
+    "decision_slots": 3,
+    "model_calls": 2,
+    "tool_calls": 3,
+    "wall_seconds": 15,
+    "tool_timeout": 3,
+    "context_tokens": 65536,
+    "output_tokens": 4096
+  },
+  "evaluation_sha256": "0a1c740eda11afccfa11204cf052ef0c02d7ef6a2000b7ad336c9181523597a3",
+  "executable_hash": "d7179d3128de0ba06f39eee4f95bb76b330bfa97823cb9c7ffbbe7ba0af4746b"
+}

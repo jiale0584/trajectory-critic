@@ -1,0 +1,11 @@
+{
+  "pid": 51746,
+  "epoch": 1793254459.3502479,
+  "sources": {
+    "training/aliyun_verified_backend.py": "4202f2f35a6fe5dfec8a47520b7dac1ad615a94c2aaf0247bd26e20e1e0f561f",
+    "training/aliyun_preparation_support.py": "aadab48b1ea1b8021c1d65a4144e8a8a46b2e52555318be341fd781b96ef9d5d",
+    "training/test_aliyun_environment_dependencies.py": "d76aa55a1a967f1f20e9d0d86d2092810465574ad1bb03c36513dbf9a25c4958"
+  },
+  "cloud_actions": 0,
+  "waits_for_existing_publishers": true
+}

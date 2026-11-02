@@ -1,0 +1,10 @@
+{
+  "archive": "/workspace/project2-unrepaired-controlled-002.tar.gz",
+  "bytes": 11075623,
+  "sha256": "128c5325c8d414119d685a75516533b45721494b828ef8b7c96294ca5995d0e5",
+  "gzip_crc_verified": true,
+  "remote_persistent_disk_saved": true,
+  "returncode": 0,
+  "finished_epoch": 1793096931.2428882,
+  "source_checkpoint_manifest_sha256": "51cc6f0ee8de6614a6ae73bc0b6729535c23b8e0e405e171291c91f6a6e1b3b0"
+}

@@ -1,0 +1,57 @@
+{
+  "episode_id": "e002",
+  "task_id": "first_index",
+  "decisions": 4,
+  "dispatches": 4,
+  "tools": [
+    "read_file",
+    "write_file",
+    "run_tests",
+    "finish"
+  ],
+  "termination": "actor_finish",
+  "final_environment": {
+    "executor": "tc-local-file-rpc-v1",
+    "files": {
+      "solution.py": "def first_index(xs, target):\n    left, right = 0, len(xs) - 1\n    while left <= right:\n        mid = (left + right) // 2\n        if xs[mid] == target:\n            if mid == 0 or xs[mid-1] < target:\n                return mid\n            right = mid - 1\n        elif xs[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1"
+    },
+    "files_sha256": {
+      "solution.py": "598841c103187da7aa36d9ab5a1dc897166d521f48bd35a92888c84288cfae05"
+    },
+    "pending_processes": []
+  },
+  "status": "graded",
+  "reward": 1.0,
+  "evidence": {
+    "kind": "pristine_terminal_python_tests",
+    "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+    "code_sha256": "598841c103187da7aa36d9ab5a1dc897166d521f48bd35a92888c84288cfae05",
+    "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+    "timeout_seconds": 3.0,
+    "extraction": "exact file bytes",
+    "child_cpu_seconds": 0.025714999999999995,
+    "returncode": 0,
+    "stdout": "{\"passed\": [true, true, true, true, true, true]}\n",
+    "stderr": "",
+    "test_results": {
+      "passed": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "replayed_files": {
+      "solution.py": "598841c103187da7aa36d9ab5a1dc897166d521f48bd35a92888c84288cfae05"
+    },
+    "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-tfcfal2w",
+    "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-_tns5jux",
+    "independent_directory": true,
+    "pristine_files": [
+      "solution.py"
+    ],
+    "full_test_count": 6
+  }
+}

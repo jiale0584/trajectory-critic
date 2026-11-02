@@ -1,0 +1,32 @@
+{
+  "kind": "classification correction; not a provider invoice",
+  "account_balance_cny": null,
+  "settled_actual_expenditure_cny": null,
+  "incurred_compute_usage_estimates_cny": {
+    "historical_gpu": 8.2675,
+    "historical_migration_cpu": 0.054128307541211444,
+    "user_manual_gpu_window_119_seconds": 0.12561111111111112,
+    "subtotal": 8.447239418652322
+  },
+  "historical_sandbox_upper_bound_cny": 4.32,
+  "risk_reserves_cny": {
+    "historical_relay_and_unobserved": 100,
+    "preparation": 7.2,
+    "registry_and_other": 15
+  },
+  "planned_not_yet_committed_rollout_resources_cny": {
+    "gpu_six_hours_at_3_8": 22.8,
+    "actor_and_verifier_conservative_reserve": 21.6,
+    "subtotal": 44.4
+  },
+  "reported_estimates_and_reserves_total_cny": 179.3672394186523,
+  "currently_committed_resources": "GPU stopped; existing live preparation Sandbox billed by actual lifetime; registry ongoing charges not yet invoiced",
+  "new_actor_rollouts_observed": 0,
+  "reserve_total_is_neither_actual_spend_nor_account_balance": true,
+  "planned_rollouts": 24,
+  "reduce_rollout_count_due_to_reserves": false,
+  "legacy_experiment_budget_cny": 200,
+  "estimated_additional_budget_requested_cny_at_current_quotes": 0,
+  "if_expected_actual_expenditure_exceeds_legacy_budget": "report incremental amount for user decision",
+  "if_balance_insufficient": "notify user to top up; do not buy another GPU"
+}

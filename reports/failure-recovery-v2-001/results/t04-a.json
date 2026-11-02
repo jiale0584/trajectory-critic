@@ -1,0 +1,160 @@
+{
+  "status": "completed",
+  "arm": "A",
+  "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+  "repository": "future-architect__vuls",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t04-a",
+    "harbor_job": "tc-failure-recovery-v2-001-t04-a",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_future-architect__vuls__uTojyN8",
+    "first_resumed_api_call": 1,
+    "final_api_calls": 18,
+    "incremental_calls": 18,
+    "final_cost": 0.00691602,
+    "incremental_cost": 0.00691602,
+    "first_effective_modification": null,
+    "first_nonempty_checkpoint_patch": null,
+    "rollout_reward": 1.0,
+    "regrade_reward": 1.0,
+    "resolved": true,
+    "patch_sha256": "40eda2b3c2be57644bc71fd52af6e110b222dc1d4d8824e5bdcd7a422bd97754",
+    "termination_reason": "Submitted",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 1656,
+      "sha256": "40eda2b3c2be57644bc71fd52af6e110b222dc1d4d8824e5bdcd7a422bd97754",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": null,
+    "timing": {
+      "rollout_wall_seconds": 149.1683065420948,
+      "restore_seconds": null,
+      "agent_seconds": 134.379989434,
+      "model_seconds": 35.314599861000005,
+      "tool_seconds": 98.85609777100001,
+      "patch_export_seconds": 0.07925983401946723,
+      "sandbox_and_harbor_overhead_seconds": 14.70905727407532,
+      "regrade_wall_seconds": 40.74850416695699,
+      "checkpoint_seconds": 0.0,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 149.16740266606212,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 147.499661,
+            "sandbox_create_ready_seconds": 1.821013,
+            "agent_setup_seconds": 0.839932,
+            "agent_execution_seconds": 142.986822,
+            "verifier_seconds": 1.377678,
+            "harbor_unattributed_seconds": 0.4742160000000126,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 40.746930041117594,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 39.006598,
+            "sandbox_create_ready_seconds": 1.236319,
+            "agent_setup_seconds": 3.9e-05,
+            "agent_execution_seconds": 0.560117,
+            "verifier_seconds": 36.905274,
+            "harbor_unattributed_seconds": 0.30484899999999726,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/roots/t04-a/root.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t04-a/instance_future-architect__vuls__uTojyN8/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t04-a-regrade",
+  "prefix_matches": true,
+  "tool_calls": 18,
+  "appended_cost": {
+    "model_usd": 0.00691602,
+    "model_calls": 18,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.012344592696088367,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108728.668919,
+  "finished_at_epoch": 1793108918.588864,
+  "new_process_events": [
+    {
+      "message": 12,
+      "kind": "edit_command"
+    },
+    {
+      "message": 14,
+      "kind": "edit_command"
+    },
+    {
+      "message": 18,
+      "kind": "edit_command"
+    },
+    {
+      "message": 20,
+      "kind": "test_command"
+    },
+    {
+      "message": 24,
+      "kind": "edit_command"
+    },
+    {
+      "message": 28,
+      "kind": "edit_command"
+    },
+    {
+      "message": 30,
+      "kind": "test_command"
+    },
+    {
+      "message": 30,
+      "kind": "edit_command"
+    },
+    {
+      "message": 31,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"OK Ubuntu 20.04 at 2025-04-01 23:59:59: found=true standardEnded=false extendedEnded=false\\nOK Ubuntu 20.04 at 2025-04-02 00:00:00: found=true standardEnded=true extendedEnded=false\\nOK Ubuntu 20.04 at 2030-04-01 23:59:59: found=true standardEnded=true extendedEnded=false\\nOK Ubuntu 20.04 at 2030-04-02 00:00:00: found=true standardEnded=true extendedEnded=true\\nOK Ubuntu 22.04 at 2027-04-01 23:59:59: found=true standardEnded=false extendedEnded=false\\nOK Ubuntu 22.04 at 2027-04-02 00:00:00: found=true standardEnded=true extendedEnded=false\\nOK Ubuntu 22.04 at"
+    },
+    {
+      "message": 32,
+      "kind": "test_command"
+    },
+    {
+      "message": 34,
+      "kind": "test_command"
+    },
+    {
+      "message": 37,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"action was not executed\"\n}"
+    }
+  ]
+}

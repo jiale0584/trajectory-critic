@@ -1,0 +1,28 @@
+{
+  "training_steps": 0,
+  "new_training_samples_collected": 0,
+  "actor_episodes_including_probes": 36,
+  "actor_api_responses": 253,
+  "actual_gpu_generations": 244,
+  "cached_responses_reused": 9,
+  "by_run": {
+    "002": {
+      "actor_episodes": 21,
+      "actor_api_calls": 89,
+      "sandbox_host_wall_seconds": 1893.5175371277146,
+      "sandbox_reference_cny": 0.12307863991330145
+    },
+    "003": {
+      "actor_episodes": 15,
+      "actor_api_calls": 164,
+      "sandbox_host_wall_seconds": 2037.1763609999325,
+      "sandbox_reference_cny": 0.13241646346499564
+    }
+  },
+  "gpu_running_seconds": 5049,
+  "gpu_hourly_quote_cny": 2.15,
+  "gpu_estimate_cny": 3.015375,
+  "sandbox_reference_cny": 0.25549510337829706,
+  "total_reference_cny": 3.2708701033782974,
+  "cost_kind": "observed start/stop and host wall times times quotes; not invoice; includes invalidated 002 diagnostic batch and all probes"
+}

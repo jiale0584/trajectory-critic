@@ -1,0 +1,407 @@
+{
+  "schema": "tc-ab-v2-reviewed-definition-freeze-v1",
+  "status": "definitions frozen; GPU numerics/calibration/learning not yet measured",
+  "protocol_sha256": "6a6836132509e8f28ad5e7e55517e498fd7949cac5ae14f30a1f274b15eb4994",
+  "task_manifest_sha256": "7a8016dcf0c509360f3ec19212fb024131aedbab430880ccd930b9901d5caa7b",
+  "protocol": {
+    "schema": "tc-cispo-gigpo-ab-v2",
+    "task_manifest": "actor/ab_v2_tasks_frozen.json",
+    "base_config": "actor/config-7b.json",
+    "runtime_versions": {
+      "torch": "2.6.0+cu124",
+      "cuda": "12.4",
+      "transformers": "4.48.3",
+      "peft": "0.14.0"
+    },
+    "config_overrides": {
+      "max_context_tokens": 5120
+    },
+    "arms": {
+      "A": "episode",
+      "B": "gigpo"
+    },
+    "seeds": [
+      20261101,
+      20271101,
+      20281101
+    ],
+    "definition_manifest": "reports/7b-ab-v2/definition-freeze.json",
+    "split_task_counts": {
+      "train": 4,
+      "dev": 3,
+      "test": 2
+    },
+    "rounds": 8,
+    "optimizer_steps_per_round": 1,
+    "epochs_per_batch": 1,
+    "budget": {
+      "samples_per_task": 6,
+      "max_steps": 12,
+      "max_new_tokens": 768,
+      "max_episode_generated_tokens": 4096,
+      "episode_timeout_seconds": 600,
+      "tool_timeout_seconds": 8,
+      "max_tool_output_chars": 4000,
+      "max_file_bytes": 1048576
+    },
+    "dev_evaluation_rounds": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "dev_samples_per_task": 4,
+    "test_samples_per_task": 16,
+    "test_checkpoint": "final_round_8_only_no_selection",
+    "training_seed_rule": "seed + round_zero_based * 100000 + canonical_episode_index * 100 + decision_index",
+    "evaluation_seed_rule": "seed + 10000000 + split_offset(dev=0,test=1000000) + canonical_episode_index * 100 + decision_index; fixed across checkpoints and arms",
+    "zero_advantage": "record_skip_consume_batch_advance_round_no_replacement_sampling",
+    "reward": "binary_all_frozen_private_contract_tests_pass_else_zero_infrastructure_null_stops",
+    "gigpo": "actor/gigpo.json",
+    "tool_protocol": "tc-repository-actions-v2.3; single complete function EDIT; all generated tokens retain mask and sampled old probabilities",
+    "numeric_admission": {
+      "max_absolute_logprob_error": 0.1,
+      "comparisons": [
+        "behavior_eval_vs_actual_cached",
+        "current_train_differentiable_vs_actual_cached"
+      ],
+      "nonfinite": "stop_before_update",
+      "basis": "unchanged conservative v1 consistency envelope; not a theorem of gradient safety; log ratio in [-.1,.1] implies weights in [.904837,1.105171] before clipping",
+      "historical_outliers": "diagnostic_only_never_admitted_or_relabelled",
+      "gradient_sensitivity": "fixed two old decisions, unit diagnostic advantage vs forced ratio-one coefficient, gradient L2/relative difference/cosine; no optimizer step, no reward substitution; report not efficacy gate"
+    },
+    "calibration": {
+      "seed": 20261030,
+      "samples_per_task": 8,
+      "episodes": 32,
+      "seed_rule": "calibration_seed + 20000000 + episode_index * 100 + decision_index; disjoint from train/dev/test",
+      "optimizer_steps": 0,
+      "timeout_seconds": 7200,
+      "min_mixed_reward_tasks": 2,
+      "min_semantic_failure_episodes": 1,
+      "max_parse_failure_fraction": 0.2,
+      "max_budget_exhaustion_fraction": 0.25,
+      "require_each_task_real_read_edit_test_episode": true,
+      "noninitial_fork_is_gate": false,
+      "failure_policy": "stop_keep_all_32_no_topup_or_seed_replacement; task/protocol revision requires new version and fresh calibration; never independent test data"
+    },
+    "continuation": {
+      "paired_seed": 20261101,
+      "initial_rounds_per_arm": 2,
+      "min_optimizer_steps_per_arm": 1,
+      "max_projected_compute_hours": 40,
+      "max_projected_compute_cost_cny": 100,
+      "forecast_multiplier": 1.25,
+      "noninitial_fork_is_gate": false,
+      "policy": "same-rental automatic continuation to 8 rounds/all 3 seeds on reliability, effective updates and cost; never require B to outperform A; first two rounds are formal data"
+    },
+    "primary_endpoint": "final independent test macro task pass@1 B-A averaged over three paired seeds",
+    "checkpoint_policy": "common raw initial plus every consumed round; no best-checkpoint selection",
+    "session_timeout_seconds": 21600
+  },
+  "tasks": [
+    {
+      "task_id": "ab2-replace-observable",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "0a3084e3058fd814684b1fc98343ec2e76d13ddc",
+      "upstream_fix": "435774ef8b10c1355bf77483a837945034011754",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-replace-empty",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/strutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix MultiReplace so an empty mapping or empty pair iterable is an identity operation, while nonempty literal/regex replacements retain their semantics. Inspect MultiReplace.sub, its constructor and callback in boltons/strutils.py to understand how replacement state is represented. Public TEST includes an empty case and normal replacement feedback. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "ab2-iso-observable",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "eb659013fbe4f355561fbead2116868366ba6e26",
+      "upstream_fix": "1f37cce42f8d3146342ccbd45492d3b3d9c52698",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-iso-fraction",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/timeutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix isoparse fractional seconds in boltons/timeutils.py: scale fractional digits to microseconds, preserve leading-zero precision, truncate beyond six digits, and preserve whole-second/date fields. Inspect isoparse and the splitting expression it uses. Public TEST includes a fractional-second example. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "ab2-indexed-slice",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "979fa9b613fa8c0a455ae16ea6f2ec91c11ecafe",
+      "upstream_fix": "609cabe932a1ea1423b24568644945abb1b8bb84",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-indexed-dead-slots",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/setutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix IndexedSet slicing after removals. Slice bounds refer to the live apparent sequence, not internal dead slots. Normalize negative bounds with clamping; support None bounds and positive strides. Preserve the historical negative-step convention: slice the reversed live stream using forward bounds (with negative bounds normalized by live length). Keep legal integer access, pop and mutation behavior working. Integer out-of-range/negative-overflow repair is a separate defect and is NOT required by this contract. Inspect IndexedSet.iter_slice, _get_real_index, __getitem__ and iteration in boltons/setutils.py. Public TEST exercises a deletion followed by slicing. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "ab2-addlist-two-copy",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "d45cc414e33aa4e08a73e0993574df4397e2e9db",
+      "upstream_fix": "a1ea1030ed85137e999c0bd9b11d16368d3ab241",
+      "source_cache": "training/artifacts/multifile-source-boltons",
+      "package": "boltons",
+      "editable_paths": [
+        "boltons/dictutils.py",
+        "boltons/urlutils.py"
+      ],
+      "description": "Fix OrderedMultiDict.addlist for one-shot iterators/generators in BOTH boltons/dictutils.py and the vendored implementation in boltons/urlutils.py. Nonempty and empty iterators must behave like lists: preserve existing values, do not introduce keys for empty inputs, and keep getlist/get/keys/iteritems internally consistent. Read both implementations and relevant helpers to understand the representation; preserve list/tuple inputs. Public TEST supplies iterator feedback for each implementation. Do not modify tests.",
+      "split": "train",
+      "repair_family": "boltons-addlist",
+      "difficulty": "harder",
+      "grading_suite": "ab-repairs-v2",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "more-itertools-zero-dev",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": [
+        "more_itertools/more.py",
+        "more_itertools/recipes.py"
+      ],
+      "grading_suite": "independent-boundary-development-v1",
+      "description": "Development task: fix ONLY the zero-size behavior of ichunked(iterable, n) in more_itertools/more.py. For n=0 it must yield no chunks at all and must not consume the source, including for a nonempty source. Preserve positive-size lazy chunks and out-of-order chunk reading. Negative-size validation is outside THIS task's contract. Do not modify tests.",
+      "split": "dev",
+      "repair_family": "more-itertools-ichunked-boundaries",
+      "difficulty": "calibration"
+    },
+    {
+      "task_id": "more-itertools-negative-dev",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": [
+        "more_itertools/more.py",
+        "more_itertools/recipes.py"
+      ],
+      "grading_suite": "independent-boundary-development-v1",
+      "description": "Development task: fix ONLY the negative-size validation of ichunked(iterable, n) in more_itertools/more.py. When iterated with n<0, it must raise ValueError with exactly 'n must be at least 0', for both empty and nonempty inputs. Preserve positive-size lazy chunks and out-of-order chunk reading. Zero-size behavior is outside THIS task's contract. Do not modify tests.",
+      "split": "dev",
+      "repair_family": "more-itertools-ichunked-boundaries",
+      "difficulty": "calibration"
+    },
+    {
+      "task_id": "more-itertools-ichunked-boundaries",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": [
+        "more_itertools/more.py",
+        "more_itertools/recipes.py"
+      ],
+      "description": "Fix ichunked(iterable, n) in more_itertools/more.py to agree with chunked for n=0 and negative n: zero must yield no chunks and must not consume the source, even for a nonempty source; negative n must raise ValueError with 'n must be at least 0'. Preserve positive-size lazy chunks and out-of-order chunk reading. Understand the existing chunked contract and its take helper in more_itertools/recipes.py, and package exports in more_itertools/__init__.py. Do not modify tests.",
+      "split": "dev",
+      "repair_family": "more-itertools-ichunked-boundaries",
+      "difficulty": "calibration"
+    },
+    {
+      "task_id": "ab-interpose-empty",
+      "repository": "https://github.com/pytoolz/toolz",
+      "revision": "55ce42dc3b6f786ed9d4e38633cc5cfe3622a526",
+      "upstream_fix": "d2eba0374a452c2b18fe188b04527e22bda3548c",
+      "source_cache": "training/artifacts/ab-source-toolz",
+      "package": "toolz",
+      "split": "test",
+      "repair_family": "toolz-interpose-empty",
+      "difficulty": "easy",
+      "grading_suite": "ab-repairs-v1",
+      "editable_paths": [
+        "toolz/itertoolz.py"
+      ],
+      "regression_path": "toolz/tests/test_itertoolz.py",
+      "description": "interpose(separator, sequence) must return an empty iterator for empty sequences and preserve lazy interposition for nonempty and one-shot inputs. Inspect toolz/itertoolz.py interpose. Do not modify tests."
+    },
+    {
+      "task_id": "ab-iterable-protocol",
+      "repository": "https://github.com/pytoolz/toolz",
+      "revision": "1aa72df3a75b3584eb26c4456269e9c0afbc043f",
+      "upstream_fix": "5a3b8b14935b9a969c01948d6692b5fcbf51f885",
+      "source_cache": "training/artifacts/ab-source-toolz",
+      "package": "toolz",
+      "split": "test",
+      "repair_family": "toolz-iterable-protocol",
+      "difficulty": "medium",
+      "grading_suite": "ab-repairs-v1",
+      "editable_paths": [
+        "toolz/itertoolz.py"
+      ],
+      "regression_path": "toolz/tests/test_itertoolz.py",
+      "description": "isiterable must implement the actual Python iteration protocol: legacy __getitem__ sequences are iterable, __iter__=None is not iterable, and ordinary noniterables return False. Do not consume elements. Inspect toolz/itertoolz.py isiterable. Do not modify tests."
+    }
+  ],
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "base_files_sha256": {
+      "model-00001-of-00004.safetensors": "0b6f069918b07c064cbba8ae4f00f529aa9bbf84b7cdfcb7fc2694a40f6aa8ef",
+      "model-00002-of-00004.safetensors": "c3d46733e7aa054ea7b063fbccd0a5a08446e7bd1814bef26936c5aa1331da62",
+      "model-00003-of-00004.safetensors": "9fe45dacee087385b3d2d6dd27a7413a8a56d95f145772facc148fa86fc73446",
+      "model-00004-of-00004.safetensors": "5aa6e5cbe642377fd441fb4e60e83cca96b2bcd9820e245b9ea06d94653f17f2"
+    },
+    "metadata_git_blobs": {
+      "config.json": "1a2ea88621f4248fccfb575beaf64c1ea5d9587f",
+      "generation_config.json": "b7849b3dad857bc1e227afd6ca21d1e4cb3f8f82",
+      "model.safetensors.index.json": "6ca5084b88f1a95fef37f1b94c6e87ff69422bb7",
+      "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+      "tokenizer_config.json": "acee076f49bf3c0298e15de0909d1da7b392f0c3",
+      "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+    },
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "max_context_tokens": 5120,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "max_new_tokens": 1024
+    },
+    "learning_rate": 1e-05,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "adam_eps": 1e-08,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "epsilon_low": 1.0,
+    "epsilon_high": 0.2,
+    "logit_chunk_tokens": 16,
+    "cuda_numerical_recipe": "bf16_matmul_fp32_residual_head",
+    "cuda_numerical_controls": {
+      "allow_tf32": false,
+      "allow_bf16_reduced_precision_reduction": false,
+      "torch_version": "2.6.0+cu124",
+      "cuda_version": "12.4"
+    },
+    "bf16_logprob_parity_atol": 0.1,
+    "fp32_logprob_parity_atol": 0.001,
+    "seed": 20261025
+  },
+  "code_sha256": {
+    "__init__.py": "4c9a02280a44e2ffcdf0cd7db9f80e4fc5a12660f77e1f00490cbd3fc073ab09",
+    "ab_archive_audit.py": "86a221baba925a14613a5674c074175ba342e405ee6aff6988f3755179772253",
+    "ab_local_verify.py": "722d273f71aa537541857dede6b1fda9a9ff2a367b9473665c7fbd111c5961c4",
+    "ab_prepare.py": "89b2e5d3284ab7f7425834c5f3783fb804c263d09a8d45f8a2abd4892cd18b2c",
+    "ab_private_harness.py": "b1cf027519c2238c3bbbe56f7731a37e939aafa70ff94d4a6a59b27c2a6e2566",
+    "ab_public_harness.py": "bbaf887fbad60a4558aa68b1a3890d096978880b2cf76947b08660e447c692c7",
+    "ab_report.py": "87155700a13385413eff8d98cc1b00bc97f7a1f0300b0a81f5c3ac07ff4dc78d",
+    "ab_tasks.py": "04af4c14771f6d473d8fe3c442435ec27f40f2695b36c775cad80d4cbb77cf50",
+    "ab_tests.py": "31714bea7ce1ac47a66cb4cbf532c2accc66de411ebd82868e46b243db3e87a8",
+    "ab_train.py": "ff93d62446871408f9662ff96ef71f0f7d2dc373e1335c09a7ac5b170b40da3d",
+    "ab_v2_audit.py": "6adb0b74c7d1590a4aee415fd57ea7a13a3abc734b09fa78a0c58d6ed092f01f",
+    "ab_v2_freeze.py": "7d608d26bb530aa3ac70d7386dbf0377c6bb5cec24295f1f3048bb7c0e1a9693",
+    "ab_v2_local_verify.py": "25e4207223e7c0e353fcccd144b5351c27595739ec3ba06bfc3c907ab620cf8b",
+    "ab_v2_numerics.py": "760ae06ad217a64f33ef0c6e77ace6f7d6c4e729a1dd6db8996c183975a49d37",
+    "ab_v2_private_harness.py": "0228348dbad18c31663d19e94f62400ec5426d26c16384e40142efbbcb7d3541",
+    "ab_v2_public_harness.py": "5e6876dc290b02a194c6edda026cb88417ddab9b7e7623d581146e565f0dbf30",
+    "ab_v2_run.py": "097e73a1c2831452abe401f2e874ef3939afcbb53e5f6250f2902e5933af25b4",
+    "ab_v2_tasks.py": "66aa4341bd4d1cb3ef001f781102e4d3646697764429c1c64df975c6e94e14d8",
+    "ab_v2_tests.py": "517e0af570a4c3dc3c2ebaef8212949cf9f4321389f6d4f825c1b39cdddfca21",
+    "anchors.py": "c1e208f3841f9621af3100766a5a9e717c910ec1a2b0edaa031225dcc5ec723b",
+    "audit_numerics.py": "6d0f71565a3175132e45eca65c1ef35a0f3c1d707faca262d5444ef01c18854d",
+    "checkpoint.py": "92b6d9781efaa81482b7c822641e10365a8f521d75591e576b8adb02cbaec76b",
+    "chroot_seccomp.py": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500",
+    "cispo.py": "cf39c11cd5a9a41cb799e3ba748ca702883fa96fb012f45b6cd89b1a4acba1ff",
+    "gigpo.py": "467db935f9ff21aedddf219e55bc3fe7d8dd58458438582251facfc57da98fd8",
+    "gigpo_scope_tests.py": "05040c7ba5f46cef1d4244cda9dd5120b6c863553c1a9aa93528179761aa1fcc",
+    "gigpo_scopes.py": "54e3069b9bf0fa5c052264d8f0c348816ce2ed9084b25ea2023662c8cf019e46",
+    "gigpo_tests.py": "f2b471dc60490cebc688ccf1eb8f147c603af79bf67b503df6d52561d90d5f10",
+    "gpu_acceptance.py": "96a22c8e0571fa52a73adf0af8050ff6de09f02214ca06dff8b434c1c1befd54",
+    "gpu_report.py": "1a3dc85d0b0b27b93f971ec20ea5c918f94c98bded5117355619fba078d92178",
+    "gradient_compare.py": "d496c6827fc4de40568a46a21d8a8c9e36062c30ecb98a06cf75d5ee7567d08f",
+    "model_identity.py": "58f802aafe5cbfab44cbd26829ad7aaedcc18859b70439c71936e406f48f2184",
+    "multifile.py": "fd8f5a387ea47bd2748518dd2c7f5969ec41968d4945f85e2de791ddefd8cd3a",
+    "multifile_report.py": "a206b1f8eeabee6d44443c7c21f69807e8be6e22d6b69204f28646a13f95f73b",
+    "multistep.py": "1ee3d40a59f07f49d84d4d7d65cbc2d0708514327f5fcb39441043941ef87c32",
+    "multistep_report.py": "145e82838b694b20cb34d4980df19e72b8ccfa7a63f5f945bad136abf7f774bc",
+    "multistep_tests.py": "e5f9692604065ef573a818e648cf33673fa63837f5cad1c59b82570293d9d31d",
+    "pilot_7b.py": "35190f558b242a1b8acd9376b3b85caad466b5740baeded483ce6eea3ac57dfb",
+    "preparation_tests.py": "b6c6edf8f4167ca72be59315818f3d3008d0f222493a770e9bff20280288961b",
+    "protocol_audit.py": "8f879ad1f9d7b27ab4b29bbd94399f21575287d37fd300b5de622a5e9206f9e4",
+    "repo_development_harness.py": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+    "repo_environment.py": "4343c904bb5682b2a5bd3c3c10d33188749d384609ad9bcf09befc94054b182b",
+    "repo_harness.py": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+    "repo_prepare.py": "f1281bf73391c1d7133b6779c81158af7024f8424860f45e7303a5873d5458a5",
+    "repo_public_harness.py": "db798127c0492d092432dccbb8576168123396bbb0e1b39008cd533ba92cb11c",
+    "repo_tests.py": "2d116d1d9724e9b4cfc3c6aaba04657c284ac146293cc7ab0fda10fe6c42f2b2",
+    "report.py": "641daad5c34471a83bc1269605e1b7988ef97a2a9a85e4b69081e1138380d957",
+    "rewards.py": "7a470c65dc8240e056cf12dc367e1427dfc84370f0d0d26b49e8f9e2894b5d3a",
+    "sandbox_probe.py": "3ca1ced3737019870a592dae02bea3f2c2384dcaaa0444f3a643ee9319c84705",
+    "schema.py": "aea4ea09d7c18d718dae718d0d54b4834d9c4dadca03e7d88d44c4f73e98cc89",
+    "smoke.py": "0cb14b8f693fd0ee97d3248950c66b16156638a9e63d992e0e60d907acddaa03",
+    "stress.py": "2353f088fe9eba68579ca9a460ca0feed14c6591cc7ed68025907e838d63b603",
+    "tests.py": "b9ec9b62fb5e926b4b3a8cbe7af062138e4411323cf89a67bd571d3bc78462f8",
+    "train_step.py": "c8681aefde02e14dab78f4efc7713618e0207f9e2c951cf5f41517a0c54e6233",
+    "transport.py": "335ac20b69cdacbf05412e77065aca18c9480e85592734bda4fde5405f76bfe2"
+  },
+  "gigpo": {
+    "version": "tc-gigpo-environment-terminal-v2",
+    "paper": "https://arxiv.org/html/2505.10978v3#S4.E7",
+    "normalization": "mean_centered_F_norm_1_paper_v3_wo_std",
+    "gamma": 1.0,
+    "omega": 1.0,
+    "grouping": "exact_environment_all_occurrences",
+    "initial_exclusion": "none",
+    "local_group_requirements": "same_batch_behavior_task_initial_repository_environment; all_occurrences_including_same_episode; no_action_diversity_gate",
+    "noninitial_diagnostic": "exclude_step_zero_and_environment_equal_to_task_initial",
+    "strict_diagnostic": "full_prompt_environment_budget_policy; never_gate_paper_advantage"
+  },
+  "gpu_requirements_sha256": "8f4ce58786ae4a29eb95ec4516f31988d8fd8640eda21a00d19ae3ea584046ff",
+  "local_contract_evidence_sha256": "6a0f9ac976b30fa687576bf3fe86840ea60cb0bfebc01c5e1adc0ff182d4fc8e",
+  "test_evidence": "reports/7b-ab-v2/local-checks.json",
+  "test_evidence_sha256": "3078148cff9edae6da2729e65e61ae58771785618b3b9a948f1dc0bca3c76edc",
+  "prior_linux_freeze_sha256": "a94dd34e0aa4b26c37779edbbfe4d722305528178a3bc75e8acfc87f108c9a9f",
+  "prior_archive_sha256": "dcb443784646d8dcb4b145573e399a9490109f90c1307419120398c4b29e27c1",
+  "historical_results_modified": false
+}

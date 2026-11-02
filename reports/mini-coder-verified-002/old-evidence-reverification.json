@@ -1,0 +1,15 @@
+{
+  "epoch": 1793209117.104214,
+  "evidence": {
+    "archive_sha256": "9e2d55ed8950f50b6d9768360e3ff53eebba66fb75901a5400bfaf6cc0674234",
+    "members_verified": 2059,
+    "gzip_crc_verified": true
+  },
+  "gpu": {
+    "archive_sha256": "da404e8c07245fb161f983b22af703bc0461fdf0e91035e93f17071439a78bf6",
+    "members_verified": 34,
+    "gzip_crc_verified": true
+  },
+  "completed_records_unchanged": true,
+  "old_results_excluded_from_verified_denominator": true
+}

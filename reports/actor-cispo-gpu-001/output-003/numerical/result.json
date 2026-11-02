@@ -1,0 +1,89 @@
+{
+  "status": "updated",
+  "optimizer_step": true,
+  "valid_tokens": 4,
+  "microbatches": 1,
+  "normalization": "sum_loss_over_all_generated_tokens_in_window",
+  "loss": 0.07087964564561844,
+  "gradient_l2_before_clip": 1.5408848524093628,
+  "parameter_delta_l2": 0.032072590758233765,
+  "parameter_delta_max": 9.99999883788405e-06,
+  "actor_version_before": "f0363391432e694f03f382f4698fa131c78f5b9566a0254000b12cefb953d9f0",
+  "actor_version_after": "3a0ff44333ff5cc1cf39f09074ed7d49fab885cc461b5b268c8935ff4fbb9b5f",
+  "behavior_version": "f0363391432e694f03f382f4698fa131c78f5b9566a0254000b12cefb953d9f0",
+  "behavior_adapter_sha_unchanged": "8e068599bcfcbcd88ec079cab34be2fcb9169ba0810e64fbc43b10ddbba1c89a",
+  "diagnostics": [
+    {
+      "valid_tokens": 4,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999729471776115,
+      "log_ratio_max": 5.7622906751930714e-05,
+      "weight_min": 0.9998642206192017,
+      "weight_max": 1.0000576972961426
+    }
+  ],
+  "stage": "numerical",
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "scope": "artificial-advantage parameter-update acceptance",
+  "pretrained_model": true,
+  "trainable_parameters": 18464768,
+  "behavior_logprob_parity": {
+    "max_absolute_error": 0.0001358366571366787,
+    "tolerance": 0.1,
+    "mean_absolute_error": 5.5867101764306426e-05,
+    "max_ratio_deviation": 0.00013583898544311523,
+    "current_vs_recorded_max_absolute_error": 0.0001358366571366787,
+    "scored_tokens": 4,
+    "compares": "actual sampled cached logprob vs frozen-old teacher force on exact token IDs"
+  },
+  "old_snapshot_parity_after_update": {
+    "max_absolute_error": 0.0001358366571366787,
+    "tolerance": 0.1,
+    "mean_absolute_error": 5.5867101764306426e-05,
+    "max_ratio_deviation": 0.00013583898544311523,
+    "current_vs_recorded_max_absolute_error": 0.016430705785751343,
+    "scored_tokens": 4,
+    "compares": "actual sampled cached logprob vs frozen-old teacher force on exact token IDs"
+  },
+  "first_action_logprobs_before": [
+    -0.2735004425048828,
+    -0.0034961700439453125,
+    -0.0005645751953125,
+    -0.00595855712890625
+  ],
+  "first_action_logprobs_after": [
+    -0.2570686340332031,
+    -0.0034332275390625,
+    -0.00061798095703125,
+    -0.005710601806640625
+  ],
+  "first_action_logprobs_reloaded": [
+    -0.2570686340332031,
+    -0.0034332275390625,
+    -0.00061798095703125,
+    -0.005710601806640625
+  ],
+  "reload_verified": true,
+  "recovery_checks": {
+    "optimizer_state_sha256": "6d3a8ce97c6c2328ce5a39ddd62004533eccaa790209b775ff7d77ed03ce8097",
+    "optimizer_state_exact": true,
+    "rng_state_sha256": "101585d04b919873164583bb2a485748c9e54298e5c98ece1b5b339aac76dd0d",
+    "rng_state_exact": true,
+    "next_rng_draws_exact": true,
+    "cursor_exact": true,
+    "update_index_exact": true,
+    "behavior_version_exact": true
+  },
+  "reload_logprob_max_absolute_error": 0.0,
+  "policy_logprob_max_change": 0.016431808471679688,
+  "actual_sample_count": 1,
+  "reward_counts": null,
+  "nonzero_advantage_steps": 1,
+  "elapsed_seconds": 16.387839711271226,
+  "peak_cuda_allocated_gib": 3.373847484588623,
+  "peak_cuda_reserved_gib": 3.583984375,
+  "gpu_acceptance": true,
+  "environment_reward_rl_update": false,
+  "multistep_agent_rl_verified": false
+}

@@ -1,0 +1,8 @@
+{
+  "status": "skipped_zero_advantage",
+  "optimizer_step": false,
+  "valid_tokens": 2616,
+  "actor_version": "1f929a8d4de9fd8938684bdd3f150afcd2725a91ef846d9f283caa0ea1173b05",
+  "behavior_version": "1f929a8d4de9fd8938684bdd3f150afcd2725a91ef846d9f283caa0ea1173b05",
+  "optimizer_state_unchanged": true
+}

@@ -1,0 +1,145 @@
+{
+  "status": "completed",
+  "arm": "C",
+  "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+  "repository": "element-hq__element-web",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t02-c",
+    "harbor_job": "tc-failure-recovery-v2-001-t02-c",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_element-hq__element-web__HCgwapo",
+    "first_resumed_api_call": 3,
+    "final_api_calls": 22,
+    "incremental_calls": 20,
+    "final_cost": 0.014233787999999997,
+    "incremental_cost": 0.013667471999999996,
+    "first_effective_modification": {
+      "absolute_api_call": 11,
+      "suffix_api_call": 9,
+      "git_status": [
+        "M src/components/views/settings/SetIntegrationManager.tsx",
+        " M src/components/views/settings/tabs/user/GeneralUserSettingsTab.tsx",
+        " M src/components/views/settings/tabs/user/SecurityUserSettingsTab.tsx"
+      ]
+    },
+    "rollout_reward": 1.0,
+    "regrade_reward": 1.0,
+    "resolved": true,
+    "patch_sha256": "a0337c1d4a4dd1d99d0b3d32cc8743b6f9801226be885adf80b1bd082473145e",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 9640,
+      "sha256": "a0337c1d4a4dd1d99d0b3d32cc8743b6f9801226be885adf80b1bd082473145e",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 1.2201114630000003,
+    "timing": {
+      "rollout_wall_seconds": 329.2457174579613,
+      "restore_seconds": 1.2201114630000003,
+      "agent_seconds": 219.015075655,
+      "model_seconds": 79.72576914299998,
+      "tool_seconds": 137.59389650099996,
+      "patch_export_seconds": 0.14656279096379876,
+      "sandbox_and_harbor_overhead_seconds": 108.86396754899746,
+      "regrade_wall_seconds": 64.07894574990496,
+      "checkpoint_seconds": 1.5791821669999955,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 329.2446320420131,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 326.519926,
+            "sandbox_create_ready_seconds": 2.393558,
+            "agent_setup_seconds": 0.719681,
+            "agent_execution_seconds": 230.568876,
+            "verifier_seconds": 85.45932,
+            "harbor_unattributed_seconds": 7.378490999999997,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 64.07727462495677,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 62.329071,
+            "sandbox_create_ready_seconds": 1.787952,
+            "agent_setup_seconds": 4.2e-05,
+            "agent_execution_seconds": 1.58124,
+            "verifier_seconds": 58.719894,
+            "harbor_unattributed_seconds": 0.2399430000000038,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t02-c/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-c/instance_element-hq__element-web__HCgwapo/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-c-regrade",
+  "prefix_matches": true,
+  "tool_calls": 25,
+  "appended_cost": {
+    "model_usd": 0.013667471999999996,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.02556610310851131,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108381.663506,
+  "finished_at_epoch": 1793108774.989318,
+  "new_process_events": [
+    {
+      "message": 6,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"nl: src/components/views/settings/typography/Heading.tsx: No such file or directory\\n\"\n}"
+    },
+    {
+      "message": 20,
+      "kind": "edit_command"
+    },
+    {
+      "message": 23,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 yarn lint:types 2\\u003e\\u00261 | tail -80\\u0027 timed out after 30 seconds\"\n}"
+    },
+    {
+      "message": 24,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 yarn test test/components/views/settings/tabs/user/GeneralUserSettingsTab-test.tsx test/components/views/settings/tabs/user/SecurityUserSettingsTab-test.tsx --runInBand --silent 2\\u003e\\u00261 | tail -160\\u0027 timed out after 30 seconds\"\n}"
+    },
+    {
+      "message": 26,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"409\\n408\\n\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 (yarn lint:types \\u003e /tmp/lint-types.log 2\\u003e\\u00261; echo $? \\u003e /tmp/lint-types.exit) \\u0026 echo $! \\u0026\\u0026 (yarn test test/components/views/settings/tabs/user/GeneralUserSettingsTab-test.tsx test/components/views/settings/tabs/user/SecurityUserSettingsTab-test.tsx --runInBand \\u003e /tmp/settings-tests.log 2\\u003e\\u00261; echo $? \\u003e /tmp/settings-tests.exit) \\u0026 echo $!\\u0027 timed out after 30 seconds\"\n}"
+    },
+    {
+      "message": 41,
+      "kind": "edit_command"
+    }
+  ]
+}

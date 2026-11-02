@@ -1,0 +1,30 @@
+{
+  "epoch": 1793255025.318778,
+  "task": "matplotlib__matplotlib-25122",
+  "archive_sha256": "91f4cbda75a8a3973a2c2400a02939c13ec874ab414055ce0490cd524d80ff8c",
+  "wheels": {
+    "certifi-2025.1.31-py3-none-any.whl": "ca78db4565a652026a4db2bcdf68f2fb589ea80d0be70e03929ed730746b84fe",
+    "numpy-1.23.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "ac987b35df8c2a2eab495ee206658117e9ce867acf3ccb376a19e83070e69418",
+    "oldest_supported_numpy-2023.12.21-py3-none-any.whl": "42002178aef017afd0e34cc9dd27b56005aa619276392a4460a01359969476c2",
+    "packaging-23.1-py3-none-any.whl": "994793af429502c4ea2ebf6bf664629d07c1a9fe974af92966e4b8d2df7edc61",
+    "pybind11-2.13.6-py3-none-any.whl": "237c41e29157b962835d356b370ededd57594a26d5894a795960f0047cb5caf5",
+    "setuptools-68.1.2-py3-none-any.whl": "3d8083eed2d13afc9426f227b24fd1659489ec107c0e86cec2ffdde5c92e790b",
+    "setuptools_scm-7.1.0-py3-none-any.whl": "73988b6d848709e2af142aa48c986ea29592bbcfca5375678064708205253d8e",
+    "tomli-2.2.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl": "6972ca9c9cc9f0acaa56a8ca1ff51e7af152a9f87fb64623e31d5c83700080ee",
+    "typing_extensions-4.12.2-py3-none-any.whl": "04e5ca0351e0f3f85c6853954072df659d0d13fac324d0072316b67d7794700d",
+    "wheel-0.45.1-py3-none-any.whl": "708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248"
+  },
+  "image_existing_versions": {
+    "certifi": "2025.1.31",
+    "numpy": "1.25.2",
+    "pybind11": "2.13.6",
+    "setuptools_scm": "7.1.0",
+    "setuptools": "68.1.2",
+    "wheel": "0.45.1"
+  },
+  "isolated_build_numpy": "1.23.2 (oldest-supported-numpy CPython 3.11 selector)",
+  "runtime_numpy_unchanged": "1.25.2",
+  "reason": "official PEP517 installer was waiting on external PyPI; existing freetype/qhull build caches retained",
+  "official_pip_install_command_changed": false,
+  "new_actor_rollouts": 0
+}

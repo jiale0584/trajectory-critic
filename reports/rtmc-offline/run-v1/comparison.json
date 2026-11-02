@@ -1,0 +1,2772 @@
+{
+  "observable_strict": {
+    "all": {
+      "groups": 5497,
+      "singleton_groups": 5459,
+      "matched_groups": 38,
+      "same_action_repeated_groups": 3,
+      "branch_and_return_groups": 6,
+      "action_mean_difference_groups": 6,
+      "noninitial_branch_and_return_groups": 0,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 0,
+      "all": {
+        "total_decisions": 5599,
+        "total_raw_tokens": 904029,
+        "total_valid_tokens": 874254,
+        "raw": {
+          "decisions": 20,
+          "episodes": 20,
+          "raw_tokens": 1513,
+          "valid_tokens": 1474
+        },
+        "smoothed": {
+          "decisions": 1244,
+          "episodes": 28,
+          "raw_tokens": 252222,
+          "valid_tokens": 244334
+        },
+        "prior_only": {
+          "decisions": 1224,
+          "episodes": 28,
+          "raw_tokens": 250709,
+          "valid_tokens": 242860
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 20,
+          "episodes": 20,
+          "raw_tokens": 1513,
+          "valid_tokens": 1474
+        },
+        "observable_strict_comparison": {
+          "decisions": 20,
+          "episodes": 20,
+          "raw_tokens": 1513,
+          "valid_tokens": 1474
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 4,
+        "sign_disagreements_with_AE": 4,
+        "mean_abs_raw_minus_AS": 0.02490957365744359
+      },
+      "after_step_zero": {
+        "total_decisions": 5458,
+        "total_raw_tokens": 888227,
+        "total_valid_tokens": 858842,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 1224,
+          "episodes": 28,
+          "raw_tokens": 250709,
+          "valid_tokens": 242860
+        },
+        "prior_only": {
+          "decisions": 1224,
+          "episodes": 28,
+          "raw_tokens": 250709,
+          "valid_tokens": 242860
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0242060645401057
+      },
+      "modified_repository": {
+        "total_decisions": 3598,
+        "total_raw_tokens": 582801,
+        "total_valid_tokens": 564296,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 899,
+          "episodes": 28,
+          "raw_tokens": 170704,
+          "valid_tokens": 165488
+        },
+        "prior_only": {
+          "decisions": 899,
+          "episodes": 28,
+          "raw_tokens": 170704,
+          "valid_tokens": 165488
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0015564202334630351
+      }
+    },
+    "A": {
+      "groups": 2843,
+      "singleton_groups": 2823,
+      "matched_groups": 20,
+      "same_action_repeated_groups": 2,
+      "branch_and_return_groups": 3,
+      "action_mean_difference_groups": 3,
+      "noninitial_branch_and_return_groups": 0,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 0,
+      "all": {
+        "total_decisions": 2895,
+        "total_raw_tokens": 469175,
+        "total_valid_tokens": 453623,
+        "raw": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 733,
+          "valid_tokens": 718
+        },
+        "smoothed": {
+          "decisions": 728,
+          "episodes": 16,
+          "raw_tokens": 130370,
+          "valid_tokens": 126235
+        },
+        "prior_only": {
+          "decisions": 718,
+          "episodes": 16,
+          "raw_tokens": 129637,
+          "valid_tokens": 125517
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 733,
+          "valid_tokens": 718
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 733,
+          "valid_tokens": 718
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 2,
+        "sign_disagreements_with_AE": 2,
+        "mean_abs_raw_minus_AS": 0.02585568264520264
+      },
+      "after_step_zero": {
+        "total_decisions": 2823,
+        "total_raw_tokens": 461282,
+        "total_valid_tokens": 445932,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 718,
+          "episodes": 16,
+          "raw_tokens": 129637,
+          "valid_tokens": 125517
+        },
+        "prior_only": {
+          "decisions": 718,
+          "episodes": 16,
+          "raw_tokens": 129637,
+          "valid_tokens": 125517
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.02476096302151324
+      },
+      "modified_repository": {
+        "total_decisions": 1891,
+        "total_raw_tokens": 307531,
+        "total_valid_tokens": 297599,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 554,
+          "episodes": 16,
+          "raw_tokens": 94666,
+          "valid_tokens": 91651
+        },
+        "prior_only": {
+          "decisions": 554,
+          "episodes": 16,
+          "raw_tokens": 94666,
+          "valid_tokens": 91651
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0
+      }
+    },
+    "B": {
+      "groups": 2654,
+      "singleton_groups": 2636,
+      "matched_groups": 18,
+      "same_action_repeated_groups": 1,
+      "branch_and_return_groups": 3,
+      "action_mean_difference_groups": 3,
+      "noninitial_branch_and_return_groups": 0,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 0,
+      "all": {
+        "total_decisions": 2704,
+        "total_raw_tokens": 434854,
+        "total_valid_tokens": 420631,
+        "raw": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 780,
+          "valid_tokens": 756
+        },
+        "smoothed": {
+          "decisions": 516,
+          "episodes": 12,
+          "raw_tokens": 121852,
+          "valid_tokens": 118099
+        },
+        "prior_only": {
+          "decisions": 506,
+          "episodes": 12,
+          "raw_tokens": 121072,
+          "valid_tokens": 117343
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 780,
+          "valid_tokens": 756
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 780,
+          "valid_tokens": 756
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 2,
+        "sign_disagreements_with_AE": 2,
+        "mean_abs_raw_minus_AS": 0.023896635225652742
+      },
+      "after_step_zero": {
+        "total_decisions": 2635,
+        "total_raw_tokens": 426945,
+        "total_valid_tokens": 412910,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 506,
+          "episodes": 12,
+          "raw_tokens": 121072,
+          "valid_tokens": 117343
+        },
+        "prior_only": {
+          "decisions": 506,
+          "episodes": 12,
+          "raw_tokens": 121072,
+          "valid_tokens": 117343
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.023611575578810252
+      },
+      "modified_repository": {
+        "total_decisions": 1707,
+        "total_raw_tokens": 275270,
+        "total_valid_tokens": 266697,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 345,
+          "episodes": 12,
+          "raw_tokens": 76038,
+          "valid_tokens": 73837
+        },
+        "prior_only": {
+          "decisions": 345,
+          "episodes": 12,
+          "raw_tokens": 76038,
+          "valid_tokens": 73837
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0032806092560046865
+      }
+    }
+  },
+  "repository_control": {
+    "all": {
+      "groups": 801,
+      "singleton_groups": 751,
+      "matched_groups": 50,
+      "same_action_repeated_groups": 8,
+      "branch_and_return_groups": 7,
+      "action_mean_difference_groups": 7,
+      "noninitial_branch_and_return_groups": 1,
+      "modified_repository_branch_and_return_groups": 1,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 4678,
+      "all": {
+        "total_decisions": 5599,
+        "total_raw_tokens": 904029,
+        "total_valid_tokens": 874254,
+        "raw": {
+          "decisions": 26,
+          "episodes": 20,
+          "raw_tokens": 2154,
+          "valid_tokens": 2113
+        },
+        "smoothed": {
+          "decisions": 245,
+          "episodes": 28,
+          "raw_tokens": 24865,
+          "valid_tokens": 24270
+        },
+        "prior_only": {
+          "decisions": 219,
+          "episodes": 27,
+          "raw_tokens": 22711,
+          "valid_tokens": 22157
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 26,
+          "episodes": 20,
+          "raw_tokens": 2154,
+          "valid_tokens": 2113
+        },
+        "observable_strict_comparison": {
+          "decisions": 20,
+          "episodes": 20,
+          "raw_tokens": 1513,
+          "valid_tokens": 1474
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 4,
+        "sign_disagreements_with_AE": 4,
+        "mean_abs_raw_minus_AS": 0.009097563666798534
+      },
+      "after_step_zero": {
+        "total_decisions": 5458,
+        "total_raw_tokens": 888227,
+        "total_valid_tokens": 858842,
+        "raw": {
+          "decisions": 6,
+          "episodes": 3,
+          "raw_tokens": 641,
+          "valid_tokens": 639
+        },
+        "smoothed": {
+          "decisions": 225,
+          "episodes": 28,
+          "raw_tokens": 23352,
+          "valid_tokens": 22796
+        },
+        "prior_only": {
+          "decisions": 219,
+          "episodes": 27,
+          "raw_tokens": 22711,
+          "valid_tokens": 22157
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 6,
+          "episodes": 3,
+          "raw_tokens": 641,
+          "valid_tokens": 639
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0018979833926453143
+      },
+      "modified_repository": {
+        "total_decisions": 3598,
+        "total_raw_tokens": 582801,
+        "total_valid_tokens": 564296,
+        "raw": {
+          "decisions": 6,
+          "episodes": 3,
+          "raw_tokens": 641,
+          "valid_tokens": 639
+        },
+        "smoothed": {
+          "decisions": 225,
+          "episodes": 28,
+          "raw_tokens": 23352,
+          "valid_tokens": 22796
+        },
+        "prior_only": {
+          "decisions": 219,
+          "episodes": 27,
+          "raw_tokens": 22711,
+          "valid_tokens": 22157
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 6,
+          "episodes": 3,
+          "raw_tokens": 641,
+          "valid_tokens": 639
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0019047619047619048
+      }
+    },
+    "A": {
+      "groups": 433,
+      "singleton_groups": 407,
+      "matched_groups": 26,
+      "same_action_repeated_groups": 6,
+      "branch_and_return_groups": 3,
+      "action_mean_difference_groups": 3,
+      "noninitial_branch_and_return_groups": 0,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 2404,
+      "all": {
+        "total_decisions": 2895,
+        "total_raw_tokens": 469175,
+        "total_valid_tokens": 453623,
+        "raw": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 733,
+          "valid_tokens": 718
+        },
+        "smoothed": {
+          "decisions": 155,
+          "episodes": 16,
+          "raw_tokens": 14174,
+          "valid_tokens": 13838
+        },
+        "prior_only": {
+          "decisions": 145,
+          "episodes": 16,
+          "raw_tokens": 13441,
+          "valid_tokens": 13120
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 733,
+          "valid_tokens": 718
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 733,
+          "valid_tokens": 718
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 2,
+        "sign_disagreements_with_AE": 2,
+        "mean_abs_raw_minus_AS": 0.009541430921251943
+      },
+      "after_step_zero": {
+        "total_decisions": 2823,
+        "total_raw_tokens": 461282,
+        "total_valid_tokens": 445932,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 145,
+          "episodes": 16,
+          "raw_tokens": 13441,
+          "valid_tokens": 13120
+        },
+        "prior_only": {
+          "decisions": 145,
+          "episodes": 16,
+          "raw_tokens": 13441,
+          "valid_tokens": 13120
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0
+      },
+      "modified_repository": {
+        "total_decisions": 1891,
+        "total_raw_tokens": 307531,
+        "total_valid_tokens": 297599,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 145,
+          "episodes": 16,
+          "raw_tokens": 13441,
+          "valid_tokens": 13120
+        },
+        "prior_only": {
+          "decisions": 145,
+          "episodes": 16,
+          "raw_tokens": 13441,
+          "valid_tokens": 13120
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0
+      }
+    },
+    "B": {
+      "groups": 368,
+      "singleton_groups": 344,
+      "matched_groups": 24,
+      "same_action_repeated_groups": 2,
+      "branch_and_return_groups": 4,
+      "action_mean_difference_groups": 4,
+      "noninitial_branch_and_return_groups": 1,
+      "modified_repository_branch_and_return_groups": 1,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 2274,
+      "all": {
+        "total_decisions": 2704,
+        "total_raw_tokens": 434854,
+        "total_valid_tokens": 420631,
+        "raw": {
+          "decisions": 16,
+          "episodes": 10,
+          "raw_tokens": 1421,
+          "valid_tokens": 1395
+        },
+        "smoothed": {
+          "decisions": 90,
+          "episodes": 12,
+          "raw_tokens": 10691,
+          "valid_tokens": 10432
+        },
+        "prior_only": {
+          "decisions": 74,
+          "episodes": 11,
+          "raw_tokens": 9270,
+          "valid_tokens": 9037
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 16,
+          "episodes": 10,
+          "raw_tokens": 1421,
+          "valid_tokens": 1395
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 780,
+          "valid_tokens": 756
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 2,
+        "sign_disagreements_with_AE": 2,
+        "mean_abs_raw_minus_AS": 0.008602150537634409
+      },
+      "after_step_zero": {
+        "total_decisions": 2635,
+        "total_raw_tokens": 426945,
+        "total_valid_tokens": 412910,
+        "raw": {
+          "decisions": 6,
+          "episodes": 3,
+          "raw_tokens": 641,
+          "valid_tokens": 639
+        },
+        "smoothed": {
+          "decisions": 80,
+          "episodes": 12,
+          "raw_tokens": 9911,
+          "valid_tokens": 9676
+        },
+        "prior_only": {
+          "decisions": 74,
+          "episodes": 11,
+          "raw_tokens": 9270,
+          "valid_tokens": 9037
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 6,
+          "episodes": 3,
+          "raw_tokens": 641,
+          "valid_tokens": 639
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.00404040404040404
+      },
+      "modified_repository": {
+        "total_decisions": 1707,
+        "total_raw_tokens": 275270,
+        "total_valid_tokens": 266697,
+        "raw": {
+          "decisions": 6,
+          "episodes": 3,
+          "raw_tokens": 641,
+          "valid_tokens": 639
+        },
+        "smoothed": {
+          "decisions": 80,
+          "episodes": 12,
+          "raw_tokens": 9911,
+          "valid_tokens": 9676
+        },
+        "prior_only": {
+          "decisions": 74,
+          "episodes": 11,
+          "raw_tokens": 9270,
+          "valid_tokens": 9037
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 6,
+          "episodes": 3,
+          "raw_tokens": 641,
+          "valid_tokens": 639
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0040609137055837565
+      }
+    }
+  },
+  "abstract_pre": {
+    "all": {
+      "groups": 4941,
+      "singleton_groups": 4858,
+      "matched_groups": 83,
+      "same_action_repeated_groups": 22,
+      "branch_and_return_groups": 14,
+      "action_mean_difference_groups": 14,
+      "noninitial_branch_and_return_groups": 8,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 497,
+      "all": {
+        "total_decisions": 5599,
+        "total_raw_tokens": 904029,
+        "total_valid_tokens": 874254,
+        "raw": {
+          "decisions": 40,
+          "episodes": 28,
+          "raw_tokens": 4955,
+          "valid_tokens": 4857
+        },
+        "smoothed": {
+          "decisions": 1137,
+          "episodes": 28,
+          "raw_tokens": 234609,
+          "valid_tokens": 227250
+        },
+        "prior_only": {
+          "decisions": 1097,
+          "episodes": 28,
+          "raw_tokens": 229654,
+          "valid_tokens": 222393
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 40,
+          "episodes": 28,
+          "raw_tokens": 4955,
+          "valid_tokens": 4857
+        },
+        "observable_strict_comparison": {
+          "decisions": 20,
+          "episodes": 20,
+          "raw_tokens": 1513,
+          "valid_tokens": 1474
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 5,
+        "sign_disagreements_with_AE": 5,
+        "mean_abs_raw_minus_AS": 0.024902859921845964
+      },
+      "after_step_zero": {
+        "total_decisions": 5458,
+        "total_raw_tokens": 888227,
+        "total_valid_tokens": 858842,
+        "raw": {
+          "decisions": 20,
+          "episodes": 16,
+          "raw_tokens": 3442,
+          "valid_tokens": 3383
+        },
+        "smoothed": {
+          "decisions": 1117,
+          "episodes": 28,
+          "raw_tokens": 233096,
+          "valid_tokens": 225776
+        },
+        "prior_only": {
+          "decisions": 1097,
+          "episodes": 28,
+          "raw_tokens": 229654,
+          "valid_tokens": 222393
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 20,
+          "episodes": 16,
+          "raw_tokens": 3442,
+          "valid_tokens": 3383
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 1,
+        "sign_disagreements_with_AE": 1,
+        "mean_abs_raw_minus_AS": 0.024133334896971295
+      },
+      "modified_repository": {
+        "total_decisions": 3598,
+        "total_raw_tokens": 582801,
+        "total_valid_tokens": 564296,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 808,
+          "episodes": 28,
+          "raw_tokens": 157491,
+          "valid_tokens": 152675
+        },
+        "prior_only": {
+          "decisions": 808,
+          "episodes": 28,
+          "raw_tokens": 157491,
+          "valid_tokens": 152675
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.001610405698358625
+      }
+    },
+    "A": {
+      "groups": 2586,
+      "singleton_groups": 2539,
+      "matched_groups": 47,
+      "same_action_repeated_groups": 14,
+      "branch_and_return_groups": 9,
+      "action_mean_difference_groups": 9,
+      "noninitial_branch_and_return_groups": 6,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 222,
+      "all": {
+        "total_decisions": 2895,
+        "total_raw_tokens": 469175,
+        "total_valid_tokens": 453623,
+        "raw": {
+          "decisions": 25,
+          "episodes": 16,
+          "raw_tokens": 3257,
+          "valid_tokens": 3195
+        },
+        "smoothed": {
+          "decisions": 661,
+          "episodes": 16,
+          "raw_tokens": 119645,
+          "valid_tokens": 115836
+        },
+        "prior_only": {
+          "decisions": 636,
+          "episodes": 16,
+          "raw_tokens": 116388,
+          "valid_tokens": 112641
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 25,
+          "episodes": 16,
+          "raw_tokens": 3257,
+          "valid_tokens": 3195
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 733,
+          "valid_tokens": 718
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 3,
+        "sign_disagreements_with_AE": 3,
+        "mean_abs_raw_minus_AS": 0.025049797615521757
+      },
+      "after_step_zero": {
+        "total_decisions": 2823,
+        "total_raw_tokens": 461282,
+        "total_valid_tokens": 445932,
+        "raw": {
+          "decisions": 15,
+          "episodes": 11,
+          "raw_tokens": 2524,
+          "valid_tokens": 2477
+        },
+        "smoothed": {
+          "decisions": 651,
+          "episodes": 16,
+          "raw_tokens": 118912,
+          "valid_tokens": 115118
+        },
+        "prior_only": {
+          "decisions": 636,
+          "episodes": 16,
+          "raw_tokens": 116388,
+          "valid_tokens": 112641
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 15,
+          "episodes": 11,
+          "raw_tokens": 2524,
+          "valid_tokens": 2477
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 1,
+        "sign_disagreements_with_AE": 1,
+        "mean_abs_raw_minus_AS": 0.023842119357059082
+      },
+      "modified_repository": {
+        "total_decisions": 1891,
+        "total_raw_tokens": 307531,
+        "total_valid_tokens": 297599,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 496,
+          "episodes": 16,
+          "raw_tokens": 86503,
+          "valid_tokens": 83737
+        },
+        "prior_only": {
+          "decisions": 496,
+          "episodes": 16,
+          "raw_tokens": 86503,
+          "valid_tokens": 83737
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0
+      }
+    },
+    "B": {
+      "groups": 2355,
+      "singleton_groups": 2319,
+      "matched_groups": 36,
+      "same_action_repeated_groups": 8,
+      "branch_and_return_groups": 5,
+      "action_mean_difference_groups": 5,
+      "noninitial_branch_and_return_groups": 2,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 275,
+      "all": {
+        "total_decisions": 2704,
+        "total_raw_tokens": 434854,
+        "total_valid_tokens": 420631,
+        "raw": {
+          "decisions": 15,
+          "episodes": 12,
+          "raw_tokens": 1698,
+          "valid_tokens": 1662
+        },
+        "smoothed": {
+          "decisions": 476,
+          "episodes": 12,
+          "raw_tokens": 114964,
+          "valid_tokens": 111414
+        },
+        "prior_only": {
+          "decisions": 461,
+          "episodes": 12,
+          "raw_tokens": 113266,
+          "valid_tokens": 109752
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 15,
+          "episodes": 12,
+          "raw_tokens": 1698,
+          "valid_tokens": 1662
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 780,
+          "valid_tokens": 756
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 2,
+        "sign_disagreements_with_AE": 2,
+        "mean_abs_raw_minus_AS": 0.024742384552356583
+      },
+      "after_step_zero": {
+        "total_decisions": 2635,
+        "total_raw_tokens": 426945,
+        "total_valid_tokens": 412910,
+        "raw": {
+          "decisions": 5,
+          "episodes": 5,
+          "raw_tokens": 918,
+          "valid_tokens": 906
+        },
+        "smoothed": {
+          "decisions": 466,
+          "episodes": 12,
+          "raw_tokens": 114184,
+          "valid_tokens": 110658
+        },
+        "prior_only": {
+          "decisions": 461,
+          "episodes": 12,
+          "raw_tokens": 113266,
+          "valid_tokens": 109752
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 5,
+          "episodes": 5,
+          "raw_tokens": 918,
+          "valid_tokens": 906
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.02445179081666556
+      },
+      "modified_repository": {
+        "total_decisions": 1707,
+        "total_raw_tokens": 275270,
+        "total_valid_tokens": 266697,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 312,
+          "episodes": 12,
+          "raw_tokens": 70988,
+          "valid_tokens": 68938
+        },
+        "prior_only": {
+          "decisions": 312,
+          "episodes": 12,
+          "raw_tokens": 70988,
+          "valid_tokens": 68938
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0034255599472990776
+      }
+    }
+  },
+  "guarded_pre": {
+    "all": {
+      "groups": 5020,
+      "singleton_groups": 4937,
+      "matched_groups": 83,
+      "same_action_repeated_groups": 22,
+      "branch_and_return_groups": 14,
+      "action_mean_difference_groups": 14,
+      "noninitial_branch_and_return_groups": 8,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 418,
+      "all": {
+        "total_decisions": 5599,
+        "total_raw_tokens": 904029,
+        "total_valid_tokens": 874254,
+        "raw": {
+          "decisions": 40,
+          "episodes": 28,
+          "raw_tokens": 4955,
+          "valid_tokens": 4857
+        },
+        "smoothed": {
+          "decisions": 1167,
+          "episodes": 28,
+          "raw_tokens": 241174,
+          "valid_tokens": 233620
+        },
+        "prior_only": {
+          "decisions": 1127,
+          "episodes": 28,
+          "raw_tokens": 236219,
+          "valid_tokens": 228763
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 40,
+          "episodes": 28,
+          "raw_tokens": 4955,
+          "valid_tokens": 4857
+        },
+        "observable_strict_comparison": {
+          "decisions": 20,
+          "episodes": 20,
+          "raw_tokens": 1513,
+          "valid_tokens": 1474
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 5,
+        "sign_disagreements_with_AE": 5,
+        "mean_abs_raw_minus_AS": 0.024982444344521328
+      },
+      "after_step_zero": {
+        "total_decisions": 5458,
+        "total_raw_tokens": 888227,
+        "total_valid_tokens": 858842,
+        "raw": {
+          "decisions": 20,
+          "episodes": 16,
+          "raw_tokens": 3442,
+          "valid_tokens": 3383
+        },
+        "smoothed": {
+          "decisions": 1147,
+          "episodes": 28,
+          "raw_tokens": 239661,
+          "valid_tokens": 232146
+        },
+        "prior_only": {
+          "decisions": 1127,
+          "episodes": 28,
+          "raw_tokens": 236219,
+          "valid_tokens": 228763
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 20,
+          "episodes": 16,
+          "raw_tokens": 3442,
+          "valid_tokens": 3383
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 1,
+        "sign_disagreements_with_AE": 1,
+        "mean_abs_raw_minus_AS": 0.024226825166235564
+      },
+      "modified_repository": {
+        "total_decisions": 3598,
+        "total_raw_tokens": 582801,
+        "total_valid_tokens": 564296,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 832,
+          "episodes": 28,
+          "raw_tokens": 160571,
+          "valid_tokens": 155664
+        },
+        "prior_only": {
+          "decisions": 832,
+          "episodes": 28,
+          "raw_tokens": 160571,
+          "valid_tokens": 155664
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.001646341463414634
+      }
+    },
+    "A": {
+      "groups": 2627,
+      "singleton_groups": 2580,
+      "matched_groups": 47,
+      "same_action_repeated_groups": 14,
+      "branch_and_return_groups": 9,
+      "action_mean_difference_groups": 9,
+      "noninitial_branch_and_return_groups": 6,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 181,
+      "all": {
+        "total_decisions": 2895,
+        "total_raw_tokens": 469175,
+        "total_valid_tokens": 453623,
+        "raw": {
+          "decisions": 25,
+          "episodes": 16,
+          "raw_tokens": 3257,
+          "valid_tokens": 3195
+        },
+        "smoothed": {
+          "decisions": 684,
+          "episodes": 16,
+          "raw_tokens": 124289,
+          "valid_tokens": 120328
+        },
+        "prior_only": {
+          "decisions": 659,
+          "episodes": 16,
+          "raw_tokens": 121032,
+          "valid_tokens": 117133
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 25,
+          "episodes": 16,
+          "raw_tokens": 3257,
+          "valid_tokens": 3195
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 733,
+          "valid_tokens": 718
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 3,
+        "sign_disagreements_with_AE": 3,
+        "mean_abs_raw_minus_AS": 0.025088412971941507
+      },
+      "after_step_zero": {
+        "total_decisions": 2823,
+        "total_raw_tokens": 461282,
+        "total_valid_tokens": 445932,
+        "raw": {
+          "decisions": 15,
+          "episodes": 11,
+          "raw_tokens": 2524,
+          "valid_tokens": 2477
+        },
+        "smoothed": {
+          "decisions": 674,
+          "episodes": 16,
+          "raw_tokens": 123556,
+          "valid_tokens": 119610
+        },
+        "prior_only": {
+          "decisions": 659,
+          "episodes": 16,
+          "raw_tokens": 121032,
+          "valid_tokens": 117133
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 15,
+          "episodes": 11,
+          "raw_tokens": 2524,
+          "valid_tokens": 2477
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 1,
+        "sign_disagreements_with_AE": 1,
+        "mean_abs_raw_minus_AS": 0.023900483623697562
+      },
+      "modified_repository": {
+        "total_decisions": 1891,
+        "total_raw_tokens": 307531,
+        "total_valid_tokens": 297599,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 515,
+          "episodes": 16,
+          "raw_tokens": 88812,
+          "valid_tokens": 85965
+        },
+        "prior_only": {
+          "decisions": 515,
+          "episodes": 16,
+          "raw_tokens": 88812,
+          "valid_tokens": 85965
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0
+      }
+    },
+    "B": {
+      "groups": 2393,
+      "singleton_groups": 2357,
+      "matched_groups": 36,
+      "same_action_repeated_groups": 8,
+      "branch_and_return_groups": 5,
+      "action_mean_difference_groups": 5,
+      "noninitial_branch_and_return_groups": 2,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 237,
+      "all": {
+        "total_decisions": 2704,
+        "total_raw_tokens": 434854,
+        "total_valid_tokens": 420631,
+        "raw": {
+          "decisions": 15,
+          "episodes": 12,
+          "raw_tokens": 1698,
+          "valid_tokens": 1662
+        },
+        "smoothed": {
+          "decisions": 483,
+          "episodes": 12,
+          "raw_tokens": 116885,
+          "valid_tokens": 113292
+        },
+        "prior_only": {
+          "decisions": 468,
+          "episodes": 12,
+          "raw_tokens": 115187,
+          "valid_tokens": 111630
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 15,
+          "episodes": 12,
+          "raw_tokens": 1698,
+          "valid_tokens": 1662
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 780,
+          "valid_tokens": 756
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 2,
+        "sign_disagreements_with_AE": 2,
+        "mean_abs_raw_minus_AS": 0.024866640942921132
+      },
+      "after_step_zero": {
+        "total_decisions": 2635,
+        "total_raw_tokens": 426945,
+        "total_valid_tokens": 412910,
+        "raw": {
+          "decisions": 5,
+          "episodes": 5,
+          "raw_tokens": 918,
+          "valid_tokens": 906
+        },
+        "smoothed": {
+          "decisions": 473,
+          "episodes": 12,
+          "raw_tokens": 116105,
+          "valid_tokens": 112536
+        },
+        "prior_only": {
+          "decisions": 468,
+          "episodes": 12,
+          "raw_tokens": 115187,
+          "valid_tokens": 111630
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 5,
+          "episodes": 5,
+          "raw_tokens": 918,
+          "valid_tokens": 906
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.02458391293674822
+      },
+      "modified_repository": {
+        "total_decisions": 1707,
+        "total_raw_tokens": 275270,
+        "total_valid_tokens": 266697,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 317,
+          "episodes": 12,
+          "raw_tokens": 71759,
+          "valid_tokens": 69699
+        },
+        "prior_only": {
+          "decisions": 317,
+          "episodes": 12,
+          "raw_tokens": 71759,
+          "valid_tokens": 69699
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0035064935064935067
+      }
+    }
+  },
+  "abstract_effect": {
+    "all": {
+      "groups": 4941,
+      "singleton_groups": 4858,
+      "matched_groups": 83,
+      "same_action_repeated_groups": 22,
+      "branch_and_return_groups": 14,
+      "action_mean_difference_groups": 14,
+      "noninitial_branch_and_return_groups": 8,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 497,
+      "all": {
+        "total_decisions": 5599,
+        "total_raw_tokens": 904029,
+        "total_valid_tokens": 874254,
+        "raw": {
+          "decisions": 40,
+          "episodes": 28,
+          "raw_tokens": 4955,
+          "valid_tokens": 4857
+        },
+        "smoothed": {
+          "decisions": 1137,
+          "episodes": 28,
+          "raw_tokens": 234609,
+          "valid_tokens": 227250
+        },
+        "prior_only": {
+          "decisions": 1097,
+          "episodes": 28,
+          "raw_tokens": 229654,
+          "valid_tokens": 222393
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 40,
+          "episodes": 28,
+          "raw_tokens": 4955,
+          "valid_tokens": 4857
+        },
+        "observable_strict_comparison": {
+          "decisions": 20,
+          "episodes": 20,
+          "raw_tokens": 1513,
+          "valid_tokens": 1474
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 5,
+        "sign_disagreements_with_AE": 5,
+        "mean_abs_raw_minus_AS": 0.024902859921845964
+      },
+      "after_step_zero": {
+        "total_decisions": 5458,
+        "total_raw_tokens": 888227,
+        "total_valid_tokens": 858842,
+        "raw": {
+          "decisions": 20,
+          "episodes": 16,
+          "raw_tokens": 3442,
+          "valid_tokens": 3383
+        },
+        "smoothed": {
+          "decisions": 1117,
+          "episodes": 28,
+          "raw_tokens": 233096,
+          "valid_tokens": 225776
+        },
+        "prior_only": {
+          "decisions": 1097,
+          "episodes": 28,
+          "raw_tokens": 229654,
+          "valid_tokens": 222393
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 20,
+          "episodes": 16,
+          "raw_tokens": 3442,
+          "valid_tokens": 3383
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 1,
+        "sign_disagreements_with_AE": 1,
+        "mean_abs_raw_minus_AS": 0.024133334896971295
+      },
+      "modified_repository": {
+        "total_decisions": 3598,
+        "total_raw_tokens": 582801,
+        "total_valid_tokens": 564296,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 808,
+          "episodes": 28,
+          "raw_tokens": 157491,
+          "valid_tokens": 152675
+        },
+        "prior_only": {
+          "decisions": 808,
+          "episodes": 28,
+          "raw_tokens": 157491,
+          "valid_tokens": 152675
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.001610405698358625
+      }
+    },
+    "A": {
+      "groups": 2586,
+      "singleton_groups": 2539,
+      "matched_groups": 47,
+      "same_action_repeated_groups": 14,
+      "branch_and_return_groups": 9,
+      "action_mean_difference_groups": 9,
+      "noninitial_branch_and_return_groups": 6,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 222,
+      "all": {
+        "total_decisions": 2895,
+        "total_raw_tokens": 469175,
+        "total_valid_tokens": 453623,
+        "raw": {
+          "decisions": 25,
+          "episodes": 16,
+          "raw_tokens": 3257,
+          "valid_tokens": 3195
+        },
+        "smoothed": {
+          "decisions": 661,
+          "episodes": 16,
+          "raw_tokens": 119645,
+          "valid_tokens": 115836
+        },
+        "prior_only": {
+          "decisions": 636,
+          "episodes": 16,
+          "raw_tokens": 116388,
+          "valid_tokens": 112641
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 25,
+          "episodes": 16,
+          "raw_tokens": 3257,
+          "valid_tokens": 3195
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 733,
+          "valid_tokens": 718
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 3,
+        "sign_disagreements_with_AE": 3,
+        "mean_abs_raw_minus_AS": 0.025049797615521757
+      },
+      "after_step_zero": {
+        "total_decisions": 2823,
+        "total_raw_tokens": 461282,
+        "total_valid_tokens": 445932,
+        "raw": {
+          "decisions": 15,
+          "episodes": 11,
+          "raw_tokens": 2524,
+          "valid_tokens": 2477
+        },
+        "smoothed": {
+          "decisions": 651,
+          "episodes": 16,
+          "raw_tokens": 118912,
+          "valid_tokens": 115118
+        },
+        "prior_only": {
+          "decisions": 636,
+          "episodes": 16,
+          "raw_tokens": 116388,
+          "valid_tokens": 112641
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 15,
+          "episodes": 11,
+          "raw_tokens": 2524,
+          "valid_tokens": 2477
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 1,
+        "sign_disagreements_with_AE": 1,
+        "mean_abs_raw_minus_AS": 0.023842119357059082
+      },
+      "modified_repository": {
+        "total_decisions": 1891,
+        "total_raw_tokens": 307531,
+        "total_valid_tokens": 297599,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 496,
+          "episodes": 16,
+          "raw_tokens": 86503,
+          "valid_tokens": 83737
+        },
+        "prior_only": {
+          "decisions": 496,
+          "episodes": 16,
+          "raw_tokens": 86503,
+          "valid_tokens": 83737
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0
+      }
+    },
+    "B": {
+      "groups": 2355,
+      "singleton_groups": 2319,
+      "matched_groups": 36,
+      "same_action_repeated_groups": 8,
+      "branch_and_return_groups": 5,
+      "action_mean_difference_groups": 5,
+      "noninitial_branch_and_return_groups": 2,
+      "modified_repository_branch_and_return_groups": 0,
+      "strict_noninitial_action_comparison_groups": 0,
+      "outcome_only_branch_groups": 0,
+      "repeated_state_decisions": 275,
+      "all": {
+        "total_decisions": 2704,
+        "total_raw_tokens": 434854,
+        "total_valid_tokens": 420631,
+        "raw": {
+          "decisions": 15,
+          "episodes": 12,
+          "raw_tokens": 1698,
+          "valid_tokens": 1662
+        },
+        "smoothed": {
+          "decisions": 476,
+          "episodes": 12,
+          "raw_tokens": 114964,
+          "valid_tokens": 111414
+        },
+        "prior_only": {
+          "decisions": 461,
+          "episodes": 12,
+          "raw_tokens": 113266,
+          "valid_tokens": 109752
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 15,
+          "episodes": 12,
+          "raw_tokens": 1698,
+          "valid_tokens": 1662
+        },
+        "observable_strict_comparison": {
+          "decisions": 10,
+          "episodes": 10,
+          "raw_tokens": 780,
+          "valid_tokens": 756
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 2,
+        "sign_disagreements_with_AE": 2,
+        "mean_abs_raw_minus_AS": 0.024742384552356583
+      },
+      "after_step_zero": {
+        "total_decisions": 2635,
+        "total_raw_tokens": 426945,
+        "total_valid_tokens": 412910,
+        "raw": {
+          "decisions": 5,
+          "episodes": 5,
+          "raw_tokens": 918,
+          "valid_tokens": 906
+        },
+        "smoothed": {
+          "decisions": 466,
+          "episodes": 12,
+          "raw_tokens": 114184,
+          "valid_tokens": 110658
+        },
+        "prior_only": {
+          "decisions": 461,
+          "episodes": 12,
+          "raw_tokens": 113266,
+          "valid_tokens": 109752
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 5,
+          "episodes": 5,
+          "raw_tokens": 918,
+          "valid_tokens": 906
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.02445179081666556
+      },
+      "modified_repository": {
+        "total_decisions": 1707,
+        "total_raw_tokens": 275270,
+        "total_valid_tokens": 266697,
+        "raw": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed": {
+          "decisions": 312,
+          "episodes": 12,
+          "raw_tokens": 70988,
+          "valid_tokens": 68938
+        },
+        "prior_only": {
+          "decisions": 312,
+          "episodes": 12,
+          "raw_tokens": 70988,
+          "valid_tokens": 68938
+        },
+        "prior_sign_flips": 0,
+        "empirical_action_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "observable_strict_comparison": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "additional_observable_strict_vs_GiGPO": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "smoothed_additional_vs_episode": {
+          "decisions": 0,
+          "episodes": 0,
+          "raw_tokens": 0,
+          "valid_tokens": 0
+        },
+        "sign_disagreements_with_AS": 0,
+        "sign_disagreements_with_AE": 0,
+        "mean_abs_raw_minus_AS": 0.0034255599472990776
+      }
+    }
+  }
+}

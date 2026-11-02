@@ -1,0 +1,39 @@
+{
+  "arms": {
+    "A": {
+      "examples": 55,
+      "trajectories": 34,
+      "tasks": 2,
+      "repositories": 2,
+      "supervised_tokens": 16384,
+      "optimizer_steps_planned": 8,
+      "source_examples": {
+        "natural_submitted": 55
+      },
+      "sha256": "eb3c2be1861155635980448e6c686f053891c7d02c47aed7d01311ec762a9e6f"
+    },
+    "B": {
+      "examples": 85,
+      "trajectories": 27,
+      "tasks": 7,
+      "repositories": 5,
+      "supervised_tokens": 16384,
+      "optimizer_steps_planned": 8,
+      "source_examples": {
+        "verified_recovery_B": 25,
+        "natural_submitted": 29,
+        "verified_recovery_C": 31
+      },
+      "sha256": "4a027abb917e6e06ec5799ae82b63d8664b9c00185a1a7b79df43884b15154b8"
+    }
+  },
+  "overlength_rejected": {
+    "verified_recovery_B": 6,
+    "verified_recovery_C": 27
+  },
+  "eligible_examples": {
+    "success": 254,
+    "recovery": 127
+  },
+  "tokenizer_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242"
+}

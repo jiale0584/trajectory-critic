@@ -1,0 +1,184 @@
+{
+  "info": {
+    "model_stats": {
+      "instance_cost": 0.0,
+      "api_calls": 3
+    },
+    "config": {
+      "agent": {
+        "system_template": "Local deterministic acceptance only.",
+        "instance_template": "{{task}}",
+        "step_limit": 3,
+        "cost_limit": 0.0,
+        "wall_time_limit_seconds": 30,
+        "max_consecutive_format_errors": 3,
+        "output_path": "/Users/Apple/Projects/trajectory-critic/reports/test-in-loop/acceptance-v2/timeout/trajectory.json"
+      },
+      "agent_type": "__main__.BudgetAwareAgent",
+      "model_type": "deterministic_local_acceptance_no_api",
+      "environment": {
+        "cwd": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/opencode/tc-til-qrenasj7/timeout",
+        "env": {
+          "PYTHONDONTWRITEBYTECODE": "1"
+        },
+        "timeout": 5
+      },
+      "environment_type": "minisweagent.environments.local.LocalEnvironment"
+    },
+    "mini_version": "2.4.6",
+    "exit_status": "Submitted",
+    "submission": ""
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "Local deterministic acceptance only."
+    },
+    {
+      "role": "user",
+      "content": "Fix calc.add. Use only the configured local fixture; no network."
+    },
+    {
+      "role": "assistant",
+      "content": "Deterministic local acceptance action.\n```bash\n/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'\n```",
+      "extra": {
+        "actions": [
+          {
+            "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'"
+          }
+        ],
+        "cost": 0
+      }
+    },
+    {
+      "role": "user",
+      "content": "<returncode>0</returncode>\n<output>\n<test_in_loop>{\"version\": \"tc-test-in-loop-v1\", \"reason\": \"source_content_changed\", \"tests\": [{\"origin\": \"test_in_loop\", \"command\": \"/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\\\"started\\\",flush=True); time.sleep(3)'\", \"returncode\": -1, \"status\": \"timeout\", \"seconds\": 0.15468475013040006, \"timeout_seconds\": 0.15, \"trigger\": \"source_content_changed\", \"source_fingerprint\": \"151bb23e9107a20e494549e55c422ba5643d6f47ba22682a6a638c8e0b62c0a6\", \"changed_paths\": [\"calc.py\"], \"previous_test\": null, \"output\": \"started\\n\", \"output_sha256\": \"eff64b343dcb2b1dc113648e7089b9ce9f8a7f6c7808a03a2cffb4ad7302f606\", \"output_chars\": 8, \"exception_info\": \"An error occurred while executing the command: Command '/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\\\"started\\\",flush=True); time.sleep(3)'' timed out after 0.15 seconds\", \"remaining\": {\"tests\": 2, \"test_seconds\": 5.8453152498696, \"tool_calls\": 58}, \"command_sha256\": \"72cea232b0c7f70cf80d7ae371ea339277fc60f209aad310f3764aab48907166\", \"command_truncated\": false}], \"recovery\": \"Use this feedback for the next action; inspect/edit before another automatic test. This is not independent grading.\", \"remaining\": {\"tests\": 2, \"test_seconds\": 5.8453152498696, \"tool_calls\": 58}}</test_in_loop></output>",
+      "extra": {
+        "raw_output": "\n<test_in_loop>{\"version\": \"tc-test-in-loop-v1\", \"reason\": \"source_content_changed\", \"tests\": [{\"origin\": \"test_in_loop\", \"command\": \"/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\\\"started\\\",flush=True); time.sleep(3)'\", \"returncode\": -1, \"status\": \"timeout\", \"seconds\": 0.15468475013040006, \"timeout_seconds\": 0.15, \"trigger\": \"source_content_changed\", \"source_fingerprint\": \"151bb23e9107a20e494549e55c422ba5643d6f47ba22682a6a638c8e0b62c0a6\", \"changed_paths\": [\"calc.py\"], \"previous_test\": null, \"output\": \"started\\n\", \"output_sha256\": \"eff64b343dcb2b1dc113648e7089b9ce9f8a7f6c7808a03a2cffb4ad7302f606\", \"output_chars\": 8, \"exception_info\": \"An error occurred while executing the command: Command '/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\\\"started\\\",flush=True); time.sleep(3)'' timed out after 0.15 seconds\", \"remaining\": {\"tests\": 2, \"test_seconds\": 5.8453152498696, \"tool_calls\": 58}, \"command_sha256\": \"72cea232b0c7f70cf80d7ae371ea339277fc60f209aad310f3764aab48907166\", \"command_truncated\": false}], \"recovery\": \"Use this feedback for the next action; inspect/edit before another automatic test. This is not independent grading.\", \"remaining\": {\"tests\": 2, \"test_seconds\": 5.8453152498696, \"tool_calls\": 58}}</test_in_loop>",
+        "returncode": 0,
+        "timestamp": 1793392133.196445,
+        "exception_info": "",
+        "test_in_loop": {
+          "version": "tc-test-in-loop-v1",
+          "reason": "source_content_changed",
+          "tests": [
+            {
+              "origin": "test_in_loop",
+              "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'",
+              "returncode": -1,
+              "status": "timeout",
+              "seconds": 0.15468475013040006,
+              "timeout_seconds": 0.15,
+              "trigger": "source_content_changed",
+              "source_fingerprint": "151bb23e9107a20e494549e55c422ba5643d6f47ba22682a6a638c8e0b62c0a6",
+              "changed_paths": [
+                "calc.py"
+              ],
+              "previous_test": null,
+              "output": "started\n",
+              "output_sha256": "eff64b343dcb2b1dc113648e7089b9ce9f8a7f6c7808a03a2cffb4ad7302f606",
+              "output_chars": 8,
+              "exception_info": "An error occurred while executing the command: Command '/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'' timed out after 0.15 seconds",
+              "remaining": {
+                "tests": 2,
+                "test_seconds": 5.8453152498696,
+                "tool_calls": 58
+              },
+              "command_sha256": "72cea232b0c7f70cf80d7ae371ea339277fc60f209aad310f3764aab48907166",
+              "command_truncated": false
+            }
+          ],
+          "recovery": "Use this feedback for the next action; inspect/edit before another automatic test. This is not independent grading.",
+          "remaining": {
+            "tests": 2,
+            "test_seconds": 5.8453152498696,
+            "tool_calls": 58
+          }
+        }
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Deterministic local acceptance action.\n```bash\ncat calc.py\n```",
+      "extra": {
+        "actions": [
+          {
+            "command": "cat calc.py"
+          }
+        ],
+        "cost": 0
+      }
+    },
+    {
+      "role": "user",
+      "content": "<returncode>0</returncode>\n<output>def add(a, b):\n    return a + b\n</output>",
+      "extra": {
+        "raw_output": "def add(a, b):\n    return a + b\n",
+        "returncode": 0,
+        "timestamp": 1793392133.315642,
+        "exception_info": ""
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Deterministic local acceptance action.\n```bash\necho COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT\n```",
+      "extra": {
+        "actions": [
+          {
+            "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT"
+          }
+        ],
+        "cost": 0
+      }
+    },
+    {
+      "role": "exit",
+      "content": "",
+      "extra": {
+        "exit_status": "Submitted",
+        "submission": ""
+      }
+    }
+  ],
+  "trajectory_format": "mini-swe-agent-1.1",
+  "test_in_loop": {
+    "config": {
+      "enabled": true,
+      "source_globs": [
+        "calc.py"
+      ],
+      "tests": [
+        {
+          "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'",
+          "paths": [
+            "calc.py"
+          ]
+        }
+      ],
+      "max_tests": 3,
+      "max_total_seconds": 6,
+      "timeout_seconds": 0.15,
+      "probe_timeout_seconds": 3,
+      "output_chars": 1200,
+      "tool_limit": 60
+    },
+    "runtime": {
+      "version": "tc-test-in-loop-v1",
+      "config_sha256": "be214bf0869a5addf48b60c944417204ad81f7987592271b3e2cb8697108dd9d",
+      "tests_used": 1,
+      "test_seconds": 0.15468475013040006,
+      "probe_calls": 5,
+      "probe_seconds": 0.26049966597929597,
+      "actor_actions": 3,
+      "tested": [
+        "acd0fb8da0dd9809c4005df1e58463b8f66c506b11973701a558305595bcb17e"
+      ],
+      "last_test": {
+        "source_fingerprint": "151bb23e9107a20e494549e55c422ba5643d6f47ba22682a6a638c8e0b62c0a6",
+        "status": "timeout",
+        "returncode": -1,
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'import time; print(\"started\",flush=True); time.sleep(3)'"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "checkpoint_version": 1,
+  "created_at": "2026-10-31T10:15:31.210771+00:00",
+  "task_id": "local-controlled-fixture",
+  "run_id": "prefix",
+  "step": 1,
+  "checkpoint_reason": "periodic",
+  "repo": {
+    "base_commit": "f6bea1128803a0231940b596b753e42a4c2a50da",
+    "untracked_files": [
+      "calc.py",
+      "test_calc.py"
+    ]
+  },
+  "agent": {
+    "api_calls": 1,
+    "cost_usd": 0.0,
+    "message_count": 4
+  },
+  "files": {
+    "agent_state.json": "53aca10a9a507cb2db6bc2a17b8ba6f9694974fc255bdb81a128736be49646e6",
+    "staged.patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "unstaged.patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "untracked.tar.gz": "3bf2e5bd740116231831848046237a7cf1051f11c48b2fd9c644cca2e28ef6a2",
+    "git_status.txt": "8ac7ee5aa553e93f63f48f0fad46adfadfc2a6a56f5d975e8c3d280dff7f846d"
+  }
+}

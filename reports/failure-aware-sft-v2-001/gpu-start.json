@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-10-27T23:31:10+08:00",
+  "instance_id": "gpu-instance-f7cfb46e",
+  "start_attempts": 1,
+  "before": {
+    "UHostId": "gpu-instance-f7cfb46e",
+    "Name": "host",
+    "State": "Stopped",
+    "Region": "cn-bj2",
+    "Zone": "cn-bj2-03",
+    "CPU": 14,
+    "Memory": 65536,
+    "GPU": 1,
+    "GpuType": "4090",
+    "StartTime": 1793095450
+  },
+  "status": "start_accepted_not_yet_running"
+}

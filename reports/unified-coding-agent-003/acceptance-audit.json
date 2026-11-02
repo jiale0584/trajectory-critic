@@ -1,0 +1,165 @@
+{
+  "environment_acceptance_passed": true,
+  "task_repair_succeeded": false,
+  "ledger_sha256": "7ac35cb1612e2fa29e2850ac7b4948f29b8adaf071a63b5f4623871f3ccf055b",
+  "actual_model_calls": 8,
+  "actual_generated_tokens": 414,
+  "single_token_eos_outputs": 0,
+  "generation_audit": [
+    {
+      "response_id": "chatcmpl-1793190709654152572",
+      "tokens": 10,
+      "command": "ls -la /app",
+      "tool_call_ids": [
+        "call_1793190709653770974_0"
+      ],
+      "raw_argmax_eos_steps": 0,
+      "max_raw_vs_processed_logprob_difference": 0.23965799063444138
+    },
+    {
+      "response_id": "chatcmpl-1793190712383520033",
+      "tokens": 13,
+      "command": "cd /app && ls -la cmd",
+      "tool_call_ids": [
+        "call_1793190712383294197_0"
+      ],
+      "raw_argmax_eos_steps": 0,
+      "max_raw_vs_processed_logprob_difference": 0.878173828125
+    },
+    {
+      "response_id": "chatcmpl-1793190715410778340",
+      "tokens": 15,
+      "command": "cd /app/cmd/scanner && ls -la",
+      "tool_call_ids": [
+        "call_1793190715410552916_0"
+      ],
+      "raw_argmax_eos_steps": 0,
+      "max_raw_vs_processed_logprob_difference": 0.5955515205860138
+    },
+    {
+      "response_id": "chatcmpl-1793190718112165434",
+      "tokens": 13,
+      "command": "cat /app/cmd/scanner/main.go",
+      "tool_call_ids": [
+        "call_1793190718111826055_0"
+      ],
+      "raw_argmax_eos_steps": 0,
+      "max_raw_vs_processed_logprob_difference": 0.15905427932739258
+    },
+    {
+      "response_id": "chatcmpl-1793190721310804006",
+      "tokens": 15,
+      "command": "cd /app/cmd/scanner && cat main.go",
+      "tool_call_ids": [
+        "call_1793190721310510243_0"
+      ],
+      "raw_argmax_eos_steps": 0,
+      "max_raw_vs_processed_logprob_difference": 0.33515632152557373
+    },
+    {
+      "response_id": "chatcmpl-1793190735370449424",
+      "tokens": 322,
+      "command": "cd /app/cmd/scanner && echo 'package main\n\nimport (\n\t\"flag\"\n\t\"fmt\"\n\t\"os\"\n\n\t\"context\"\n\n\t\"github.com/future-architect/vuls/config\"\n\tcommands \"github.com/future-architect/vuls/subcmds\"\n\t\"github.com/google/subcommands\"\n)\n\nfunc main() {\n\tsubcommands.Register(subcommands.HelpCommand(), \"\")\n\tsubcommands.Register(subcommands.FlagsCommand(), \"\")\n\tsubcommands.Register(subcommands.CommandsCommand(), \"\")\n\tsubcommands.Register(&commands.DiscoverCmd{}, \"discover\")\n\tsubcommands.Register(&commands.ScanCmd{}, \"scan\")\n\tsubcommands.Register(&commands.HistoryCmd{}, \"history\")\n\tsubcommands.Register(&commands.ConfigtestCmd{}, \"configtest\")\n\tsubcommands.Register(&commands.SaaSCmd{}, \"saas\")\n\n\tvar v = flag.Bool(\"v\", false, \"Show version\")\n\n\tflag.Parse()\n\n\tif *v {\n\t\tfmt.Printf(\"vuls %s %s\\n\", config.Version, config.Revision)\n\t\tos.Exit(int(subcommands.ExitSuccess))\n\t}\n\n\tctx := context.Background()\n\tos.Exit(int(subcommands.Execute(ctx)))\n}' > main.go",
+      "tool_call_ids": [
+        "call_1793190735370182993_0"
+      ],
+      "raw_argmax_eos_steps": 1,
+      "max_raw_vs_processed_logprob_difference": 1.4459834694862366
+    },
+    {
+      "response_id": "chatcmpl-1793190738625511323",
+      "tokens": 13,
+      "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+      "tool_call_ids": [
+        "call_1793190738625297500_0"
+      ],
+      "raw_argmax_eos_steps": 1,
+      "max_raw_vs_processed_logprob_difference": 0.845162034034729
+    },
+    {
+      "response_id": "chatcmpl-1793190872272747677",
+      "tokens": 13,
+      "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+      "tool_call_ids": [
+        "call_1793190872272458763_0"
+      ],
+      "raw_argmax_eos_steps": 1,
+      "max_raw_vs_processed_logprob_difference": 0.5764687061309814
+    }
+  ],
+  "records": {
+    "root-000": {
+      "reward": 0.0,
+      "termination": "Submitted",
+      "patch_bytes": 369,
+      "patch_sha256": "1721bcb98dc8ecb367381ec496809e119b5f71be2d267b391b74457cc2574ec6",
+      "origin_counts": {
+        "root": 7
+      },
+      "tool_feedback_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "private_test_counts": {
+        "FAILED": 3,
+        "PASSED": 57
+      },
+      "restore_seconds": null,
+      "legacy_trainer_compatible": false
+    },
+    "restore-000": {
+      "reward": 0.0,
+      "termination": "Submitted",
+      "patch_bytes": 369,
+      "patch_sha256": "1721bcb98dc8ecb367381ec496809e119b5f71be2d267b391b74457cc2574ec6",
+      "origin_counts": {
+        "restored_context": 7,
+        "continuation": 1
+      },
+      "tool_feedback_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "private_test_counts": {
+        "FAILED": 3,
+        "PASSED": 57
+      },
+      "restore_seconds": 0.06086872700000079,
+      "legacy_trainer_compatible": false,
+      "restore_checkpoint": {
+        "path": "/Users/Apple/Projects/trajectory-critic/runs/unified-coding-agent-003/harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0007",
+        "manifest_sha256": "c352aa2b65673505a145c79e4e51f33a8907bfa1f5457d46ea9d6f78161302bd",
+        "step": 7,
+        "api_calls": 7,
+        "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+        "base_commit": "fd18df1dd4e4360f8932bc4b894bd8b40d654e7c"
+      },
+      "prefix_and_restored_file_patch_exact": true
+    }
+  },
+  "negative_checks": {
+    "changed_manifest": "restore source checkpoint manifest changed",
+    "missing_checkpoint": "[Errno 2] No such file or directory: '/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-final-negative-w1mioz29/missing-checkpoint/manifest.json'",
+    "changed_source_record": "restore source rollout record changed",
+    "changed_trajectory": "original trajectory changed since record creation",
+    "wrong_tool_mapping": "missing policy/tool mapping",
+    "missing_generation": "generation ledger is incomplete; refusing an RL-admissible export"
+  },
+  "limits": [
+    "Actor did not run a test command; private verifier tests did run.",
+    "Submit returncode=-1 is the existing Agent sentinel, not a shell failure.",
+    "Tool observations retain original merged output, not separate fabricated streams.",
+    "NF4 and legacy BF16 training remain numerically unaligned."
+  ]
+}

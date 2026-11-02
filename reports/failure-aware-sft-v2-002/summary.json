@@ -1,0 +1,1583 @@
+{
+  "parent_commit": "41c435b",
+  "experiment": "failure-aware-sft-v2-002",
+  "protocol": "shared mandatory sole-bash native-schema prefill and complete-JSON wrapper mapping",
+  "evaluation_interpretation": "coding policy under format-constrained execution, not spontaneous native-tool fluency",
+  "training_steps_this_run": 0,
+  "new_trajectories_collected_for_training": 0,
+  "probe_success": true,
+  "probe_end_cutoff_epoch": 1793122879,
+  "arms": {
+    "base": {
+      "frozen_tasks": 4,
+      "valid_independent_scores": 4,
+      "successes": 0,
+      "unknown": 0,
+      "model_calls": 48,
+      "tool_calls": 33,
+      "paired_tool_responses": 33,
+      "executed_bash_calls": 31,
+      "tool_execution_nonzero": 4,
+      "format_errors": 15,
+      "tasks_with_nonempty_patch": 1,
+      "termination_counts": {
+        "Submitted": 2,
+        "RepeatedFormatError": 2
+      },
+      "uncached_bridge_completions": 47,
+      "completed_gpu_generations": 47,
+      "context_budget_rejections": 0,
+      "input_tokens": 126370,
+      "output_tokens": 689,
+      "generation_seconds": 73.16744303703308,
+      "wrapper_mapped_generations": 32,
+      "probe_responses_reused_in_performance": 1
+    },
+    "A": {
+      "frozen_tasks": 4,
+      "valid_independent_scores": 4,
+      "successes": 0,
+      "unknown": 0,
+      "model_calls": 16,
+      "tool_calls": 4,
+      "paired_tool_responses": 4,
+      "executed_bash_calls": 4,
+      "tool_execution_nonzero": 0,
+      "format_errors": 12,
+      "tasks_with_nonempty_patch": 0,
+      "termination_counts": {
+        "RepeatedFormatError": 4
+      },
+      "uncached_bridge_completions": 15,
+      "completed_gpu_generations": 15,
+      "context_budget_rejections": 0,
+      "input_tokens": 30629,
+      "output_tokens": 327,
+      "generation_seconds": 31.67219114303589,
+      "wrapper_mapped_generations": 3,
+      "probe_responses_reused_in_performance": 1
+    },
+    "B": {
+      "frozen_tasks": 4,
+      "valid_independent_scores": 4,
+      "successes": 0,
+      "unknown": 0,
+      "model_calls": 16,
+      "tool_calls": 4,
+      "paired_tool_responses": 4,
+      "executed_bash_calls": 4,
+      "tool_execution_nonzero": 0,
+      "format_errors": 12,
+      "tasks_with_nonempty_patch": 0,
+      "termination_counts": {
+        "RepeatedFormatError": 4
+      },
+      "uncached_bridge_completions": 15,
+      "completed_gpu_generations": 15,
+      "context_budget_rejections": 0,
+      "input_tokens": 30629,
+      "output_tokens": 341,
+      "generation_seconds": 32.55247354507446,
+      "wrapper_mapped_generations": 3,
+      "probe_responses_reused_in_performance": 1
+    }
+  },
+  "per_task": [
+    {
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "arm": "base",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t00-base",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t00-base",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_NodeBB__NodeBB-1ea9481a__bXbgFpP",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 7,
+        "incremental_calls": 7,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 95.1335947078187,
+          "restore_seconds": null,
+          "agent_seconds": 45.316327121,
+          "model_seconds": 15.815807499999993,
+          "tool_seconds": 28.833226587000006,
+          "patch_export_seconds": 0.13048620894551277,
+          "sandbox_and_harbor_overhead_seconds": 49.68678137787319,
+          "regrade_wall_seconds": 40.58947041700594,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 95.13279170799069,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 93.373059,
+                "sandbox_create_ready_seconds": 1.831417,
+                "agent_setup_seconds": 0.868393,
+                "agent_execution_seconds": 54.42346,
+                "verifier_seconds": 30.345304,
+                "harbor_unattributed_seconds": 5.904484999999994,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 40.588194499956444,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 38.855824,
+                "sandbox_create_ready_seconds": 2.053851,
+                "agent_setup_seconds": 6.2e-05,
+                "agent_execution_seconds": 0.249762,
+                "verifier_seconds": 36.288054,
+                "harbor_unattributed_seconds": 0.2640949999999975,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t00-base/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t00-base/instance_NodeBB__NodeBB-1ea9481a__bXbgFpP/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t00-base-regrade",
+      "model_calls": 7,
+      "tool_calls": 6,
+      "paired_tool_responses": 6,
+      "seconds": 135.78799700737,
+      "executed_bash_calls": 5,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 1,
+      "format_errors": 1,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793122979253346682",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        }
+      ]
+    },
+    {
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "arm": "A",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t00-a",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t00-a",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_NodeBB__NodeBB-1ea9481a__FY92c8R",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 4,
+        "incremental_calls": 4,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 60.405894292052835,
+          "restore_seconds": null,
+          "agent_seconds": 10.132593372999999,
+          "model_seconds": 10.096812648000002,
+          "tool_seconds": 0.011012941999998915,
+          "patch_export_seconds": 0.12079837499186397,
+          "sandbox_and_harbor_overhead_seconds": 50.15250254406097,
+          "regrade_wall_seconds": 39.63035970903002,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 60.404706249944866,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 58.830006,
+                "sandbox_create_ready_seconds": 1.944613,
+                "agent_setup_seconds": 0.768752,
+                "agent_execution_seconds": 21.137173,
+                "verifier_seconds": 34.573956,
+                "harbor_unattributed_seconds": 0.40551199999999454,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 39.62917537498288,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 38.06533,
+                "sandbox_create_ready_seconds": 1.807555,
+                "agent_setup_seconds": 4.6e-05,
+                "agent_execution_seconds": 0.244283,
+                "verifier_seconds": 35.719169,
+                "harbor_unattributed_seconds": 0.294277000000001,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t00-a/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t00-a/instance_NodeBB__NodeBB-1ea9481a__FY92c8R/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t00-a-regrade",
+      "model_calls": 4,
+      "tool_calls": 1,
+      "paired_tool_responses": 1,
+      "seconds": 100.03865694999695,
+      "executed_bash_calls": 1,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 0,
+      "format_errors": 3,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123078260789226",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"cd /app && ls -la src/api/v3/topics && cat src/api/v3/topics/createTopic.js\"}}\n</tool_response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123080439926002",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123082675066797",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>"
+        }
+      ]
+    },
+    {
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "arm": "B",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t00-b",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t00-b",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_NodeBB__NodeBB-1ea9481a__3AWroBn",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 4,
+        "incremental_calls": 4,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 58.800084915943444,
+          "restore_seconds": null,
+          "agent_seconds": 9.915142618,
+          "model_seconds": 9.877875446000004,
+          "tool_seconds": 0.011453791999999297,
+          "patch_export_seconds": 0.0726901248563081,
+          "sandbox_and_harbor_overhead_seconds": 48.81225217308713,
+          "regrade_wall_seconds": 40.72988500003703,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 58.79959591594525,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 57.243082,
+                "sandbox_create_ready_seconds": 1.684512,
+                "agent_setup_seconds": 0.730559,
+                "agent_execution_seconds": 20.314386,
+                "verifier_seconds": 34.188399,
+                "harbor_unattributed_seconds": 0.3252260000000078,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 40.72877104207873,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 39.186377,
+                "sandbox_create_ready_seconds": 1.80317,
+                "agent_setup_seconds": 4.8e-05,
+                "agent_execution_seconds": 0.235833,
+                "verifier_seconds": 36.911993,
+                "harbor_unattributed_seconds": 0.23533299999999713,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t00-b/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t00-b/instance_NodeBB__NodeBB-1ea9481a__3AWroBn/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t00-b-regrade",
+      "model_calls": 4,
+      "tool_calls": 1,
+      "paired_tool_responses": 1,
+      "seconds": 99.53109407424927,
+      "executed_bash_calls": 1,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 0,
+      "format_errors": 3,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123177646380024",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"cd /app && ls -la src/api/v3/topics && cat src/api/v3/topics/createTopic.js\"}}\n</tool_response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123179771124989",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123181900356239",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>"
+        }
+      ]
+    },
+    {
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "arm": "base",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t01-base",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t01-base",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_flipt-io__flipt-524f277__XC5muaE",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 10,
+        "incremental_calls": 10,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 160.51559345796704,
+          "restore_seconds": null,
+          "agent_seconds": 22.070949584,
+          "model_seconds": 21.593846002000003,
+          "tool_seconds": 0.43910117000000426,
+          "patch_export_seconds": 0.11094279121607542,
+          "sandbox_and_harbor_overhead_seconds": 138.33370108275096,
+          "regrade_wall_seconds": 133.1356729590334,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 160.51497241598554,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 158.904491,
+                "sandbox_create_ready_seconds": 2.12,
+                "agent_setup_seconds": 0.919204,
+                "agent_execution_seconds": 31.067159,
+                "verifier_seconds": 124.287242,
+                "harbor_unattributed_seconds": 0.5108859999999993,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 133.13464345806278,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 131.602158,
+                "sandbox_create_ready_seconds": 1.951079,
+                "agent_setup_seconds": 5.1e-05,
+                "agent_execution_seconds": 0.465309,
+                "verifier_seconds": 128.791143,
+                "harbor_unattributed_seconds": 0.3945760000000007,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t01-base/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t01-base/instance_flipt-io__flipt-524f277__XC5muaE/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t01-base-regrade",
+      "model_calls": 10,
+      "tool_calls": 8,
+      "paired_tool_responses": 8,
+      "seconds": 293.6487708091736,
+      "executed_bash_calls": 7,
+      "tool_execution_nonzero": 3,
+      "unexecuted_control_responses": 1,
+      "format_errors": 2,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793123842560411787",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793123848502891635",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        }
+      ]
+    },
+    {
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "arm": "A",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t01-a",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t01-a",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_flipt-io__flipt-524f277__PHpv3S9",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 4,
+        "incremental_calls": 4,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 150.66111866594292,
+          "restore_seconds": null,
+          "agent_seconds": 11.547117598000002,
+          "model_seconds": 11.503554369,
+          "tool_seconds": 0.013846889999999945,
+          "patch_export_seconds": 0.1035050000064075,
+          "sandbox_and_harbor_overhead_seconds": 139.01049606793651,
+          "regrade_wall_seconds": 129.51589287514798,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 150.66055137501098,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 149.083934,
+                "sandbox_create_ready_seconds": 2.134553,
+                "agent_setup_seconds": 0.759028,
+                "agent_execution_seconds": 20.554302,
+                "verifier_seconds": 125.085369,
+                "harbor_unattributed_seconds": 0.5506819999999948,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 129.51477262517437,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 127.893341,
+                "sandbox_create_ready_seconds": 1.794731,
+                "agent_setup_seconds": 5.1e-05,
+                "agent_execution_seconds": 0.271373,
+                "verifier_seconds": 125.497854,
+                "harbor_unattributed_seconds": 0.32933200000000795,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t01-a/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t01-a/instance_flipt-io__flipt-524f277__PHpv3S9/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t01-a-regrade",
+      "model_calls": 4,
+      "tool_calls": 1,
+      "paired_tool_responses": 1,
+      "seconds": 280.1749212741852,
+      "executed_bash_calls": 1,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 0,
+      "format_errors": 3,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123278668795101",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"cd /app && ls -la src/rules && cat src/rules/config.yaml\"}}\n</tool_response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123280906668819",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123283242873736",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>"
+        }
+      ]
+    },
+    {
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "arm": "B",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t01-b",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t01-b",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_flipt-io__flipt-524f277__Y2jpLtF",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 4,
+        "incremental_calls": 4,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 148.32819783384912,
+          "restore_seconds": null,
+          "agent_seconds": 11.025537684999998,
+          "model_seconds": 10.990215162999998,
+          "tool_seconds": 0.011046321000000248,
+          "patch_export_seconds": 0.10587058286182582,
+          "sandbox_and_harbor_overhead_seconds": 137.1967895659873,
+          "regrade_wall_seconds": 130.2461657919921,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 148.3276176250074,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 146.795592,
+                "sandbox_create_ready_seconds": 1.915431,
+                "agent_setup_seconds": 0.826399,
+                "agent_execution_seconds": 20.00746,
+                "verifier_seconds": 123.564661,
+                "harbor_unattributed_seconds": 0.4816409999999962,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 130.245017291978,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 128.698567,
+                "sandbox_create_ready_seconds": 1.781758,
+                "agent_setup_seconds": 4.9e-05,
+                "agent_execution_seconds": 0.28073,
+                "verifier_seconds": 126.257711,
+                "harbor_unattributed_seconds": 0.37831900000000473,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t01-b/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t01-b/instance_flipt-io__flipt-524f277__Y2jpLtF/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t01-b-regrade",
+      "model_calls": 4,
+      "tool_calls": 1,
+      "paired_tool_responses": 1,
+      "seconds": 278.5717878341675,
+      "executed_bash_calls": 1,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 0,
+      "format_errors": 3,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123558263903362",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"grep -r 'segment:' /app\"}}\n</tool_response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123560445894433",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793123562766237809",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>"
+        }
+      ]
+    },
+    {
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "arm": "base",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t02-base",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t02-base",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_internetarchive__openli__6KsEDKU",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 13,
+        "incremental_calls": 13,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 56.670609625056386,
+          "restore_seconds": null,
+          "agent_seconds": 32.641177542,
+          "model_seconds": 32.48642369699999,
+          "tool_seconds": 0.08299577999999741,
+          "patch_export_seconds": 0.10676900018006563,
+          "sandbox_and_harbor_overhead_seconds": 23.92266308287632,
+          "regrade_wall_seconds": 13.731791417114437,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 56.66993991704658,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 55.055886,
+                "sandbox_create_ready_seconds": 1.920664,
+                "agent_setup_seconds": 0.712564,
+                "agent_execution_seconds": 42.994834,
+                "verifier_seconds": 8.978197,
+                "harbor_unattributed_seconds": 0.44962700000000666,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 13.730777417076752,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 12.187872,
+                "sandbox_create_ready_seconds": 1.646349,
+                "agent_setup_seconds": 4.9e-05,
+                "agent_execution_seconds": 0.275144,
+                "verifier_seconds": 10.043012,
+                "harbor_unattributed_seconds": 0.2233180000000008,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t02-base/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t02-base/instance_internetarchive__openli__6KsEDKU/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t02-base-regrade",
+      "model_calls": 13,
+      "tool_calls": 7,
+      "paired_tool_responses": 7,
+      "seconds": 70.4050920009613,
+      "executed_bash_calls": 7,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 0,
+      "format_errors": 6,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124186960663523",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124193858920414",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124201408320027",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124206753764605",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124209164913167",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124211676021516",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        }
+      ]
+    },
+    {
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "arm": "A",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t02-a",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t02-a",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_internetarchive__openli__EMdRc5t",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 4,
+        "incremental_calls": 4,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 36.89977620798163,
+          "restore_seconds": null,
+          "agent_seconds": 14.260890544,
+          "model_seconds": 14.216923462,
+          "tool_seconds": 0.010978785000000713,
+          "patch_export_seconds": 0.11037716711871326,
+          "sandbox_and_harbor_overhead_seconds": 22.52850849686292,
+          "regrade_wall_seconds": 14.687919582938775,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 36.89921274990775,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 35.275892,
+                "sandbox_create_ready_seconds": 1.677969,
+                "agent_setup_seconds": 0.645124,
+                "agent_execution_seconds": 24.002807,
+                "verifier_seconds": 8.53931,
+                "harbor_unattributed_seconds": 0.4106819999999942,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 14.686889207921922,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 13.108945,
+                "sandbox_create_ready_seconds": 1.790488,
+                "agent_setup_seconds": 4.5e-05,
+                "agent_execution_seconds": 0.356071,
+                "verifier_seconds": 10.68141,
+                "harbor_unattributed_seconds": 0.2809310000000007,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t02-a/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t02-a/instance_internetarchive__openli__EMdRc5t/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t02-a-regrade",
+      "model_calls": 4,
+      "tool_calls": 1,
+      "paired_tool_responses": 1,
+      "seconds": 51.59009003639221,
+      "executed_bash_calls": 1,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 0,
+      "format_errors": 3,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124257436589116",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"grep -E 'class List|class ListChangeset|def get_owner|def get_cover|def get_tags|def add_seed|def remove"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124260177247209",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/openlibrary/core/lists/model.py\"}}\n</response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124263058239653",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/openlibrary/core/lists/model.py\"}}\n</response>"
+        }
+      ]
+    },
+    {
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "arm": "B",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t02-b",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t02-b",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_internetarchive__openli__9HNfRtz",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 4,
+        "incremental_calls": 4,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 40.60318300011568,
+          "restore_seconds": null,
+          "agent_seconds": 16.581757685,
+          "model_seconds": 16.531253423000003,
+          "tool_seconds": 0.012880511999998845,
+          "patch_export_seconds": 0.11431583296507597,
+          "sandbox_and_harbor_overhead_seconds": 23.907109482150602,
+          "regrade_wall_seconds": 13.867610832909122,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 40.602566957939416,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 39.023196,
+                "sandbox_create_ready_seconds": 1.902179,
+                "agent_setup_seconds": 0.757217,
+                "agent_execution_seconds": 27.309656,
+                "verifier_seconds": 8.689224,
+                "harbor_unattributed_seconds": 0.3649199999999979,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 13.866304458817467,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 12.313507,
+                "sandbox_create_ready_seconds": 1.981349,
+                "agent_setup_seconds": 6e-05,
+                "agent_execution_seconds": 0.376612,
+                "verifier_seconds": 9.637208,
+                "harbor_unattributed_seconds": 0.3182779999999994,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t02-b/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t02-b/instance_internetarchive__openli__9HNfRtz/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t02-b-regrade",
+      "model_calls": 4,
+      "tool_calls": 1,
+      "paired_tool_responses": 1,
+      "seconds": 54.47341299057007,
+      "executed_bash_calls": 1,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 0,
+      "format_errors": 3,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124135713759017",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"grep -E 'class List|class ListChangeset|def get_owner|def get_cover|def get_tags|def add_seed|def remove"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124138650387468",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/openlibrary/core/lists/model.py\"}}\n</response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124141452354763",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/openlibrary/core/lists/model.py\"}}\n</response>"
+        }
+      ]
+    },
+    {
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "arm": "base",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t03-base",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t03-base",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_qutebrowser__qutebrowse__KRU9mfB",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 18,
+        "incremental_calls": 18,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "545be2f580bcf3cbee1e8af3403b25ea5c663d18535e75cc9660ee0c31e811fb",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 833,
+          "sha256": "545be2f580bcf3cbee1e8af3403b25ea5c663d18535e75cc9660ee0c31e811fb",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 74.49929900001734,
+          "restore_seconds": null,
+          "agent_seconds": 49.91058382,
+          "model_seconds": 49.75416851800001,
+          "tool_seconds": 0.07784521099998543,
+          "patch_export_seconds": 0.11068024998530746,
+          "sandbox_and_harbor_overhead_seconds": 24.478034930032038,
+          "regrade_wall_seconds": 15.351365583017468,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 74.49824804090895,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 72.901132,
+                "sandbox_create_ready_seconds": 1.807123,
+                "agent_setup_seconds": 0.701051,
+                "agent_execution_seconds": 58.892012,
+                "verifier_seconds": 11.112879,
+                "harbor_unattributed_seconds": 0.3880670000000066,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 15.349405457964167,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 13.624734,
+                "sandbox_create_ready_seconds": 1.776435,
+                "agent_setup_seconds": 7.9e-05,
+                "agent_execution_seconds": 0.957574,
+                "verifier_seconds": 10.634828,
+                "harbor_unattributed_seconds": 0.25581799999999966,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t03-base/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t03-base/instance_qutebrowser__qutebrowse__KRU9mfB/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t03-base-regrade",
+      "model_calls": 18,
+      "tool_calls": 12,
+      "paired_tool_responses": 12,
+      "seconds": 89.85387015342712,
+      "executed_bash_calls": 12,
+      "tool_execution_nonzero": 1,
+      "unexecuted_control_responses": 0,
+      "format_errors": 6,
+      "patch_bytes": 833,
+      "format_error_details": [
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124323238113759",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124334261215758",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124339536509118",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124345563326018",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124347850687158",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        },
+        {
+          "kind": "malformed_or_truncated_json",
+          "response_id": "chatcmpl-1793124350172580125",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":"
+        }
+      ]
+    },
+    {
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "arm": "A",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t03-a",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t03-a",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_qutebrowser__qutebrowse__8dPdKya",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 4,
+        "incremental_calls": 4,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 37.82965520909056,
+          "restore_seconds": null,
+          "agent_seconds": 14.183712841,
+          "model_seconds": 14.145879213999997,
+          "tool_seconds": 0.009555833999998598,
+          "patch_export_seconds": 0.0602481251116842,
+          "sandbox_and_harbor_overhead_seconds": 23.585694242978875,
+          "regrade_wall_seconds": 15.940394459059462,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 37.82902599987574,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 36.095576,
+                "sandbox_create_ready_seconds": 1.204068,
+                "agent_setup_seconds": 0.76205,
+                "agent_execution_seconds": 23.308091,
+                "verifier_seconds": 10.434614,
+                "harbor_unattributed_seconds": 0.3867529999999988,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 15.939206082839519,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 14.391372,
+                "sandbox_create_ready_seconds": 1.835142,
+                "agent_setup_seconds": 5.7e-05,
+                "agent_execution_seconds": 0.266064,
+                "verifier_seconds": 12.008375,
+                "harbor_unattributed_seconds": 0.2817340000000019,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t03-a/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t03-a/instance_qutebrowser__qutebrowse__8dPdKya/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t03-a-regrade",
+      "model_calls": 4,
+      "tool_calls": 1,
+      "paired_tool_responses": 1,
+      "seconds": 53.77250695228577,
+      "executed_bash_calls": 1,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 0,
+      "format_errors": 3,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124397964989688",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"cat /app/qutebrowser/config/configdata.yml | grep -A 10 completion.open_categories\"}}\n</tool_response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124401014552461",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/qutebrowser/completion/models/\"}} \n</response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124404040083891",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/qutebrowser/completion/models/\"}} \n</response>"
+        }
+      ]
+    },
+    {
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "arm": "B",
+      "status": "completed",
+      "probe": false,
+      "summary": {
+        "branch_id": "t03-b",
+        "harbor_job": "tc-failure-aware-sft-v2-002-t03-b",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_qutebrowser__qutebrowse__Y5JRHUy",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 4,
+        "incremental_calls": 4,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 37.60996733396314,
+          "restore_seconds": null,
+          "agent_seconds": 13.605889748000001,
+          "model_seconds": 13.567830560999997,
+          "tool_seconds": 0.010729605999999947,
+          "patch_export_seconds": 0.11575925000943244,
+          "sandbox_and_harbor_overhead_seconds": 23.888318335953706,
+          "regrade_wall_seconds": 16.21866275020875,
+          "checkpoint_seconds": 0.0,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 37.60934750013985,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 36.069447,
+                "sandbox_create_ready_seconds": 1.464911,
+                "agent_setup_seconds": 0.927254,
+                "agent_execution_seconds": 22.617544,
+                "verifier_seconds": 10.597137,
+                "harbor_unattributed_seconds": 0.4626009999999994,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 16.217493375064805,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 14.649984,
+                "sandbox_create_ready_seconds": 1.950207,
+                "agent_setup_seconds": 4.9e-05,
+                "agent_execution_seconds": 0.283575,
+                "verifier_seconds": 12.116638,
+                "harbor_unattributed_seconds": 0.29951499999999953,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/records/roots/t03-b/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t03-b/instance_qutebrowser__qutebrowse__Y5JRHUy/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-002/harbor/jobs/tc-failure-aware-sft-v2-002-t03-b-regrade",
+      "model_calls": 4,
+      "tool_calls": 1,
+      "paired_tool_responses": 1,
+      "seconds": 53.830888986587524,
+      "executed_bash_calls": 1,
+      "tool_execution_nonzero": 0,
+      "unexecuted_control_responses": 0,
+      "format_errors": 3,
+      "patch_bytes": 0,
+      "format_error_details": [
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124451045376822",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"grep -E 'class|def' /app/qutebrowser/completion/models/*\"}}\n</tool_response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124453973617777",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/qutebrowser/completion/models/\" }}\n</response>"
+        },
+        {
+          "kind": "complete_call_rejected_by_bridge",
+          "response_id": "chatcmpl-1793124457016997949",
+          "content_prefix": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/qutebrowser/completion/models/\" }}\n</response>"
+        }
+      ]
+    }
+  ],
+  "complete": true,
+  "protocol_execution_comparison_valid": false,
+  "002_caveat": "diagnostic attempt retained; valid function JSON was blocked by closing-wrapper mismatch during multi-turn execution",
+  "SFT_causal_attribution_caveat": "A/B task/source distributions differ; four held-out tasks do not isolate recovery-origin benefit",
+  "B_minus_A_successes": null
+}

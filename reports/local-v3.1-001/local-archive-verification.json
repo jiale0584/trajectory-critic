@@ -1,0 +1,56 @@
+{
+  "remote_archive": "/workspace/trajectory-critic/training/artifacts/project2-local-v3.1-gpu-001.tar.gz",
+  "bytes": 4900422902,
+  "sha256": "046075f5155497842104f15f2e4a8b8fb7416f776708b4889ce22bcbfae41565",
+  "payload_files": 3464,
+  "archive_members": 3465,
+  "manifest_member": "training/artifacts/local-v31-001-whole-manifest.json",
+  "archive_created_utc": "2026-10-26T20:06:44.080384+00:00",
+  "local_archive": "training/artifacts/project2-local-v3.1-gpu-001.tar.gz",
+  "local_sha256": "046075f5155497842104f15f2e4a8b8fb7416f776708b4889ce22bcbfae41565",
+  "passed": true,
+  "gzip_crc_verified": true,
+  "all_payload_hashes_match": true,
+  "all_payload_sizes_match": true,
+  "internal_manifests": [
+    {
+      "name": "training/artifacts/local-v3.1-001-paired/artifact-manifest.json",
+      "files": 684
+    },
+    {
+      "name": "training/artifacts/local-v31-001-recovery-1/artifact-manifest.json",
+      "files": 5
+    },
+    {
+      "name": "training/artifacts/local-v31-001-recovery-2/artifact-manifest.json",
+      "files": 2613
+    }
+  ],
+  "training_episodes": 96,
+  "dev_episodes": 48,
+  "independent_test_episodes": 0,
+  "optimizer_steps_per_arm": {
+    "A": 2,
+    "B": 2
+  },
+  "round_checkpoints_verified": [
+    "training/artifacts/local-v31-001-recovery-2/A/round-000/checkpoint/manifest.json",
+    "training/artifacts/local-v31-001-recovery-2/A/round-001/checkpoint/manifest.json",
+    "training/artifacts/local-v31-001-recovery-2/B/round-000/checkpoint/manifest.json",
+    "training/artifacts/local-v31-001-recovery-2/B/round-001/checkpoint/manifest.json"
+  ],
+  "gradient_tensor_files_verified": [
+    "training/artifacts/local-v31-001-recovery-2/B/round-000/gradient-A-counterfactual.pt",
+    "training/artifacts/local-v31-001-recovery-2/B/round-000/gradient-B-actual.pt",
+    "training/artifacts/local-v31-001-recovery-2/B/round-001/gradient-A-counterfactual.pt",
+    "training/artifacts/local-v31-001-recovery-2/B/round-001/gradient-B-actual.pt"
+  ],
+  "same_raw_common_independent_restores": true,
+  "reused_batch_bytes_identical": true,
+  "supplemented_analysis_files": 22,
+  "supplemented_analysis_bytes": 8328945,
+  "full_extraction_performed": false,
+  "redownload_performed": false,
+  "verified_utc": "2026-10-27T01:59:46.332209+00:00",
+  "verification_elapsed_seconds": 31.341803666902706
+}

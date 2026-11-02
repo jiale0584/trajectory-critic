@@ -1,0 +1,16 @@
+{
+  "instance_id": "gpu-instance-dcf5d7fd",
+  "source": "authenticated Compshare resource card; manual stop confirmation reported success=1 failure=0; verified again after page reload",
+  "stop_requested_observed_utc": "2026-10-24T22:27:19.309Z",
+  "first_stopped_observed_utc": "2026-10-24T22:27:29.503Z",
+  "stopped_reverified_after_reload_utc": "2026-10-24T22:28:38.412Z",
+  "state_displayed": "关机",
+  "instance_compute_rate_displayed_cny_per_hour": 0,
+  "retained_system_disk_rate_displayed_cny_per_hour": 0.05,
+  "created_time_displayed_beijing_minute_precision": "2026-10-25 04:58",
+  "running_compute_rate_cny_per_hour": 2.15,
+  "archive_on_mac_before_stop": true,
+  "archive_sha256": "cf5e731aac1881f307e715ad191d4bb5e6055c42dd3f99cfba20e71ed3f23ba6",
+  "all_665_artifact_file_hashes_verified_before_stop": true,
+  "billing_note": "Compute stopped; retained 150GB system disk continues to bill at 0.05 CNY/hour. Elapsed-time cost estimate is not a settled supplier bill."
+}

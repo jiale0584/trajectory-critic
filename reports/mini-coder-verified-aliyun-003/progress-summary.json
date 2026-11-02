@@ -1,0 +1,12 @@
+{
+  "model_requests": 964,
+  "completion_tokens": 139356,
+  "scored": 23,
+  "successes": 13,
+  "last_event": {
+    "epoch": 1793261208.046709,
+    "event": "batch_finished",
+    "scored": 23
+  },
+  "frozen_rollouts": 24
+}

@@ -1,0 +1,9 @@
+{
+  "path": "/workspace/unified-acceptance-evidence.tar.gz",
+  "sha256": "56d98e98f26a43fc5ee90d6255af9a107e27d1ea2be48bd8e7c14e5d5d9cd124",
+  "size": 106199,
+  "local": "/Users/Apple/Projects/trajectory-critic/runs/unified-coding-agent-002/gpu-evidence.tar.gz",
+  "local_sha256": "56d98e98f26a43fc5ee90d6255af9a107e27d1ea2be48bd8e7c14e5d5d9cd124",
+  "verified": true,
+  "epoch": 1793182334.822159
+}

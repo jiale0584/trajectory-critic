@@ -1,0 +1,65 @@
+{
+  "source": "authenticated Compshare cash ledger and five individual paid-order detail pages",
+  "instance_id": "gpu-instance-dcf5d7fd",
+  "orders": [
+    {
+      "detail_id": "D20261025052935058140737",
+      "amount_cny": 0.98,
+      "status": "已完成",
+      "order_number": "20261025056935058120750",
+      "created_beijing": "2026-10-25 06:27:20",
+      "period_start_beijing": "2026-10-25 06:00:00",
+      "period_end_beijing": "2026-10-25 06:27:19",
+      "resource_id": "gpu-instance-dcf5d7fd",
+      "product_type": "容器实例"
+    },
+    {
+      "detail_id": "D20261025052934032791447",
+      "amount_cny": 0.05,
+      "status": "已完成",
+      "order_number": "20261025057134032776126",
+      "created_beijing": "2026-10-25 06:10:14",
+      "period_start_beijing": "2026-10-25 05:00:00",
+      "period_end_beijing": "2026-10-25 06:00:00",
+      "resource_id": "gpu-volume-a5a7edcd",
+      "product_type": "容器磁盘"
+    },
+    {
+      "detail_id": "D20261025052933508749222",
+      "amount_cny": 2.15,
+      "status": "已完成",
+      "order_number": "20261025056933508732638",
+      "created_beijing": "2026-10-25 06:01:30",
+      "period_start_beijing": "2026-10-25 05:00:00",
+      "period_end_beijing": "2026-10-25 06:00:00",
+      "resource_id": "gpu-instance-dcf5d7fd",
+      "product_type": "容器实例"
+    },
+    {
+      "detail_id": "D20261025053030463458362",
+      "amount_cny": 0.01,
+      "status": "已完成",
+      "order_number": "20261025057130463444293",
+      "created_beijing": "2026-10-25 05:10:45",
+      "period_start_beijing": "2026-10-25 04:58:36",
+      "period_end_beijing": "2026-10-25 05:00:00",
+      "resource_id": "gpu-volume-a5a7edcd",
+      "product_type": "容器磁盘"
+    },
+    {
+      "detail_id": "D20261025052929916366854",
+      "amount_cny": 0.04,
+      "status": "已完成",
+      "order_number": "20261025057229916346410",
+      "created_beijing": "2026-10-25 05:01:38",
+      "period_start_beijing": "2026-10-25 04:58:39",
+      "period_end_beijing": "2026-10-25 05:00:00",
+      "resource_id": "gpu-instance-dcf5d7fd",
+      "product_type": "容器实例"
+    }
+  ],
+  "total_paid_cny_as_observed": 3.23,
+  "compute_paid_cny": 3.17,
+  "disk_paid_cny": 0.06,
+  "note": "Retained system disk remains billable; this is observed settled debits, not a claim that future disk fees stop."
+}

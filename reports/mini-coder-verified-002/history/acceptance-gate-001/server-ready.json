@@ -1,0 +1,46 @@
+{
+  "epoch": 1793210518.6849,
+  "pid": 2264,
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "ricdomolm/mini-coder-4b",
+        "object": "model",
+        "created": 1793210418,
+        "owned_by": "vllm",
+        "root": "/workspace/models/mini-coder-4b-c87892d",
+        "parent": null,
+        "max_model_len": 65536,
+        "permission": [
+          {
+            "id": "modelperm-ddcc7db1d887429eba28c0bc8437a62e",
+            "object": "model_permission",
+            "created": 1793210418,
+            "allow_create_engine": false,
+            "allow_sampling": true,
+            "allow_logprobs": true,
+            "allow_search_indices": false,
+            "allow_view": true,
+            "allow_fine_tuning": false,
+            "organization": "*",
+            "group": null,
+            "is_blocking": false
+          }
+        ]
+      }
+    ]
+  },
+  "max_num_seqs": 4,
+  "gpu_memory_utilization": 0.9,
+  "max_num_batched_tokens": 4096,
+  "context": 65536,
+  "dtype": "bfloat16",
+  "64k_usage": {
+    "prompt_tokens": 61440,
+    "total_tokens": 65536,
+    "completion_tokens": 4096,
+    "prompt_tokens_details": null
+  },
+  "prior_attempts": []
+}

@@ -1,0 +1,14 @@
+{
+  "completed": 4,
+  "successes": 2,
+  "model_requests": 144,
+  "completion_tokens": 19701,
+  "last_event": {
+    "epoch": 1793212324.301791,
+    "event": "task_exception",
+    "gpu_window_estimated_cny": 3.333337668418884,
+    "instance_id": "scikit-learn__scikit-learn-14894",
+    "error_type": "TimeoutExpired"
+  },
+  "frozen_tasks": 12
+}

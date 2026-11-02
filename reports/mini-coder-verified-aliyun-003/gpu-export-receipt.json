@@ -1,0 +1,41 @@
+{
+  "sha256": "e1dc024263794f526fe73dceb274fe3e47898f2e2e026e7ef5d798fc99477c43",
+  "files": {
+    "serve.py": {
+      "sha256": "5381c73545bc56bb6ef0d87622ab45991d42774570ac04f60f60de138b8ef736",
+      "bytes": 1369
+    },
+    "command.json": {
+      "sha256": "d957747b707cfb47a329eac2143a0fe555683111bb4074d2ffb7121a48a44440",
+      "bytes": 483
+    },
+    "evidence/model-reverification.json": {
+      "sha256": "0d5427b7a8bcbc3cf0fdafed4bddd8586a76ebc8889f7c2d909e5cf889438518",
+      "bytes": 1648
+    },
+    "evidence/controller.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "evidence/launch.json": {
+      "sha256": "3685a1bd59c9600fc1196b7edc1abf75441dff788515fb42776110b711c1314b",
+      "bytes": 508
+    },
+    "evidence/gpu-memory.jsonl": {
+      "sha256": "71c22ce49a1fbd061808275c78461a923e7a474685b7e535fcc26f6e449a35e3",
+      "bytes": 106719
+    },
+    "evidence/vllm.log": {
+      "sha256": "f2b88e06e729918590c90a05810bd441b56ca9f4570a5c1f81551ee70825c54e",
+      "bytes": 245038
+    },
+    "evidence/server-process.json": {
+      "sha256": "332e22047c99d83bf5f53701f922f68bf25d75333f161d7360d7d9ecdf7ca9fa",
+      "bytes": 508
+    },
+    "evidence/server-ready.json": {
+      "sha256": "77f6197cd86d1bfa21f715b0730e29e1c6913905a95a19e3da0d89aa2fc6ccf3",
+      "bytes": 646
+    }
+  }
+}

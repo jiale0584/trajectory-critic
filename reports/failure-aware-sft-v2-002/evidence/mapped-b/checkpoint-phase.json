@@ -1,0 +1,24 @@
+{
+  "exit_status": "LimitsExceeded",
+  "api_calls": 1,
+  "cost_usd": 0.0,
+  "message_count": 5,
+  "restore_seconds": null,
+  "agent_seconds": 3.753941934,
+  "model_seconds": 3.7272564189999997,
+  "tool_seconds": 0.010376403000000423,
+  "checkpoint_seconds": 0.0,
+  "failure_stage": null,
+  "termination_kind": "completed",
+  "termination_reason": "LimitsExceeded",
+  "artifact_provenance": {
+    "status": "completed",
+    "source": "live_repository_after_agent_exit",
+    "path": "/logs/agent/model.patch",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "truncated": false
+  },
+  "request_budget": null,
+  "patch_export_seconds": 0.07442083419300616
+}

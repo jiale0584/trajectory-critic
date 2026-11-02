@@ -1,0 +1,84 @@
+{
+  "completed_records_verified": 13,
+  "original_records_modified": false,
+  "rows": [
+    {
+      "run_id": "t01-s1",
+      "reward": 0.0,
+      "checkpoints_verified": 14,
+      "actual_generations_verified": 14
+    },
+    {
+      "run_id": "t01-s2",
+      "reward": 0.0,
+      "checkpoints_verified": 14,
+      "actual_generations_verified": 14
+    },
+    {
+      "run_id": "t01-s3",
+      "reward": 0.0,
+      "checkpoints_verified": 20,
+      "actual_generations_verified": 20
+    },
+    {
+      "run_id": "t01-s4",
+      "reward": 0.0,
+      "checkpoints_verified": 9,
+      "actual_generations_verified": 9
+    },
+    {
+      "run_id": "t02-s1",
+      "reward": 0.0,
+      "checkpoints_verified": 15,
+      "actual_generations_verified": 15
+    },
+    {
+      "run_id": "t02-s2",
+      "reward": 0.0,
+      "checkpoints_verified": 18,
+      "actual_generations_verified": 18
+    },
+    {
+      "run_id": "t02-s3",
+      "reward": 0.0,
+      "checkpoints_verified": 18,
+      "actual_generations_verified": 18
+    },
+    {
+      "run_id": "t02-s4",
+      "reward": 0.0,
+      "checkpoints_verified": 19,
+      "actual_generations_verified": 19
+    },
+    {
+      "run_id": "t03-s1",
+      "reward": 0.0,
+      "checkpoints_verified": 14,
+      "actual_generations_verified": 14
+    },
+    {
+      "run_id": "t03-s2",
+      "reward": 0.0,
+      "checkpoints_verified": 12,
+      "actual_generations_verified": 12
+    },
+    {
+      "run_id": "t03-s3",
+      "reward": 0.0,
+      "checkpoints_verified": 9,
+      "actual_generations_verified": 9
+    },
+    {
+      "run_id": "t03-s4",
+      "reward": 0.0,
+      "checkpoints_verified": 20,
+      "actual_generations_verified": 20
+    },
+    {
+      "run_id": "t04-s1",
+      "reward": 0.0,
+      "checkpoints_verified": 24,
+      "actual_generations_verified": 24
+    }
+  ]
+}

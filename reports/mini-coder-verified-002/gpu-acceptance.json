@@ -1,0 +1,98 @@
+{
+  "epoch": 1793210821.821728,
+  "workers": [
+    {
+      "worker": 0,
+      "container_id": "40c0cf0d59fed90a50badad45629dd9c55991904c1815fb070457d79007a3d43",
+      "image": "swebench/sweb.eval.x86_64.django_1776_django-14559@sha256:485b4a7804049c425b30cfb6d79a078d758eb21fa1585e856f8e1c5526fecd21",
+      "tool_calls": 4,
+      "marker_write_verified": true,
+      "exit_status": "Submitted",
+      "started_epoch": 1793210551.9660878,
+      "ended_epoch": 1793210565.628051
+    },
+    {
+      "worker": 1,
+      "container_id": "cedec95fb37d4a4126f4dff0ad25aa8c85da91a4800705a648d9c38f468a4e43",
+      "image": "swebench/sweb.eval.x86_64.django_1776_django-16642@sha256:24ec74ea4c3b4752bf45ce156da22d08ad8114b417fe76634547d09df7ede1ce",
+      "tool_calls": 2,
+      "marker_write_verified": true,
+      "exit_status": "Submitted",
+      "started_epoch": 1793210551.96829,
+      "ended_epoch": 1793210560.506947
+    },
+    {
+      "worker": 2,
+      "container_id": "21b51937571f0a2f015c40be1b23d9494b6ad18d6a04fe9e7fa69aad9eefe3e2",
+      "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-12481@sha256:bb526b7d1c4a160d96d3ab925a6b382194a19bf77a72df71e220ce19fe924e7f",
+      "tool_calls": 3,
+      "marker_write_verified": true,
+      "exit_status": "Submitted",
+      "started_epoch": 1793210551.9669518,
+      "ended_epoch": 1793210562.65348
+    },
+    {
+      "worker": 3,
+      "container_id": "8692892900a0e39d4c42543acd2e65f3a828ce741fa9d5346798409a5c359770",
+      "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-23950@sha256:3332a07cc5df8ca74a7b48b958155cb8f3ceed2e7ccebde20fcea6930a69562f",
+      "tool_calls": 4,
+      "marker_write_verified": true,
+      "exit_status": "LimitsExceeded",
+      "started_epoch": 1793210551.967653,
+      "ended_epoch": 1793210564.911134
+    }
+  ],
+  "independent_sandboxes": 4,
+  "observed_overlapping_inference_requests": 4,
+  "server": {
+    "epoch": 1793210518.6849,
+    "pid": 2264,
+    "models": {
+      "object": "list",
+      "data": [
+        {
+          "id": "ricdomolm/mini-coder-4b",
+          "object": "model",
+          "created": 1793210418,
+          "owned_by": "vllm",
+          "root": "/workspace/models/mini-coder-4b-c87892d",
+          "parent": null,
+          "max_model_len": 65536,
+          "permission": [
+            {
+              "id": "modelperm-ddcc7db1d887429eba28c0bc8437a62e",
+              "object": "model_permission",
+              "created": 1793210418,
+              "allow_create_engine": false,
+              "allow_sampling": true,
+              "allow_logprobs": true,
+              "allow_search_indices": false,
+              "allow_view": true,
+              "allow_fine_tuning": false,
+              "organization": "*",
+              "group": null,
+              "is_blocking": false
+            }
+          ]
+        }
+      ]
+    },
+    "max_num_seqs": 4,
+    "gpu_memory_utilization": 0.9,
+    "max_num_batched_tokens": 4096,
+    "context": 65536,
+    "dtype": "bfloat16",
+    "64k_usage": {
+      "prompt_tokens": 61440,
+      "total_tokens": 65536,
+      "completion_tokens": 4096,
+      "prompt_tokens_details": null
+    },
+    "prior_attempts": []
+  },
+  "benchmark_rollouts_in_acceptance": 0,
+  "training": false,
+  "new_generations_for_correction": 0,
+  "correction": "Original extra 4-step Submitted gate removed. Actual 64K generation, four independent containers, four overlapping inference requests and successful Bash marker writes are unchanged.",
+  "original_gate_result": "3 Submitted, 1 LimitsExceeded; original raw evidence and original failure retained under history/acceptance-gate-001."
+}

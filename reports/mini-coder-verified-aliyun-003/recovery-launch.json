@@ -1,0 +1,14 @@
+{
+  "epoch": 1793252837.6712372,
+  "pid": 49100,
+  "replaced_pids": [
+    40686,
+    44313
+  ],
+  "publication_pid_retained": 44314,
+  "source_sha256": "95805da4e1144a582b545b6ddc5fab04f4ebf2de5ef13e2f5a7ad4478078c1dc",
+  "python": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python",
+  "ucloud_sdk_version": "0.11.150",
+  "gpu_start_requires_all_ten_admitted": true,
+  "automatic_restart": false
+}

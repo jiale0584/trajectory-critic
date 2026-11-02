@@ -1,0 +1,812 @@
+{
+  "archive": "execution-evidence.tar.gz",
+  "size": 1724475,
+  "sha256": "240218e95a6f16f87fec7dee69832ea8571d00458527da67dcaa86aae023d3c1",
+  "payload_count": 160,
+  "payload_bytes": 20990199,
+  "all_members_sha256_verified": true,
+  "secret_value_scan_passed": true,
+  "deployed_source_hashes_matched": true,
+  "files": [
+    {
+      "path": "admissions/restore-000.json",
+      "size": 642,
+      "sha256": "8a3f70231d2106f96c89047489cc95d4287c0a342a6cbd300a68e419fed3637c"
+    },
+    {
+      "path": "admissions/root-000.json",
+      "size": 462,
+      "sha256": "efcbc9d1be59b4a40bc00087f9ba41136bd15d6d4a4f5a5bb878b18fb097a35c"
+    },
+    {
+      "path": "gpu/actor/__init__.py",
+      "size": 80,
+      "sha256": "4c9a02280a44e2ffcdf0cd7db9f80e4fc5a12660f77e1f00490cbd3fc073ab09"
+    },
+    {
+      "path": "gpu/actor/config-7b.json",
+      "size": 1877,
+      "sha256": "9996f29f65041cd2ab2a1ac33db48dfa5f20a739336fc3ad721b25324a9bdd4c"
+    },
+    {
+      "path": "gpu/actor/model_identity.py",
+      "size": 1183,
+      "sha256": "58f802aafe5cbfab44cbd26829ad7aaedcc18859b70439c71936e406f48f2184"
+    },
+    {
+      "path": "gpu/actor/schema.py",
+      "size": 5273,
+      "sha256": "aea4ea09d7c18d718dae718d0d54b4834d9c4dadca03e7d88d44c4f73e98cc89"
+    },
+    {
+      "path": "gpu/config/freeze.json",
+      "size": 56,
+      "sha256": "2dc7bb941dc57c65a1548942b94eb5f99a1cd8c8737f23b3ba506b43a389212d"
+    },
+    {
+      "path": "gpu/evidence/generation-ledger.jsonl",
+      "size": 472862,
+      "sha256": "7ac35cb1612e2fa29e2850ac7b4948f29b8adaf071a63b5f4623871f3ccf055b"
+    },
+    {
+      "path": "gpu/evidence/inference-ledger.jsonl",
+      "size": 8821,
+      "sha256": "2e07bdc300d8c2fff6b52f76827a8c0a1ae4c6b02e5d68f4904eabf5f1d63978"
+    },
+    {
+      "path": "gpu/evidence/server-ready.json",
+      "size": 114,
+      "sha256": "091c799d5c94cce3d5388f51cda0c691265400bbe6a09cc7ad5d2b0110cd1729"
+    },
+    {
+      "path": "gpu/evidence/server.log",
+      "size": 3709,
+      "sha256": "913b0156c0b1251c29698b96acc814412f7dbb1e876100bca8715ada88d5ecbb"
+    },
+    {
+      "path": "gpu/training/__init__.py",
+      "size": 69,
+      "sha256": "70da1a34a4bfa493747117dfe44b074073b4922312c76e4f81264d63d16c10c8"
+    },
+    {
+      "path": "gpu/training/generation_trace.py",
+      "size": 4171,
+      "sha256": "a6f89a65b1785207d6b946c0712c36f9bb9f8afd8fb92e9aeac5054e831d23b5"
+    },
+    {
+      "path": "gpu/training/recovery_sft.py",
+      "size": 20783,
+      "sha256": "b8b3fc9b5135e4219437d5691d2be1ce13c083270e0ac7884d1b43b72ea5f9ba"
+    },
+    {
+      "path": "gpu/training/recovery_sft_protocol_diagnostic.py",
+      "size": 5412,
+      "sha256": "19a5951f4e26bd478470453d60736fd4278db3601350b61f13d07ac11730da6a"
+    },
+    {
+      "path": "gpu/training/recovery_sft_serve.py",
+      "size": 19132,
+      "sha256": "4817337083b0404607511cc929406f5b587facb115c187caab18648d686601cb"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/are-execution-telemetry.json",
+      "size": 192,
+      "sha256": "d47b6350f3791b9d811d57a439ca91a25a36a6d113ddf7bd584486f5d491b408"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/config.json",
+      "size": 1755,
+      "sha256": "04b8878d630a0856513eb49a087ac8a26cea468e52bb58279af613ad26a1056d"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/checkpoint-phase.json",
+      "size": 731,
+      "sha256": "8c594c930b88e9542dc784c9ac5b323e8be7b164ebe2672a955acb54f034c272"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/checkpoints/step-0008/agent_state.json",
+      "size": 1624958,
+      "sha256": "c51c204b9d08815b32c4db2f0775754a29f5982fab56db9eab10deff1ecf27ca"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/checkpoints/step-0008/git_status.txt",
+      "size": 23,
+      "sha256": "265cdfea84f5246387e51243d92b52edaec6b4717bf4e19a2b0433111032e2e9"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/checkpoints/step-0008/manifest.json",
+      "size": 916,
+      "sha256": "07cb984713a275399745fde40d5236f4d0da73e82c7d7a9d429bcf3f0ee1b60a"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/checkpoints/step-0008/staged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/checkpoints/step-0008/unstaged.patch",
+      "size": 369,
+      "sha256": "1721bcb98dc8ecb367381ec496809e119b5f71be2d267b391b74457cc2574ec6"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/checkpoints/step-0008/untracked.tar.gz",
+      "size": 59,
+      "sha256": "2a5229c7e7f4fda178a77b83bccabfca35fc55c97e0baf2dc64440ddf78470f4"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/mini-swe-agent.trajectory.json",
+      "size": 1625596,
+      "sha256": "41b1fa89eee47184c1ea1ffa36db8a1da7f623f1800fa36e8b18614590a13062"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/mini-swe-agent.txt",
+      "size": 624,
+      "sha256": "aa4f7041fe456ba11f46e71f7e45181ec428c8f231ce6364108d4e7f8723a53f"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/model.patch",
+      "size": 369,
+      "sha256": "1721bcb98dc8ecb367381ec496809e119b5f71be2d267b391b74457cc2574ec6"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/agent/trajectory.json",
+      "size": 20710,
+      "sha256": "afbef0bd8add53ad43861e4d906e340e2e9a8ea901c7afc7414571349792657a"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/artifacts/manifest.json",
+      "size": 175,
+      "sha256": "a2d6f66d545a09b9110b4ed84222030b77da51bde34a61ce9b0ca18e4d51586f"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/config.json",
+      "size": 1665,
+      "sha256": "60d48228e488e8d7318a2484cceae558fc8b22fe6ae67723c04c037462420a3a"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/lock.json",
+      "size": 2282,
+      "sha256": "9d8001532c788a28edf242844832fbca801a901fc68f2c4ca5ec5cdac4081ef4"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/result.json",
+      "size": 5567,
+      "sha256": "3a99097fd4e51731326efb2d8f3aa542fe8861fd886a6d76005f7c0f67fc2362"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/trial.log",
+      "size": 1786,
+      "sha256": "b0b2cd3528d04af7fc08f856160f981c711d70d82abdf860a73af00cc96b5aed"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/verifier/output.json",
+      "size": 6462,
+      "sha256": "cae554f550179a5483355d9b60880f638cf4df4ce4805240c6f1fe57aa8f1678"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/verifier/reward.txt",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/verifier/run-script-stderr.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/verifier/run-script-stdout.txt",
+      "size": 8551,
+      "sha256": "9ddb6a352e609599fed00e9116499bc037c7d1b413df1d9e26da5074cc2ed7dc"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/instance_future-architect__vuls__jePdhKm/verifier/test-stdout.txt",
+      "size": 414,
+      "sha256": "4198ac00afcec02c5a8c5f3889b4f7fdd8aabd53ee32babf75ec038997f39d52"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/job.log",
+      "size": 1941,
+      "sha256": "02901b1d05a3ac4cc00f558f1a5cbdf91747da79cc2d0e8a6fbc8b39ec56adc8"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/lock.json",
+      "size": 3484,
+      "sha256": "673756ac2567d0e961d7123748422233ab4dc6841ee38288a0111e33e424e2e8"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000/result.json",
+      "size": 1145,
+      "sha256": "191ae5397d12d0a668e865baa6b93ad8a8cac77e3407b091a1c6f36a96616012"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/are-execution-telemetry.json",
+      "size": 192,
+      "sha256": "bdd31391fe4666469775caab44c54333f20e8aefeb404d40cb425a6c8be4dc07"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/config.json",
+      "size": 799,
+      "sha256": "b6179ebc53487752f305aa77d5f50f663a3fc05196a63135e340ef1d6a3186aa"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/agent/replay.json",
+      "size": 662,
+      "sha256": "afa0b542d01ccac474805be7a83c7ca5a290d24688ce436ad9126497d376dc8f"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/artifacts/manifest.json",
+      "size": 175,
+      "sha256": "a2d6f66d545a09b9110b4ed84222030b77da51bde34a61ce9b0ca18e4d51586f"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/config.json",
+      "size": 773,
+      "sha256": "c6c5606ff7bb444ce8caa93d95baacf90e6a8ac44de01228fe68fa0970fdf008"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/lock.json",
+      "size": 1382,
+      "sha256": "506b8aa37bf25fd099291383afbd6212524e7eb33598526443d7e0c651bf4bfd"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/result.json",
+      "size": 4411,
+      "sha256": "450e62b20d5b4acc01032f57004d0413693cebf84e778f68d0ce8140fe10b740"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/trial.log",
+      "size": 700,
+      "sha256": "70cbe989e0a738b6a309f68909549ff57b24396e0614761671e2986402b8e77f"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/verifier/output.json",
+      "size": 6462,
+      "sha256": "cae554f550179a5483355d9b60880f638cf4df4ce4805240c6f1fe57aa8f1678"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/verifier/reward.txt",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/verifier/run-script-stderr.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/verifier/run-script-stdout.txt",
+      "size": 8551,
+      "sha256": "fc83687f41ddde42376539ef18b96db2f245b139ddcc65348d43d9b5318ed6e1"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/instance_future-architect__vuls__s43MkaE/verifier/test-stdout.txt",
+      "size": 414,
+      "sha256": "aaceda1cdd3300751970b40978ceca10ad7680ee555c08a82c9b6bd10ea32879"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/job.log",
+      "size": 790,
+      "sha256": "ca3ecd79eb2960d32e517c45acce017296af0ac94b939929d362846f3f6f1a37"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/lock.json",
+      "size": 2456,
+      "sha256": "20d9f340fdd0bf7e30347e4b949054967d58e8f612ecb9ca60e270173bd6f605"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-restore-000-regrade/result.json",
+      "size": 1142,
+      "sha256": "3b22a1a4a901f0121199f580c4ec0c2c7a59a5f4cd44b31c48178824067aa971"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/are-execution-telemetry.json",
+      "size": 192,
+      "sha256": "290a6d91f1e0a27bb4397535606d47b257673778a4113d38e4c0c7bd80e291ab"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/config.json",
+      "size": 1564,
+      "sha256": "098f06cf2554a23b91bdc01fd4d03312ecc70caa39e2ad81b5cba5e1f60ad011"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoint-phase.json",
+      "size": 710,
+      "sha256": "2c898649f027b81ca9a4ab8bce627383fecf679c55e9cd995a32bc824d2bb60d"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0001/agent_state.json",
+      "size": 108435,
+      "sha256": "3ec09da47d561f20f1cf6b7066361756baff4aab3aa90f8111795a7dafb2f4b2"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0001/git_status.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0001/manifest.json",
+      "size": 915,
+      "sha256": "fc86ee341585a395bee7f7a6495aceef308ba3d545bf36205293e4bb49d29875"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0001/staged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0001/unstaged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0001/untracked.tar.gz",
+      "size": 59,
+      "sha256": "b41cf187316f85ba4607eb931b6579e3c15eceedf5896f0330cc462c568cba8f"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0002/agent_state.json",
+      "size": 274937,
+      "sha256": "65ef116b798d7ab188c40aec693737d216146ce0b5d5bec57bb499b7fcb433f6"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0002/git_status.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0002/manifest.json",
+      "size": 915,
+      "sha256": "9f19897081b78e273fa1bbb7ea4812fddc90c7e7dd6db8e352c137a7e8a03add"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0002/staged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0002/unstaged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0002/untracked.tar.gz",
+      "size": 59,
+      "sha256": "25337140c26b3e46c56f57542dcf44de187b1a76b402fcbe943e3c365c19ae6e"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0003/agent_state.json",
+      "size": 449642,
+      "sha256": "4cb7f30c9051cb6937a1df3a28a416fc9827790da36b23155d3315377ca3d7b9"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0003/git_status.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0003/manifest.json",
+      "size": 915,
+      "sha256": "ec9ba3111f83ad62da47fe88b7a7abb51de4af8bec910de06c68eab601b58c2f"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0003/staged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0003/unstaged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0003/untracked.tar.gz",
+      "size": 59,
+      "sha256": "35bc7ba84f0c84d8f4afc78ba7fadc4735231937282c34a092bce3831df79baf"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0004/agent_state.json",
+      "size": 632138,
+      "sha256": "0777d8a4faa251b9fe617c91fff0f66de6659212c5a6d6816b07a4ffd9164212"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0004/git_status.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0004/manifest.json",
+      "size": 916,
+      "sha256": "58470ee53d73023552e7aba95b083084d472986b70372637dcae82c421d0bbf1"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0004/staged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0004/unstaged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0004/untracked.tar.gz",
+      "size": 59,
+      "sha256": "77e72b53e3f55c1505fe759ef143f05bf9a6bbdcb07c72786ad9f1d367fe8689"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0005/agent_state.json",
+      "size": 837554,
+      "sha256": "20f15d70282c3626b0fad82631ac60bf0cd97c26583834321b9a880a7c73a09a"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0005/git_status.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0005/manifest.json",
+      "size": 916,
+      "sha256": "0f1179b1fd6f956bb03a731e7eac1f317e96aacb037b23bfb2e064dcd49efcd8"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0005/staged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0005/unstaged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0005/untracked.tar.gz",
+      "size": 59,
+      "sha256": "f26f841f7c5012352bca36c441cba6c7426e0d49df4dd9e116b9a80f920f0855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0006/agent_state.json",
+      "size": 1126698,
+      "sha256": "1ae32ec1239dbfbd73dd019fe361718d0865a4c8da86ad54ad262faa5a97fbca"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0006/git_status.txt",
+      "size": 23,
+      "sha256": "265cdfea84f5246387e51243d92b52edaec6b4717bf4e19a2b0433111032e2e9"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0006/manifest.json",
+      "size": 916,
+      "sha256": "d7704201208c724e5a379527bcefc87d1375a31eebe14b16619ae88caf5901d8"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0006/staged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0006/unstaged.patch",
+      "size": 369,
+      "sha256": "1721bcb98dc8ecb367381ec496809e119b5f71be2d267b391b74457cc2574ec6"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0006/untracked.tar.gz",
+      "size": 59,
+      "sha256": "c3052eb549e6ec86d1da64ab97f5346d47eb89634645e4a0468ae6ec2bc2ec32"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0007/agent_state.json",
+      "size": 1373516,
+      "sha256": "a46a567165cbe8e0dc64e818aad80ff9552b7bcd2d07ac584cac62a5cbc85699"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0007/git_status.txt",
+      "size": 23,
+      "sha256": "265cdfea84f5246387e51243d92b52edaec6b4717bf4e19a2b0433111032e2e9"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0007/manifest.json",
+      "size": 916,
+      "sha256": "c352aa2b65673505a145c79e4e51f33a8907bfa1f5457d46ea9d6f78161302bd"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0007/staged.patch",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0007/unstaged.patch",
+      "size": 369,
+      "sha256": "1721bcb98dc8ecb367381ec496809e119b5f71be2d267b391b74457cc2574ec6"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/checkpoints/step-0007/untracked.tar.gz",
+      "size": 59,
+      "sha256": "ae367724ffd0b605d30afacf28629987aa9ff8251fb97e025d2763b48ce91b32"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/mini-swe-agent.trajectory.json",
+      "size": 1374090,
+      "sha256": "46726c67ff43f4a48d989a46b4e7455bb1d029d1657d3459600097e3147e3ef5"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/mini-swe-agent.txt",
+      "size": 13100,
+      "sha256": "d0557fa428aa7eaa25b802a0c91342b3272d409ec75bde75b8f85b6e261e6ab0"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/model.patch",
+      "size": 369,
+      "sha256": "1721bcb98dc8ecb367381ec496809e119b5f71be2d267b391b74457cc2574ec6"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/agent/trajectory.json",
+      "size": 19967,
+      "sha256": "c11e794213fa308a272fb119dbd0a3c1ccda09f83e78108b66a8418f0f193586"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/artifacts/manifest.json",
+      "size": 175,
+      "sha256": "a2d6f66d545a09b9110b4ed84222030b77da51bde34a61ce9b0ca18e4d51586f"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/config.json",
+      "size": 1474,
+      "sha256": "7be90c447841a12c8a6ebef734fda388da3625dd9a66de270b55321951223442"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/lock.json",
+      "size": 2094,
+      "sha256": "5913d2006ddc3423fa20ae39a9a419c8bee21c7b27d0e58623c0ae7a6ab86f03"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/result.json",
+      "size": 5373,
+      "sha256": "7ef6981575272cd6953d38e6d14fca7430e41351510feb4745a5359e4b9df5ac"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/trial.log",
+      "size": 1735,
+      "sha256": "f6dcdf22da79fde64bda75afd1d031c6fdfe5c5255c64357023bc3c7cc7fa9ec"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/verifier/output.json",
+      "size": 6462,
+      "sha256": "cae554f550179a5483355d9b60880f638cf4df4ce4805240c6f1fe57aa8f1678"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/verifier/reward.txt",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/verifier/run-script-stderr.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/verifier/run-script-stdout.txt",
+      "size": 8551,
+      "sha256": "fc83687f41ddde42376539ef18b96db2f245b139ddcc65348d43d9b5318ed6e1"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/instance_future-architect__vuls__i2yBixj/verifier/test-stdout.txt",
+      "size": 414,
+      "sha256": "aaceda1cdd3300751970b40978ceca10ad7680ee555c08a82c9b6bd10ea32879"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/job.log",
+      "size": 1887,
+      "sha256": "1805196fa3527469d835f4e96463df6c7d9849830e0d127cdb363cffc90c01ed"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/lock.json",
+      "size": 3296,
+      "sha256": "174699d6d0cbedf1d1eb57db4aff091a53c04ef3724dad0f4c26b2d5aad69ebb"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000/result.json",
+      "size": 1145,
+      "sha256": "d5898d1915f00f22d8fc0f8670ae7ecabb7de46b1373b9869cc05c816d4b8f68"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/are-execution-telemetry.json",
+      "size": 192,
+      "sha256": "7a5a222d04f0203195d61c380ad24fee2a3421a0f70f02563abc606166505000"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/config.json",
+      "size": 793,
+      "sha256": "40233d6eb391b4ac8ef25018f7f64dc866d81c4eaf567cb06cab83b75aa66d3c"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/agent/replay.json",
+      "size": 659,
+      "sha256": "19bfb5c4ea2fac05cbb318a48240e4977010fb550310622375b6416c5dac869b"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/artifacts/manifest.json",
+      "size": 175,
+      "sha256": "a2d6f66d545a09b9110b4ed84222030b77da51bde34a61ce9b0ca18e4d51586f"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/config.json",
+      "size": 767,
+      "sha256": "a056cbbed12b109c8bef433f59326aec6769736289a8dd3522273eaf8aa033c3"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/lock.json",
+      "size": 1379,
+      "sha256": "7e54300ce1e54a347a972a51e223c8be6cea6a1da1b2d6b55dabcfd2df8cbdec"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/result.json",
+      "size": 4402,
+      "sha256": "6f1a438ef96eb8269c4df4e5c67a1bbbb170cf88f49f4a07b05a99e9b80b17cc"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/trial.log",
+      "size": 700,
+      "sha256": "541a7707d2d6561d01a449805c974e2a40237e5b957957b8c6c3e2ac11f06c9a"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/verifier/output.json",
+      "size": 6462,
+      "sha256": "cae554f550179a5483355d9b60880f638cf4df4ce4805240c6f1fe57aa8f1678"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/verifier/reward.txt",
+      "size": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/verifier/run-script-stderr.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/verifier/run-script-stdout.txt",
+      "size": 8551,
+      "sha256": "99aabb17f0493841740e68a8c2d694e7fc6aded1abe9ee339f74a2e0a9bcae9d"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/instance_future-architect__vuls__CFdTSWB/verifier/test-stdout.txt",
+      "size": 414,
+      "sha256": "4198ac00afcec02c5a8c5f3889b4f7fdd8aabd53ee32babf75ec038997f39d52"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/job.log",
+      "size": 790,
+      "sha256": "05b9c3af3ed3df5bdde2f201d24f6d2cd76fd1177f1bf0a4f5ed70c9dab1897d"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/lock.json",
+      "size": 2453,
+      "sha256": "30a5fe8fb3a1585b1c1594711a76a24b12fecd88f847d981afab3278df7991bd"
+    },
+    {
+      "path": "harbor/jobs/unified-coding-agent-003-root-000-regrade/result.json",
+      "size": 1142,
+      "sha256": "d50fc57069934eee87c816f3e219b8deb614fca82a9c09f6ea58581e93d50744"
+    },
+    {
+      "path": "https-tunnel.log",
+      "size": 6043,
+      "sha256": "6233a2394b413f6cd6bc751f4e42e7d52be73e751b5893be15ab747ca1f9e364"
+    },
+    {
+      "path": "proxy-pids.json",
+      "size": 35,
+      "sha256": "9e4343e0dae2045641cd69bcf5d3f26d048ba4368b7e050287c900254c5f0763"
+    },
+    {
+      "path": "records/branches/restore-000/branch.json",
+      "size": 17963,
+      "sha256": "bb7abb36097a0753339dedcf2bd38ad92eb9635afcd2cc70e02c8369f9d90c65"
+    },
+    {
+      "path": "records/branches/restore-000/model.patch",
+      "size": 369,
+      "sha256": "1721bcb98dc8ecb367381ec496809e119b5f71be2d267b391b74457cc2574ec6"
+    },
+    {
+      "path": "records/branches/restore-000/trajectory.atif.json",
+      "size": 20710,
+      "sha256": "afbef0bd8add53ad43861e4d906e340e2e9a8ea901c7afc7414571349792657a"
+    },
+    {
+      "path": "records/restore-000.json",
+      "size": 2906778,
+      "sha256": "0dcb5bf1e322dea91d073e0e59b7f1b468bc72897316fe608994998de751f9c3"
+    },
+    {
+      "path": "records/restore-000.rl.json",
+      "size": 2906835,
+      "sha256": "fbf99141b7a24d355b7e3524f84251770b990aef0dad0950caefc91dec974142"
+    },
+    {
+      "path": "records/root-000.json",
+      "size": 2456761,
+      "sha256": "807a3c63c6bffdfb96e9e3a338b97bc57f51c0e1e1d1c8ac510dce3dc4fa18e6"
+    },
+    {
+      "path": "records/root-000.rl.json",
+      "size": 2456818,
+      "sha256": "d1d9cc6892b03058369d25216019d2418d404a876bc6d0f94acf458467aae788"
+    },
+    {
+      "path": "records/roots/root-000/model.patch",
+      "size": 369,
+      "sha256": "1721bcb98dc8ecb367381ec496809e119b5f71be2d267b391b74457cc2574ec6"
+    },
+    {
+      "path": "records/roots/root-000/root.json",
+      "size": 16931,
+      "sha256": "2c97437104a3b5afed5881c6bdad2150dd9b20385fc3f74358f475d077501867"
+    },
+    {
+      "path": "records/roots/root-000/trajectory.atif.json",
+      "size": 19967,
+      "sha256": "c11e794213fa308a272fb119dbd0a3c1ccda09f83e78108b66a8418f0f193586"
+    },
+    {
+      "path": "restore-000-launch.json",
+      "size": 893,
+      "sha256": "4d51d21703320da6e588af956c4d89148b0b25e7b5602c6a8e310e04fcbf938e"
+    },
+    {
+      "path": "restore-000.log",
+      "size": 4631,
+      "sha256": "0798e3ef21f8c8bd64b06b8b64bda41ba6dee64481b52497fca38904f1b8eefb"
+    },
+    {
+      "path": "root-000-launch.json",
+      "size": 680,
+      "sha256": "43265762185225cb4007033c8e096193079bca2d51325a7de9417966d82aa686"
+    },
+    {
+      "path": "root-000.log",
+      "size": 4614,
+      "sha256": "05df7d12682dd0b9ebe59334c9bc85af2e9d7cb48d5b64dfa40b129908e918e7"
+    },
+    {
+      "path": "server-launch.json",
+      "size": 464,
+      "sha256": "9860dd2f5a072530745d3054a793c10c674cefbb649de472c071b9936fd527ae"
+    },
+    {
+      "path": "ssh-forward.log",
+      "size": 60,
+      "sha256": "a42070be2d6996c32a803cc341019c69b7c0efe4201accb06248f5a4a9d898d0"
+    },
+    {
+      "path": "states/restore-000.json",
+      "size": 671,
+      "sha256": "549ec031d5fd76acacfcf42fdc7aa398de86db1bc99e4118cf55ef93fbe1532d"
+    },
+    {
+      "path": "states/root-000.json",
+      "size": 674,
+      "sha256": "55651ff46f72776fd46ce492134bf16a3d8e3d8c824d062effb8df5195595b74"
+    },
+    {
+      "path": "template-events/49981.jsonl",
+      "size": 648,
+      "sha256": "80f8bdfeb33de4f99efca7ba5c919143944fa86009a9bac83595c66cbac6fa53"
+    },
+    {
+      "path": "template-events/50126.jsonl",
+      "size": 648,
+      "sha256": "35f9acb17d93b023cbbba127a0da1bd3a57b7367a14997e8835dc3a6e5c1884b"
+    },
+    {
+      "path": "template-events/50225.jsonl",
+      "size": 649,
+      "sha256": "9b336e9d7ea43f0e1bcf77136706a4c869ba08d62ace050fc018f864d3dd6816"
+    },
+    {
+      "path": "template-events/50318.jsonl",
+      "size": 648,
+      "sha256": "476e907751ba349eee3443907b30067897a849145686112c0584d8273cd10a21"
+    }
+  ]
+}

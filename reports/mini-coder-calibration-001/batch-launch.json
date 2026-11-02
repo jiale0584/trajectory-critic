@@ -1,0 +1,10 @@
+{
+  "pid": 67752,
+  "epoch": 1793203416.082447,
+  "command": [
+    "/Users/Apple/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/bin/python3.12",
+    "-u",
+    "-B",
+    "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/opencode/mini_coder_batch.py"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "instance_id": "gpu-instance-654f1120",
+  "remote_archive": "/workspace/project2-7b-ab-001-blocked.tar.gz",
+  "bytes": 3190077,
+  "sha256": "62e7af43581a01e2bffec31457ea25560fa03c81811e5045cc6ab55e636c1634",
+  "payload_files": 38,
+  "manifest_member": "p2-ab-ops/artifact-manifest.json",
+  "local_archive": "training/artifacts/project2-7b-ab-001-blocked.tar.gz",
+  "local_exists": true,
+  "local_sha256": "62e7af43581a01e2bffec31457ea25560fa03c81811e5045cc6ab55e636c1634",
+  "gzip_crc_verified": true,
+  "verified_payload_files": 38,
+  "all_payload_hashes_match": true,
+  "complete_deployment_evidence_only": true,
+  "training_episodes": 0,
+  "optimizer_steps": 0
+}

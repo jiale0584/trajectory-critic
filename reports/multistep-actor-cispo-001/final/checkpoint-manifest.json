@@ -1,0 +1,83 @@
+{
+  "schema": "tc-actor-checkpoint-v1",
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "base_weight_sha256": "c1b9b30e907950516ba3c646bdf570d8084c25a6410a0cdca80cf04b11bc13a8",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "max_context_tokens": 8192,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "max_new_tokens": 128
+    },
+    "learning_rate": 1e-05,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "adam_eps": 1e-08,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "epsilon_low": 1.0,
+    "epsilon_high": 0.2,
+    "logit_chunk_tokens": 16,
+    "cuda_numerical_recipe": "bf16_matmul_fp32_residual_head",
+    "bf16_logprob_parity_atol": 0.1,
+    "fp32_logprob_parity_atol": 0.001,
+    "seed": 20261022,
+    "reward_pilot": {
+      "tasks": [
+        "first_index",
+        "second_largest"
+      ],
+      "samples_per_task_per_round": 4,
+      "max_rounds": 2
+    }
+  },
+  "base_identity": {
+    "model_id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "weight_sha256": "c1b9b30e907950516ba3c646bdf570d8084c25a6410a0cdca80cf04b11bc13a8",
+    "config_sha256": "88f9a17863c05fb313515d2ff74b1098e0c35579f99068e32beda00618508ae0",
+    "dtype": "float32"
+  },
+  "tokenizer_sha": "3473d45a20201f221a8b8851cc34b1aef9a8a537824488d49f8f6f392883699f",
+  "update_index": 1,
+  "behavior_update_index": 0,
+  "actor_version": "b948d83a32c615ff6aed5be9a733b12c19ab5355d191d505a91e592f243e73c4",
+  "behavior_version": "2259b5f7c971ce99ba4627656659bc0648a71d4e949aa7ab6f6d9c9df5c439f7",
+  "cursor": {
+    "batch_consumed": true,
+    "batch_file_sha": "551a0dbd4a178223f62d6f00a57a02b67979f1155d1ce076e7785861adcb367e",
+    "batch_hash": "d46a7c3c75f9b0e01d29c4da4a53379fc9bb009a35e8461149b018b346df99c2",
+    "optimizer_step_executed": true
+  },
+  "files": {
+    "training.pt": "37933b08f06e2a86cc12509ba9cd6b37fce17fd384d68d75cf9a5a1e6ee879cb",
+    "tokenizer/added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+    "tokenizer/tokenizer_config.json": "74ecb08f77f4d27fdc01b86c03038bf0102b1395c28f2016334af062ce1ec5be",
+    "tokenizer/special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+    "tokenizer/tokenizer.json": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+    "tokenizer/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "tokenizer/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "adapters/adapter_model.safetensors": "729fbb2773c693c755bcb7288a090f549e6fd10681ef8d65a15e8b95a4e0d371",
+    "adapters/README.md": "9fd4365a0b3f7460b41b53431920c3042c5aa3ce182290045a03621cfa4bada7",
+    "adapters/adapter_config.json": "8f826a261b7a9a1abdc02d683c7e6c59ccdb5ada1a93650a8aacb2dfd4183237",
+    "adapters/behavior/adapter_model.safetensors": "c1ba568b6edc831d0ec066e74e7e3bdda47a3fe7717eacb8c79a2d6a04095982",
+    "adapters/behavior/adapter_config.json": "8f826a261b7a9a1abdc02d683c7e6c59ccdb5ada1a93650a8aacb2dfd4183237"
+  },
+  "boundary": "after_optimizer_step_or_explicit_skip"
+}

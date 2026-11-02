@@ -1,0 +1,33 @@
+{
+  "schema": "tc-cispo-gigpo-ab-v1",
+  "task_manifest": "actor/ab_tasks_frozen.json",
+  "base_config": "actor/config-7b.json",
+  "config_overrides": {"max_context_tokens": 5120},
+  "arms": {"A": "episode", "B": "gigpo"},
+  "seeds": [20261026, 20261027, 20261028],
+  "rounds": 8,
+  "optimizer_steps_per_round": 1,
+  "epochs_per_batch": 1,
+  "budget": {
+    "samples_per_task": 4,
+    "max_steps": 12,
+    "max_new_tokens": 768,
+    "max_episode_generated_tokens": 4096,
+    "episode_timeout_seconds": 600,
+    "tool_timeout_seconds": 8,
+    "max_tool_output_chars": 4000,
+    "max_file_bytes": 1048576
+  },
+  "dev_evaluation_rounds": [0, 4, 8],
+  "dev_samples_per_task": 4,
+  "test_samples_per_task": 16,
+  "test_checkpoint": "final_round_8_only_no_selection",
+  "training_seed_rule": "seed + round_zero_based * 100000 + canonical_episode_index * 100 + decision_index",
+  "evaluation_seed_rule": "seed + 10000000 + split_offset(dev=0,test=1000000) + canonical_episode_index * 100 + decision_index; fixed across checkpoints and arms",
+  "zero_advantage": "record_skip_consume_batch_advance_round_no_replacement_sampling",
+  "reward": "binary_all_frozen_private_contract_tests_pass_else_zero_infrastructure_null_stops",
+  "gigpo": "actor/gigpo.json",
+  "primary_endpoint": "final independent test macro task pass@1 B-A averaged over three paired seeds",
+  "checkpoint_policy": "common raw initial plus every consumed round; no best-checkpoint selection",
+  "session_timeout_seconds": 21600
+}

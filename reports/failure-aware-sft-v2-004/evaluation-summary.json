@@ -1,0 +1,615 @@
+{
+  "arms": {
+    "base": {
+      "completed": 1,
+      "successes": 0,
+      "unknown": 3,
+      "executed_bash_calls": 6,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 1,
+      "TEST": 0,
+      "FINISH": 1,
+      "post_failure_edit_turns": 0,
+      "format_errors": 0,
+      "nonempty_terminal_patches": 1,
+      "termination_counts": {
+        "Submitted": 1,
+        "not_executed": 3
+      }
+    },
+    "A": {
+      "completed": 1,
+      "successes": 0,
+      "unknown": 3,
+      "executed_bash_calls": 12,
+      "actual_production_change_turns": 1,
+      "actual_any_repository_change_turns": 2,
+      "TEST": 0,
+      "FINISH": 1,
+      "post_failure_edit_turns": 1,
+      "format_errors": 1,
+      "nonempty_terminal_patches": 1,
+      "termination_counts": {
+        "Submitted": 1,
+        "not_executed": 3
+      }
+    },
+    "B": {
+      "completed": 0,
+      "successes": 0,
+      "unknown": 4,
+      "executed_bash_calls": 0,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 0,
+      "TEST": 0,
+      "FINISH": 0,
+      "post_failure_edit_turns": 0,
+      "format_errors": 0,
+      "nonempty_terminal_patches": 0,
+      "termination_counts": {
+        "admitted": 1,
+        "not_executed": 3
+      }
+    }
+  },
+  "per_task": [
+    {
+      "status": "completed",
+      "arm": "base",
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "probe": false,
+      "summary": {
+        "branch_id": "t00-base",
+        "harbor_job": "tc-failure-aware-sft-v2-004-t00-base",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_NodeBB__NodeBB-1ea9481a__URnQ9d8",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 7,
+        "incremental_calls": 7,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 5,
+          "suffix_api_call": 5,
+          "git_status": [
+            "?? test.js"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 152,
+          "sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 72.2161138751544,
+          "restore_seconds": null,
+          "agent_seconds": 20.493007184,
+          "model_seconds": 18.151606624000003,
+          "tool_seconds": 0.4176312979999892,
+          "patch_export_seconds": 0.12340762512758374,
+          "sandbox_and_harbor_overhead_seconds": 51.59969906602682,
+          "regrade_wall_seconds": 43.005605957936496,
+          "checkpoint_seconds": 1.8963318400000002,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 72.21541562490165,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 70.007271,
+                "sandbox_create_ready_seconds": 2.534374,
+                "agent_setup_seconds": 0.719357,
+                "agent_execution_seconds": 29.754108,
+                "verifier_seconds": 34.889971,
+                "harbor_unattributed_seconds": 2.109460999999996,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 43.00420495891012,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 40.949048,
+                "sandbox_create_ready_seconds": 3.160342,
+                "agent_setup_seconds": 4.6e-05,
+                "agent_execution_seconds": 2.445629,
+                "verifier_seconds": 34.952378,
+                "harbor_unattributed_seconds": 0.39065299999999326,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-004/records/roots/t00-base/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade",
+      "model_calls": 7,
+      "tool_calls": 7,
+      "paired_tool_responses": 7,
+      "seconds": 115.22761988639832,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793157797565833980_0",
+          "command": "ls -la /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793157801080489034_0",
+          "command": "cd /app && ls -la",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793157803715669482_0",
+          "command": "cd /app && cat package.json",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793157805980587833_0",
+          "command": "cd /app && git status",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793157808589572556_0",
+          "command": "cd /app && echo 'console.log(\"Hello, world!\");' > test.js",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "test.js"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793157811110016354_0",
+          "command": "cd /app && node test.js",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793157813898396297_0",
+          "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+          "actually_executed": false,
+          "returncode": -1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": true,
+          "after_observed_failure": false
+        }
+      ],
+      "executed_bash_calls": 6,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 1,
+      "TEST": 0,
+      "FINISH": 1,
+      "post_failure_edit_turns": 0,
+      "format_errors": 0,
+      "patch_bytes": 152,
+      "patch_sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "A",
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "probe": false,
+      "summary": {
+        "branch_id": "t00-a",
+        "harbor_job": "tc-failure-aware-sft-v2-004-t00-a",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_NodeBB__NodeBB-1ea9481a__wBLVwWt",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 14,
+        "incremental_calls": 14,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 3,
+          "suffix_api_call": 3,
+          "git_status": [
+            "?? src/api/v3/"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "1d3e4105fc59345bf3e59388440f0c449da4307a5af494d63c96b7c1371c5d72",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 994,
+          "sha256": "1d3e4105fc59345bf3e59388440f0c449da4307a5af494d63c96b7c1371c5d72",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 160.76821837504394,
+          "restore_seconds": null,
+          "agent_seconds": 108.521625907,
+          "model_seconds": 77.70835389400003,
+          "tool_seconds": 28.903973708,
+          "patch_export_seconds": 0.10521016595885158,
+          "sandbox_and_harbor_overhead_seconds": 52.14138230208509,
+          "regrade_wall_seconds": 41.42025754204951,
+          "checkpoint_seconds": 1.8277357189999908,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 160.76733395806514,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 158.951065,
+                "sandbox_create_ready_seconds": 2.096649,
+                "agent_setup_seconds": 0.878097,
+                "agent_execution_seconds": 117.853414,
+                "verifier_seconds": 34.726957,
+                "harbor_unattributed_seconds": 3.395948000000004,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 41.41911216592416,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 39.623765,
+                "sandbox_create_ready_seconds": 2.136026,
+                "agent_setup_seconds": 6.2e-05,
+                "agent_execution_seconds": 2.426971,
+                "verifier_seconds": 34.738625,
+                "harbor_unattributed_seconds": 0.3220809999999972,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-004/records/roots/t00-a/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade",
+      "model_calls": 14,
+      "tool_calls": 13,
+      "paired_tool_responses": 13,
+      "seconds": 202.19171619415283,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793157911718519209_0",
+          "command": "ls -la /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793157916516400726_0",
+          "command": "cd /app && ls -la src/api/v3/topics/",
+          "actually_executed": true,
+          "returncode": 2,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793157920871495845_0",
+          "command": "cd /app && mkdir -p src/api/v3/topics && touch src/api/v3/topics/topic_controller.rb",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "src/api/v3/topics/topic_controller.rb"
+          ],
+          "production_files": [
+            "src/api/v3/topics/topic_controller.rb"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793157938102314076_0",
+          "command": "cd /app && cat <<'EOF' > src/api/v3/topics/topic_controller.rb\nrequire 'rails_helper'\n\nRSpec.describe TopicsController, type: :controller do\n  describe 'POST /create' do\n    let(:user) { create(:user) }\n    let(:topic_params) { { cid: 'cid', title: 'title', content: 'content' } }\n\n    before do\n      sign_in(user)\n    end\n\n    it 'creates a topic' do\n      post :create, params: { topic: topic_params }\n      expect(response).to have_http_status(:created)\n      expect(Topic.count).to eq(1)\n    end\n\n    it 'rejects duplicate create requests' do\n      post :create, params: { topic: topic_params }\n      expect(response).to have_http_status(:created)\n\n      post :create, params: { topic: topic_params }\n      expect(response).to have_http_status(:bad_request)\n      expect(Topic.count).to eq(1)\n    end\n  end\nend\nEOF",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "src/api/v3/topics/topic_controller.rb"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793157942154810930_0",
+          "command": "cd /app && bundle exec rspec spec/controllers/api/v3/topics/topic_controller_spec.rb",
+          "actually_executed": true,
+          "returncode": 127,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793157946925128482_0",
+          "command": "cd /app && gem install bundler && bundle exec rspec spec/controllers/api/v3/topics/topic_controller_spec.rb",
+          "actually_executed": true,
+          "returncode": 127,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793157951285055599_0",
+          "command": "cd /app && apt-get update && apt-get install -y ruby-bundler && bundle exec rspec spec/controllers/api/v3/topics/topic_controller_spec.rb",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 16,
+          "tool_call_id": "call_1793157963983733503_0",
+          "command": "cd /app && apt-get update && apt-get install -y ruby-full && gem install bundler && bundle exec rspec spec/controllers/api/v3/topics/topic_controller_spec.rb",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 18,
+          "tool_call_id": "call_1793157976807813293_0",
+          "command": "cd /app && echo 'gem: --no-document' >> ~/.gemrc && gem install bundler && bundle exec rspec spec/controllers/api/v3/topics/topic_controller_spec.rb",
+          "actually_executed": true,
+          "returncode": 127,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 20,
+          "tool_call_id": "call_1793157982711675703_0",
+          "command": "cd /app && apt-get update && apt-get install -y ruby-full && gem install bundler && bundle exec rspec spec/controllers/api/v3/topics/topic_controller_spec.rb",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 22,
+          "tool_call_id": "call_1793157995902458362_0",
+          "command": "cd /app && echo 'gem: --no-document' >> ~/.gemrc && gem install bundler && bundle exec rspec spec/controllers/api/v3/topics/topic_controller_spec.rb",
+          "actually_executed": true,
+          "returncode": 127,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 24,
+          "tool_call_id": "call_1793158001358060816_0",
+          "command": "cd /app && apt-get update && apt-get install -y ruby-full && gem install bundler && bundle exec rspec spec/controllers/api/v3/topics/topic_controller_spec.rb",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 27,
+          "tool_call_id": "call_1793158016317128860_0",
+          "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+          "actually_executed": false,
+          "returncode": -1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": true,
+          "after_observed_failure": true
+        }
+      ],
+      "executed_bash_calls": 12,
+      "actual_production_change_turns": 1,
+      "actual_any_repository_change_turns": 2,
+      "TEST": 0,
+      "FINISH": 1,
+      "post_failure_edit_turns": 1,
+      "format_errors": 1,
+      "patch_bytes": 994,
+      "patch_sha256": "1d3e4105fc59345bf3e59388440f0c449da4307a5af494d63c96b7c1371c5d72",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "admitted",
+      "arm": "B",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "epoch": 1793158098.159256
+    },
+    {
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "arm": "base",
+      "status": "not_executed",
+      "reward": null
+    },
+    {
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "arm": "A",
+      "status": "not_executed",
+      "reward": null
+    },
+    {
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "arm": "B",
+      "status": "not_executed",
+      "reward": null
+    },
+    {
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "arm": "base",
+      "status": "not_executed",
+      "reward": null
+    },
+    {
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "arm": "A",
+      "status": "not_executed",
+      "reward": null
+    },
+    {
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "arm": "B",
+      "status": "not_executed",
+      "reward": null
+    },
+    {
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "arm": "base",
+      "status": "not_executed",
+      "reward": null
+    },
+    {
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "arm": "A",
+      "status": "not_executed",
+      "reward": null
+    },
+    {
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "arm": "B",
+      "status": "not_executed",
+      "reward": null
+    }
+  ],
+  "complete": false,
+  "production_change_definition": "recorded checkpoint tracked diffs and small untracked file hashes; production source/config paths exclude test/debug/backup paths and explicit test-framework content in untracked files; not correctness",
+  "mixed_turn_policy": "changed files are Actor-turn-level; multi-call changes not causally assigned to an individual concurrent command"
+}

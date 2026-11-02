@@ -1,0 +1,17 @@
+{
+  "archive": "training/artifacts/unrepaired-deploy-002.tar.gz",
+  "bytes": 853155,
+  "sha256": "d61141bf4dede2412796e2c5cac080af82f156dd69df49afae1305a27a96c3c5",
+  "payload_files": 273,
+  "input_blob_files": 173,
+  "states": 4,
+  "candidates": 12,
+  "required_code_and_inputs_present": true,
+  "input_blob_hashes_verified": true,
+  "gzip_crc_verified": true,
+  "model_weights_or_historical_archive_included": false,
+  "remote_or_gpu_calls_for_packaging": 0,
+  "remote_driver_syntax_verified_offline": true,
+  "terminal_probe_scheduled_after_successful_controls": true,
+  "deployment_or_gpu_run_completed": false
+}

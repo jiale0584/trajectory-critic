@@ -1,0 +1,17 @@
+{
+  "basis": "Problem statements only, assigned before any rollout; coarse descriptive groups, not outcome-conditioned selection.",
+  "tasks": {
+    "django__django-14559": "api_contract_and_metadata",
+    "django__django-16642": "api_contract_and_metadata",
+    "sympy__sympy-12481": "symbolic_semantics",
+    "sympy__sympy-23950": "symbolic_semantics",
+    "matplotlib__matplotlib-25122": "numerical_and_coordinate_semantics",
+    "matplotlib__matplotlib-14623": "numerical_and_coordinate_semantics",
+    "scikit-learn__scikit-learn-26194": "boundary_and_degenerate_inputs",
+    "scikit-learn__scikit-learn-14894": "boundary_and_degenerate_inputs",
+    "psf__requests-1724": "http_encoding_and_headers",
+    "psf__requests-6028": "http_encoding_and_headers",
+    "pytest-dev__pytest-7324": "expression_and_report_parsing",
+    "pytest-dev__pytest-6202": "expression_and_report_parsing"
+  }
+}

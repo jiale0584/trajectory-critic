@@ -1,0 +1,146 @@
+[
+  {
+    "label": "Base",
+    "successes": 1,
+    "valid": 9,
+    "frozen": 12,
+    "unscored": 3,
+    "wilson95": [
+      0.019890887638544907,
+      0.434999705576656
+    ],
+    "frozen_success_bounds": [
+      0.08333333333333333,
+      0.3333333333333333
+    ],
+    "model_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b"
+  },
+  {
+    "label": "A-1",
+    "successes": 2,
+    "valid": 10,
+    "frozen": 12,
+    "unscored": 2,
+    "wilson95": [
+      0.05668215145437519,
+      0.5098375284633583
+    ],
+    "frozen_success_bounds": [
+      0.16666666666666666,
+      0.3333333333333333
+    ],
+    "model_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b"
+  },
+  {
+    "label": "B-1",
+    "successes": 1,
+    "valid": 9,
+    "frozen": 12,
+    "unscored": 3,
+    "wilson95": [
+      0.019890887638544907,
+      0.434999705576656
+    ],
+    "frozen_success_bounds": [
+      0.08333333333333333,
+      0.3333333333333333
+    ],
+    "model_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b"
+  },
+  {
+    "label": "A-2",
+    "successes": 3,
+    "valid": 10,
+    "frozen": 12,
+    "unscored": 2,
+    "wilson95": [
+      0.10779126740630099,
+      0.6032218525388546
+    ],
+    "frozen_success_bounds": [
+      0.25,
+      0.4166666666666667
+    ],
+    "model_version": "fadb57c9bbd60e34d6706475df5cb279ccbb858139f6c54d1986ed299141d644"
+  },
+  {
+    "label": "B-2",
+    "successes": 1,
+    "valid": 10,
+    "frozen": 12,
+    "unscored": 2,
+    "wilson95": [
+      0.017876213095072896,
+      0.4041500267952385
+    ],
+    "frozen_success_bounds": [
+      0.08333333333333333,
+      0.25
+    ],
+    "model_version": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc"
+  },
+  {
+    "label": "A-3",
+    "successes": 1,
+    "valid": 10,
+    "frozen": 12,
+    "unscored": 2,
+    "wilson95": [
+      0.017876213095072896,
+      0.4041500267952385
+    ],
+    "frozen_success_bounds": [
+      0.08333333333333333,
+      0.25
+    ],
+    "model_version": "493e542ac620e79c871895bae52edff612a066ba7d0c7c7b983e9420b6a283a0"
+  },
+  {
+    "label": "B-3",
+    "successes": 1,
+    "valid": 10,
+    "frozen": 12,
+    "unscored": 2,
+    "wilson95": [
+      0.017876213095072896,
+      0.4041500267952385
+    ],
+    "frozen_success_bounds": [
+      0.08333333333333333,
+      0.25
+    ],
+    "model_version": "dad90d8ee3b2b55ad4d94ccd08168fe98d1a90413a8b390e0e077d1fa360d4b6"
+  },
+  {
+    "label": "A-4",
+    "successes": 1,
+    "valid": 10,
+    "frozen": 12,
+    "unscored": 2,
+    "wilson95": [
+      0.017876213095072896,
+      0.4041500267952385
+    ],
+    "frozen_success_bounds": [
+      0.08333333333333333,
+      0.25
+    ],
+    "model_version": "a970897aee30b346bdc5d26a6a000ddc67d419fc6383a4460a9025215cb7bcd3"
+  },
+  {
+    "label": "B-4",
+    "successes": 2,
+    "valid": 10,
+    "frozen": 12,
+    "unscored": 2,
+    "wilson95": [
+      0.05668215145437519,
+      0.5098375284633583
+    ],
+    "frozen_success_bounds": [
+      0.16666666666666666,
+      0.3333333333333333
+    ],
+    "model_version": "559516cdcaeec386367ab9cb5ce9ef84e88bfb4845fc203fa0f4f37e2e40f8f5"
+  }
+]

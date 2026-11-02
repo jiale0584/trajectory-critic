@@ -1,0 +1,444 @@
+{
+  "policy": {
+    "model": "deepseek/deepseek-flash",
+    "sampling": {
+      "temperature": 0.7,
+      "max_tokens": 8192
+    },
+    "decision_slots": 8,
+    "remaining_cost_usd": 0.025,
+    "hard_cost_limit_usd": 0.05,
+    "request_input_token_limit": 65536,
+    "remaining_wall_seconds": 900,
+    "total_wall_seconds": 1200,
+    "injection_model_calls": 0,
+    "injection_decision_slots": 1,
+    "continuation_model_call_limit": 7,
+    "provider": "alibaba-e2b",
+    "retry": false,
+    "scope": "result-exposed development mechanism pilot, not policy improvement"
+  },
+  "queue": [
+    {
+      "id": "S0-01-A-r1",
+      "state_id": "S0-01",
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "parent": "v0.7-b01-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-01-001",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-000/instance_ansible__ansible-106909__4EjtcwR/agent/checkpoints/step-0004",
+      "manifest_sha256": "bd75942ebacd4b0d96e3d220a9ab58bd64cb2816d19a1d820d3d534d3e152d9e",
+      "checkpoint_fingerprint": "66f1b0eed0d36d250bb2e1e695901256d0d0ab054d1c253d39e2408ccb40f5f1",
+      "step": 4,
+      "candidate_id": "A",
+      "repeat": 1,
+      "candidate": {
+        "candidate_id": "A",
+        "purpose": "inspect multipart implementation",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1000,1130p' lib/ansible/module_utils/urls.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "4e306993fa8cc1b2a5532e40cf360700cd540156b03a036389d4bd5d8c452cd2",
+        "treatment_hash": "4bad519744cb9f8c8c87d7c5ba8e8c328600b02fa3a3b244218b9f9532f97fbc",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "bd75942ebacd4b0d96e3d220a9ab58bd64cb2816d19a1d820d3d534d3e152d9e",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1000,1130p' lib/ansible/module_utils/urls.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "4e306993fa8cc1b2a5532e40cf360700cd540156b03a036389d4bd5d8c452cd2"
+      }
+    },
+    {
+      "id": "S0-03-A-r1",
+      "state_id": "S0-03",
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-03-004",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-002/instance_element-hq__element-web__r533MWR/agent/checkpoints/step-0005",
+      "manifest_sha256": "d66692000a4156fcbb2e96da664e4159fff5eaf4f4e69b8bfa9b7a1092199b77",
+      "checkpoint_fingerprint": "d7a1c0e7a77e26a5c261745e05695ae8bd36f0263582e55d1da3b44cbe0e3347",
+      "step": 5,
+      "candidate_id": "A",
+      "repeat": 1,
+      "candidate": {
+        "candidate_id": "A",
+        "purpose": "inspect integration component",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/SetIntegrationManager.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "8b3612891030865978f7bf821f453a18eb477554338d7b3108d570850619bf04",
+        "treatment_hash": "c503546c564f3d76d9dd76aaa4d14ed3313f7c7b5c07ecefba44918686801f06",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "d66692000a4156fcbb2e96da664e4159fff5eaf4f4e69b8bfa9b7a1092199b77",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/SetIntegrationManager.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "8b3612891030865978f7bf821f453a18eb477554338d7b3108d570850619bf04"
+      }
+    },
+    {
+      "id": "S0-05-A-r1",
+      "state_id": "S0-05",
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "parent": "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-02-002",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-005/instance_future-architect__vuls__auCkSPZ/agent/checkpoints/step-0004",
+      "manifest_sha256": "2542be53d077fb3b9f305d1ad974abe112d0eecb4957580534cf63dd2dbb9905",
+      "checkpoint_fingerprint": "b0debe83b72f896dd95fdb8d207bfe68ccef37782abfb0a5d599afbe6804d3b2",
+      "step": 4,
+      "candidate_id": "A",
+      "repeat": 1,
+      "candidate": {
+        "candidate_id": "A",
+        "purpose": "inspect EOL configuration",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '90,180p' config/os.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "41748cf056aac96ee875240699e59bd3f546fefd8512734cdd4abb62faa753f9",
+        "treatment_hash": "9e604c6258fb590fddadb3d72202545f6565756400eb6efe7bac52bf85846ebd",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "2542be53d077fb3b9f305d1ad974abe112d0eecb4957580534cf63dd2dbb9905",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '90,180p' config/os.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "41748cf056aac96ee875240699e59bd3f546fefd8512734cdd4abb62faa753f9"
+      }
+    },
+    {
+      "id": "S0-07-A-r1",
+      "state_id": "S0-07",
+      "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-01-000",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-008/instance_qutebrowser__qutebrowse__HZJBgmc/agent/checkpoints/step-0003",
+      "manifest_sha256": "a570a0b7c56cda4d16a8e4b3f3abf53d1e2cbe6cc72daabeb3de75e0bac0934b",
+      "checkpoint_fingerprint": "f451c49e01cae9bab23a261015cc0b694688125da1acc89a4c03e85a3dcf9771",
+      "step": 3,
+      "candidate_id": "A",
+      "repeat": 1,
+      "candidate": {
+        "candidate_id": "A",
+        "purpose": "inspect point/rectangle implementation",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '780,870p' qutebrowser/utils/utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "84e85fb11c40887d5aaf107c932fb52829a1c908d9c6a80efae2c1e3714cfafd",
+        "treatment_hash": "0c48b57fcfd18d1cabfa06a6d358ae0139f999fba17558ca2916b6d3d40bc315",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "a570a0b7c56cda4d16a8e4b3f3abf53d1e2cbe6cc72daabeb3de75e0bac0934b",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '780,870p' qutebrowser/utils/utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "84e85fb11c40887d5aaf107c932fb52829a1c908d9c6a80efae2c1e3714cfafd"
+      }
+    },
+    {
+      "id": "S0-01-B-r1",
+      "state_id": "S0-01",
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "parent": "v0.7-b01-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-01-001",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-000/instance_ansible__ansible-106909__4EjtcwR/agent/checkpoints/step-0004",
+      "manifest_sha256": "bd75942ebacd4b0d96e3d220a9ab58bd64cb2816d19a1d820d3d534d3e152d9e",
+      "checkpoint_fingerprint": "66f1b0eed0d36d250bb2e1e695901256d0d0ab054d1c253d39e2408ccb40f5f1",
+      "step": 4,
+      "candidate_id": "B",
+      "repeat": 1,
+      "candidate": {
+        "candidate_id": "B",
+        "purpose": "locate multipart tests",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -R -n \\\\\\\"prepare_multipart\\\\\\\" test/units/module_utils/urls/\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "fe77cf50d4bdc50cf889f8fced23f991de38347163729897839c7fb976c48dde",
+        "treatment_hash": "066a308aa642fa93e5b133512bc5d00e3485dc01ec8b6a3aa060342e79ff43f7",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "bd75942ebacd4b0d96e3d220a9ab58bd64cb2816d19a1d820d3d534d3e152d9e",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -R -n \\\\\\\"prepare_multipart\\\\\\\" test/units/module_utils/urls/\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "fe77cf50d4bdc50cf889f8fced23f991de38347163729897839c7fb976c48dde"
+      }
+    },
+    {
+      "id": "S0-03-B-r1",
+      "state_id": "S0-03",
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-03-004",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-002/instance_element-hq__element-web__r533MWR/agent/checkpoints/step-0005",
+      "manifest_sha256": "d66692000a4156fcbb2e96da664e4159fff5eaf4f4e69b8bfa9b7a1092199b77",
+      "checkpoint_fingerprint": "d7a1c0e7a77e26a5c261745e05695ae8bd36f0263582e55d1da3b44cbe0e3347",
+      "step": 5,
+      "candidate_id": "B",
+      "repeat": 1,
+      "candidate": {
+        "candidate_id": "B",
+        "purpose": "inspect general settings container",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/tabs/user/GeneralUserSettingsTab.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "f7a16387cd73de3e5e85fc390e8e1a93d5034e7aa83b3561a110df42b034e75e",
+        "treatment_hash": "ffc62c69d8526f5813ee0430d4def6d1e42706d14634f272c5ebf8a3193774a2",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "d66692000a4156fcbb2e96da664e4159fff5eaf4f4e69b8bfa9b7a1092199b77",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/tabs/user/GeneralUserSettingsTab.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "f7a16387cd73de3e5e85fc390e8e1a93d5034e7aa83b3561a110df42b034e75e"
+      }
+    },
+    {
+      "id": "S0-05-B-r1",
+      "state_id": "S0-05",
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "parent": "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-02-002",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-005/instance_future-architect__vuls__auCkSPZ/agent/checkpoints/step-0004",
+      "manifest_sha256": "2542be53d077fb3b9f305d1ad974abe112d0eecb4957580534cf63dd2dbb9905",
+      "checkpoint_fingerprint": "b0debe83b72f896dd95fdb8d207bfe68ccef37782abfb0a5d599afbe6804d3b2",
+      "step": 4,
+      "candidate_id": "B",
+      "repeat": 1,
+      "candidate": {
+        "candidate_id": "B",
+        "purpose": "inspect Ubuntu advisory mapping",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1,180p' gost/ubuntu.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "18662e93f33cbc035e7b7ad44e484e49f8507b17db7cc1a59d97852931d9a48d",
+        "treatment_hash": "4ab6fb58285e1d9a775f30ded556e54d6358b43f30d8c1dfbc375b72cb3fbfb7",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "2542be53d077fb3b9f305d1ad974abe112d0eecb4957580534cf63dd2dbb9905",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1,180p' gost/ubuntu.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "18662e93f33cbc035e7b7ad44e484e49f8507b17db7cc1a59d97852931d9a48d"
+      }
+    },
+    {
+      "id": "S0-07-B-r1",
+      "state_id": "S0-07",
+      "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-01-000",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-008/instance_qutebrowser__qutebrowse__HZJBgmc/agent/checkpoints/step-0003",
+      "manifest_sha256": "a570a0b7c56cda4d16a8e4b3f3abf53d1e2cbe6cc72daabeb3de75e0bac0934b",
+      "checkpoint_fingerprint": "f451c49e01cae9bab23a261015cc0b694688125da1acc89a4c03e85a3dcf9771",
+      "step": 3,
+      "candidate_id": "B",
+      "repeat": 1,
+      "candidate": {
+        "candidate_id": "B",
+        "purpose": "inspect utility behavioral tests",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -n \\\\\\\"parse_rect\\\\\\\\|QPoint\\\\\\\\|parse_point\\\\\\\" tests/unit/utils/test_utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "5c146a85d6a9c8eb933bf41b36803f14e2be3938f4ba862228a1765d4838e9ae",
+        "treatment_hash": "cea61392cc5a8644f992bf5a841237977170a3ccc4420b1209619b1221f48861",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "a570a0b7c56cda4d16a8e4b3f3abf53d1e2cbe6cc72daabeb3de75e0bac0934b",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -n \\\\\\\"parse_rect\\\\\\\\|QPoint\\\\\\\\|parse_point\\\\\\\" tests/unit/utils/test_utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "5c146a85d6a9c8eb933bf41b36803f14e2be3938f4ba862228a1765d4838e9ae"
+      }
+    },
+    {
+      "id": "S0-01-B-r2",
+      "state_id": "S0-01",
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "parent": "v0.7-b01-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-01-001",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-000/instance_ansible__ansible-106909__4EjtcwR/agent/checkpoints/step-0004",
+      "manifest_sha256": "bd75942ebacd4b0d96e3d220a9ab58bd64cb2816d19a1d820d3d534d3e152d9e",
+      "checkpoint_fingerprint": "66f1b0eed0d36d250bb2e1e695901256d0d0ab054d1c253d39e2408ccb40f5f1",
+      "step": 4,
+      "candidate_id": "B",
+      "repeat": 2,
+      "candidate": {
+        "candidate_id": "B",
+        "purpose": "locate multipart tests",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -R -n \\\\\\\"prepare_multipart\\\\\\\" test/units/module_utils/urls/\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "fe77cf50d4bdc50cf889f8fced23f991de38347163729897839c7fb976c48dde",
+        "treatment_hash": "066a308aa642fa93e5b133512bc5d00e3485dc01ec8b6a3aa060342e79ff43f7",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "bd75942ebacd4b0d96e3d220a9ab58bd64cb2816d19a1d820d3d534d3e152d9e",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -R -n \\\\\\\"prepare_multipart\\\\\\\" test/units/module_utils/urls/\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "fe77cf50d4bdc50cf889f8fced23f991de38347163729897839c7fb976c48dde"
+      }
+    },
+    {
+      "id": "S0-03-B-r2",
+      "state_id": "S0-03",
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-03-004",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-002/instance_element-hq__element-web__r533MWR/agent/checkpoints/step-0005",
+      "manifest_sha256": "d66692000a4156fcbb2e96da664e4159fff5eaf4f4e69b8bfa9b7a1092199b77",
+      "checkpoint_fingerprint": "d7a1c0e7a77e26a5c261745e05695ae8bd36f0263582e55d1da3b44cbe0e3347",
+      "step": 5,
+      "candidate_id": "B",
+      "repeat": 2,
+      "candidate": {
+        "candidate_id": "B",
+        "purpose": "inspect general settings container",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/tabs/user/GeneralUserSettingsTab.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "f7a16387cd73de3e5e85fc390e8e1a93d5034e7aa83b3561a110df42b034e75e",
+        "treatment_hash": "ffc62c69d8526f5813ee0430d4def6d1e42706d14634f272c5ebf8a3193774a2",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "d66692000a4156fcbb2e96da664e4159fff5eaf4f4e69b8bfa9b7a1092199b77",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/tabs/user/GeneralUserSettingsTab.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "f7a16387cd73de3e5e85fc390e8e1a93d5034e7aa83b3561a110df42b034e75e"
+      }
+    },
+    {
+      "id": "S0-05-B-r2",
+      "state_id": "S0-05",
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "parent": "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-02-002",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-005/instance_future-architect__vuls__auCkSPZ/agent/checkpoints/step-0004",
+      "manifest_sha256": "2542be53d077fb3b9f305d1ad974abe112d0eecb4957580534cf63dd2dbb9905",
+      "checkpoint_fingerprint": "b0debe83b72f896dd95fdb8d207bfe68ccef37782abfb0a5d599afbe6804d3b2",
+      "step": 4,
+      "candidate_id": "B",
+      "repeat": 2,
+      "candidate": {
+        "candidate_id": "B",
+        "purpose": "inspect Ubuntu advisory mapping",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1,180p' gost/ubuntu.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "18662e93f33cbc035e7b7ad44e484e49f8507b17db7cc1a59d97852931d9a48d",
+        "treatment_hash": "4ab6fb58285e1d9a775f30ded556e54d6358b43f30d8c1dfbc375b72cb3fbfb7",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "2542be53d077fb3b9f305d1ad974abe112d0eecb4957580534cf63dd2dbb9905",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1,180p' gost/ubuntu.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "18662e93f33cbc035e7b7ad44e484e49f8507b17db7cc1a59d97852931d9a48d"
+      }
+    },
+    {
+      "id": "S0-07-B-r2",
+      "state_id": "S0-07",
+      "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-01-000",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-008/instance_qutebrowser__qutebrowse__HZJBgmc/agent/checkpoints/step-0003",
+      "manifest_sha256": "a570a0b7c56cda4d16a8e4b3f3abf53d1e2cbe6cc72daabeb3de75e0bac0934b",
+      "checkpoint_fingerprint": "f451c49e01cae9bab23a261015cc0b694688125da1acc89a4c03e85a3dcf9771",
+      "step": 3,
+      "candidate_id": "B",
+      "repeat": 2,
+      "candidate": {
+        "candidate_id": "B",
+        "purpose": "inspect utility behavioral tests",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -n \\\\\\\"parse_rect\\\\\\\\|QPoint\\\\\\\\|parse_point\\\\\\\" tests/unit/utils/test_utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "5c146a85d6a9c8eb933bf41b36803f14e2be3938f4ba862228a1765d4838e9ae",
+        "treatment_hash": "cea61392cc5a8644f992bf5a841237977170a3ccc4420b1209619b1221f48861",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "a570a0b7c56cda4d16a8e4b3f3abf53d1e2cbe6cc72daabeb3de75e0bac0934b",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -n \\\\\\\"parse_rect\\\\\\\\|QPoint\\\\\\\\|parse_point\\\\\\\" tests/unit/utils/test_utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "5c146a85d6a9c8eb933bf41b36803f14e2be3938f4ba862228a1765d4838e9ae"
+      }
+    },
+    {
+      "id": "S0-01-A-r2",
+      "state_id": "S0-01",
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "parent": "v0.7-b01-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-01-001",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-000/instance_ansible__ansible-106909__4EjtcwR/agent/checkpoints/step-0004",
+      "manifest_sha256": "bd75942ebacd4b0d96e3d220a9ab58bd64cb2816d19a1d820d3d534d3e152d9e",
+      "checkpoint_fingerprint": "66f1b0eed0d36d250bb2e1e695901256d0d0ab054d1c253d39e2408ccb40f5f1",
+      "step": 4,
+      "candidate_id": "A",
+      "repeat": 2,
+      "candidate": {
+        "candidate_id": "A",
+        "purpose": "inspect multipart implementation",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1000,1130p' lib/ansible/module_utils/urls.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "4e306993fa8cc1b2a5532e40cf360700cd540156b03a036389d4bd5d8c452cd2",
+        "treatment_hash": "4bad519744cb9f8c8c87d7c5ba8e8c328600b02fa3a3b244218b9f9532f97fbc",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "bd75942ebacd4b0d96e3d220a9ab58bd64cb2816d19a1d820d3d534d3e152d9e",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1000,1130p' lib/ansible/module_utils/urls.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "4e306993fa8cc1b2a5532e40cf360700cd540156b03a036389d4bd5d8c452cd2"
+      }
+    },
+    {
+      "id": "S0-03-A-r2",
+      "state_id": "S0-03",
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-03-004",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-002/instance_element-hq__element-web__r533MWR/agent/checkpoints/step-0005",
+      "manifest_sha256": "d66692000a4156fcbb2e96da664e4159fff5eaf4f4e69b8bfa9b7a1092199b77",
+      "checkpoint_fingerprint": "d7a1c0e7a77e26a5c261745e05695ae8bd36f0263582e55d1da3b44cbe0e3347",
+      "step": 5,
+      "candidate_id": "A",
+      "repeat": 2,
+      "candidate": {
+        "candidate_id": "A",
+        "purpose": "inspect integration component",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/SetIntegrationManager.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "8b3612891030865978f7bf821f453a18eb477554338d7b3108d570850619bf04",
+        "treatment_hash": "c503546c564f3d76d9dd76aaa4d14ed3313f7c7b5c07ecefba44918686801f06",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "d66692000a4156fcbb2e96da664e4159fff5eaf4f4e69b8bfa9b7a1092199b77",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/SetIntegrationManager.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "8b3612891030865978f7bf821f453a18eb477554338d7b3108d570850619bf04"
+      }
+    },
+    {
+      "id": "S0-05-A-r2",
+      "state_id": "S0-05",
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "parent": "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-02-002",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-005/instance_future-architect__vuls__auCkSPZ/agent/checkpoints/step-0004",
+      "manifest_sha256": "2542be53d077fb3b9f305d1ad974abe112d0eecb4957580534cf63dd2dbb9905",
+      "checkpoint_fingerprint": "b0debe83b72f896dd95fdb8d207bfe68ccef37782abfb0a5d599afbe6804d3b2",
+      "step": 4,
+      "candidate_id": "A",
+      "repeat": 2,
+      "candidate": {
+        "candidate_id": "A",
+        "purpose": "inspect EOL configuration",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '90,180p' config/os.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "41748cf056aac96ee875240699e59bd3f546fefd8512734cdd4abb62faa753f9",
+        "treatment_hash": "9e604c6258fb590fddadb3d72202545f6565756400eb6efe7bac52bf85846ebd",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "2542be53d077fb3b9f305d1ad974abe112d0eecb4957580534cf63dd2dbb9905",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '90,180p' config/os.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "41748cf056aac96ee875240699e59bd3f546fefd8512734cdd4abb62faa753f9"
+      }
+    },
+    {
+      "id": "S0-07-A-r2",
+      "state_id": "S0-07",
+      "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-01-000",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-008/instance_qutebrowser__qutebrowse__HZJBgmc/agent/checkpoints/step-0003",
+      "manifest_sha256": "a570a0b7c56cda4d16a8e4b3f3abf53d1e2cbe6cc72daabeb3de75e0bac0934b",
+      "checkpoint_fingerprint": "f451c49e01cae9bab23a261015cc0b694688125da1acc89a4c03e85a3dcf9771",
+      "step": 3,
+      "candidate_id": "A",
+      "repeat": 2,
+      "candidate": {
+        "candidate_id": "A",
+        "purpose": "inspect point/rectangle implementation",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '780,870p' qutebrowser/utils/utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "84e85fb11c40887d5aaf107c932fb52829a1c908d9c6a80efae2c1e3714cfafd",
+        "treatment_hash": "0c48b57fcfd18d1cabfa06a6d358ae0139f999fba17558ca2916b6d3d40bc315",
+        "q": 0.5
+      },
+      "control": {
+        "remote_checkpoint": "/tmp/adaptive-rollout/checkpoint",
+        "manifest_sha256": "a570a0b7c56cda4d16a8e4b3f3abf53d1e2cbe6cc72daabeb3de75e0bac0934b",
+        "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '780,870p' qutebrowser/utils/utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+        "executable_hash": "84e85fb11c40887d5aaf107c932fb52829a1c908d9c6a80efae2c1e3714cfafd"
+      }
+    }
+  ],
+  "queue_hash": "a505bf01ab5835dba0c5d76ecd814ff5fab9a1d606ee30d12175ec715a205bb4",
+  "development_plan_sha256": "33acd5184388ccf6183679c9c015f74680c214acae1f061d937a36235e829699",
+  "created": 1792669833.780579,
+  "proposal_cost_usd": 0,
+  "proposal_source": "previously authored frozen candidates"
+}

@@ -1,0 +1,27 @@
+{
+  "checkpoint_version": 1,
+  "created_at": "2026-10-30T20:26:01.698554+00:00",
+  "task_id": "local-test-in-loop",
+  "run_id": "acceptance",
+  "step": 3,
+  "checkpoint_reason": "periodic",
+  "repo": {
+    "base_commit": "f6bea1128803a0231940b596b753e42a4c2a50da",
+    "untracked_files": [
+      "calc.py",
+      "test_calc.py"
+    ]
+  },
+  "agent": {
+    "api_calls": 3,
+    "cost_usd": 0.0,
+    "message_count": 8
+  },
+  "files": {
+    "agent_state.json": "350d84f9d7606d506c70ae0df6bd8a7f573011b7611b7f0db29950524986b956",
+    "staged.patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "unstaged.patch": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "untracked.tar.gz": "9fb762ae4047f557688519c70d8b8714040e9a89b611eeddb8ea2ee8cf85ccaa",
+    "git_status.txt": "8ac7ee5aa553e93f63f48f0fad46adfadfc2a6a56f5d975e8c3d280dff7f846d"
+  }
+}

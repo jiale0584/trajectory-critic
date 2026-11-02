@@ -1,0 +1,43 @@
+{
+  "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "base_files_sha256": {
+    "model-00001-of-00004.safetensors": "0b6f069918b07c064cbba8ae4f00f529aa9bbf84b7cdfcb7fc2694a40f6aa8ef",
+    "model-00002-of-00004.safetensors": "c3d46733e7aa054ea7b063fbccd0a5a08446e7bd1814bef26936c5aa1331da62",
+    "model-00003-of-00004.safetensors": "9fe45dacee087385b3d2d6dd27a7413a8a56d95f145772facc148fa86fc73446",
+    "model-00004-of-00004.safetensors": "5aa6e5cbe642377fd441fb4e60e83cca96b2bcd9820e245b9ea06d94653f17f2"
+  },
+  "metadata_git_blobs": {
+    "config.json": "1a2ea88621f4248fccfb575beaf64c1ea5d9587f",
+    "generation_config.json": "b7849b3dad857bc1e227afd6ca21d1e4cb3f8f82",
+    "model.safetensors.index.json": "6ca5084b88f1a95fef37f1b94c6e87ff69422bb7",
+    "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+    "tokenizer_config.json": "acee076f49bf3c0298e15de0909d1da7b392f0c3",
+    "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569",
+    "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+  },
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.0,
+  "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+  "max_context_tokens": 16384,
+  "sampling": {"temperature": 1.0, "top_p": 1.0, "top_k": 0, "max_new_tokens": 1024},
+  "learning_rate": 0.00001,
+  "betas": [0.9, 0.95],
+  "adam_eps": 1e-8,
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0,
+  "epsilon_low": 1.0,
+  "epsilon_high": 0.2,
+  "logit_chunk_tokens": 16,
+  "cuda_numerical_recipe": "bf16_matmul_fp32_residual_head",
+  "cuda_numerical_controls": {
+    "allow_tf32": false,
+    "allow_bf16_reduced_precision_reduction": false,
+    "torch_version": "2.6.0+cu124",
+    "cuda_version": "12.4"
+  },
+  "bf16_logprob_parity_atol": 0.1,
+  "fp32_logprob_parity_atol": 0.001,
+  "seed": 20261025
+}

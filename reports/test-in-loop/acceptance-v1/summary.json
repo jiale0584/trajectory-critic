@@ -1,0 +1,162 @@
+{
+  "passed": true,
+  "actor": "fixed deterministic local policy, not a language model",
+  "cases": 10,
+  "real_local_tests": 10,
+  "completed_test_executions": 8,
+  "statuses": {
+    "passed": 5,
+    "failed": 3,
+    "timeout": 1,
+    "unavailable": 1
+  },
+  "feedback_delivered": 10,
+  "automatic_test_seconds": 0.44891950115561485,
+  "probe_calls": 55,
+  "probe_seconds": 2.863007332663983,
+  "bad_edit_detections": 3,
+  "controlled_recoveries": 2,
+  "checkpoint": {
+    "passed": true,
+    "manifest_sha256": "38b113b899ac05e0dd0e57589aea407bcdce26b1a6dba7038611247c790b265b",
+    "tests_used_restored": 1,
+    "no_duplicate_test_after_restore": true,
+    "messages_preserved": true,
+    "source_restored": true,
+    "base_commit": "f6bea1128803a0231940b596b753e42a4c2a50da"
+  },
+  "paired": {
+    "off": {
+      "actor_calls": 4,
+      "tests": 0,
+      "seconds": 0.04572866694070399,
+      "oracle_passed": false
+    },
+    "on": {
+      "actor_calls": 4,
+      "tests": 2,
+      "seconds": 0.49056687485426664,
+      "oracle_passed": true
+    }
+  },
+  "case_results": [
+    {
+      "name": "correct",
+      "actor_calls": 4,
+      "test_attempts": 1,
+      "statuses": {
+        "passed": 1
+      },
+      "feedback_delivered": 1,
+      "total_seconds": 0.49063458293676376,
+      "automatic_test_seconds": 0.03796470817178488,
+      "feedback_max_chars": 1182
+    },
+    {
+      "name": "wrong",
+      "actor_calls": 3,
+      "test_attempts": 1,
+      "statuses": {
+        "failed": 1
+      },
+      "feedback_delivered": 1,
+      "total_seconds": 0.3334222501143813,
+      "automatic_test_seconds": 0.03614566591568291,
+      "feedback_max_chars": 1623
+    },
+    {
+      "name": "recovery",
+      "actor_calls": 4,
+      "test_attempts": 2,
+      "statuses": {
+        "failed": 1,
+        "passed": 1
+      },
+      "feedback_delivered": 2,
+      "total_seconds": 0.49002145789563656,
+      "automatic_test_seconds": 0.07024045777507126,
+      "feedback_max_chars": 1627
+    },
+    {
+      "name": "timeout",
+      "actor_calls": 3,
+      "test_attempts": 1,
+      "statuses": {
+        "timeout": 1
+      },
+      "feedback_delivered": 1,
+      "total_seconds": 0.4484329998958856,
+      "automatic_test_seconds": 0.1547657090704888,
+      "feedback_max_chars": 1300
+    },
+    {
+      "name": "missing",
+      "actor_calls": 3,
+      "test_attempts": 1,
+      "statuses": {
+        "unavailable": 1
+      },
+      "feedback_delivered": 1,
+      "total_seconds": 0.299322540871799,
+      "automatic_test_seconds": 0.01030137506313622,
+      "feedback_max_chars": 1041
+    },
+    {
+      "name": "unconfigured",
+      "actor_calls": 3,
+      "test_attempts": 0,
+      "statuses": {},
+      "feedback_delivered": 0,
+      "total_seconds": 0.30883762519806623,
+      "automatic_test_seconds": 0,
+      "feedback_max_chars": 0
+    },
+    {
+      "name": "budget",
+      "actor_calls": 5,
+      "test_attempts": 1,
+      "statuses": {
+        "passed": 1
+      },
+      "feedback_delivered": 1,
+      "total_seconds": 0.5785026659723371,
+      "automatic_test_seconds": 0.03546520904637873,
+      "feedback_max_chars": 1182
+    },
+    {
+      "name": "paired_off",
+      "actor_calls": 4,
+      "test_attempts": 0,
+      "statuses": {},
+      "feedback_delivered": 0,
+      "total_seconds": 0.04572866694070399,
+      "automatic_test_seconds": 0,
+      "feedback_max_chars": 0
+    },
+    {
+      "name": "paired_on",
+      "actor_calls": 4,
+      "test_attempts": 2,
+      "statuses": {
+        "failed": 1,
+        "passed": 1
+      },
+      "feedback_delivered": 2,
+      "total_seconds": 0.49056687485426664,
+      "automatic_test_seconds": 0.06926287594251335,
+      "feedback_max_chars": 1628
+    },
+    {
+      "name": "checkpoint",
+      "actor_calls": 3,
+      "test_attempts": 1,
+      "statuses": {
+        "passed": 1
+      },
+      "feedback_delivered": 1,
+      "total_seconds": 0.3680017499718815,
+      "automatic_test_seconds": 0.03477350017055869,
+      "feedback_max_chars": 1182
+    }
+  ]
+}

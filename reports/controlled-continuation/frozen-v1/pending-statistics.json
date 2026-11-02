@@ -1,0 +1,51 @@
+{
+  "schema": "tc-controlled-verified-v1",
+  "results": 0,
+  "groups": [
+    {
+      "state_id": "D1",
+      "critic_split": "validation",
+      "actions": {
+        "A": {
+          "attempts": 0,
+          "valid_returns": [],
+          "n_valid": 0,
+          "Q_mean": null,
+          "sample_variance": null
+        },
+        "B": {
+          "attempts": 0,
+          "valid_returns": [],
+          "n_valid": 0,
+          "Q_mean": null,
+          "sample_variance": null
+        }
+      },
+      "observed_B_minus_A": null,
+      "stable_causal_effect_claimed": false
+    },
+    {
+      "state_id": "S2",
+      "critic_split": "train",
+      "actions": {
+        "A": {
+          "attempts": 0,
+          "valid_returns": [],
+          "n_valid": 0,
+          "Q_mean": null,
+          "sample_variance": null
+        },
+        "B": {
+          "attempts": 0,
+          "valid_returns": [],
+          "n_valid": 0,
+          "Q_mean": null,
+          "sample_variance": null
+        }
+      },
+      "observed_B_minus_A": null,
+      "stable_causal_effect_claimed": false
+    }
+  ],
+  "critic_training_executed": false
+}

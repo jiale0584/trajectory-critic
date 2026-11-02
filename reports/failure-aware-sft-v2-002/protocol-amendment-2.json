@@ -1,0 +1,11 @@
+{
+  "epoch": 1793122788.6746812,
+  "reason": "All three mandatory-prefix probes generated complete identical native bash JSON but terminated with a Markdown fence; strict XML closing-tag mapper rejected it.",
+  "fix": "Map exactly one complete JSON function object following the server-owned native prefix; only empty/native-closing/fence residue accepted; arbitrary prose and code blocks rejected.",
+  "shared_by_arms": [
+    "base",
+    "A",
+    "B"
+  ],
+  "model_or_training_changes": false
+}

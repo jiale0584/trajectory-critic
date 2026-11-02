@@ -1,0 +1,13 @@
+task,repo,seed,Base,A-1,B-1,A-2,B-2,A-3,B-3,A-4,B-4
+astropy__astropy-14369,astropy/astropy,3366330025,,0,0,0,0,0,0,0,0
+astropy__astropy-14365,astropy/astropy,3818214061,0,0,0,0,0,0,0,0,0
+astropy__astropy-13977,astropy/astropy,4230821446,0,0,,0,0,0,0,0,0
+sphinx-doc__sphinx-9698,sphinx-doc/sphinx,3644569794,1,1,1,1,1,1,1,1,1
+sphinx-doc__sphinx-8459,sphinx-doc/sphinx,1016669974,,,,,,,,,
+sphinx-doc__sphinx-9673,sphinx-doc/sphinx,101390218,,,,,,,,,
+pylint-dev__pylint-8898,pylint-dev/pylint,815496570,0,0,0,0,0,0,0,0,0
+pylint-dev__pylint-4970,pylint-dev/pylint,1132715256,0,0,0,0,0,0,0,0,0
+pylint-dev__pylint-4604,pylint-dev/pylint,350113616,0,0,0,0,0,0,0,0,0
+pydata__xarray-6938,pydata/xarray,3582122491,0,0,0,0,0,0,0,0,0
+pydata__xarray-3095,pydata/xarray,1240179095,0,0,0,1,0,0,0,0,1
+pydata__xarray-4094,pydata/xarray,2552398437,0,1,0,1,0,0,0,0,0

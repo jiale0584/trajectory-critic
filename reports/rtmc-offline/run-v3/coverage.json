@@ -1,0 +1,10 @@
+{
+  "scheduled": 256,
+  "scored": 141,
+  "unscored": 115,
+  "included_decisions": 5599,
+  "included_episodes": 141,
+  "quarantined_episodes": 0,
+  "truncated_md5_alias_groups": 0,
+  "recorded_reward_protocol_sha256": "77e4965762c32585e4c0457b4b5a6344c65b9db4a2deae3705e73e3b0e4f80e5"
+}

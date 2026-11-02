@@ -1,0 +1,25 @@
+launchd：未加载
+后台进程：未运行
+{
+  "phase": "stopped",
+  "event": "监控已手动停止（不会关闭云实例）",
+  "updated_at": "2026-10-28T17:49:37+08:00",
+  "pid": 24288,
+  "next_check_epoch": 1793181074.3573189,
+  "next_check_at": "2026-10-28T17:51:14+08:00",
+  "instance": {
+    "UHostId": "gpu-instance-f7cfb46e",
+    "Name": "host",
+    "State": "Stopped",
+    "Region": "cn-bj2",
+    "Zone": "cn-bj2-03",
+    "CPU": 14,
+    "Memory": 65536,
+    "GPU": 1,
+    "GpuType": "4090",
+    "StartTime": 1793156615
+  },
+  "compatibility_verified": true,
+  "response_status": "NETWORK"
+}
+日志：/Users/Apple/Library/Application Support/CompShareGPUWatch/monitor.log

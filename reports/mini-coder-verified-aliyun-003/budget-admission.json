@@ -1,0 +1,23 @@
+{
+  "epoch": 1793241722.2668412,
+  "project_limit_cny": 200,
+  "previous_accounted_plus_reserves_cny": 112.64162830754121,
+  "remaining_after_prior_reserves_cny": 87.35837169245879,
+  "gpu_hours_cap": 6,
+  "gpu_cny_hour": 3.8,
+  "sandbox_cny_hour_upper_reference": 0.36,
+  "sandbox_resources": {
+    "cpus": 1,
+    "memory_mb": 4096,
+    "disk_free_gib": 15
+  },
+  "actor_max_hours": 30.0,
+  "verifier_max_hours": 12.0,
+  "preparation_sandbox_reserve_cny": 7.2,
+  "registry_build_and_other_reserve_cny": 15,
+  "source": "https://help.aliyun.com/zh/functioncompute/pay-as-you-go-of-fc-agent-sandbox",
+  "actual_current_plan_and_provider_invoice": null,
+  "native_billable_snapshot_used": false,
+  "new_reserved_upper_cny": 60.12,
+  "cumulative_admission_cny": 172.7616283075412
+}

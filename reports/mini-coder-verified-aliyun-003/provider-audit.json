@@ -1,0 +1,97 @@
+{
+  "epoch": 1793241327.3006752,
+  "project1_head": "3f6487590841cc1513d0c73678917f8861ba4875",
+  "project1_worktree_status_sha256": "12c09299fdca040a3723763a41e52773c279e9fe1791c4afd3d86394ef116d7f",
+  "reused_sources": {
+    "alibaba_e2b.py": "ebf5334c97274a38e09b8e24421d510c301d4fa2487be211414c9a4c95cdefb2",
+    "alibaba_images.py": "fd498ef97bbf03727aca8bf70c2730f386624408fb5e677bb0b8131070e7ecfe",
+    "sandbox_lifecycle.py": "edae637147810e2a1bb5b028ba9ab701712de60a8d8c68d140bbfd9dfdc7ddc8",
+    "checkpoint.py": "9b86365ab7246a484d1449b625cfad04a76b53d11a840acccd47fd099a9f821f",
+    "restore.py": "08920d9d69c04030f463a0c95c0b71791fe7679653b47d5a3eeebab8e2b99cc5"
+  },
+  "versions": {
+    "harbor": "0.24.0",
+    "e2b": "2.31.0"
+  },
+  "credential_presence": {
+    "E2B_API_KEY": true,
+    "E2B_API_URL": true,
+    "ARE_ALIBABA_IMAGE_REGISTRY": true,
+    "ARE_TEMPLATE_REGISTRY_USERNAME": true,
+    "ARE_TEMPLATE_REGISTRY_PASSWORD": true
+  },
+  "api_hostname": "api.cn-hangzhou.e2b.fc.aliyuncs.com",
+  "gpu_instances": [
+    {
+      "UHostId": "gpu-instance-38e4d58d",
+      "State": "Stopped",
+      "Region": "cn-sh2",
+      "Zone": "cn-sh2-03",
+      "CPU": 20,
+      "Memory": 92160,
+      "GPU": 1,
+      "GpuType": "4090_48G",
+      "GPUTypeDesc": "48G RTX40系",
+      "GraphicsMemory": {
+        "Value": 48,
+        "Rate": 3
+      },
+      "DiskSet": [
+        {
+          "DiskId": "gpu-volume-70aae523",
+          "DiskType": "CVolume",
+          "Type": "Boot",
+          "Size": 50,
+          "IsBoot": "True",
+          "Drive": ""
+        }
+      ],
+      "StartTime": 1793211151,
+      "StopTime": 1793212341,
+      "UsageSeconds": 4681,
+      "WithoutGpuSpec": null
+    },
+    {
+      "UHostId": "gpu-instance-f7cfb46e",
+      "State": "Stopped",
+      "Region": "cn-bj2",
+      "Zone": "cn-bj2-03",
+      "CPU": 2,
+      "Memory": 4096,
+      "GPU": 0,
+      "GpuType": "4090",
+      "GPUTypeDesc": "RTX40系",
+      "GraphicsMemory": null,
+      "DiskSet": [
+        {
+          "DiskId": "gpu-volume-7540a407",
+          "DiskType": "CVolume",
+          "Type": "Boot",
+          "Size": 50,
+          "IsBoot": "True",
+          "Drive": ""
+        }
+      ],
+      "StartTime": 1793209092,
+      "StopTime": 1793210387,
+      "UsageSeconds": 77580,
+      "WithoutGpuSpec": {
+        "Spec": "A",
+        "Cpu": 2,
+        "Memory": 4096,
+        "Gpu": 0
+      }
+    }
+  ],
+  "/templates": {
+    "http_status": 200,
+    "response_type": "list",
+    "count": 73
+  },
+  "/sandboxes": {
+    "http_status": 200,
+    "response_type": "list",
+    "count": 0
+  },
+  "project1_unchanged": true
+}

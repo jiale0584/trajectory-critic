@@ -1,0 +1,24 @@
+{
+  "original_model_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "original_regrade_reward": 0.0,
+  "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+  "arm": "A",
+  "before_checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a/instance_flipt-io__flipt-524f277__ArYcRnA/agent/checkpoints/step-0009",
+  "before_manifest_sha256": "d802c0ec21daf7a6d3eefd7648fa85d9cca6397cd07287e0794fc09816cf53b3",
+  "commit_checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a/instance_flipt-io__flipt-524f277__ArYcRnA/agent/checkpoints/step-0010",
+  "commit_manifest_sha256": "b701b26b7af40cd61bb97592dc0707769bbcbfc6c0a13af13ef4bd561cbd9838",
+  "original_HEAD": "190b3cdc8e354d1b4d1d2811cb8a29f62cab8488",
+  "terminal_HEAD": "afefd2c7c652d029c02de0a0b6b2d9445f4df20b",
+  "terminal_patch": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a/instance_flipt-io__flipt-524f277__ArYcRnA/agent/committed-terminal.patch",
+  "terminal_patch_sha256": "98d25b6d2a06f70778d9e71c7b22f085a43e6cee1c26a221c5da347348acc4cb",
+  "terminal_patch_bytes": 706,
+  "committed_files": [
+    "internal/ext/testdata/export.yml"
+  ],
+  "all_post_commit_snapshots_clean_and_only_FINISH_afterward": true,
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a-committed-regrade",
+  "pristine_regrade_reward": 0.0,
+  "new_actor_calls": 0,
+  "new_gpu_calls": 0,
+  "audit_wall_seconds": 130.505295753479
+}

@@ -1,0 +1,164 @@
+{
+  "schema": "tc-test-in-loop-real-4b-v1",
+  "created_epoch": 1793445682.170723,
+  "purpose": "project-two engineering A/B; not Trajectory Critic C-group research",
+  "planned_rollouts": 32,
+  "planned_pairs": 16,
+  "tasks": [
+    "astropy__astropy-14369",
+    "sphinx-doc__sphinx-9698",
+    "pylint-dev__pylint-8898",
+    "pydata__xarray-6938",
+    "astropy__astropy-14365",
+    "pylint-dev__pylint-4970",
+    "pydata__xarray-3095",
+    "astropy__astropy-13977"
+  ],
+  "seeds": [
+    2026103101,
+    2026103102
+  ],
+  "selection": "Existing independent evaluation pool; original repository/task order round-robin; only existing environment admission passed; no reward-based selection",
+  "environment_candidates": [
+    {
+      "instance_id": "astropy__astropy-14369",
+      "repo": "astropy/astropy",
+      "environment_passed": true,
+      "admission_sha256": "304973c7e923b8f535e96021398b67e185e9e1a72a0340d3c73f743018059889"
+    },
+    {
+      "instance_id": "astropy__astropy-14365",
+      "repo": "astropy/astropy",
+      "environment_passed": true,
+      "admission_sha256": "6385097ce86f2ba0acb8fea311e9ecc3ee019584aff353dda54dd6f2f5cd5d2d"
+    },
+    {
+      "instance_id": "astropy__astropy-13977",
+      "repo": "astropy/astropy",
+      "environment_passed": true,
+      "admission_sha256": "0216bc2702d945a8811d9b631dd7aaa8ce070baf5cbafa05a78d46ea7beefecc"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9698",
+      "repo": "sphinx-doc/sphinx",
+      "environment_passed": true,
+      "admission_sha256": "2ffbc1668391b84200c8eb2e3a41569851c6037fe4f11a267775b50f5c070b80"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8459",
+      "repo": "sphinx-doc/sphinx",
+      "environment_passed": false,
+      "admission_sha256": "92e1a6861bb3af0847c1de8de75e6382752550f781d0ab33e5fe9146df371cf3"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9673",
+      "repo": "sphinx-doc/sphinx",
+      "environment_passed": false,
+      "admission_sha256": "54ab4a32d5fd6dee540dad5663c6cd329ce6b9294725e7e1d4348b74096e185d"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-8898",
+      "repo": "pylint-dev/pylint",
+      "environment_passed": true,
+      "admission_sha256": "4b1089bbcf6d8178d04db175e6139b839ae10023a28a7da80e3b0ec1e99da3c6"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-4970",
+      "repo": "pylint-dev/pylint",
+      "environment_passed": true,
+      "admission_sha256": "2be08bd4ef1912af837ebf8a8c87d4223e83a801bfc47621153178f2ba584ad9"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-4604",
+      "repo": "pylint-dev/pylint",
+      "environment_passed": true,
+      "admission_sha256": "9cc5fec294fdb4310f70a08983767d1901927f7e287a9c4e88dcf0e122baae78"
+    },
+    {
+      "instance_id": "pydata__xarray-6938",
+      "repo": "pydata/xarray",
+      "environment_passed": true,
+      "admission_sha256": "8be1ccf55d939eeb4e9162e342734144812805e62a80355276c7ca657c3d374d"
+    },
+    {
+      "instance_id": "pydata__xarray-3095",
+      "repo": "pydata/xarray",
+      "environment_passed": true,
+      "admission_sha256": "cec2c837fa38b4a009195c502f85806e8375313565ea90d3b014b3dd46f387a7"
+    },
+    {
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "environment_passed": true,
+      "admission_sha256": "b40e58ef0598efb6ce3b6ea6a054ce9e275b0c049791266cff8c1d45e624152f"
+    }
+  ],
+  "model": {
+    "actor_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+    "adapter_sha256": "31735eea852e3778bd759edddf636860314a5163247fae4199cecd5120c9d214",
+    "tokenizer_sha": "c6735125e4bb3297b646b390941e03aab5c24ef5e72c314215b5cd045e41d7b0",
+    "model_id": "ricdomolm/mini-coder-4b",
+    "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+    "base_weight_sha256": "3089c38a1259b89c2f2684ecddabca34ccac17a520a58e18f769c53b409efaa5",
+    "served_name": "tc-common",
+    "update_index": 0,
+    "logprobs_mode": "processed_logprobs"
+  },
+  "model_choice": "Previously exercised common Base checkpoint, update_index=0; unchanged initial LoRA, no CISPO/GiGPO final adapters and no new parameter updates",
+  "limits": {
+    "model_requests": 20,
+    "shared_tool_calls": 60,
+    "context_tokens": 65536,
+    "generation_tokens": 4096,
+    "actor_wall_seconds": 1800,
+    "verifier_command_seconds": 1200,
+    "sandbox_ttl_seconds": 4500
+  },
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "turn_seed": "int(sha256(root_seed:zero_based_turn)[:8],16)"
+  },
+  "test_in_loop": {
+    "max_tests": 3,
+    "timeout_seconds": 10,
+    "max_total_seconds": 30,
+    "probe_timeout_seconds": 3,
+    "output_chars": 1200,
+    "tool_limit": 60
+  },
+  "budget_accounting": {
+    "automatic_tests_in_shared_tool_budget": true,
+    "source_probes_in_shared_tool_budget": false,
+    "source_probes_charged_to_wall_gpu_sandbox": true,
+    "checkpoints_and_setup_charged_to_wall_gpu_sandbox": true
+  },
+  "execution": "Native mini-SWE DefaultAgent + AliyunBash + existing TestInLoopEnvironment; first queue pair is part of these 32, then remaining queue with up to four workers",
+  "verifier": "Existing independent_verify; separate pristine sandbox; reference and test patches never forwarded to Actor; same terminal-patch grading for both arms",
+  "missing": "null remains unscored; report valid subset and all frozen denominator, success/n to (success+unscored)/n bounds; paired table only jointly scored pairs",
+  "recovery": "Separately count failed automatic tests, feedback present in next generation request, subsequent source change, same-command failed-to-passed transitions, and final verifier success; do not infer feedback causality from a passing local test alone",
+  "stop": "32 frozen rollouts plus independent grading/archive/report; no outcome-driven additions",
+  "authorization_status": "pending; no paid execution authorized by freeze",
+  "artifacts_sha256": {
+    "frozen-agent-data.json": "0035a820cfb782b65bb83ff04ff507ecdf02e4b82ce107fbcf35b4c37bed764f",
+    "queue.json": "f5f1371609de05d8a763a67e32500ca0a801400a0cdf6b3d69133925f2b157ee",
+    "model-identity.json": "c8b311123df9eba1df7e1c25f3fca39399c107cddea20dfed5f70c7d484e3861",
+    "public-base-tests/pydata__xarray-6938/xarray/tests/test_dataset.py": "13f39ac2870071983f44c43cd165293f65f54aa4dd9fa97e6a91dd08c54e7a3c",
+    "public-base-tests/astropy__astropy-14369/astropy/io/ascii/tests/test_cds.py": "faceb98eb4a2a3ebb26b3c322f667b0429b6a604830dbbdb7c8726609d5c2c52",
+    "public-base-tests/astropy__astropy-13977/astropy/units/tests/test_quantity_ufuncs.py": "e832cb69804235f3a3709ad3264e2c29ec1fb52f6490f6e130dacabe08df2ea0",
+    "public-base-tests/pylint-dev__pylint-8898/tests/config/test_config.py": "5c44cb417462785de996e4d8ce28ee63b30c1c6e17d64ebb91cd6955745183dd",
+    "public-base-tests/astropy__astropy-14365/astropy/io/ascii/tests/test_qdp.py": "93acff9e5ede8f269bf9d4415b9a83d3f298ee6cfb26494a43dcff6c17d2b783",
+    "public-base-tests/sphinx-doc__sphinx-9698/tests/test_domain_py.py": "72c14709588529bac6330b5afc2644b6a6faed4a51b4ff2aca830e850c23ecd9",
+    "public-base-tests/pylint-dev__pylint-4970/tests/checkers/unittest_similar.py": "f65d8593b7cd7d4f765683001a8068c0e7925ea951d118e86b40ddb10e3c7f90",
+    "public-base-tests/pydata__xarray-3095/xarray/tests/test_variable.py": "ab59e853f62ca6b37fcc8be31bebccba6a505a8dada05b22811311e7b27e3bc6"
+  },
+  "source_sha256": {
+    "training/test_in_loop.py": "ca228b9ab911efad757267a191dd8c0e20454a6209294f503423aa062d2ce4d7",
+    "training/unified_rollout.py": "c336d257e88e9c0141dcd07d77e6cc00abcd39b50321f5f6ec968a51f252d39c",
+    "training/agentic_rl_rollout.py": "ec8ab80de0bf74f206966d73cadacfd485ea64ca397e9ed1597ac1db6ce9cc0b",
+    "training/verified_swebench.py": "8e9878ef59f1162887c133d5a6fbf0b6adee143e6e3aac298d288321c46cecd7",
+    "training/aliyun_verified_backend.py": "c5ab744b9b820d012989655588b00b012039a6ed4f2e61a5af294a4321334734",
+    "training/test_in_loop_real_4b_freeze.py": "efa3ff15c8c7ce871bf635a7f0e7658b8b7468c3bb39759ac9ad91d8d69082cc"
+  }
+}

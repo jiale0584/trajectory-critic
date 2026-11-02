@@ -1,0 +1,10 @@
+{
+  "epoch": 1793117620.135923,
+  "old_pid": 1281,
+  "reason": "Cloudflare 120s origin timeout and HTTP backlog during serial GPU queue",
+  "fix": "threaded authenticated handlers with chunked JSON whitespace heartbeat; one shared GPU lock",
+  "actor_parser_changed": false,
+  "rollouts_restarted": 0,
+  "interrupted_inflight_inference_usage": null,
+  "all_instance_wall_time_accounted": true
+}

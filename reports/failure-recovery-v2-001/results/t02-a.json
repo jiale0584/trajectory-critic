@@ -1,0 +1,131 @@
+{
+  "status": "completed",
+  "arm": "A",
+  "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+  "repository": "element-hq__element-web",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t02-a",
+    "harbor_job": "tc-failure-recovery-v2-001-t02-a",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_element-hq__element-web__KyYSFhU",
+    "first_resumed_api_call": 1,
+    "final_api_calls": 20,
+    "incremental_calls": 20,
+    "final_cost": 0.011074319999999997,
+    "incremental_cost": 0.011074319999999997,
+    "first_effective_modification": null,
+    "first_nonempty_checkpoint_patch": null,
+    "rollout_reward": 1.0,
+    "regrade_reward": 1.0,
+    "resolved": true,
+    "patch_sha256": "591432fa6ffe4ba77acbbd8c68d2dc90d308b8ff9d58fd6ff8f6ffd7a07cc48e",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 12573,
+      "sha256": "591432fa6ffe4ba77acbbd8c68d2dc90d308b8ff9d58fd6ff8f6ffd7a07cc48e",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": null,
+    "timing": {
+      "rollout_wall_seconds": 207.34647500002757,
+      "restore_seconds": null,
+      "agent_seconds": 146.292568395,
+      "model_seconds": 65.14735237099998,
+      "tool_seconds": 81.02992333699999,
+      "patch_export_seconds": 0.0874786248896271,
+      "sandbox_and_harbor_overhead_seconds": 60.96642798013795,
+      "regrade_wall_seconds": 80.16074500000104,
+      "checkpoint_seconds": 0.0,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 207.34563049999997,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 205.562923,
+            "sandbox_create_ready_seconds": 1.712477,
+            "agent_setup_seconds": 0.799643,
+            "agent_execution_seconds": 158.80286,
+            "verifier_seconds": 43.691558,
+            "harbor_unattributed_seconds": 0.5563850000000059,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 80.15916841616854,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 78.349281,
+            "sandbox_create_ready_seconds": 1.931932,
+            "agent_setup_seconds": 9e-05,
+            "agent_execution_seconds": 2.113424,
+            "verifier_seconds": 73.979434,
+            "harbor_unattributed_seconds": 0.3244010000000088,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/roots/t02-a/root.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-a/instance_element-hq__element-web__KyYSFhU/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-a-regrade",
+  "prefix_matches": true,
+  "tool_calls": 23,
+  "appended_cost": {
+    "model_usd": 0.011074319999999997,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.018687969300001862,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108774.991231,
+  "finished_at_epoch": 1793109062.500454,
+  "new_process_events": [
+    {
+      "message": 20,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 yarn jest test/components/views/settings/tabs/user/GeneralUserSettingsTab-test.tsx --runInBand --silent=false 2\\u003e\\u00261 | tail -80\\u0027 timed out after 30 seconds\"\n}"
+    },
+    {
+      "message": 21,
+      "kind": "edit_command"
+    },
+    {
+      "message": 33,
+      "kind": "edit_command"
+    },
+    {
+      "message": 37,
+      "kind": "edit_command"
+    },
+    {
+      "message": 43,
+      "kind": "edit_command"
+    }
+  ]
+}

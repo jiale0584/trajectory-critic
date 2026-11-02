@@ -1,0 +1,377 @@
+[
+  {
+    "episode_id": "e000",
+    "task_id": "first_index",
+    "decisions": 3,
+    "dispatches": 3,
+    "tools": [
+      "read_file",
+      "write_file",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "executor": "tc-local-file-rpc-v1",
+      "files": {
+        "solution.py": "```python\ndef first_index(xs, target):\n    if not xs:\n        return -1\n    left, right = 0, len(xs) - 1\n    while left <= right:\n        mid = left + (right - left) // 2\n        if xs[mid] == target:\n            return mid\n        if xs[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1\n```\nRUN_TESTS\nFINISH"
+      },
+      "files_sha256": {
+        "solution.py": "53a5dc46b1c5d3e75939e691f54afddc499ddd1f0bb2e2d650d582a3f84fd72f"
+      },
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_terminal_python_tests",
+      "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+      "code_sha256": "53a5dc46b1c5d3e75939e691f54afddc499ddd1f0bb2e2d650d582a3f84fd72f",
+      "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+      "timeout_seconds": 3.0,
+      "extraction": "exact file bytes",
+      "candidate_error": "SyntaxError",
+      "replayed_files": {
+        "solution.py": "53a5dc46b1c5d3e75939e691f54afddc499ddd1f0bb2e2d650d582a3f84fd72f"
+      },
+      "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-alu7h7xt",
+      "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-8monb12e",
+      "independent_directory": true,
+      "pristine_files": [
+        "solution.py"
+      ],
+      "full_test_count": 6
+    }
+  },
+  {
+    "episode_id": "e001",
+    "task_id": "first_index",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "write_file",
+      "run_tests",
+      "write_file"
+    ],
+    "termination": "decision_limit",
+    "final_environment": {
+      "executor": "tc-local-file-rpc-v1",
+      "files": {
+        "solution.py": "json\n{\n  \"first_index\": \"def first_index(xs, target): return -1\"\n}"
+      },
+      "files_sha256": {
+        "solution.py": "fca469c9479ee5bdc5e4bc528602c5711a60ebe2f0d6e3400f21765118d67d8c"
+      },
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_terminal_python_tests",
+      "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+      "code_sha256": "fca469c9479ee5bdc5e4bc528602c5711a60ebe2f0d6e3400f21765118d67d8c",
+      "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+      "timeout_seconds": 3.0,
+      "extraction": "exact file bytes",
+      "candidate_error": "ValueError",
+      "replayed_files": {
+        "solution.py": "fca469c9479ee5bdc5e4bc528602c5711a60ebe2f0d6e3400f21765118d67d8c"
+      },
+      "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-hb31ijz3",
+      "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-gherk0xk",
+      "independent_directory": true,
+      "pristine_files": [
+        "solution.py"
+      ],
+      "full_test_count": 6
+    }
+  },
+  {
+    "episode_id": "e002",
+    "task_id": "first_index",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "write_file",
+      "run_tests",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "executor": "tc-local-file-rpc-v1",
+      "files": {
+        "solution.py": "def first_index(xs, target):\n    left, right = 0, len(xs) - 1\n    while left <= right:\n        mid = (left + right) // 2\n        if xs[mid] == target:\n            if mid == 0 or xs[mid-1] < target:\n                return mid\n            right = mid - 1\n        elif xs[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1"
+      },
+      "files_sha256": {
+        "solution.py": "598841c103187da7aa36d9ab5a1dc897166d521f48bd35a92888c84288cfae05"
+      },
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 1.0,
+    "evidence": {
+      "kind": "pristine_terminal_python_tests",
+      "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+      "code_sha256": "598841c103187da7aa36d9ab5a1dc897166d521f48bd35a92888c84288cfae05",
+      "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+      "timeout_seconds": 3.0,
+      "extraction": "exact file bytes",
+      "child_cpu_seconds": 0.025714999999999995,
+      "returncode": 0,
+      "stdout": "{\"passed\": [true, true, true, true, true, true]}\n",
+      "stderr": "",
+      "test_results": {
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "replayed_files": {
+        "solution.py": "598841c103187da7aa36d9ab5a1dc897166d521f48bd35a92888c84288cfae05"
+      },
+      "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-tfcfal2w",
+      "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-_tns5jux",
+      "independent_directory": true,
+      "pristine_files": [
+        "solution.py"
+      ],
+      "full_test_count": 6
+    }
+  },
+  {
+    "episode_id": "e003",
+    "task_id": "first_index",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "write_file",
+      "read_file",
+      "run_tests"
+    ],
+    "termination": "decision_limit",
+    "final_environment": {
+      "executor": "tc-local-file-rpc-v1",
+      "files": {
+        "solution.py": "FINISH"
+      },
+      "files_sha256": {
+        "solution.py": "88a3d10cee26b2f6db5da544e66d15876494190249d6b2b03575bbae3c8a5570"
+      },
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_terminal_python_tests",
+      "task_sha256": "d25bde45b4c9e318a665dbdd6281ed9ce415ab19e3f405d2c760245f09a98bb8",
+      "code_sha256": "88a3d10cee26b2f6db5da544e66d15876494190249d6b2b03575bbae3c8a5570",
+      "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+      "timeout_seconds": 3.0,
+      "extraction": "exact file bytes",
+      "candidate_error": "ValueError",
+      "replayed_files": {
+        "solution.py": "88a3d10cee26b2f6db5da544e66d15876494190249d6b2b03575bbae3c8a5570"
+      },
+      "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-jgbgzzew",
+      "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-v6_xidl0",
+      "independent_directory": true,
+      "pristine_files": [
+        "solution.py"
+      ],
+      "full_test_count": 6
+    }
+  },
+  {
+    "episode_id": "e004",
+    "task_id": "second_largest",
+    "decisions": 4,
+    "dispatches": 3,
+    "tools": [
+      "read_file",
+      null,
+      "run_tests",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "executor": "tc-local-file-rpc-v1",
+      "files": {
+        "solution.py": "# Write Python function second_largest(xs). Return the second-largest DISTINCT integer in xs, or None when there are fewer than two distinct values. xs may contain negatives, duplicates, or be empty.\ndef second_largest(xs):\n    return None\n"
+      },
+      "files_sha256": {
+        "solution.py": "4dd8d74eb9d6d6492488012aed0b2c56be3980ae5f4d44e030638d5eb515bec2"
+      },
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_terminal_python_tests",
+      "task_sha256": "ae16681864d14acee91c70f07ecbb573e475116df1e92439a7e9a2d3019131ab",
+      "code_sha256": "4dd8d74eb9d6d6492488012aed0b2c56be3980ae5f4d44e030638d5eb515bec2",
+      "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+      "timeout_seconds": 3.0,
+      "extraction": "exact file bytes",
+      "child_cpu_seconds": 0.024569999999999995,
+      "returncode": 0,
+      "stdout": "{\"passed\": [true, true, false, false, false, false]}\n",
+      "stderr": "",
+      "test_results": {
+        "passed": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "replayed_files": {
+        "solution.py": "4dd8d74eb9d6d6492488012aed0b2c56be3980ae5f4d44e030638d5eb515bec2"
+      },
+      "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-u4mdj_jl",
+      "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-b315ycyl",
+      "independent_directory": true,
+      "pristine_files": [
+        "solution.py"
+      ],
+      "full_test_count": 6
+    }
+  },
+  {
+    "episode_id": "e005",
+    "task_id": "second_largest",
+    "decisions": 3,
+    "dispatches": 3,
+    "tools": [
+      "read_file",
+      "write_file",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "executor": "tc-local-file-rpc-v1",
+      "files": {
+        "solution.py": "```\ndef second_largest(xs):\n    if not xs:\n        return None\n\n    distinct_values = set(xs)\n    if len(distinct_values) < 2:\n        return None\n\n    sorted_values = sorted(distinct_values)\n    return sorted_values[-2]\n```\n\nRUN_TESTS"
+      },
+      "files_sha256": {
+        "solution.py": "08b8573961ba2c0bd92ca719b216e26d95fc6dee6ab9d1472ac1442c697fb81d"
+      },
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_terminal_python_tests",
+      "task_sha256": "ae16681864d14acee91c70f07ecbb573e475116df1e92439a7e9a2d3019131ab",
+      "code_sha256": "08b8573961ba2c0bd92ca719b216e26d95fc6dee6ab9d1472ac1442c697fb81d",
+      "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+      "timeout_seconds": 3.0,
+      "extraction": "exact file bytes",
+      "candidate_error": "SyntaxError",
+      "replayed_files": {
+        "solution.py": "08b8573961ba2c0bd92ca719b216e26d95fc6dee6ab9d1472ac1442c697fb81d"
+      },
+      "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-q74cttnp",
+      "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-ei537sny",
+      "independent_directory": true,
+      "pristine_files": [
+        "solution.py"
+      ],
+      "full_test_count": 6
+    }
+  },
+  {
+    "episode_id": "e006",
+    "task_id": "second_largest",
+    "decisions": 3,
+    "dispatches": 3,
+    "tools": [
+      "read_file",
+      "write_file",
+      "finish"
+    ],
+    "termination": "actor_finish",
+    "final_environment": {
+      "executor": "tc-local-file-rpc-v1",
+      "files": {
+        "solution.py": "RUN_TESTS"
+      },
+      "files_sha256": {
+        "solution.py": "9b0f9c90c16445512ab11a5898348553404d8d39fa0fee2350947a99cb89a717"
+      },
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_terminal_python_tests",
+      "task_sha256": "ae16681864d14acee91c70f07ecbb573e475116df1e92439a7e9a2d3019131ab",
+      "code_sha256": "9b0f9c90c16445512ab11a5898348553404d8d39fa0fee2350947a99cb89a717",
+      "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+      "timeout_seconds": 3.0,
+      "extraction": "exact file bytes",
+      "candidate_error": "ValueError",
+      "replayed_files": {
+        "solution.py": "9b0f9c90c16445512ab11a5898348553404d8d39fa0fee2350947a99cb89a717"
+      },
+      "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-i_zi0qhq",
+      "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-chh223h6",
+      "independent_directory": true,
+      "pristine_files": [
+        "solution.py"
+      ],
+      "full_test_count": 6
+    }
+  },
+  {
+    "episode_id": "e007",
+    "task_id": "second_largest",
+    "decisions": 4,
+    "dispatches": 4,
+    "tools": [
+      "read_file",
+      "write_file",
+      "write_file",
+      "write_file"
+    ],
+    "termination": "decision_limit",
+    "final_environment": {
+      "executor": "tc-local-file-rpc-v1",
+      "files": {
+        "solution.py": "\n```python\ndef second_largest(xs):\n    unique_values = set(xs)\n    if len(unique_values) < 2:\n        return None\n    return max(unique_values) - min(unique_values)\n```\n\nRUN_TESTS\nFINISH"
+      },
+      "files_sha256": {
+        "solution.py": "19368aaec7be97bfbc7dd32e66d00d0ab1c5829f7559d197f2ad4185a942abc3"
+      },
+      "pending_processes": []
+    },
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_terminal_python_tests",
+      "task_sha256": "ae16681864d14acee91c70f07ecbb573e475116df1e92439a7e9a2d3019131ab",
+      "code_sha256": "19368aaec7be97bfbc7dd32e66d00d0ab1c5829f7559d197f2ad4185a942abc3",
+      "harness_sha256": "b60a8e51e917a9c1a7486dd614351430c5fdec917c691541982b6403a9a75146",
+      "timeout_seconds": 3.0,
+      "extraction": "exact file bytes",
+      "candidate_error": "SyntaxError",
+      "replayed_files": {
+        "solution.py": "19368aaec7be97bfbc7dd32e66d00d0ab1c5829f7559d197f2ad4185a942abc3"
+      },
+      "grading_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-pristine-grade-d80_nygd",
+      "rollout_directory": "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-actor-rollout-uttqwdwd",
+      "independent_directory": true,
+      "pristine_files": [
+        "solution.py"
+      ],
+      "full_test_count": 6
+    }
+  }
+]

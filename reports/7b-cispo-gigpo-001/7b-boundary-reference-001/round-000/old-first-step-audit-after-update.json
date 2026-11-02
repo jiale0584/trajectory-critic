@@ -1,0 +1,9 @@
+{
+  "max_absolute_error": 0.03714156150817871,
+  "tolerance": 0.1,
+  "mean_absolute_error": 0.003971414174884558,
+  "max_ratio_deviation": 0.03783988952636719,
+  "current_vs_recorded_max_absolute_error": 0.04795646667480469,
+  "scored_tokens": 57,
+  "compares": "actual sampled cached logprob vs frozen-old teacher force on exact token IDs"
+}

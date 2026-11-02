@@ -1,0 +1,29 @@
+{
+  "overlength_rejected": {
+    "verified_recovery_B": 6,
+    "verified_recovery_C": 27
+  },
+  "eligible": {
+    "success": {
+      "examples": 254,
+      "supervised_tokens": 93614,
+      "trajectories": 48,
+      "tasks": 2,
+      "repositories": 2,
+      "source_counts": {
+        "natural_submitted": 254
+      }
+    },
+    "recovery": {
+      "examples": 127,
+      "supervised_tokens": 20646,
+      "trajectories": 9,
+      "tasks": 5,
+      "repositories": 5,
+      "source_counts": {
+        "verified_recovery_B": 64,
+        "verified_recovery_C": 63
+      }
+    }
+  }
+}

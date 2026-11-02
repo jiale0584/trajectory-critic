@@ -1,0 +1,12 @@
+{
+  "version": "tc-gigpo-environment-terminal-v2",
+  "paper": "https://arxiv.org/html/2505.10978v3#S4.E7",
+  "normalization": "mean_centered_F_norm_1_paper_v3_wo_std",
+  "gamma": 1.0,
+  "omega": 1.0,
+  "grouping": "exact_environment_all_occurrences",
+  "initial_exclusion": "none",
+  "local_group_requirements": "same_batch_behavior_task_initial_repository_environment; all_occurrences_including_same_episode; no_action_diversity_gate",
+  "noninitial_diagnostic": "exclude_step_zero_and_environment_equal_to_task_initial",
+  "strict_diagnostic": "full_prompt_environment_budget_policy; never_gate_paper_advantage"
+}

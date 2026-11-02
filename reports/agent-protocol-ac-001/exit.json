@@ -1,0 +1,19 @@
+{
+  "start_utc": "2026-10-26T11:07:14.530697+00:00",
+  "end_utc": "2026-10-26T11:28:44.016235+00:00",
+  "returncode": 0,
+  "command": [
+    "/workspace/p2-v2-venv/bin/python",
+    "-u",
+    "-B",
+    "-m",
+    "actor.protocol_compare",
+    "run",
+    "--freeze",
+    "reports/local-edit-v1/definition-freeze.json",
+    "--model-path",
+    "/workspace/models/Qwen2.5-Coder-7B-Instruct",
+    "--output",
+    "training/artifacts/agent-protocol-ac-001"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schema": "tc-ab-task-distribution-v2",
+  "tasks": [
+    {
+      "task_id": "ab2-replace-observable",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "0a3084e3058fd814684b1fc98343ec2e76d13ddc",
+      "upstream_fix": "435774ef8b10c1355bf77483a837945034011754",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-replace-empty",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/strutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix MultiReplace so an empty mapping or empty pair iterable is an identity operation, while nonempty literal/regex replacements retain their semantics. Inspect MultiReplace.sub, its constructor and callback in boltons/strutils.py to understand how replacement state is represented. Public TEST includes an empty case and normal replacement feedback. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "ab2-iso-observable",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "eb659013fbe4f355561fbead2116868366ba6e26",
+      "upstream_fix": "1f37cce42f8d3146342ccbd45492d3b3d9c52698",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-iso-fraction",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/timeutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix isoparse fractional seconds in boltons/timeutils.py: scale fractional digits to microseconds, preserve leading-zero precision, truncate beyond six digits, and preserve whole-second/date fields. Inspect isoparse and the splitting expression it uses. Public TEST includes a fractional-second example. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "ab2-indexed-slice",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "979fa9b613fa8c0a455ae16ea6f2ec91c11ecafe",
+      "upstream_fix": "609cabe932a1ea1423b24568644945abb1b8bb84",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-indexed-dead-slots",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/setutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix IndexedSet slicing after removals. Slice bounds refer to the live apparent sequence, not internal dead slots. Normalize negative bounds with clamping; support None bounds and positive strides. Preserve the historical negative-step convention: slice the reversed live stream using forward bounds (with negative bounds normalized by live length). Keep legal integer access, pop and mutation behavior working. Integer out-of-range/negative-overflow repair is a separate defect and is NOT required by this contract. Inspect IndexedSet.iter_slice, _get_real_index, __getitem__ and iteration in boltons/setutils.py. Public TEST exercises a deletion followed by slicing. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "ab2-addlist-two-copy",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "d45cc414e33aa4e08a73e0993574df4397e2e9db",
+      "upstream_fix": "a1ea1030ed85137e999c0bd9b11d16368d3ab241",
+      "source_cache": "training/artifacts/multifile-source-boltons",
+      "package": "boltons",
+      "editable_paths": [
+        "boltons/dictutils.py",
+        "boltons/urlutils.py"
+      ],
+      "description": "Fix OrderedMultiDict.addlist for one-shot iterators/generators in BOTH boltons/dictutils.py and the vendored implementation in boltons/urlutils.py. Nonempty and empty iterators must behave like lists: preserve existing values, do not introduce keys for empty inputs, and keep getlist/get/keys/iteritems internally consistent. Read both implementations and relevant helpers to understand the representation; preserve list/tuple inputs. Public TEST supplies iterator feedback for each implementation. Do not modify tests.",
+      "split": "train",
+      "repair_family": "boltons-addlist",
+      "difficulty": "harder",
+      "grading_suite": "ab-repairs-v2",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "more-itertools-zero-dev",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": [
+        "more_itertools/more.py",
+        "more_itertools/recipes.py"
+      ],
+      "grading_suite": "independent-boundary-development-v1",
+      "description": "Development task: fix ONLY the zero-size behavior of ichunked(iterable, n) in more_itertools/more.py. For n=0 it must yield no chunks at all and must not consume the source, including for a nonempty source. Preserve positive-size lazy chunks and out-of-order chunk reading. Negative-size validation is outside THIS task's contract. Do not modify tests.",
+      "split": "dev",
+      "repair_family": "more-itertools-ichunked-boundaries",
+      "difficulty": "calibration"
+    },
+    {
+      "task_id": "more-itertools-negative-dev",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": [
+        "more_itertools/more.py",
+        "more_itertools/recipes.py"
+      ],
+      "grading_suite": "independent-boundary-development-v1",
+      "description": "Development task: fix ONLY the negative-size validation of ichunked(iterable, n) in more_itertools/more.py. When iterated with n<0, it must raise ValueError with exactly 'n must be at least 0', for both empty and nonempty inputs. Preserve positive-size lazy chunks and out-of-order chunk reading. Zero-size behavior is outside THIS task's contract. Do not modify tests.",
+      "split": "dev",
+      "repair_family": "more-itertools-ichunked-boundaries",
+      "difficulty": "calibration"
+    },
+    {
+      "task_id": "more-itertools-ichunked-boundaries",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": [
+        "more_itertools/more.py",
+        "more_itertools/recipes.py"
+      ],
+      "description": "Fix ichunked(iterable, n) in more_itertools/more.py to agree with chunked for n=0 and negative n: zero must yield no chunks and must not consume the source, even for a nonempty source; negative n must raise ValueError with 'n must be at least 0'. Preserve positive-size lazy chunks and out-of-order chunk reading. Understand the existing chunked contract and its take helper in more_itertools/recipes.py, and package exports in more_itertools/__init__.py. Do not modify tests.",
+      "split": "dev",
+      "repair_family": "more-itertools-ichunked-boundaries",
+      "difficulty": "calibration"
+    },
+    {
+      "task_id": "ab-interpose-empty",
+      "repository": "https://github.com/pytoolz/toolz",
+      "revision": "55ce42dc3b6f786ed9d4e38633cc5cfe3622a526",
+      "upstream_fix": "d2eba0374a452c2b18fe188b04527e22bda3548c",
+      "source_cache": "training/artifacts/ab-source-toolz",
+      "package": "toolz",
+      "split": "test",
+      "repair_family": "toolz-interpose-empty",
+      "difficulty": "easy",
+      "grading_suite": "ab-repairs-v1",
+      "editable_paths": [
+        "toolz/itertoolz.py"
+      ],
+      "regression_path": "toolz/tests/test_itertoolz.py",
+      "description": "interpose(separator, sequence) must return an empty iterator for empty sequences and preserve lazy interposition for nonempty and one-shot inputs. Inspect toolz/itertoolz.py interpose. Do not modify tests."
+    },
+    {
+      "task_id": "ab-iterable-protocol",
+      "repository": "https://github.com/pytoolz/toolz",
+      "revision": "1aa72df3a75b3584eb26c4456269e9c0afbc043f",
+      "upstream_fix": "5a3b8b14935b9a969c01948d6692b5fcbf51f885",
+      "source_cache": "training/artifacts/ab-source-toolz",
+      "package": "toolz",
+      "split": "test",
+      "repair_family": "toolz-iterable-protocol",
+      "difficulty": "medium",
+      "grading_suite": "ab-repairs-v1",
+      "editable_paths": [
+        "toolz/itertoolz.py"
+      ],
+      "regression_path": "toolz/tests/test_itertoolz.py",
+      "description": "isiterable must implement the actual Python iteration protocol: legacy __getitem__ sequences are iterable, __iter__=None is not iterable, and ordinary noniterables return False. Do not consume elements. Inspect toolz/itertoolz.py isiterable. Do not modify tests."
+    }
+  ],
+  "excluded_v1_train": [
+    "ab-backoff-unit",
+    "ab-jsonl-seek"
+  ],
+  "split_unit": "repository AND upstream repair family; all boltons seen training domain"
+}

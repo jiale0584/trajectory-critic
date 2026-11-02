@@ -1,0 +1,76 @@
+Running selected tests: openlibrary/tests/core/lists/test_model.py openlibrary/plugins/upstream/tests/test_models.py openlibrary/tests/core/test_models.py
+============================= test session starts ==============================
+platform linux -- Python 3.12.2, pytest-7.4.3, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /app
+configfile: pyproject.toml
+plugins: rerunfailures-15.1, asyncio-0.21.1, cov-4.1.0, anyio-4.10.0
+asyncio: mode=Mode.STRICT
+collecting ... collected 14 items
+
+openlibrary/tests/core/lists/test_model.py::TestList::test_owner RERUN   [  7%]
+openlibrary/tests/core/lists/test_model.py::TestList::test_owner RERUN   [  7%]
+openlibrary/tests/core/lists/test_model.py::TestList::test_owner RERUN   [  7%]
+openlibrary/tests/core/lists/test_model.py::TestList::test_owner FAILED  [  7%]
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_setup RERUN [ 14%]
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_setup RERUN [ 14%]
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_setup RERUN [ 14%]
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_setup FAILED [ 14%]
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_work_without_data PASSED [ 21%]
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_work_with_data PASSED [ 28%]
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_user_settings PASSED [ 35%]
+openlibrary/tests/core/test_models.py::TestEdition::test_url PASSED      [ 42%]
+openlibrary/tests/core/test_models.py::TestEdition::test_get_ebook_info PASSED [ 50%]
+openlibrary/tests/core/test_models.py::TestEdition::test_is_not_in_private_collection PASSED [ 57%]
+openlibrary/tests/core/test_models.py::TestEdition::test_in_borrowable_collection_cuz_not_in_private_collection PASSED [ 64%]
+openlibrary/tests/core/test_models.py::TestEdition::test_is_in_private_collection PASSED [ 71%]
+openlibrary/tests/core/test_models.py::TestEdition::test_not_in_borrowable_collection_cuz_in_private_collection PASSED [ 78%]
+openlibrary/tests/core/test_models.py::TestAuthor::test_url PASSED       [ 85%]
+openlibrary/tests/core/test_models.py::TestSubject::test_url PASSED      [ 92%]
+openlibrary/tests/core/test_models.py::TestWork::test_resolve_redirect_chain PASSED [100%]
+
+=================================== FAILURES ===================================
+_____________________________ TestList.test_owner ______________________________
+openlibrary/tests/core/lists/test_model.py:7: in test_owner
+    list_model.register_models()
+E   AttributeError: module 'openlibrary.core.lists.model' has no attribute 'register_models'
+____________________________ TestModels.test_setup _____________________________
+openlibrary/plugins/upstream/tests/test_models.py:25: in test_setup
+    '/type/list': list_model.List,
+E   AttributeError: module 'openlibrary.core.lists.model' has no attribute 'List'
+=============================== warnings summary ===============================
+../usr/local/lib/python3.12/site-packages/web/webapi.py:6
+  /usr/local/lib/python3.12/site-packages/web/webapi.py:6: DeprecationWarning: 'cgi' is deprecated and slated for removal in Python 3.13
+    import cgi
+
+../usr/local/lib/python3.12/site-packages/babel/messages/checkers.py:160
+  /usr/local/lib/python3.12/site-packages/babel/messages/checkers.py:160: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    from pkg_resources import working_set
+
+../usr/local/lib/python3.12/site-packages/genshi/compat.py:141
+  /usr/local/lib/python3.12/site-packages/genshi/compat.py:141: DeprecationWarning: ast.Ellipsis is deprecated and will be removed in Python 3.14; use ast.Constant instead
+    _ast_Ellipsis = ast.Ellipsis
+
+../usr/local/lib/python3.12/site-packages/genshi/compat.py:142
+  /usr/local/lib/python3.12/site-packages/genshi/compat.py:142: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+    _ast_Str = ast.Str
+
+../usr/local/lib/python3.12/site-packages/dateutil/tz/tz.py:37
+  /usr/local/lib/python3.12/site-packages/dateutil/tz/tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_user_settings
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_user_settings
+openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_user_settings
+openlibrary/tests/core/test_models.py::TestWork::test_resolve_redirect_chain
+openlibrary/tests/core/test_models.py::TestWork::test_resolve_redirect_chain
+openlibrary/tests/core/test_models.py::TestWork::test_resolve_redirect_chain
+openlibrary/tests/core/test_models.py::TestWork::test_resolve_redirect_chain
+  /app/openlibrary/mocks/mock_infobase.py:73: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    timestamp = timestamp or datetime.datetime.utcnow()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED openlibrary/tests/core/lists/test_model.py::TestList::test_owner - Att...
+FAILED openlibrary/plugins/upstream/tests/test_models.py::TestModels::test_setup
+============== 2 failed, 12 passed, 12 warnings, 6 rerun in 0.63s ==============

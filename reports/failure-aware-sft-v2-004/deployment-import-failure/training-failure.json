@@ -1,0 +1,5 @@
+{
+  "epoch": 1793156934.193546,
+  "type": "CalledProcessError",
+  "error": "Command '['/workspace/p2-v2-venv/bin/python', '-u', '-B', '-m', 'training.recovery_sft_round2', '--train', 'A', '--tokenizer', '/workspace/models/Qwen2.5-Coder-7B-Instruct']' returned non-zero exit status 1."
+}

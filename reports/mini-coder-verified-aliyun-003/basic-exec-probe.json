@@ -1,0 +1,10 @@
+{
+  "epoch": 1793242852.183489,
+  "gpu_started": false,
+  "sandbox_id": "sbx-10f35312-67dc-4e8b-a1a2-2695d8b2bacc",
+  "exit_code": 0,
+  "stdout": "uid=0(root) gid=0(root) groups=0(root)\nx86_64\nTC_EXEC_OK",
+  "stderr": "",
+  "passed": true,
+  "kill_completed": true
+}

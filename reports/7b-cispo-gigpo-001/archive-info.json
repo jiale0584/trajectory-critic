@@ -1,0 +1,8 @@
+{
+  "archive_name": "project2-7b-archive-001.tar.gz",
+  "sha256": "cf5e731aac1881f307e715ad191d4bb5e6055c42dd3f99cfba20e71ed3f23ba6",
+  "bytes": 1209108402,
+  "exported_utc": "2026-10-24T22:20:59.976088+00:00",
+  "base_weights_in_archive": false,
+  "note": "Full trajectories, blobs, gradient vectors and all available before/after checkpoint payloads included. Fixed public base weights are retained on the stopped instance and reproducible by pinned hashes."
+}

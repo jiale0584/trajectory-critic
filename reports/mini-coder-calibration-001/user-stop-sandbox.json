@@ -1,0 +1,19 @@
+{
+  "epoch": 1793207727.905062,
+  "interrupted_sandboxes": [
+    {
+      "sandbox_id": "sbx-37dcbdf2-b787-4c94-927c-aaeab4a69286",
+      "session_id": "instance_qutebrowser__qutebrowse__HKw5PV3__env",
+      "status": "interrupted",
+      "reward": null,
+      "count_as_model_failure": false,
+      "graceful_stop_exit": 0,
+      "archive": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/interrupted-sbx-37dcbdf2-b787-4c94-927c-aaeab4a69286.tar.gz",
+      "archive_sha256": "87b247799ddeee5afe7848aacd774b05074ac76059b840c24afab9891edf45b3",
+      "archive_bytes": 4453898,
+      "transfer_sha256_equal": true,
+      "sandbox_deleted_after_evidence_saved": true
+    }
+  ],
+  "remaining_experiment_sandboxes": []
+}

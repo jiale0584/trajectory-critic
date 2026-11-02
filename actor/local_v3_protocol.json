@@ -1,0 +1,59 @@
+{
+  "schema": "tc-cispo-gigpo-local-v3-001",
+  "task_manifest": "actor/local_v3_tasks_frozen.json",
+  "definition_manifest": "reports/local-v3-001/definition-freeze.json",
+  "base_config": "actor/config-7b.json",
+  "runtime_versions": {"torch": "2.6.0+cu124", "cuda": "12.4", "transformers": "4.48.3", "peft": "0.14.0"},
+  "config_overrides": {"max_context_tokens": 5120},
+  "arms": {"A": "episode", "B": "gigpo"},
+  "seeds": [20310101],
+  "split_task_counts": {"train": 4, "dev": 3, "test": 2},
+  "rounds": 2,
+  "optimizer_steps_per_round": 1,
+  "epochs_per_batch": 1,
+  "budget": {
+    "samples_per_task": 6, "max_steps": 12, "max_new_tokens": 768,
+    "max_episode_generated_tokens": 4096, "episode_timeout_seconds": 600,
+    "tool_timeout_seconds": 8, "max_tool_output_chars": 4000, "max_file_bytes": 1048576
+  },
+  "dev_evaluation_rounds": [0, 2],
+  "dev_samples_per_task": 4,
+  "test_samples_per_task": 16,
+  "test_checkpoint": "reserved; no test invocation in this two-round short stage; full-training endpoint requires a new freeze",
+  "training_seed_rule": "seed + round_zero_based * 100000 + canonical_episode_index * 100 + decision_index",
+  "evaluation_seed_rule": "seed + 10000000 + split_offset(dev=0,test=1000000) + canonical_episode_index * 100 + decision_index; fixed across checkpoints and arms",
+  "zero_advantage": "record_skip_consume_batch_advance_round_no_replacement_sampling",
+  "reward": "binary_all_frozen_private_contract_tests_pass_else_zero_infrastructure_null_stops",
+  "gigpo": "actor/gigpo.json",
+  "tool_protocol": "tc-repository-actions-v2.3; unchanged full-function EDIT parser/executor and v2 diagnostic prompt",
+  "numeric_admission": {
+    "mode": "isolate_v2.1", "max_absolute_logprob_error": 0.1,
+    "review_fraction": 0.02, "pause_fraction": 0.2,
+    "comparisons": ["behavior_eval_vs_actual_cached", "current_train_differentiable_vs_actual_cached"],
+    "nonfinite": "isolate_token_or_decision_before_loss; pause_only_large_scale_or_unisolatable",
+    "basis": "engineering anomaly marker, not CISPO mathematical requirement; union masks across paths; no sampled evidence replacement",
+    "historical_outliers": "read_only_validation_only; v1/v2 remain rejected"
+  },
+  "calibration": {
+    "seed": 20310201, "samples_per_task": 4, "episodes": 16,
+    "seed_rule": "calibration_seed + 20000000 + episode_index * 100 + decision_index",
+    "order": "manifest train task order, four episodes per task",
+    "optimizer_steps": 0, "optimizer_created": false, "timeout_seconds": 14400,
+    "min_mixed_reward_tasks": 2, "min_semantic_failure_episodes": 1,
+    "require_natural_successful_read_edit_test_finish": true,
+    "require_nonzero_valid_episode_advantages": true,
+    "parse_budget_loop_policy": "diagnostics only, not global pass/fail thresholds; all sixteen collected before signal review",
+    "numeric_probe": "same-session first retained fresh decision, actual differentiable CISPO backward with unit diagnostic advantage; zero optimizer and no parameter update; never a reward",
+    "failure_policy": "retain all sixteen; no top-up, seed replacement, failed-episode replay, or automatic backup task substitution"
+  },
+  "continuation": {
+    "initial_rounds_per_arm": 2, "min_optimizer_steps_per_arm": 1,
+    "training_episodes": 96, "dev_episodes": 48, "independent_test_episodes": 0,
+    "requires_explicit_paired_command": true,
+    "noninitial_fork_is_gate": false,
+    "policy": "after successful signal and numeric review, a separately authorized paired command runs two rounds per arm; no automatic expansion or independent test"
+  },
+  "primary_endpoint": "short-stage effective updates and train/dev task curves; no claim of final held-out learning efficacy",
+  "checkpoint_policy": "raw common plus every consumed round; no best checkpoint selection",
+  "session_timeout_seconds": 21600
+}

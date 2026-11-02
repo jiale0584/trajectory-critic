@@ -1,0 +1,22 @@
+{
+  "actor_version": "c98d0aa90931f39d73961893863aef21a42c98e5e08c0e994d9dad608c3f0ecb",
+  "behavior_version": "c98d0aa90931f39d73961893863aef21a42c98e5e08c0e994d9dad608c3f0ecb",
+  "base_identity": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "weight_sha256": "2857c8acb12b73b37b291a7465f1ebfbae80f2bb99196188be9147dd1f325284",
+    "config_sha256": "c0242402ad6a13b331ea320feea8c7e3776ffb7a4eff0757b9cd667e116d9a28",
+    "dtype": "bfloat16",
+    "cuda_numerical_recipe": "bf16_matmul_fp32_residual_head",
+    "cuda_numerical_controls": {
+      "allow_tf32": false,
+      "allow_bf16_reduced_precision_reduction": false,
+      "torch_version": "2.6.0+cu124",
+      "cuda_version": "12.4"
+    }
+  },
+  "tokenizer_sha256": "3473d45a20201f221a8b8851cc34b1aef9a8a537824488d49f8f6f392883699f",
+  "initialization_seed": 20310101,
+  "optimizer_created": false,
+  "optimizer_steps": 0
+}

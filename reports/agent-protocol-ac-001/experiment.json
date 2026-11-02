@@ -1,0 +1,121 @@
+{
+  "freeze_sha256": "28ceec6150f2aefda5ca0259b004b3212546dfbd4eae3a3633fdcbb2663b8494",
+  "schedule": [
+    {
+      "episode_id": "p00-A",
+      "pair": 0,
+      "task_id": "ab2-replace-observable",
+      "seed": 2026120101,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p00-C",
+      "pair": 0,
+      "task_id": "ab2-replace-observable",
+      "seed": 2026120101,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p01-C",
+      "pair": 1,
+      "task_id": "ab2-replace-observable",
+      "seed": 2026120201,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p01-A",
+      "pair": 1,
+      "task_id": "ab2-replace-observable",
+      "seed": 2026120201,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p02-A",
+      "pair": 2,
+      "task_id": "ab2-iso-observable",
+      "seed": 2026121101,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p02-C",
+      "pair": 2,
+      "task_id": "ab2-iso-observable",
+      "seed": 2026121101,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p03-C",
+      "pair": 3,
+      "task_id": "ab2-iso-observable",
+      "seed": 2026121201,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p03-A",
+      "pair": 3,
+      "task_id": "ab2-iso-observable",
+      "seed": 2026121201,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p04-A",
+      "pair": 4,
+      "task_id": "ab2-indexed-slice",
+      "seed": 2026122101,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p04-C",
+      "pair": 4,
+      "task_id": "ab2-indexed-slice",
+      "seed": 2026122101,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p05-C",
+      "pair": 5,
+      "task_id": "ab2-indexed-slice",
+      "seed": 2026122201,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p05-A",
+      "pair": 5,
+      "task_id": "ab2-indexed-slice",
+      "seed": 2026122201,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p06-A",
+      "pair": 6,
+      "task_id": "ab2-addlist-two-copy",
+      "seed": 2026123101,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p06-C",
+      "pair": 6,
+      "task_id": "ab2-addlist-two-copy",
+      "seed": 2026123101,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p07-C",
+      "pair": 7,
+      "task_id": "ab2-addlist-two-copy",
+      "seed": 2026123201,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p07-A",
+      "pair": 7,
+      "task_id": "ab2-addlist-two-copy",
+      "seed": 2026123201,
+      "protocol_label": "A"
+    }
+  ],
+  "label_scope": "A/C are action-interface labels, NOT CISPO/GiGPO/Critic algorithm arms",
+  "optimizer_steps": 0,
+  "source_commit": "3ec708876595b1ce034c606f31b15fcaa73a2f33",
+  "no_automatic_replay": true
+}

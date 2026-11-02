@@ -1,0 +1,26 @@
+{
+  "epoch": 1793255223.174229,
+  "passed": true,
+  "admitted": [
+    "matplotlib__matplotlib-25122",
+    "matplotlib__matplotlib-14623",
+    "scikit-learn__scikit-learn-26194",
+    "scikit-learn__scikit-learn-14894",
+    "psf__requests-1724",
+    "psf__requests-6028",
+    "pytest-dev__pytest-7324",
+    "pytest-dev__pytest-6202",
+    "sympy__sympy-12481",
+    "sympy__sympy-23950"
+  ],
+  "unchanged_successful_admissions": {
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-aliyun-003/admission/pytest-dev__pytest-7324/result.json": "9ec3db2e8b6042b7dd53c192e2ad6919f003b2d6bf0bc95b1bb07c44a2f8c281",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-aliyun-003/admission/pytest-dev__pytest-6202/result.json": "73c760f164a45be35bda026d18d37d3d6c6e2c75c4712a52d376d4b2233db503",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-aliyun-003/admission/scikit-learn__scikit-learn-14894/result.json": "e67b52d31f030453f9f9be19b3a17ecb7a2b00464821bc1ab7c179261a47f658",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-aliyun-003/admission/sympy__sympy-23950/result.json": "3c8193a1f9ac1193e931f55f6b8c72972ef3797cc09589813b6db386e4310559",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-aliyun-003/admission/sympy__sympy-12481/result.json": "3c6a0b03c2da55ebd92e1a30d57e46b59c2ab4a5d38ea4d23d098975a1770e9e",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-aliyun-003/admission/matplotlib__matplotlib-14623/result.json": "8534a1795a91db3ae889eed714c49d46c94382cd70426ec105f05e90ec97ec3b",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-aliyun-003/admission/scikit-learn__scikit-learn-26194/result.json": "d108bd6e56da23fc854104ce36748bc3e0f5f55a2a68a3620c707ef55b36d840"
+  },
+  "new_actor_rollouts": 0
+}

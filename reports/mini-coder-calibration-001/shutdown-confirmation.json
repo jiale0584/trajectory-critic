@@ -1,0 +1,29 @@
+{
+  "epoch": 1793207972.8057332,
+  "UHostId": "gpu-instance-f7cfb46e",
+  "Name": "host",
+  "State": "Stopped",
+  "Region": "cn-bj2",
+  "Zone": "cn-bj2-03",
+  "CPU": 14,
+  "Memory": 65536,
+  "GPU": 1,
+  "GpuType": "4090",
+  "StartTime": 1793198885,
+  "StopTime": 1793207965,
+  "UsageSeconds": 76285,
+  "InstancePrice": 2.15,
+  "DiskPriceInfo": [
+    {
+      "ChargeType": "Postpay",
+      "Price": 0,
+      "IsBoot": true
+    }
+  ],
+  "autostart_launchd_loaded": false,
+  "autostart_process_running": false,
+  "model_weights_preserved": true,
+  "historical_checkpoints_preserved": true,
+  "critical_evidence_sha256_verified_before_stop": true,
+  "instance_deleted": false
+}

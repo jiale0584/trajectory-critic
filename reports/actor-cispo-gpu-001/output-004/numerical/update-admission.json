@@ -1,0 +1,6 @@
+{
+  "batch_hash": "ecc65135133b10a4612b10743bda8d410567e65182e4329e72d3288202e62eac",
+  "actor_version_before": "e9d25008910c13b9a416de4ebe0987659bcd2161eb2f8c62f1f5c190f83f4c0b",
+  "behavior_version": "e9d25008910c13b9a416de4ebe0987659bcd2161eb2f8c62f1f5c190f83f4c0b",
+  "status": "optimizer_update_admitted_no_automatic_replay"
+}

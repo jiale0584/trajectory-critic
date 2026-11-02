@@ -1,0 +1,21 @@
+{
+  "arms": {
+    "A": {
+      "loss_tokens": 16384,
+      "forward_passes": 62,
+      "full_input_token_exposures": 246315,
+      "unique_selected_input_tokens": 217207,
+      "max_input_tokens": 6477,
+      "optimizer_steps": 8
+    },
+    "B": {
+      "loss_tokens": 16384,
+      "forward_passes": 92,
+      "full_input_token_exposures": 410525,
+      "unique_selected_input_tokens": 382749,
+      "max_input_tokens": 8108,
+      "optimizer_steps": 8
+    }
+  },
+  "definition": "Count full decoder input length once per recorded forward/backward; a budget-boundary split repeats the full causal prefix. Not a measured FLOP counter."
+}

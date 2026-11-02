@@ -1,0 +1,9 @@
+{
+  "remote_archive": "/workspace/trajectory-critic/training/artifacts/project2-local-v3.1-gpu-001.tar.gz",
+  "bytes": 4900422902,
+  "sha256": "046075f5155497842104f15f2e4a8b8fb7416f776708b4889ce22bcbfae41565",
+  "payload_files": 3464,
+  "archive_members": 3465,
+  "manifest_member": "training/artifacts/local-v31-001-whole-manifest.json",
+  "archive_created_utc": "2026-10-26T20:06:44.080384+00:00"
+}

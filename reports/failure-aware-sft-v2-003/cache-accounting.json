@@ -1,0 +1,25 @@
+{
+  "cache_hits": 6,
+  "cross_probe_exact_response_id_matches": [
+    {
+      "arm": "base",
+      "probe_responses": 2,
+      "reused_in_formal_trial": 2,
+      "client_user_field": "tc-failure-aware-sft-v2-003:t00-base"
+    },
+    {
+      "arm": "a",
+      "probe_responses": 2,
+      "reused_in_formal_trial": 2,
+      "client_user_field": "tc-failure-aware-sft-v2-003:t00-a"
+    },
+    {
+      "arm": "b",
+      "probe_responses": 2,
+      "reused_in_formal_trial": 2,
+      "client_user_field": "tc-failure-aware-sft-v2-003:t00-b"
+    }
+  ],
+  "interpretation": "Identical requests for unchanged greedy checkpoints reused model responses. Tool actions and verifier ran fresh; cache saves generation cost and is not a fresh independent generation.",
+  "tool_outputs_cached": false
+}

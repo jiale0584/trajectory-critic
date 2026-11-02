@@ -1,0 +1,37 @@
+{
+  "actual_saved_outputs": [
+    {
+      "arm": "base",
+      "actual_raw_output": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n```",
+      "mapped_call": {
+        "name": "bash",
+        "arguments": {
+          "command": "ls -la /app"
+        }
+      }
+    },
+    {
+      "arm": "a",
+      "actual_raw_output": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n```",
+      "mapped_call": {
+        "name": "bash",
+        "arguments": {
+          "command": "ls -la /app"
+        }
+      }
+    },
+    {
+      "arm": "b",
+      "actual_raw_output": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n```",
+      "mapped_call": {
+        "name": "bash",
+        "arguments": {
+          "command": "ls -la /app"
+        }
+      }
+    }
+  ],
+  "negative_cases_rejected": 4,
+  "command_content_modified": false,
+  "passed": true
+}

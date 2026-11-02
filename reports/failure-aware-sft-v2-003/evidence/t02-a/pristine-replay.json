@@ -1,0 +1,10 @@
+{
+ "task": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+ "patch": "jobs/tc-failure-aware-sft-v2-003-t02-a/instance_internetarchive__openli__JP7qCkT/agent/model.patch",
+ "apply_rc": 0,
+ "pre_apply_status": "HEAD is now at a8db93460 Add link for Debugging in Docker Installation Guide (#8513)\n",
+ "normalize_rc": 0,
+ "normalize_out": "HEAD is now at a8db93460 Add link for Debugging in Docker Installation Guide (#8513)\n",
+ "apply_out": "Checking patch openlibrary/core/lists/model.py...\nChecking patch openlibrary/core/lists/model_backup.py...\nApplied patch openlibrary/core/lists/model.py cleanly.\nApplied patch openlibrary/core/lists/model_backup.py cleanly.\n",
+ "post_apply_diffstat": " openlibrary/core/lists/model.py | 430 ++--------------------------------------\n 1 file changed, 14 insertions(+), 416 deletions(-)\n---\n2\n"
+}

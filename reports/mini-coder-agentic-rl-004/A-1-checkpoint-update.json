@@ -1,0 +1,2896 @@
+{
+  "total_tokens": 25040,
+  "anomalous_tokens": 922,
+  "anomaly_fraction": 0.03682108626198083,
+  "valid_tokens_before": 25040,
+  "valid_tokens_after": 24118,
+  "excluded_decisions": 0,
+  "affected_episodes": 3,
+  "episodes_with_excluded_decisions": 0,
+  "excluded_episodes": 0,
+  "paths": [
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        21,
+        31
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        36
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        6
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        13,
+        25
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        34,
+        45
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        16,
+        41,
+        56
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        6
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        1,
+        11,
+        12,
+        22
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        29
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        13,
+        17,
+        26
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        51,
+        190,
+        224,
+        227,
+        341,
+        468,
+        533
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        28
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        175,
+        183,
+        427
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        15,
+        22,
+        29,
+        42,
+        45,
+        289,
+        377
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        28,
+        43,
+        47,
+        55,
+        57,
+        83
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        4,
+        52,
+        137
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 32,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        28,
+        94
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 33,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        36,
+        50,
+        61,
+        105,
+        158,
+        174,
+        206,
+        209,
+        261,
+        278
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 34,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 35,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 36,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        76,
+        108,
+        183,
+        198,
+        246,
+        255,
+        259,
+        271,
+        277,
+        278,
+        281,
+        287,
+        329,
+        370,
+        385,
+        387
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 37,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        68,
+        69,
+        71,
+        91,
+        110,
+        120,
+        141,
+        149,
+        152,
+        162,
+        182
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 38,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        5,
+        38,
+        52,
+        99,
+        115,
+        116,
+        123,
+        136,
+        169,
+        186,
+        228,
+        266,
+        298,
+        308
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 39,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 40,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 41,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        10
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 42,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        1,
+        14,
+        31
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 43,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        32
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 44,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        17,
+        32
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 45,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 46,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        1
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 47,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 48,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        10,
+        18,
+        22,
+        29,
+        34,
+        41,
+        49,
+        51,
+        61,
+        135,
+        165
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 49,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        25,
+        28,
+        84,
+        112,
+        186,
+        198,
+        207,
+        226,
+        231,
+        234,
+        238,
+        250,
+        271,
+        273,
+        356,
+        366,
+        384,
+        386,
+        389,
+        410,
+        431,
+        437,
+        457,
+        469,
+        473,
+        493,
+        528,
+        554,
+        557,
+        562
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 50,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 51,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        11
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 52,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 53,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 54,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        143,
+        247,
+        254,
+        330,
+        379,
+        406
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 55,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 56,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        37,
+        45,
+        57,
+        63,
+        72,
+        75,
+        311,
+        344,
+        353,
+        471
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 57,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 58,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        36,
+        60,
+        182,
+        183,
+        258,
+        281,
+        362
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 59,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        25,
+        41,
+        129,
+        149,
+        235,
+        328
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        23
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17,
+        40
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        22,
+        35
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        7,
+        17,
+        46,
+        103,
+        104,
+        111,
+        114,
+        129,
+        262,
+        285,
+        303,
+        304,
+        362,
+        395,
+        399,
+        408,
+        510
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        56,
+        61,
+        204,
+        230,
+        242
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        21,
+        68,
+        125,
+        150,
+        159,
+        163,
+        176,
+        191,
+        200,
+        201,
+        205,
+        208,
+        213,
+        217,
+        236,
+        243,
+        245,
+        409,
+        435,
+        442,
+        469,
+        719,
+        726
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        26,
+        77,
+        134,
+        135,
+        265,
+        296,
+        345
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        28,
+        37,
+        96,
+        111,
+        119,
+        146,
+        172,
+        179,
+        184,
+        189,
+        194,
+        195,
+        235,
+        238
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        81,
+        94,
+        96,
+        112,
+        124,
+        144,
+        150,
+        161,
+        168,
+        174,
+        190,
+        208,
+        226,
+        228,
+        232,
+        265,
+        286,
+        337,
+        354,
+        381,
+        395,
+        407,
+        431,
+        433,
+        439,
+        454,
+        458
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        50,
+        67,
+        107,
+        133,
+        158,
+        171,
+        176,
+        178,
+        182,
+        194,
+        195,
+        203,
+        223,
+        261,
+        264
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        65,
+        96,
+        97,
+        143,
+        242,
+        339,
+        340,
+        347,
+        349,
+        364,
+        371,
+        384,
+        401,
+        415,
+        439,
+        441,
+        443,
+        458,
+        465,
+        471,
+        476,
+        481,
+        515,
+        523
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        30,
+        51,
+        53,
+        88,
+        91,
+        96,
+        101
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        39,
+        117,
+        125,
+        168,
+        183,
+        194,
+        206,
+        232,
+        233,
+        418,
+        419,
+        427,
+        428,
+        436,
+        488,
+        492,
+        494,
+        498,
+        520,
+        522,
+        592,
+        627,
+        639,
+        643,
+        667,
+        671,
+        716,
+        738,
+        751,
+        757,
+        776,
+        795,
+        838,
+        840
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        35,
+        59,
+        65,
+        74
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 32,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        22,
+        42,
+        64,
+        184,
+        193,
+        331,
+        337,
+        339,
+        364,
+        377,
+        390,
+        443
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 33,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 34,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        31,
+        40,
+        44,
+        84,
+        157,
+        164,
+        167,
+        202,
+        206,
+        227,
+        250,
+        269,
+        281,
+        287,
+        288
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 35,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        20,
+        29,
+        63,
+        84,
+        94,
+        113,
+        120,
+        124,
+        139,
+        154,
+        163,
+        194,
+        204,
+        209,
+        221,
+        241,
+        247,
+        252,
+        296,
+        299,
+        318,
+        320,
+        347,
+        351,
+        387,
+        395
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 36,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 37,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        38,
+        57,
+        60,
+        63,
+        64,
+        70,
+        73,
+        79,
+        101,
+        136,
+        148,
+        164,
+        165,
+        166,
+        197,
+        199,
+        206,
+        209,
+        224,
+        231,
+        271,
+        277,
+        280,
+        319,
+        323,
+        324,
+        344,
+        348,
+        362,
+        364,
+        368,
+        379,
+        441,
+        444
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 38,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        54,
+        70,
+        75,
+        106,
+        113,
+        147,
+        149,
+        150,
+        154,
+        186,
+        193,
+        233
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 39,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        31,
+        46,
+        50,
+        83,
+        87,
+        91,
+        98,
+        106,
+        114,
+        137,
+        141,
+        153,
+        165,
+        188,
+        205,
+        215,
+        229,
+        249,
+        279,
+        320
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 40,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 41,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        14,
+        15,
+        34,
+        49,
+        66,
+        74,
+        125,
+        139,
+        143,
+        409,
+        412,
+        450,
+        474,
+        488,
+        514,
+        535,
+        549,
+        562
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 42,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 43,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        36
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 44,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        23
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 45,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        38,
+        70,
+        100,
+        102,
+        108,
+        140,
+        164,
+        165,
+        227,
+        230,
+        242,
+        244,
+        309
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 46,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 47,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        55,
+        56,
+        64,
+        89,
+        236,
+        284
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        22,
+        39,
+        49,
+        56,
+        71
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        18,
+        19,
+        25,
+        26,
+        28,
+        30,
+        48,
+        60
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        10,
+        13,
+        20,
+        35,
+        46,
+        51
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        21,
+        29,
+        32,
+        52,
+        57,
+        246,
+        264,
+        273
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17,
+        40,
+        41,
+        54,
+        64,
+        76,
+        103
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        13,
+        17
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        36,
+        49,
+        52,
+        68,
+        79
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        23,
+        28,
+        31,
+        48,
+        77,
+        79,
+        87,
+        95,
+        172,
+        212,
+        226,
+        239,
+        244,
+        264
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        34
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        31,
+        32,
+        40,
+        41,
+        110,
+        142,
+        177,
+        182,
+        188,
+        193,
+        215,
+        216,
+        230,
+        232,
+        236,
+        261
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        12,
+        15,
+        16,
+        43,
+        71,
+        119,
+        124,
+        170,
+        180,
+        224,
+        236,
+        239
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        42,
+        93,
+        96,
+        106,
+        112,
+        119,
+        133,
+        146,
+        158,
+        216,
+        229,
+        265,
+        267,
+        318,
+        330,
+        347,
+        352,
+        355,
+        367,
+        379,
+        383,
+        397,
+        413,
+        415,
+        447,
+        449,
+        509,
+        525,
+        558
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        20
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        21,
+        25,
+        62,
+        85,
+        104,
+        121,
+        160,
+        161,
+        162,
+        168,
+        169,
+        215,
+        221,
+        260,
+        264,
+        320,
+        322,
+        335,
+        345,
+        355,
+        359,
+        360,
+        390,
+        399,
+        400,
+        408,
+        417,
+        428,
+        429,
+        451,
+        462,
+        492,
+        523,
+        531,
+        541,
+        563,
+        571,
+        594,
+        603,
+        604,
+        609
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        8,
+        16,
+        17,
+        22,
+        36,
+        116,
+        117,
+        124,
+        133,
+        141,
+        161,
+        170,
+        185,
+        219,
+        227,
+        229,
+        232,
+        237,
+        239,
+        240,
+        241,
+        250,
+        267,
+        269,
+        286,
+        289,
+        293,
+        295,
+        297,
+        311
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        26,
+        36,
+        66,
+        67,
+        70,
+        108,
+        127,
+        128,
+        132,
+        134,
+        161,
+        162,
+        169,
+        198,
+        213,
+        219,
+        224,
+        230,
+        235,
+        237,
+        239,
+        245,
+        246,
+        247,
+        249,
+        270
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        13,
+        34,
+        103,
+        108,
+        131,
+        142,
+        156,
+        168,
+        174,
+        178,
+        180,
+        186,
+        191,
+        200,
+        226,
+        239,
+        240,
+        244,
+        245,
+        247,
+        252,
+        255,
+        266,
+        271,
+        273
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        21,
+        36,
+        37,
+        56,
+        58,
+        126,
+        132,
+        135
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        10,
+        21,
+        37,
+        70,
+        71,
+        98,
+        126,
+        132,
+        134,
+        143,
+        144,
+        157,
+        167,
+        171,
+        230,
+        262
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 32,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        10,
+        13,
+        47,
+        116,
+        139
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 33,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        41,
+        43,
+        57,
+        60
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 34,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        24,
+        53,
+        74,
+        92,
+        144,
+        154,
+        222,
+        226,
+        237,
+        257,
+        262
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 35,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        22,
+        26,
+        31,
+        57,
+        61,
+        64,
+        101
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 36,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        11,
+        51,
+        86,
+        101,
+        115
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 37,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        27,
+        39,
+        67,
+        89,
+        124,
+        150,
+        157
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 38,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        8,
+        10,
+        47,
+        96,
+        113
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 39,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        36,
+        63,
+        64,
+        69,
+        81
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 40,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        5
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 41,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        40,
+        64
+      ]
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 42,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12
+      ]
+    }
+  ],
+  "concentration_review": true,
+  "per_decision": [
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 0,
+      "total_tokens": 49,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 1,
+      "total_tokens": 83,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 2,
+      "total_tokens": 52,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 3,
+      "total_tokens": 54,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 4,
+      "total_tokens": 24,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 5,
+      "total_tokens": 25,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 6,
+      "total_tokens": 29,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 7,
+      "total_tokens": 30,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 8,
+      "total_tokens": 66,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 9,
+      "total_tokens": 40,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 10,
+      "total_tokens": 32,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 11,
+      "total_tokens": 72,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 12,
+      "total_tokens": 34,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 13,
+      "total_tokens": 50,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 14,
+      "total_tokens": 42,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 15,
+      "total_tokens": 59,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 16,
+      "total_tokens": 36,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 17,
+      "total_tokens": 38,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 18,
+      "total_tokens": 547,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 19,
+      "total_tokens": 23,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 20,
+      "total_tokens": 23,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 21,
+      "total_tokens": 34,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 22,
+      "total_tokens": 32,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 23,
+      "total_tokens": 493,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 24,
+      "total_tokens": 11,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 25,
+      "total_tokens": 35,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 26,
+      "total_tokens": 579,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 27,
+      "total_tokens": 541,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 28,
+      "total_tokens": 11,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 29,
+      "total_tokens": 100,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 30,
+      "total_tokens": 30,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 31,
+      "total_tokens": 153,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 32,
+      "total_tokens": 125,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 33,
+      "total_tokens": 297,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 34,
+      "total_tokens": 46,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 35,
+      "total_tokens": 47,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 36,
+      "total_tokens": 446,
+      "excluded_tokens": 16
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 37,
+      "total_tokens": 215,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 38,
+      "total_tokens": 338,
+      "excluded_tokens": 15
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 39,
+      "total_tokens": 44,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 40,
+      "total_tokens": 34,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 41,
+      "total_tokens": 40,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 42,
+      "total_tokens": 50,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 43,
+      "total_tokens": 62,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 44,
+      "total_tokens": 51,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 45,
+      "total_tokens": 56,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 46,
+      "total_tokens": 33,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 47,
+      "total_tokens": 36,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 48,
+      "total_tokens": 178,
+      "excluded_tokens": 12
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 49,
+      "total_tokens": 653,
+      "excluded_tokens": 30
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 50,
+      "total_tokens": 37,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 51,
+      "total_tokens": 36,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 52,
+      "total_tokens": 41,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 53,
+      "total_tokens": 33,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 54,
+      "total_tokens": 489,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 55,
+      "total_tokens": 11,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 56,
+      "total_tokens": 546,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 57,
+      "total_tokens": 12,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 58,
+      "total_tokens": 391,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s0",
+      "step_id": 59,
+      "total_tokens": 336,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 0,
+      "total_tokens": 55,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 1,
+      "total_tokens": 63,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 2,
+      "total_tokens": 53,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 3,
+      "total_tokens": 44,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 4,
+      "total_tokens": 54,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 5,
+      "total_tokens": 44,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 6,
+      "total_tokens": 38,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 7,
+      "total_tokens": 33,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 8,
+      "total_tokens": 55,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 9,
+      "total_tokens": 50,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 10,
+      "total_tokens": 74,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 11,
+      "total_tokens": 39,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 12,
+      "total_tokens": 43,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 13,
+      "total_tokens": 519,
+      "excluded_tokens": 18
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 14,
+      "total_tokens": 31,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 15,
+      "total_tokens": 39,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 16,
+      "total_tokens": 30,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 17,
+      "total_tokens": 40,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 18,
+      "total_tokens": 415,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 19,
+      "total_tokens": 278,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 20,
+      "total_tokens": 763,
+      "excluded_tokens": 23
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 21,
+      "total_tokens": 363,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 22,
+      "total_tokens": 39,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 23,
+      "total_tokens": 297,
+      "excluded_tokens": 15
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 24,
+      "total_tokens": 555,
+      "excluded_tokens": 28
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 25,
+      "total_tokens": 319,
+      "excluded_tokens": 16
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 26,
+      "total_tokens": 623,
+      "excluded_tokens": 25
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 27,
+      "total_tokens": 57,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 28,
+      "total_tokens": 44,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 29,
+      "total_tokens": 120,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 30,
+      "total_tokens": 858,
+      "excluded_tokens": 35
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 31,
+      "total_tokens": 111,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 32,
+      "total_tokens": 463,
+      "excluded_tokens": 13
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 33,
+      "total_tokens": 33,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 34,
+      "total_tokens": 305,
+      "excluded_tokens": 16
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 35,
+      "total_tokens": 447,
+      "excluded_tokens": 27
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 36,
+      "total_tokens": 28,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 37,
+      "total_tokens": 464,
+      "excluded_tokens": 34
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 38,
+      "total_tokens": 247,
+      "excluded_tokens": 13
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 39,
+      "total_tokens": 360,
+      "excluded_tokens": 21
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 40,
+      "total_tokens": 28,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 41,
+      "total_tokens": 629,
+      "excluded_tokens": 19
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 42,
+      "total_tokens": 59,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 43,
+      "total_tokens": 51,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 44,
+      "total_tokens": 35,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 45,
+      "total_tokens": 374,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 46,
+      "total_tokens": 16,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s1",
+      "step_id": 47,
+      "total_tokens": 331,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 0,
+      "total_tokens": 83,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 1,
+      "total_tokens": 60,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 2,
+      "total_tokens": 81,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 3,
+      "total_tokens": 59,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 4,
+      "total_tokens": 67,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 5,
+      "total_tokens": 78,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 6,
+      "total_tokens": 74,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 7,
+      "total_tokens": 471,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 8,
+      "total_tokens": 28,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 9,
+      "total_tokens": 389,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 10,
+      "total_tokens": 28,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 11,
+      "total_tokens": 82,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 12,
+      "total_tokens": 40,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 13,
+      "total_tokens": 28,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 14,
+      "total_tokens": 164,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 15,
+      "total_tokens": 47,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 16,
+      "total_tokens": 45,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 17,
+      "total_tokens": 85,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 18,
+      "total_tokens": 47,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 19,
+      "total_tokens": 297,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 20,
+      "total_tokens": 48,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 21,
+      "total_tokens": 268,
+      "excluded_tokens": 17
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 22,
+      "total_tokens": 282,
+      "excluded_tokens": 13
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 23,
+      "total_tokens": 630,
+      "excluded_tokens": 29
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 24,
+      "total_tokens": 52,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 25,
+      "total_tokens": 48,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 26,
+      "total_tokens": 625,
+      "excluded_tokens": 42
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 27,
+      "total_tokens": 324,
+      "excluded_tokens": 31
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 28,
+      "total_tokens": 281,
+      "excluded_tokens": 26
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 29,
+      "total_tokens": 303,
+      "excluded_tokens": 26
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 30,
+      "total_tokens": 145,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 31,
+      "total_tokens": 268,
+      "excluded_tokens": 17
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 32,
+      "total_tokens": 171,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 33,
+      "total_tokens": 71,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 34,
+      "total_tokens": 288,
+      "excluded_tokens": 12
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 35,
+      "total_tokens": 109,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 36,
+      "total_tokens": 184,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 37,
+      "total_tokens": 199,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 38,
+      "total_tokens": 122,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 39,
+      "total_tokens": 105,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 40,
+      "total_tokens": 43,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 41,
+      "total_tokens": 79,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "A-1-django__django-16032-s2",
+      "step_id": 42,
+      "total_tokens": 16,
+      "excluded_tokens": 1
+    }
+  ],
+  "optimizer_step": false,
+  "loss": 0.0,
+  "gradient_l2_before_clip": 0.0,
+  "rule": {
+    "mode": "isolate_v2.1",
+    "max_absolute_logprob_error": 0.1,
+    "review_fraction": 0.02,
+    "pause_fraction": 0.2
+  },
+  "actor_version_before": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+  "valid_tokens": 24118,
+  "normalization": "sum_loss_over_final_valid_training_tokens",
+  "gradients_finite": true,
+  "status": "skipped_zero_gradient",
+  "gpu_seconds": 255.03282091894653,
+  "elapsed_seconds": 267.2595760822296,
+  "gpu_peak_allocated_bytes": 15293002240,
+  "gpu_peak_reserved_bytes": 49979326464,
+  "generated_tokens": 25040,
+  "maximum_full_prefix_tokens": 21052,
+  "maximum_full_sequence_tokens": 21068,
+  "history_truncated": false,
+  "training_sequence_limit": 65536,
+  "train_token_coverage": 0.9631789137380191,
+  "cuda_runtime": "12.8",
+  "torch_version": "2.8.0+cu128",
+  "optimizer_state_sha256": "6012d31cdefb4874b14dfffb95bd4ca9a806457b60bcd48a1a7a51d68091edd0",
+  "checkpoint_restored": true,
+  "reload_logprob_max_error": 0.0,
+  "restored_optimizer_sha_equal": true,
+  "checkpoint_manifest_sha256": "b3ccf1f17596c1b7e1018974fd28dc6291d498bcf503dfb9d76e487a94961f92"
+}

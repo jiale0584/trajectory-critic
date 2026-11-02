@@ -1,0 +1,39 @@
+{
+  "method": "historical 11-query windows, setup and verifier lifetimes; 4 repeats/state including both actions; sequential GPU held during grading",
+  "sources": [
+    {
+      "state_id": "D1",
+      "source_episode": "B-3-django__django-14539-s1",
+      "observed_requests": 11,
+      "sum_request_latency_seconds": 319.5110001564026,
+      "suffix_window_seconds": 336.0232877731323,
+      "source_setup_proxy_seconds": 6.850367784500122,
+      "verifier_seconds": 396.9704201221466,
+      "sequential_gpu_held_proxy_seconds": 739.844075679779,
+      "sandbox_actor_plus_verifier_proxy_seconds": 739.844075679779
+    },
+    {
+      "state_id": "S2",
+      "source_episode": "B-3-sympy__sympy-21596-s3",
+      "observed_requests": 11,
+      "sum_request_latency_seconds": 56.98856735229492,
+      "suffix_window_seconds": 74.37819290161133,
+      "source_setup_proxy_seconds": 5.6974499225616455,
+      "verifier_seconds": 28.21963906288147,
+      "sequential_gpu_held_proxy_seconds": 108.29528188705444,
+      "sandbox_actor_plus_verifier_proxy_seconds": 108.29528188705444
+    }
+  ],
+  "startup_seconds": 20.642340660095215,
+  "gpu_reference_cny_per_hour": 3.8,
+  "sandbox_reference_cny_per_hour": 0.36,
+  "planned_gpu_held_proxy_seconds": 3413.199770927429,
+  "planned_sandbox_proxy_seconds": 3392.557430267334,
+  "planned_gpu_reference_cny": 3.602821980423397,
+  "planned_sandbox_reference_cny": 0.3392557430267334,
+  "sum_reference_cny": 3.9420777234501307,
+  "is_invoice": false,
+  "is_guaranteed_ceiling": false,
+  "excluded": "new checkpoint restore/proof overhead, changed suffix behavior, queueing, disk retention, image/template builds and provider billing granularity",
+  "model_api_usd": null
+}

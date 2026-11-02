@@ -1,0 +1,2245 @@
+{
+  "scope": "diagnostic only; original batch remains rejected; no corrected history probabilities",
+  "source_steps_sha256": "3615626cb4cff85ef3d7cadcc093a73f04a317798e6220ffeb55d918fc595556",
+  "checkpoint_manifest_sha256": "1af3c94dcc32cec17ae6275fc289018335781a010e14d1e2c2b2ba83664f114a",
+  "behavior_version": "7b43172634a6db7733dfbecc668d9848c8dbd64aec1a5f9ea2944cd025f76dde",
+  "checkpoint_cursor": {
+    "role": "raw_ab_common",
+    "seed": 20261026,
+    "freeze_sha256": "a94dd34e0aa4b26c37779edbbfe4d722305528178a3bc75e8acfc87f108c9a9f",
+    "batch_consumed": true,
+    "next_round": 0
+  },
+  "model_identity": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "weight_sha256": "2857c8acb12b73b37b291a7465f1ebfbae80f2bb99196188be9147dd1f325284",
+    "config_sha256": "c0242402ad6a13b331ea320feea8c7e3776ffb7a4eff0757b9cd667e116d9a28",
+    "dtype": "bfloat16",
+    "cuda_numerical_recipe": "bf16_matmul_fp32_residual_head",
+    "cuda_numerical_controls": {
+      "allow_tf32": false,
+      "allow_bf16_reduced_precision_reduction": false,
+      "torch_version": "2.6.0+cu124",
+      "cuda_version": "12.4"
+    }
+  },
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "base_files_sha256": {
+      "model-00001-of-00004.safetensors": "0b6f069918b07c064cbba8ae4f00f529aa9bbf84b7cdfcb7fc2694a40f6aa8ef",
+      "model-00002-of-00004.safetensors": "c3d46733e7aa054ea7b063fbccd0a5a08446e7bd1814bef26936c5aa1331da62",
+      "model-00003-of-00004.safetensors": "9fe45dacee087385b3d2d6dd27a7413a8a56d95f145772facc148fa86fc73446",
+      "model-00004-of-00004.safetensors": "5aa6e5cbe642377fd441fb4e60e83cca96b2bcd9820e245b9ea06d94653f17f2"
+    },
+    "metadata_git_blobs": {
+      "config.json": "1a2ea88621f4248fccfb575beaf64c1ea5d9587f",
+      "generation_config.json": "b7849b3dad857bc1e227afd6ca21d1e4cb3f8f82",
+      "model.safetensors.index.json": "6ca5084b88f1a95fef37f1b94c6e87ff69422bb7",
+      "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+      "tokenizer_config.json": "acee076f49bf3c0298e15de0909d1da7b392f0c3",
+      "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+    },
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "max_context_tokens": 5120,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "max_new_tokens": 1024
+    },
+    "learning_rate": 1e-05,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "adam_eps": 1e-08,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "epsilon_low": 1.0,
+    "epsilon_high": 0.2,
+    "logit_chunk_tokens": 16,
+    "cuda_numerical_recipe": "bf16_matmul_fp32_residual_head",
+    "cuda_numerical_controls": {
+      "allow_tf32": false,
+      "allow_bf16_reduced_precision_reduction": false,
+      "torch_version": "2.6.0+cu124",
+      "cuda_version": "12.4"
+    },
+    "bf16_logprob_parity_atol": 0.1,
+    "fp32_logprob_parity_atol": 0.001,
+    "seed": 20261025
+  },
+  "context_audit": {
+    "decisions_checked": 208,
+    "exact_prompt_reconstruction": true,
+    "tool_feedback_in_next_context": true,
+    "prompt_history_tool_loss_mask_zero": true,
+    "action_tokens": 20868,
+    "later_step_action_tokens": 20533
+  },
+  "episodes": 24,
+  "decisions": 208,
+  "generated_tokens": 20868,
+  "max_absolute_error": 0.13054466247558594,
+  "mean_absolute_error": 0.0004811242106370628,
+  "p99_absolute_error": 0.013668143190443516,
+  "max_ratio_deviation": 0.12238270044326782,
+  "frozen_tolerance": 0.1,
+  "tokens_over_tolerance": 2,
+  "decisions_over_tolerance": 2,
+  "largest_errors": [
+    {
+      "episode_id": "e021",
+      "task_id": "boltons-addlist-iterators",
+      "step_id": 3,
+      "generated_token_index": 187,
+      "token_id": 16949,
+      "token_text": "EDIT",
+      "actual_sampled_cached_logprob": -1.0080146789550781,
+      "diagnostic_teacher_force_logprob": -1.138559341430664,
+      "difference": -0.13054466247558594,
+      "prompt_tokens": 1696,
+      "generated_tokens": 375
+    },
+    {
+      "episode_id": "e008",
+      "task_id": "ab-backoff-unit",
+      "step_id": 1,
+      "generated_token_index": 753,
+      "token_id": 364,
+      "token_text": " '",
+      "actual_sampled_cached_logprob": -3.684471845626831,
+      "diagnostic_teacher_force_logprob": -3.5831527709960938,
+      "difference": 0.1013190746307373,
+      "prompt_tokens": 1850,
+      "generated_tokens": 768
+    },
+    {
+      "episode_id": "e008",
+      "task_id": "ab-backoff-unit",
+      "step_id": 1,
+      "generated_token_index": 744,
+      "token_id": 421,
+      "token_text": " if",
+      "actual_sampled_cached_logprob": -2.2506985664367676,
+      "diagnostic_teacher_force_logprob": -2.3447628021240234,
+      "difference": -0.09406423568725586,
+      "prompt_tokens": 1850,
+      "generated_tokens": 768
+    },
+    {
+      "episode_id": "e022",
+      "task_id": "boltons-addlist-iterators",
+      "step_id": 1,
+      "generated_token_index": 152,
+      "token_id": 8477,
+      "token_text": "dict",
+      "actual_sampled_cached_logprob": -1.6619811058044434,
+      "diagnostic_teacher_force_logprob": -1.745804786682129,
+      "difference": -0.08382368087768555,
+      "prompt_tokens": 776,
+      "generated_tokens": 231
+    },
+    {
+      "episode_id": "e016",
+      "task_id": "ab-jsonl-seek",
+      "step_id": 11,
+      "generated_token_index": 97,
+      "token_id": 3238,
+      "token_text": " working",
+      "actual_sampled_cached_logprob": -5.1023759841918945,
+      "diagnostic_teacher_force_logprob": -5.020387649536133,
+      "difference": 0.08198833465576172,
+      "prompt_tokens": 1661,
+      "generated_tokens": 100
+    },
+    {
+      "episode_id": "e002",
+      "task_id": "ab-replace-empty",
+      "step_id": 5,
+      "generated_token_index": 79,
+      "token_id": 607,
+      "token_text": " str",
+      "actual_sampled_cached_logprob": -8.80863094329834,
+      "diagnostic_teacher_force_logprob": -8.885435104370117,
+      "difference": -0.07680416107177734,
+      "prompt_tokens": 1048,
+      "generated_tokens": 106
+    },
+    {
+      "episode_id": "e021",
+      "task_id": "boltons-addlist-iterators",
+      "step_id": 2,
+      "generated_token_index": 180,
+      "token_id": 10033,
+      "token_text": "TEST",
+      "actual_sampled_cached_logprob": -0.9162012338638306,
+      "diagnostic_teacher_force_logprob": -0.840057373046875,
+      "difference": 0.07614386081695557,
+      "prompt_tokens": 1479,
+      "generated_tokens": 182
+    },
+    {
+      "episode_id": "e013",
+      "task_id": "ab-indexed-dead-slots",
+      "step_id": 0,
+      "generated_token_index": 13,
+      "token_id": 84404,
+      "token_text": " Indexed",
+      "actual_sampled_cached_logprob": -3.661684513092041,
+      "diagnostic_teacher_force_logprob": -3.5907135009765625,
+      "difference": 0.07097101211547852,
+      "prompt_tokens": 509,
+      "generated_tokens": 26
+    },
+    {
+      "episode_id": "e016",
+      "task_id": "ab-jsonl-seek",
+      "step_id": 8,
+      "generated_token_index": 34,
+      "token_id": 16786,
+      "token_text": " Constructor",
+      "actual_sampled_cached_logprob": -3.9592761993408203,
+      "diagnostic_teacher_force_logprob": -4.029132843017578,
+      "difference": -0.06985664367675781,
+      "prompt_tokens": 1146,
+      "generated_tokens": 92
+    },
+    {
+      "episode_id": "e021",
+      "task_id": "boltons-addlist-iterators",
+      "step_id": 1,
+      "generated_token_index": 23,
+      "token_id": 3190,
+      "token_text": " \"\"\"\n",
+      "actual_sampled_cached_logprob": -4.789273738861084,
+      "diagnostic_teacher_force_logprob": -4.855634689331055,
+      "difference": -0.0663609504699707,
+      "prompt_tokens": 1067,
+      "generated_tokens": 360
+    },
+    {
+      "episode_id": "e007",
+      "task_id": "ab-iso-fraction",
+      "step_id": 1,
+      "generated_token_index": 316,
+      "token_id": 2400,
+      "token_text": " date",
+      "actual_sampled_cached_logprob": -6.144497394561768,
+      "diagnostic_teacher_force_logprob": -6.210671424865723,
+      "difference": -0.06617403030395508,
+      "prompt_tokens": 892,
+      "generated_tokens": 378
+    },
+    {
+      "episode_id": "e012",
+      "task_id": "ab-indexed-dead-slots",
+      "step_id": 3,
+      "generated_token_index": 44,
+      "token_id": 1932,
+      "token_text": " max",
+      "actual_sampled_cached_logprob": -2.699465036392212,
+      "diagnostic_teacher_force_logprob": -2.7632064819335938,
+      "difference": -0.06374144554138184,
+      "prompt_tokens": 1001,
+      "generated_tokens": 114
+    },
+    {
+      "episode_id": "e000",
+      "task_id": "ab-replace-empty",
+      "step_id": 5,
+      "generated_token_index": 76,
+      "token_id": 42863,
+      "token_text": " ''.",
+      "actual_sampled_cached_logprob": -2.401167154312134,
+      "diagnostic_teacher_force_logprob": -2.3377685546875,
+      "difference": 0.06339859962463379,
+      "prompt_tokens": 1055,
+      "generated_tokens": 96
+    },
+    {
+      "episode_id": "e012",
+      "task_id": "ab-indexed-dead-slots",
+      "step_id": 3,
+      "generated_token_index": 101,
+      "token_id": 1932,
+      "token_text": " max",
+      "actual_sampled_cached_logprob": -1.4318952560424805,
+      "diagnostic_teacher_force_logprob": -1.4949455261230469,
+      "difference": -0.0630502700805664,
+      "prompt_tokens": 1001,
+      "generated_tokens": 114
+    },
+    {
+      "episode_id": "e005",
+      "task_id": "ab-iso-fraction",
+      "step_id": 1,
+      "generated_token_index": 321,
+      "token_id": 504,
+      "token_text": " from",
+      "actual_sampled_cached_logprob": -2.6650397777557373,
+      "diagnostic_teacher_force_logprob": -2.7271366119384766,
+      "difference": -0.06209683418273926,
+      "prompt_tokens": 897,
+      "generated_tokens": 432
+    },
+    {
+      "episode_id": "e009",
+      "task_id": "ab-backoff-unit",
+      "step_id": 1,
+      "generated_token_index": 717,
+      "token_id": 2651,
+      "token_text": " <=",
+      "actual_sampled_cached_logprob": -1.6203843355178833,
+      "diagnostic_teacher_force_logprob": -1.6814231872558594,
+      "difference": -0.061038851737976074,
+      "prompt_tokens": 1850,
+      "generated_tokens": 768
+    },
+    {
+      "episode_id": "e016",
+      "task_id": "ab-jsonl-seek",
+      "step_id": 9,
+      "generated_token_index": 145,
+      "token_id": 151645,
+      "token_text": "<|im_end|>",
+      "actual_sampled_cached_logprob": -3.393402576446533,
+      "diagnostic_teacher_force_logprob": -3.334099769592285,
+      "difference": 0.05930280685424805,
+      "prompt_tokens": 1276,
+      "generated_tokens": 146
+    },
+    {
+      "episode_id": "e023",
+      "task_id": "boltons-addlist-iterators",
+      "step_id": 1,
+      "generated_token_index": 73,
+      "token_id": 1430,
+      "token_text": " try",
+      "actual_sampled_cached_logprob": -4.624773025512695,
+      "diagnostic_teacher_force_logprob": -4.682825088500977,
+      "difference": -0.05805206298828125,
+      "prompt_tokens": 776,
+      "generated_tokens": 110
+    },
+    {
+      "episode_id": "e019",
+      "task_id": "ab-jsonl-seek",
+      "step_id": 2,
+      "generated_token_index": 127,
+      "token_id": 293,
+      "token_text": " b",
+      "actual_sampled_cached_logprob": -1.2995163202285767,
+      "diagnostic_teacher_force_logprob": -1.2423057556152344,
+      "difference": 0.057210564613342285,
+      "prompt_tokens": 1246,
+      "generated_tokens": 151
+    },
+    {
+      "episode_id": "e017",
+      "task_id": "ab-jsonl-seek",
+      "step_id": 1,
+      "generated_token_index": 52,
+      "token_id": 4292,
+      "token_text": ").\n",
+      "actual_sampled_cached_logprob": -0.8776578307151794,
+      "diagnostic_teacher_force_logprob": -0.8213424682617188,
+      "difference": 0.05631536245346069,
+      "prompt_tokens": 1713,
+      "generated_tokens": 768
+    }
+  ],
+  "per_decision": [
+    {
+      "episode_id": "e000",
+      "step_id": 0,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 435,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.0018905028700828552,
+      "mean_absolute_error": 0.00018149008974432945
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 1,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 563,
+      "generated_tokens": 75,
+      "max_absolute_error": 0.03740549087524414,
+      "mean_absolute_error": 0.0010108569404110312
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 2,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 675,
+      "generated_tokens": 2,
+      "max_absolute_error": 0.00022820662707090378,
+      "mean_absolute_error": 0.0001145554706454277
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 3,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 818,
+      "generated_tokens": 80,
+      "max_absolute_error": 0.01777935028076172,
+      "mean_absolute_error": 0.0003002318262588233
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 4,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 935,
+      "generated_tokens": 2,
+      "max_absolute_error": 7.151284080464393e-07,
+      "mean_absolute_error": 4.701814759755507e-07
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 5,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1055,
+      "generated_tokens": 96,
+      "max_absolute_error": 0.06339859962463379,
+      "mean_absolute_error": 0.0014408236602321267
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 6,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1188,
+      "generated_tokens": 2,
+      "max_absolute_error": 7.187481969594955e-07,
+      "mean_absolute_error": 5.378533387556672e-07
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 7,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1331,
+      "generated_tokens": 80,
+      "max_absolute_error": 0.011074304580688477,
+      "mean_absolute_error": 0.00020386856340337545
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 8,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1448,
+      "generated_tokens": 2,
+      "max_absolute_error": 6.912741810083389e-07,
+      "mean_absolute_error": 3.457907951087691e-07
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 9,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1568,
+      "generated_tokens": 75,
+      "max_absolute_error": 0.029377341270446777,
+      "mean_absolute_error": 0.0007423018105328083
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 10,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1680,
+      "generated_tokens": 2,
+      "max_absolute_error": 3.575059963623062e-07,
+      "mean_absolute_error": 2.597780621726997e-07
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 11,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1823,
+      "generated_tokens": 75,
+      "max_absolute_error": 0.011453390121459961,
+      "mean_absolute_error": 0.00017780205234885216
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 0,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 435,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.0018905028700828552,
+      "mean_absolute_error": 0.00018149008974432945
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 1,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 563,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.054500579833984375,
+      "mean_absolute_error": 0.0011486615985631943
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 2,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 672,
+      "generated_tokens": 2,
+      "max_absolute_error": 0.00011801160871982574,
+      "mean_absolute_error": 5.9427227824926376e-05
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 3,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 813,
+      "generated_tokens": 73,
+      "max_absolute_error": 0.031678199768066406,
+      "mean_absolute_error": 0.0005846263375133276
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 4,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 923,
+      "generated_tokens": 2,
+      "max_absolute_error": 5.016336217522621e-07,
+      "mean_absolute_error": 2.5090776034630835e-07
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 5,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1065,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.004965178668498993,
+      "mean_absolute_error": 0.00014790268323849887
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 6,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1174,
+      "generated_tokens": 2,
+      "max_absolute_error": 2.3859684006311e-07,
+      "mean_absolute_error": 1.5212754078675061e-07
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 7,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1315,
+      "generated_tokens": 75,
+      "max_absolute_error": 0.02632233500480652,
+      "mean_absolute_error": 0.0007508855778723955
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 8,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1427,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.430371412425302e-06,
+      "mean_absolute_error": 9.32125658437144e-07
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 9,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1547,
+      "generated_tokens": 97,
+      "max_absolute_error": 0.027137160301208496,
+      "mean_absolute_error": 0.0009141655755229294
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 10,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1681,
+      "generated_tokens": 2,
+      "max_absolute_error": 5.961828719591722e-07,
+      "mean_absolute_error": 3.2396474125562236e-07
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 11,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1801,
+      "generated_tokens": 97,
+      "max_absolute_error": 0.0016260817646980286,
+      "mean_absolute_error": 7.084163371473551e-05
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 0,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 435,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.0018905028700828552,
+      "mean_absolute_error": 0.00018149008974432945
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 1,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 563,
+      "generated_tokens": 71,
+      "max_absolute_error": 0.016382157802581787,
+      "mean_absolute_error": 0.0004416495212353766
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 2,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 671,
+      "generated_tokens": 2,
+      "max_absolute_error": 5.631428211927414e-05,
+      "mean_absolute_error": 2.8522685170173645e-05
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 3,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 812,
+      "generated_tokens": 79,
+      "max_absolute_error": 0.025375187397003174,
+      "mean_absolute_error": 0.00046530243707820773
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 4,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 928,
+      "generated_tokens": 2,
+      "max_absolute_error": 8.342267392436042e-07,
+      "mean_absolute_error": 5.416995918494649e-07
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 5,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1048,
+      "generated_tokens": 106,
+      "max_absolute_error": 0.07680416107177734,
+      "mean_absolute_error": 0.0020661340095102787
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 6,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1191,
+      "generated_tokens": 2,
+      "max_absolute_error": 8.065253496170044e-07,
+      "mean_absolute_error": 7.606158760609105e-07
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 7,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1311,
+      "generated_tokens": 3,
+      "max_absolute_error": 3.337860107421875e-06,
+      "mean_absolute_error": 1.7235761333722621e-06
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 0,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 435,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.0018905028700828552,
+      "mean_absolute_error": 0.00018149008974432945
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 1,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 563,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.016382157802581787,
+      "mean_absolute_error": 0.0005687752272933722
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 2,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 672,
+      "generated_tokens": 2,
+      "max_absolute_error": 0.0002857698127627373,
+      "mean_absolute_error": 0.00014291005209088326
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 3,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 816,
+      "generated_tokens": 73,
+      "max_absolute_error": 0.026102006435394287,
+      "mean_absolute_error": 0.0005310256965458393
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 4,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 926,
+      "generated_tokens": 2,
+      "max_absolute_error": 8.635979611426592e-07,
+      "mean_absolute_error": 4.913290467811748e-07
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 5,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1071,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.01343652606010437,
+      "mean_absolute_error": 0.0002913701464422047
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 6,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1180,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.195130607811734e-07,
+      "mean_absolute_error": 1.0026906238636002e-07
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 7,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1324,
+      "generated_tokens": 73,
+      "max_absolute_error": 0.006720781326293945,
+      "mean_absolute_error": 0.00014241372991818935
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 8,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1434,
+      "generated_tokens": 2,
+      "max_absolute_error": 5.559995770454407e-07,
+      "mean_absolute_error": 5.162819434190169e-07
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 9,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1579,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.006031706929206848,
+      "mean_absolute_error": 0.00016297513502649963
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 10,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1688,
+      "generated_tokens": 2,
+      "max_absolute_error": 7.341150194406509e-07,
+      "mean_absolute_error": 7.246217137435451e-07
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 11,
+      "task_id": "ab-replace-empty",
+      "prompt_tokens": 1832,
+      "generated_tokens": 73,
+      "max_absolute_error": 0.009344339370727539,
+      "mean_absolute_error": 0.00016776022675912827
+    },
+    {
+      "episode_id": "e004",
+      "step_id": 0,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 455,
+      "generated_tokens": 10,
+      "max_absolute_error": 0.0002157893031835556,
+      "mean_absolute_error": 3.903728793375194e-05
+    },
+    {
+      "episode_id": "e004",
+      "step_id": 1,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 892,
+      "generated_tokens": 365,
+      "max_absolute_error": 0.05255472660064697,
+      "mean_absolute_error": 0.0010965975234284997
+    },
+    {
+      "episode_id": "e004",
+      "step_id": 2,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 1293,
+      "generated_tokens": 2,
+      "max_absolute_error": 0.0001128227449953556,
+      "mean_absolute_error": 5.647842772305012e-05
+    },
+    {
+      "episode_id": "e004",
+      "step_id": 3,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 1343,
+      "generated_tokens": 3,
+      "max_absolute_error": 0.00022248178720474243,
+      "mean_absolute_error": 7.511378498747945e-05
+    },
+    {
+      "episode_id": "e005",
+      "step_id": 0,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 455,
+      "generated_tokens": 15,
+      "max_absolute_error": 0.014708876609802246,
+      "mean_absolute_error": 0.0011201639426872134
+    },
+    {
+      "episode_id": "e005",
+      "step_id": 1,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 897,
+      "generated_tokens": 432,
+      "max_absolute_error": 0.06209683418273926,
+      "mean_absolute_error": 0.0012733510229736567
+    },
+    {
+      "episode_id": "e005",
+      "step_id": 2,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 1365,
+      "generated_tokens": 2,
+      "max_absolute_error": 3.743451088666916e-06,
+      "mean_absolute_error": 2.7657952159643173e-06
+    },
+    {
+      "episode_id": "e005",
+      "step_id": 3,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 1415,
+      "generated_tokens": 3,
+      "max_absolute_error": 4.7601497499272227e-07,
+      "mean_absolute_error": 2.597862476250157e-07
+    },
+    {
+      "episode_id": "e006",
+      "step_id": 0,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 455,
+      "generated_tokens": 10,
+      "max_absolute_error": 0.0002157893031835556,
+      "mean_absolute_error": 3.903728793375194e-05
+    },
+    {
+      "episode_id": "e006",
+      "step_id": 1,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 892,
+      "generated_tokens": 9,
+      "max_absolute_error": 0.016957998275756836,
+      "mean_absolute_error": 0.004345324821770191
+    },
+    {
+      "episode_id": "e006",
+      "step_id": 2,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 951,
+      "generated_tokens": 365,
+      "max_absolute_error": 0.05042898654937744,
+      "mean_absolute_error": 0.0011464317794889212
+    },
+    {
+      "episode_id": "e006",
+      "step_id": 3,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 1352,
+      "generated_tokens": 2,
+      "max_absolute_error": 0.00014044065028429031,
+      "mean_absolute_error": 7.054256275296211e-05
+    },
+    {
+      "episode_id": "e006",
+      "step_id": 4,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 1402,
+      "generated_tokens": 3,
+      "max_absolute_error": 1.4314136933535337e-06,
+      "mean_absolute_error": 7.977305358508602e-07
+    },
+    {
+      "episode_id": "e007",
+      "step_id": 0,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 455,
+      "generated_tokens": 10,
+      "max_absolute_error": 0.0002157893031835556,
+      "mean_absolute_error": 3.903728793375194e-05
+    },
+    {
+      "episode_id": "e007",
+      "step_id": 1,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 892,
+      "generated_tokens": 378,
+      "max_absolute_error": 0.06617403030395508,
+      "mean_absolute_error": 0.0013848235830664635
+    },
+    {
+      "episode_id": "e007",
+      "step_id": 2,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 1306,
+      "generated_tokens": 2,
+      "max_absolute_error": 2.810731530189514e-05,
+      "mean_absolute_error": 1.4092773199081421e-05
+    },
+    {
+      "episode_id": "e007",
+      "step_id": 3,
+      "task_id": "ab-iso-fraction",
+      "prompt_tokens": 1356,
+      "generated_tokens": 3,
+      "max_absolute_error": 9.545947250444442e-07,
+      "mean_absolute_error": 5.732751446885231e-07
+    },
+    {
+      "episode_id": "e008",
+      "step_id": 0,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 468,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.00022905785590410233,
+      "mean_absolute_error": 2.4649583792779595e-05
+    },
+    {
+      "episode_id": "e008",
+      "step_id": 1,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 1850,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.1013190746307373,
+      "mean_absolute_error": 0.0010334058897569776
+    },
+    {
+      "episode_id": "e008",
+      "step_id": 2,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2656,
+      "generated_tokens": 2,
+      "max_absolute_error": 8.063670247793198e-05,
+      "mean_absolute_error": 4.079518839716911e-05
+    },
+    {
+      "episode_id": "e008",
+      "step_id": 3,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 3094,
+      "generated_tokens": 2,
+      "max_absolute_error": 3.787921741604805e-06,
+      "mean_absolute_error": 2.0280713215470314e-06
+    },
+    {
+      "episode_id": "e008",
+      "step_id": 4,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 3194,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.020190715789794922,
+      "mean_absolute_error": 7.978019129950553e-05
+    },
+    {
+      "episode_id": "e008",
+      "step_id": 5,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 4000,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.430511474609375e-06,
+      "mean_absolute_error": 8.940087354858406e-07
+    },
+    {
+      "episode_id": "e008",
+      "step_id": 6,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 4100,
+      "generated_tokens": 222,
+      "max_absolute_error": 0.01722276210784912,
+      "mean_absolute_error": 0.000129953128634952
+    },
+    {
+      "episode_id": "e009",
+      "step_id": 0,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 468,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.00022905785590410233,
+      "mean_absolute_error": 2.4649583792779595e-05
+    },
+    {
+      "episode_id": "e009",
+      "step_id": 1,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 1850,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.061038851737976074,
+      "mean_absolute_error": 0.00022021301265340298
+    },
+    {
+      "episode_id": "e009",
+      "step_id": 2,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2654,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.001200508326292038,
+      "mean_absolute_error": 7.400731647067005e-06
+    },
+    {
+      "episode_id": "e009",
+      "step_id": 3,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 3458,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.0011713355779647827,
+      "mean_absolute_error": 7.181670753197977e-06
+    },
+    {
+      "episode_id": "e009",
+      "step_id": 4,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 4262,
+      "generated_tokens": 150,
+      "max_absolute_error": 0.0051430463790893555,
+      "mean_absolute_error": 7.931809523142874e-05
+    },
+    {
+      "episode_id": "e010",
+      "step_id": 0,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 468,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.00022905785590410233,
+      "mean_absolute_error": 2.4649583792779595e-05
+    },
+    {
+      "episode_id": "e010",
+      "step_id": 1,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 1850,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.051300764083862305,
+      "mean_absolute_error": 0.004740517120808363
+    },
+    {
+      "episode_id": "e010",
+      "step_id": 2,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 3232,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.02612018585205078,
+      "mean_absolute_error": 0.00012692810560110956
+    },
+    {
+      "episode_id": "e010",
+      "step_id": 3,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 4040,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.003898151218891144,
+      "mean_absolute_error": 1.1823026397905778e-05
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 0,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 468,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.00022905785590410233,
+      "mean_absolute_error": 2.4649583792779595e-05
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 1,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 1850,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.04192912578582764,
+      "mean_absolute_error": 0.004512119106948376
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 2,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 1957,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.015799671411514282,
+      "mean_absolute_error": 0.00039425952127203345
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 3,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2064,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.0044257864356040955,
+      "mean_absolute_error": 0.00014022152754478157
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 4,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2171,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.002871900796890259,
+      "mean_absolute_error": 6.408959598047659e-05
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 5,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2278,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.03783273696899414,
+      "mean_absolute_error": 0.0005479261744767427
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 6,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2385,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.0009302496910095215,
+      "mean_absolute_error": 2.410751949355472e-05
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 7,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2492,
+      "generated_tokens": 82,
+      "max_absolute_error": 0.036038875579833984,
+      "mean_absolute_error": 0.0016205612337216735
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 8,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2609,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.018911808729171753,
+      "mean_absolute_error": 0.0006335630314424634
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 9,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2716,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.0025995224714279175,
+      "mean_absolute_error": 6.497352296719328e-05
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 10,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2823,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.002952069044113159,
+      "mean_absolute_error": 6.374652730301023e-05
+    },
+    {
+      "episode_id": "e011",
+      "step_id": 11,
+      "task_id": "ab-backoff-unit",
+      "prompt_tokens": 2930,
+      "generated_tokens": 72,
+      "max_absolute_error": 0.000994175672531128,
+      "mean_absolute_error": 2.6724643248599023e-05
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 0,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 509,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.016665875911712646,
+      "mean_absolute_error": 0.001995741855353117
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 1,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 689,
+      "generated_tokens": 114,
+      "max_absolute_error": 0.033011555671691895,
+      "mean_absolute_error": 0.0009458764106966555
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 2,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 840,
+      "generated_tokens": 13,
+      "max_absolute_error": 6.244145333766937e-05,
+      "mean_absolute_error": 1.2074548067175783e-05
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 3,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1001,
+      "generated_tokens": 114,
+      "max_absolute_error": 0.06374144554138184,
+      "mean_absolute_error": 0.002101937308907509
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 4,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1154,
+      "generated_tokens": 12,
+      "max_absolute_error": 0.00020319456234574318,
+      "mean_absolute_error": 1.9382956452318467e-05
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 5,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1376,
+      "generated_tokens": 140,
+      "max_absolute_error": 0.009392805397510529,
+      "mean_absolute_error": 0.0002196643763454631
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 6,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1553,
+      "generated_tokens": 10,
+      "max_absolute_error": 0.001365678384900093,
+      "mean_absolute_error": 0.000188242454896681
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 7,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1792,
+      "generated_tokens": 162,
+      "max_absolute_error": 0.0067374370992183685,
+      "mean_absolute_error": 7.806834037182853e-05
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 8,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1990,
+      "generated_tokens": 2,
+      "max_absolute_error": 2.155662514269352e-05,
+      "mean_absolute_error": 1.0878895409405231e-05
+    },
+    {
+      "episode_id": "e012",
+      "step_id": 9,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 2040,
+      "generated_tokens": 3,
+      "max_absolute_error": 8.305432857014239e-07,
+      "mean_absolute_error": 4.988420982954267e-07
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 0,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 509,
+      "generated_tokens": 26,
+      "max_absolute_error": 0.07097101211547852,
+      "mean_absolute_error": 0.0032875824254006147
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 1,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 598,
+      "generated_tokens": 25,
+      "max_absolute_error": 0.016261816024780273,
+      "mean_absolute_error": 0.0010349492076784372
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 2,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 686,
+      "generated_tokens": 25,
+      "max_absolute_error": 0.00023276545107364655,
+      "mean_absolute_error": 1.2717262507067062e-05
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 3,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 774,
+      "generated_tokens": 25,
+      "max_absolute_error": 5.514407530426979e-05,
+      "mean_absolute_error": 4.947834895574488e-06
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 4,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 862,
+      "generated_tokens": 25,
+      "max_absolute_error": 4.590617027133703e-05,
+      "mean_absolute_error": 3.467788701527752e-06
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 5,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 950,
+      "generated_tokens": 25,
+      "max_absolute_error": 1.2206146493554115e-05,
+      "mean_absolute_error": 1.5963888699843665e-06
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 6,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1038,
+      "generated_tokens": 25,
+      "max_absolute_error": 1.3476237654685974e-05,
+      "mean_absolute_error": 1.2479930546760443e-06
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 7,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1126,
+      "generated_tokens": 25,
+      "max_absolute_error": 9.416689863428473e-06,
+      "mean_absolute_error": 1.1521319720486645e-06
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 8,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1214,
+      "generated_tokens": 25,
+      "max_absolute_error": 1.059297937899828e-05,
+      "mean_absolute_error": 1.508485752310662e-06
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 9,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1302,
+      "generated_tokens": 25,
+      "max_absolute_error": 4.166984581388533e-06,
+      "mean_absolute_error": 1.228386736329412e-06
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 10,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1390,
+      "generated_tokens": 25,
+      "max_absolute_error": 0.00010755262337625027,
+      "mean_absolute_error": 5.288635293254629e-06
+    },
+    {
+      "episode_id": "e013",
+      "step_id": 11,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1478,
+      "generated_tokens": 25,
+      "max_absolute_error": 6.191141437739134e-06,
+      "mean_absolute_error": 1.1738571856767521e-06
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 0,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 509,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.016665875911712646,
+      "mean_absolute_error": 0.001995741855353117
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 1,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 689,
+      "generated_tokens": 13,
+      "max_absolute_error": 1.1883676052093506e-05,
+      "mean_absolute_error": 2.7944647627009545e-06
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 2,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 850,
+      "generated_tokens": 12,
+      "max_absolute_error": 3.408698830753565e-06,
+      "mean_absolute_error": 1.3005915207031649e-06
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 3,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1072,
+      "generated_tokens": 10,
+      "max_absolute_error": 0.0027314722537994385,
+      "mean_absolute_error": 0.00033780885860323906
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 4,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1311,
+      "generated_tokens": 564,
+      "max_absolute_error": 0.041335344314575195,
+      "mean_absolute_error": 0.0006740539683960378
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 5,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1927,
+      "generated_tokens": 114,
+      "max_absolute_error": 0.009468674659729004,
+      "mean_absolute_error": 0.00022930189152248204
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 6,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 2078,
+      "generated_tokens": 90,
+      "max_absolute_error": 0.0016127126291394234,
+      "mean_absolute_error": 3.038976137759164e-05
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 7,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 2207,
+      "generated_tokens": 130,
+      "max_absolute_error": 0.0011916160583496094,
+      "mean_absolute_error": 1.3811183634970803e-05
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 8,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 2374,
+      "generated_tokens": 173,
+      "max_absolute_error": 0.0004262732109054923,
+      "mean_absolute_error": 5.685282303602435e-06
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 9,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 2583,
+      "generated_tokens": 2,
+      "max_absolute_error": 2.4579931050539017e-06,
+      "mean_absolute_error": 1.5819678083062172e-06
+    },
+    {
+      "episode_id": "e014",
+      "step_id": 10,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 2633,
+      "generated_tokens": 3,
+      "max_absolute_error": 9.555951692163944e-07,
+      "mean_absolute_error": 6.191694410517812e-07
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 0,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 509,
+      "generated_tokens": 11,
+      "max_absolute_error": 0.016665875911712646,
+      "mean_absolute_error": 0.001995741855353117
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 1,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 689,
+      "generated_tokens": 124,
+      "max_absolute_error": 0.03419327735900879,
+      "mean_absolute_error": 0.0013535057660192251
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 2,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 850,
+      "generated_tokens": 13,
+      "max_absolute_error": 8.584163151681423e-05,
+      "mean_absolute_error": 1.6877125744940713e-05
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 3,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1011,
+      "generated_tokens": 70,
+      "max_absolute_error": 0.038405656814575195,
+      "mean_absolute_error": 0.0018746721325442195
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 4,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1120,
+      "generated_tokens": 12,
+      "max_absolute_error": 0.00025599170476198196,
+      "mean_absolute_error": 2.5883828129735775e-05
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 5,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1342,
+      "generated_tokens": 109,
+      "max_absolute_error": 0.023887336254119873,
+      "mean_absolute_error": 0.0010616624495014548
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 6,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1488,
+      "generated_tokens": 10,
+      "max_absolute_error": 0.0025045275688171387,
+      "mean_absolute_error": 0.00032756361179053783
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 7,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1727,
+      "generated_tokens": 164,
+      "max_absolute_error": 0.023220062255859375,
+      "mean_absolute_error": 0.0006897214916534722
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 8,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1927,
+      "generated_tokens": 2,
+      "max_absolute_error": 6.402842700481415e-07,
+      "mean_absolute_error": 3.2759271562099457e-07
+    },
+    {
+      "episode_id": "e015",
+      "step_id": 9,
+      "task_id": "ab-indexed-dead-slots",
+      "prompt_tokens": 1977,
+      "generated_tokens": 3,
+      "max_absolute_error": 2.8592185117304325e-06,
+      "mean_absolute_error": 1.151898118223471e-06
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 0,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 474,
+      "generated_tokens": 21,
+      "max_absolute_error": 0.009654611349105835,
+      "mean_absolute_error": 0.0005703486385755241
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 1,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 558,
+      "generated_tokens": 21,
+      "max_absolute_error": 0.02778768539428711,
+      "mean_absolute_error": 0.001331525156274438
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 2,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 642,
+      "generated_tokens": 21,
+      "max_absolute_error": 5.245068678050302e-06,
+      "mean_absolute_error": 1.4412055406864965e-06
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 3,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 726,
+      "generated_tokens": 21,
+      "max_absolute_error": 6.509711965918541e-06,
+      "mean_absolute_error": 1.3039521036262158e-06
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 4,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 810,
+      "generated_tokens": 21,
+      "max_absolute_error": 2.383512764936313e-06,
+      "mean_absolute_error": 7.206170948848012e-07
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 5,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 894,
+      "generated_tokens": 21,
+      "max_absolute_error": 0.0001906813122332096,
+      "mean_absolute_error": 1.0174400813411921e-05
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 6,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 978,
+      "generated_tokens": 21,
+      "max_absolute_error": 1.0493859008420259e-05,
+      "mean_absolute_error": 1.262076580132998e-06
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 7,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1062,
+      "generated_tokens": 21,
+      "max_absolute_error": 2.145028702216223e-06,
+      "mean_absolute_error": 8.719517836652813e-07
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 8,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1146,
+      "generated_tokens": 92,
+      "max_absolute_error": 0.06985664367675781,
+      "mean_absolute_error": 0.004537889733910561
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 9,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1276,
+      "generated_tokens": 146,
+      "max_absolute_error": 0.05930280685424805,
+      "mean_absolute_error": 0.003295482136309147
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 10,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1463,
+      "generated_tokens": 2,
+      "max_absolute_error": 6.20218925178051e-05,
+      "mean_absolute_error": 3.105192445218563e-05
+    },
+    {
+      "episode_id": "e016",
+      "step_id": 11,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1661,
+      "generated_tokens": 100,
+      "max_absolute_error": 0.08198833465576172,
+      "mean_absolute_error": 0.0020133215002715588
+    },
+    {
+      "episode_id": "e017",
+      "step_id": 0,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 474,
+      "generated_tokens": 10,
+      "max_absolute_error": 0.03128933906555176,
+      "mean_absolute_error": 0.0031778980046510696
+    },
+    {
+      "episode_id": "e017",
+      "step_id": 1,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1713,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.05631536245346069,
+      "mean_absolute_error": 0.0005309097468852997
+    },
+    {
+      "episode_id": "e017",
+      "step_id": 2,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 2532,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.012496113777160645,
+      "mean_absolute_error": 3.5080218367511407e-05
+    },
+    {
+      "episode_id": "e017",
+      "step_id": 3,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 3351,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.0013161003589630127,
+      "mean_absolute_error": 1.0358787221775856e-05
+    },
+    {
+      "episode_id": "e017",
+      "step_id": 4,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 4170,
+      "generated_tokens": 768,
+      "max_absolute_error": 0.0005578966811299324,
+      "mean_absolute_error": 1.1566811735974625e-05
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 0,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 474,
+      "generated_tokens": 21,
+      "max_absolute_error": 0.009654611349105835,
+      "mean_absolute_error": 0.0005703486385755241
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 1,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 558,
+      "generated_tokens": 2,
+      "max_absolute_error": 0.0007085688412189484,
+      "mean_absolute_error": 0.00035499967634677887
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 2,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 623,
+      "generated_tokens": 2,
+      "max_absolute_error": 4.852190613746643e-07,
+      "mean_absolute_error": 2.426240826025605e-07
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 3,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 688,
+      "generated_tokens": 2,
+      "max_absolute_error": 8.344436537299771e-07,
+      "mean_absolute_error": 6.055818175809691e-07
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 4,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 753,
+      "generated_tokens": 2,
+      "max_absolute_error": 5.960710041108541e-07,
+      "mean_absolute_error": 3.897707756550517e-07
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 5,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 818,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.072904979082523e-06,
+      "mean_absolute_error": 8.910244559956482e-07
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 6,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 883,
+      "generated_tokens": 2,
+      "max_absolute_error": 4.725879989564419e-07,
+      "mean_absolute_error": 3.555169314495288e-07
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 7,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 948,
+      "generated_tokens": 2,
+      "max_absolute_error": 8.344295565620996e-07,
+      "mean_absolute_error": 6.24841504759388e-07
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 8,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1013,
+      "generated_tokens": 2,
+      "max_absolute_error": 7.152029866119847e-07,
+      "mean_absolute_error": 6.099025995354168e-07
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 9,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1078,
+      "generated_tokens": 2,
+      "max_absolute_error": 8.345432433998212e-07,
+      "mean_absolute_error": 8.215529305743985e-07
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 10,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1143,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.1608353815972805e-06,
+      "mean_absolute_error": 8.784045348875225e-07
+    },
+    {
+      "episode_id": "e018",
+      "step_id": 11,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1208,
+      "generated_tokens": 2,
+      "max_absolute_error": 8.805654942989349e-07,
+      "mean_absolute_error": 5.594456524704583e-07
+    },
+    {
+      "episode_id": "e019",
+      "step_id": 0,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 474,
+      "generated_tokens": 27,
+      "max_absolute_error": 0.02881467342376709,
+      "mean_absolute_error": 0.0011679880553856492
+    },
+    {
+      "episode_id": "e019",
+      "step_id": 1,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1031,
+      "generated_tokens": 15,
+      "max_absolute_error": 0.004236131906509399,
+      "mean_absolute_error": 0.0002931688504759222
+    },
+    {
+      "episode_id": "e019",
+      "step_id": 2,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1246,
+      "generated_tokens": 151,
+      "max_absolute_error": 0.057210564613342285,
+      "mean_absolute_error": 0.001547030988149345
+    },
+    {
+      "episode_id": "e019",
+      "step_id": 3,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1438,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.3728626072406769e-05,
+      "mean_absolute_error": 6.954651325941086e-06
+    },
+    {
+      "episode_id": "e019",
+      "step_id": 4,
+      "task_id": "ab-jsonl-seek",
+      "prompt_tokens": 1488,
+      "generated_tokens": 3,
+      "max_absolute_error": 5.955007509328425e-07,
+      "mean_absolute_error": 5.189043008613226e-07
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 0,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 492,
+      "generated_tokens": 13,
+      "max_absolute_error": 0.002160176634788513,
+      "mean_absolute_error": 0.00017957326781470329
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 1,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 776,
+      "generated_tokens": 12,
+      "max_absolute_error": 0.0005248971283435822,
+      "mean_absolute_error": 4.585687202052213e-05
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 2,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1078,
+      "generated_tokens": 116,
+      "max_absolute_error": 0.0318303108215332,
+      "mean_absolute_error": 0.0005422898684628308
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 3,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1257,
+      "generated_tokens": 12,
+      "max_absolute_error": 0.0036096572875976562,
+      "mean_absolute_error": 0.00034804249298758805
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 4,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1559,
+      "generated_tokens": 58,
+      "max_absolute_error": 0.0071706995368003845,
+      "mean_absolute_error": 0.00016281238640658557
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 5,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1680,
+      "generated_tokens": 12,
+      "max_absolute_error": 0.005197405815124512,
+      "mean_absolute_error": 0.0004893976147286594
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 6,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1982,
+      "generated_tokens": 58,
+      "max_absolute_error": 0.0002839108929038048,
+      "mean_absolute_error": 1.7252126781386323e-05
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 7,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2103,
+      "generated_tokens": 13,
+      "max_absolute_error": 0.007553577423095703,
+      "mean_absolute_error": 0.0008934466750361025
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 8,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2387,
+      "generated_tokens": 116,
+      "max_absolute_error": 0.013858690857887268,
+      "mean_absolute_error": 0.0001578209485160187
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 9,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2566,
+      "generated_tokens": 12,
+      "max_absolute_error": 3.750738687813282e-05,
+      "mean_absolute_error": 5.700805559172295e-06
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 10,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2868,
+      "generated_tokens": 58,
+      "max_absolute_error": 5.260482430458069e-05,
+      "mean_absolute_error": 7.31870204617735e-06
+    },
+    {
+      "episode_id": "e020",
+      "step_id": 11,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2989,
+      "generated_tokens": 13,
+      "max_absolute_error": 0.0006535351276397705,
+      "mean_absolute_error": 6.943882181076333e-05
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 0,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 492,
+      "generated_tokens": 25,
+      "max_absolute_error": 0.050513267517089844,
+      "mean_absolute_error": 0.002473028376698494
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 1,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1067,
+      "generated_tokens": 360,
+      "max_absolute_error": 0.0663609504699707,
+      "mean_absolute_error": 0.0002855384082067758
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 2,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1479,
+      "generated_tokens": 182,
+      "max_absolute_error": 0.07614386081695557,
+      "mean_absolute_error": 0.000482910661958158
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 3,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1696,
+      "generated_tokens": 375,
+      "max_absolute_error": 0.13054466247558594,
+      "mean_absolute_error": 0.0004997851210646331
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 4,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2123,
+      "generated_tokens": 182,
+      "max_absolute_error": 0.004435539245605469,
+      "mean_absolute_error": 5.451483957585879e-05
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 5,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2340,
+      "generated_tokens": 187,
+      "max_absolute_error": 0.01447218656539917,
+      "mean_absolute_error": 0.00021778771770186722
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 6,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2562,
+      "generated_tokens": 188,
+      "max_absolute_error": 0.013177931308746338,
+      "mean_absolute_error": 0.00016042092465795577
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 7,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2785,
+      "generated_tokens": 188,
+      "max_absolute_error": 0.008555710315704346,
+      "mean_absolute_error": 7.062104850774631e-05
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 8,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 3008,
+      "generated_tokens": 188,
+      "max_absolute_error": 0.0063698142766952515,
+      "mean_absolute_error": 4.6867669880157337e-05
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 9,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 3231,
+      "generated_tokens": 187,
+      "max_absolute_error": 0.008931636810302734,
+      "mean_absolute_error": 7.425351213896647e-05
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 10,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 3453,
+      "generated_tokens": 188,
+      "max_absolute_error": 0.022603929042816162,
+      "mean_absolute_error": 0.00012933766993228346
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 11,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 3676,
+      "generated_tokens": 187,
+      "max_absolute_error": 0.023332595825195312,
+      "mean_absolute_error": 0.0001331191451754421
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 0,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 492,
+      "generated_tokens": 13,
+      "max_absolute_error": 0.002160176634788513,
+      "mean_absolute_error": 0.00017957326781470329
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 1,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 776,
+      "generated_tokens": 231,
+      "max_absolute_error": 0.08382368087768555,
+      "mean_absolute_error": 0.0023627295158803463
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 2,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1046,
+      "generated_tokens": 2,
+      "max_absolute_error": 2.0048115402460098e-05,
+      "mean_absolute_error": 1.0858522728085518e-05
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 3,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1206,
+      "generated_tokens": 236,
+      "max_absolute_error": 0.04364004731178284,
+      "mean_absolute_error": 0.00059332704404369
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 4,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1481,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.0244548320770264e-07,
+      "mean_absolute_error": 5.1296410674694926e-08
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 5,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1639,
+      "generated_tokens": 220,
+      "max_absolute_error": 0.031028032302856445,
+      "mean_absolute_error": 0.00047754525439813733
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 6,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1898,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.4306351658888161e-06,
+      "mean_absolute_error": 9.555988071952015e-07
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 7,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2056,
+      "generated_tokens": 220,
+      "max_absolute_error": 0.0047628432512283325,
+      "mean_absolute_error": 9.560299076838419e-05
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 8,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2315,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.668715412961319e-06,
+      "mean_absolute_error": 1.2059554137522355e-06
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 9,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2473,
+      "generated_tokens": 220,
+      "max_absolute_error": 0.002224329859018326,
+      "mean_absolute_error": 4.220864866510965e-05
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 10,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2732,
+      "generated_tokens": 2,
+      "max_absolute_error": 4.870817065238953e-07,
+      "mean_absolute_error": 4.820294634555466e-07
+    },
+    {
+      "episode_id": "e022",
+      "step_id": 11,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 2890,
+      "generated_tokens": 220,
+      "max_absolute_error": 0.0077751800417900085,
+      "mean_absolute_error": 5.2861949370708317e-05
+    },
+    {
+      "episode_id": "e023",
+      "step_id": 0,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 492,
+      "generated_tokens": 13,
+      "max_absolute_error": 0.002160176634788513,
+      "mean_absolute_error": 0.00017957326781470329
+    },
+    {
+      "episode_id": "e023",
+      "step_id": 1,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 776,
+      "generated_tokens": 110,
+      "max_absolute_error": 0.05805206298828125,
+      "mean_absolute_error": 0.002066622953861952
+    },
+    {
+      "episode_id": "e023",
+      "step_id": 2,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 925,
+      "generated_tokens": 12,
+      "max_absolute_error": 0.0006450843065977097,
+      "mean_absolute_error": 5.7335648307343945e-05
+    },
+    {
+      "episode_id": "e023",
+      "step_id": 3,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1227,
+      "generated_tokens": 109,
+      "max_absolute_error": 2.653466071933508e-05,
+      "mean_absolute_error": 1.6242535139099346e-06
+    },
+    {
+      "episode_id": "e023",
+      "step_id": 4,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1374,
+      "generated_tokens": 2,
+      "max_absolute_error": 1.1359457857906818e-05,
+      "mean_absolute_error": 5.828740540891886e-06
+    },
+    {
+      "episode_id": "e023",
+      "step_id": 5,
+      "task_id": "boltons-addlist-iterators",
+      "prompt_tokens": 1430,
+      "generated_tokens": 3,
+      "max_absolute_error": 1.313972461502999e-06,
+      "mean_absolute_error": 6.648297130595893e-07
+    }
+  ],
+  "actor_behavior_optimizer_rng_unchanged": true,
+  "source_files_unchanged": true,
+  "new_samples": 0,
+  "optimizer_steps": 0,
+  "elapsed_seconds": 74.69571283832192
+}

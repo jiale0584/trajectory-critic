@@ -1,0 +1,7 @@
+{
+  "status": "development_attempt_interrupted_before_update",
+  "reason": "Strict WRITE header rejected Actor's explicit WRITE plus descriptive suffix and a fenced code payload. Preserve all samples and real failed rewards; add syntax-only extraction for explicit WRITE headers and one complete source fence. Do not infer writes from bare function outputs or repair code. New batch required.",
+  "signal": "SIGTERM",
+  "optimizer_step": false,
+  "reuse_for_training": false
+}

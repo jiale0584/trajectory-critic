@@ -1,0 +1,68 @@
+{
+  "epoch": 1793212344.330622,
+  "instances": [
+    {
+      "UHostId": "gpu-instance-38e4d58d",
+      "State": "Stopped",
+      "Region": "cn-sh2",
+      "Zone": "cn-sh2-03",
+      "CPU": 20,
+      "Memory": 92160,
+      "GPU": 1,
+      "GpuType": "4090_48G",
+      "GPUTypeDesc": "48G RTX40系",
+      "GraphicsMemory": {
+        "Value": 48,
+        "Rate": 3
+      },
+      "DiskSet": [
+        {
+          "DiskId": "gpu-volume-70aae523",
+          "DiskType": "CVolume",
+          "Type": "Boot",
+          "Size": 50,
+          "IsBoot": "True",
+          "Drive": ""
+        }
+      ],
+      "StartTime": 1793211151,
+      "StopTime": 1793212341,
+      "UsageSeconds": 4681,
+      "WithoutGpuSpec": null
+    },
+    {
+      "UHostId": "gpu-instance-f7cfb46e",
+      "State": "Stopped",
+      "Region": "cn-bj2",
+      "Zone": "cn-bj2-03",
+      "CPU": 2,
+      "Memory": 4096,
+      "GPU": 0,
+      "GpuType": "4090",
+      "GPUTypeDesc": "RTX40系",
+      "GraphicsMemory": null,
+      "DiskSet": [
+        {
+          "DiskId": "gpu-volume-7540a407",
+          "DiskType": "CVolume",
+          "Type": "Boot",
+          "Size": 50,
+          "IsBoot": "True",
+          "Drive": ""
+        }
+      ],
+      "StartTime": 1793209092,
+      "StopTime": 1793210387,
+      "UsageSeconds": 77580,
+      "WithoutGpuSpec": {
+        "Spec": "A",
+        "Cpu": 2,
+        "Memory": 4096,
+        "Gpu": 0
+      }
+    }
+  ],
+  "autostart_loaded": false,
+  "autostart_running": false,
+  "guard_operation": "stop_only"
+}

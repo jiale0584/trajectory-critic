@@ -1,0 +1,115 @@
+{
+  "method": "Outcome-blind keyword heuristic on public issue description; not curated ground-truth defect types",
+  "categories": [
+    [
+      "ORM/数据访问",
+      [
+        "queryset",
+        "database",
+        "migration",
+        "sql ",
+        "foreignkey"
+      ]
+    ],
+    [
+      "数学/数值语义",
+      [
+        "matrix",
+        "permutation",
+        "integral",
+        "symbolic",
+        "numeric",
+        "expression"
+      ]
+    ],
+    [
+      "序列化/解析",
+      [
+        "pickle",
+        "serialization",
+        "serialize",
+        "json",
+        "parsing",
+        "parser",
+        "date format"
+      ]
+    ],
+    [
+      "绘图/显示",
+      [
+        "plot",
+        "axes",
+        "figure",
+        "render",
+        "subplot",
+        "legend"
+      ]
+    ],
+    [
+      "错误处理/验证",
+      [
+        "exception",
+        "traceback",
+        "valueerror",
+        "typeerror",
+        "validation"
+      ]
+    ],
+    [
+      "API/参数行为",
+      [
+        "keyword",
+        "argument",
+        "parameter",
+        "api ",
+        "deprecated"
+      ]
+    ]
+  ],
+  "tasks": {
+    "sympy__sympy-12481": "数学/数值语义",
+    "sympy__sympy-23950": "错误处理/验证",
+    "matplotlib__matplotlib-25122": "绘图/显示",
+    "matplotlib__matplotlib-14623": "绘图/显示",
+    "scikit-learn__scikit-learn-26194": "其他行为修复",
+    "scikit-learn__scikit-learn-14894": "数学/数值语义",
+    "psf__requests-1724": "错误处理/验证",
+    "psf__requests-6028": "序列化/解析",
+    "pytest-dev__pytest-7324": "数学/数值语义",
+    "pytest-dev__pytest-6202": "其他行为修复",
+    "sympy__sympy-21596": "其他行为修复",
+    "sympy__sympy-19346": "其他行为修复",
+    "sympy__sympy-21847": "数学/数值语义",
+    "sympy__sympy-13877": "数学/数值语义",
+    "django__django-14011": "ORM/数据访问",
+    "django__django-16032": "ORM/数据访问",
+    "django__django-14539": "其他行为修复",
+    "django__django-15161": "ORM/数据访问",
+    "django__django-11815": "ORM/数据访问",
+    "django__django-7530": "ORM/数据访问",
+    "scikit-learn__scikit-learn-14087": "错误处理/验证",
+    "scikit-learn__scikit-learn-25232": "数学/数值语义",
+    "scikit-learn__scikit-learn-12585": "错误处理/验证",
+    "matplotlib__matplotlib-25311": "序列化/解析",
+    "matplotlib__matplotlib-25332": "序列化/解析",
+    "matplotlib__matplotlib-24026": "绘图/显示",
+    "pytest-dev__pytest-5262": "错误处理/验证",
+    "pytest-dev__pytest-7982": "其他行为修复",
+    "pytest-dev__pytest-10051": "序列化/解析",
+    "psf__requests-1921": "API/参数行为",
+    "psf__requests-2317": "其他行为修复",
+    "psf__requests-1142": "其他行为修复",
+    "astropy__astropy-14369": "其他行为修复",
+    "astropy__astropy-14365": "绘图/显示",
+    "astropy__astropy-13977": "错误处理/验证",
+    "sphinx-doc__sphinx-9698": "其他行为修复",
+    "sphinx-doc__sphinx-8459": "序列化/解析",
+    "sphinx-doc__sphinx-9673": "API/参数行为",
+    "pylint-dev__pylint-8898": "数学/数值语义",
+    "pylint-dev__pylint-4970": "数学/数值语义",
+    "pylint-dev__pylint-4604": "其他行为修复",
+    "pydata__xarray-6938": "绘图/显示",
+    "pydata__xarray-3095": "其他行为修复",
+    "pydata__xarray-4094": "绘图/显示"
+  }
+}

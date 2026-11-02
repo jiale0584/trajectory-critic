@@ -1,0 +1,31 @@
+{
+  "schema": "tc-multifile-tasks-v1",
+  "scope": "independent narrower development contracts; NOT partial scores of original multifile tasks; never regrade old episodes with these suites",
+  "tasks": [
+    {
+      "task_id": "more-itertools-zero-dev",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": ["more_itertools/more.py", "more_itertools/recipes.py"],
+      "grading_suite": "independent-boundary-development-v1",
+      "description": "Development task: fix ONLY the zero-size behavior of ichunked(iterable, n) in more_itertools/more.py. For n=0 it must yield no chunks at all and must not consume the source, including for a nonempty source. Preserve positive-size lazy chunks and out-of-order chunk reading. Negative-size validation is outside THIS task's contract. Do not modify tests."
+    },
+    {
+      "task_id": "more-itertools-negative-dev",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": ["more_itertools/more.py", "more_itertools/recipes.py"],
+      "grading_suite": "independent-boundary-development-v1",
+      "description": "Development task: fix ONLY the negative-size validation of ichunked(iterable, n) in more_itertools/more.py. When iterated with n<0, it must raise ValueError with exactly 'n must be at least 0', for both empty and nonempty inputs. Preserve positive-size lazy chunks and out-of-order chunk reading. Zero-size behavior is outside THIS task's contract. Do not modify tests."
+    }
+  ],
+  "budget": {"samples_per_task": 4, "max_steps": 16, "max_new_tokens": 1024, "max_episode_generated_tokens": 8192, "episode_timeout_seconds": 900, "tool_timeout_seconds": 8, "max_tool_output_chars": 6000, "max_file_bytes": 1048576},
+  "reward": "binary: all methods of the independently named task's frozen terminal suite pass; no test-fraction/process reward; infra null",
+  "state_equivalence": "same archived filesystem snapshot and runtime identity as original repository environment; distinct task IDs and specifications never pooled"
+}

@@ -1,0 +1,155 @@
+{
+  "status": "completed",
+  "arm": "C",
+  "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+  "repository": "future-architect__vuls",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t04-c",
+    "harbor_job": "tc-failure-recovery-v2-001-t04-c",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_future-architect__vuls__Gd2VSsG",
+    "first_resumed_api_call": 3,
+    "final_api_calls": 22,
+    "incremental_calls": 20,
+    "final_cost": 0.013622004000000002,
+    "incremental_cost": 0.013227690000000002,
+    "first_effective_modification": {
+      "absolute_api_call": 18,
+      "suffix_api_call": 16,
+      "git_status": [
+        "M config/os.go"
+      ]
+    },
+    "rollout_reward": 1.0,
+    "regrade_reward": 1.0,
+    "resolved": true,
+    "patch_sha256": "b0da08127e87f30e277f8296e35761672ae9557d6161d088d93eed39c56d184b",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 1206,
+      "sha256": "b0da08127e87f30e277f8296e35761672ae9557d6161d088d93eed39c56d184b",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 0.06483936199999896,
+    "timing": {
+      "rollout_wall_seconds": 141.19656416703947,
+      "restore_seconds": 0.06483936199999896,
+      "agent_seconds": 113.941432518,
+      "model_seconds": 62.30791709499998,
+      "tool_seconds": 51.226180016,
+      "patch_export_seconds": 0.06726629193872213,
+      "sandbox_and_harbor_overhead_seconds": 27.12302599510076,
+      "regrade_wall_seconds": 41.82253949996084,
+      "checkpoint_seconds": 0.3360290690000447,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 141.19596604211256,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 139.65078,
+            "sandbox_create_ready_seconds": 1.700842,
+            "agent_setup_seconds": 0.819128,
+            "agent_execution_seconds": 123.049364,
+            "verifier_seconds": 8.049558,
+            "harbor_unattributed_seconds": 6.031888000000009,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 41.821006916929036,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 40.217366,
+            "sandbox_create_ready_seconds": 2.425597,
+            "agent_setup_seconds": 4.2e-05,
+            "agent_execution_seconds": 0.601748,
+            "verifier_seconds": 36.898325,
+            "harbor_unattributed_seconds": 0.2916540000000012,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t04-c/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t04-c/instance_future-architect__vuls__Gd2VSsG/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t04-c-regrade",
+  "prefix_matches": true,
+  "tool_calls": 31,
+  "appended_cost": {
+    "model_usd": 0.013227690000000002,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.011896241738355021,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108545.6418161,
+  "finished_at_epoch": 1793108728.667089,
+  "new_process_events": [
+    {
+      "message": 27,
+      "kind": "edit_command"
+    },
+    {
+      "message": 28,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 cat \\u003e /tmp/repro_ubuntu.go \\u003c\\u003c\\u0027EOF\\u0027\\npackage main\\n\\nimport (\\n\\t\\\"fmt\\\"\\n\\t\\\"time\\\"\\n\\n\\t\\\"github.com/future-architect/vuls/config\\\"\\n)\\n\\nfunc main() {\\n\\tcheckDate := time.Date(2025, 10, 1, 0, 0, 0, 0, time.UTC)\\n\\tif eol, found := config.GetEOL(\\\"ubuntu\\\", \\\"20.04\\\"); !found {\\n\\t\\tfmt.Println(\\\"Ubuntu 20.04: not found\\\")\\n\\t} else {\\n\\t\\tfmt.Printf(\\\"Ubuntu 20.04: found=%v stdEnded=%v extEnded=%v extUntil=%v\\\\n\\\",\\n\\t\\t\\tfound, "
+    },
+    {
+      "message": 37,
+      "kind": "edit_command"
+    },
+    {
+      "message": 38,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 0,\n  \"output\": \"Traceback (most recent call last):\\n  File \\\"\\u003cstdin\\u003e\\\", line 13, in \\u003cmodule\\u003e\\nAssertionError\\n\\tcase constant.Ubuntu:\\n\\t\\t// https://wiki.ubuntu.com/Releases\\n\\t\\teol, found = map[string]EOL{\\n\\t\\t\\t\\\"14.10\\\": {Ended: true},\\n\\t\\t\\t\\\"14.04\\\": {\\n\\t\\t\\t\\tExtendedSupportUntil: time.Date(2022, 4, 1, 23, 59, 59, 0, time.UTC),\\n\\t\\t\\t},\\n\\t\\t\\t\\\"15.04\\\": {Ended: true},\\n\\t\\t\\t\\\"16.10\\\": {Ended: true},\\n\\t\\t\\t\\\"17.04\\\": {Ended: true},\\n\\t\\t\\t\\\"17.10\\\": {Ended: true},\\n\\t\\t\\t\\\"16.04\\\": {\\n\\t\\t\\t\\tStandardSupportUntil: time.Date(2021, 4, 1, 23, 59"
+    },
+    {
+      "message": 41,
+      "kind": "edit_command"
+    },
+    {
+      "message": 43,
+      "kind": "edit_command"
+    },
+    {
+      "message": 45,
+      "kind": "edit_command"
+    },
+    {
+      "message": 46,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 0,\n  \"output\": \"Traceback (most recent call last):\\n  File \\\"\\u003cstdin\\u003e\\\", line 63, in \\u003cmodule\\u003e\\nAssertionError\\n   388\\t\\t\\t\\t\\\"linux-tools-gcp\\\",\\n   389\\t\\t\\t\\t\\\"linux-tools-generic\\\",\\n   390\\t\\t\\t\\t\\\"linux-tools-gke\\\",\\n   391\\t\\t\\t\\t\\\"linux-tools-host\\\",\\n   392\\t\\t\\t\\t\\\"linux-tools-lowlatency\\\",\\n   393\\t\\t\\t\\t\\\"linux-tools-oracle\\\",\\n   394\\t\\t\\t\\t\\\"linux-tools-virtual\\\",\\n   395\\t\\t\\t\\t\\\"linux-virtual\\\",\\n   396\\t\\t\\t}\\n   397\\t\\t\\treturn o.fillWithOval(r, kernelNamesInOval)\\n   398\\t\\t}\\n   399\\t\\treturn 0, fmt.Errorf(\\\"Ubuntu %s is not support for "
+    },
+    {
+      "message": 48,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"Traceback (most recent call last):\\n  File \\\"\\u003cstdin\\u003e\\\", line 3, in \\u003cmodule\\u003e\\nValueError: substring not found\\n\"\n}"
+    }
+  ]
+}

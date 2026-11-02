@@ -1,0 +1,56 @@
+{
+  "7b-boundary-reference-001/round-000/before": {
+    "payload_hashes_verified": true,
+    "actor_version": "2998a6b39772be4170cd62bd298c15af5b40dc232114890def2018ae34432ed8",
+    "cursor": {
+      "batch_consumed": false,
+      "rollout_seed": 20261028,
+      "next_rollout_round": 0
+    },
+    "manifest_sha256": "a4267ff2c66570e00db4f5ca8834fa7ed835fa60673a4c1e1f5b8ad8f4d20810"
+  },
+  "7b-boundary-reference-001/round-000/checkpoint": {
+    "payload_hashes_verified": true,
+    "actor_version": "f81b594c045f0837b8845b6149272925582f18ad42dc49ee1b9e4eb8bcfb2503",
+    "cursor": {
+      "batch_consumed": true,
+      "batch_hash": "975e32ed834bb5a778b38a66fb4c8b8b7919169bc3ab003a7b73da9ca1cb3698",
+      "batch_file_sha": "81760ddd00335304934fdb2bb13040ccc7e33b91ae7a9e75bd6beea094e8f4f9",
+      "optimizer_step_executed": true,
+      "advantage": "gigpo",
+      "rollout_seed": 20261028,
+      "next_rollout_round": 1
+    },
+    "manifest_sha256": "c503a96b5b7594612196d545387db4eef1a6678a64d0ba59f3e20b7fe460369c"
+  },
+  "7b-boundary-train-001/round-000/before": {
+    "payload_hashes_verified": true,
+    "actor_version": "e318918e375f73bf3abd5fceac072eae6693b246f0df88fa666d4b319d335e49",
+    "cursor": {
+      "batch_consumed": false,
+      "rollout_seed": 20261027,
+      "next_rollout_round": 0
+    },
+    "manifest_sha256": "fd37d976bd751327e020dfce51b9078959df2a26ef1001a99c15a7337113979a"
+  },
+  "7b-capability-001/round-000/before": {
+    "payload_hashes_verified": true,
+    "actor_version": "9f3724f0cb663d628c9f2c054e9596ae3703ff74c04b00746f857a0d72cef70c",
+    "cursor": {
+      "batch_consumed": false,
+      "rollout_seed": 20261025,
+      "next_rollout_round": 0
+    },
+    "manifest_sha256": "9a88180f6032d45151d756c8b9d9e21bc1d7e4496780c0d285550407f6bf0605"
+  },
+  "7b-train-attempt-001/round-000/before": {
+    "payload_hashes_verified": true,
+    "actor_version": "c70f0cf2300bf72c14d2daac5171d365d19710fde3044c55ca2bbdd95d519a93",
+    "cursor": {
+      "batch_consumed": false,
+      "rollout_seed": 20261026,
+      "next_rollout_round": 0
+    },
+    "manifest_sha256": "15bc38c422a2fe902a91c5924d0c3e9b4e03cfdb47fd280763382185604d5a35"
+  }
+}

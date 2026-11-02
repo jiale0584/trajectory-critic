@@ -1,0 +1,10 @@
+{
+  "epoch": 1793210929.497555,
+  "phase": "stopped_with_exception",
+  "gpu_window_estimated_cny": 1.861044307258394,
+  "successes": 0,
+  "valid_scored": 0,
+  "frozen_tasks": 12,
+  "shutdown_confirmed": true,
+  "report": "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-verified-002/REPORT.zh-CN.md"
+}

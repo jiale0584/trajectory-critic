@@ -1,0 +1,196 @@
+{
+  "epoch": 1793210591.61443,
+  "status": "stopped_with_exception",
+  "exception": "RuntimeError: smoke exited 1; full diagnostic retained outside context",
+  "frozen_tasks": 12,
+  "valid_scored": 0,
+  "successes": 0,
+  "verified_success_rate": null,
+  "success_fraction_among_scored": null,
+  "family_results": {
+    "api_contract_and_metadata": {
+      "successes": 0,
+      "failures": 0,
+      "unscored": 2
+    },
+    "boundary_and_degenerate_inputs": {
+      "successes": 0,
+      "failures": 0,
+      "unscored": 2
+    },
+    "expression_and_report_parsing": {
+      "successes": 0,
+      "failures": 0,
+      "unscored": 2
+    },
+    "http_encoding_and_headers": {
+      "successes": 0,
+      "failures": 0,
+      "unscored": 2
+    },
+    "numerical_and_coordinate_semantics": {
+      "successes": 0,
+      "failures": 0,
+      "unscored": 2
+    },
+    "symbolic_semantics": {
+      "successes": 0,
+      "failures": 0,
+      "unscored": 2
+    }
+  },
+  "successful_families": 0,
+  "mixed_reward_families": 0,
+  "same_task_mixed_reward_groups": 0,
+  "context_exhaustions": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "generation_requests": 0,
+  "generation_window_seconds": 0,
+  "aggregate_output_tokens_per_wall_second": null,
+  "gpu_peak_used_mib": 44314.0,
+  "kv_cache_tokens_observed": [
+    252736
+  ],
+  "costs": {
+    "new_gpu_estimated_cny": 1.5043865460554757,
+    "migration_cpu_estimated_cny": 0.054128307541211444,
+    "new_sandbox_cloud_cny": 0,
+    "new_disk_cny": 0,
+    "new_model_api_cny": 0,
+    "previous_mini_coder_gpu_estimated_cny": 5.422777777777777,
+    "previous_sandbox_upper_bound_cny": 4.32,
+    "user_reported_previous_relay_approx_cny": 20,
+    "current_relay_invoice_cny": null,
+    "relay_and_unobserved_reserve_cny": 100,
+    "limit_cny": 200,
+    "kind": "wall-time times official quotes; not settled provider invoice",
+    "accounted_plus_reserves_cny": 111.30129263137447
+  },
+  "training_steps": 0,
+  "positive_reward_signal": false,
+  "future_rl_note": "Positive terminal rewards are research evidence only; one rollout/task gives no same-state mixed group and is not completed CISPO/GiGPO training.",
+  "rows": [
+    {
+      "instance_id": "django__django-14559",
+      "repo": "django/django",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "api_contract_and_metadata"
+    },
+    {
+      "instance_id": "django__django-16642",
+      "repo": "django/django",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "api_contract_and_metadata"
+    },
+    {
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "symbolic_semantics"
+    },
+    {
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "symbolic_semantics"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25122",
+      "repo": "matplotlib/matplotlib",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "numerical_and_coordinate_semantics"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-14623",
+      "repo": "matplotlib/matplotlib",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "numerical_and_coordinate_semantics"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-26194",
+      "repo": "scikit-learn/scikit-learn",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "boundary_and_degenerate_inputs"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14894",
+      "repo": "scikit-learn/scikit-learn",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "boundary_and_degenerate_inputs"
+    },
+    {
+      "instance_id": "psf__requests-1724",
+      "repo": "psf/requests",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "http_encoding_and_headers"
+    },
+    {
+      "instance_id": "psf__requests-6028",
+      "repo": "psf/requests",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "http_encoding_and_headers"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7324",
+      "repo": "pytest-dev/pytest",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "expression_and_report_parsing"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-6202",
+      "repo": "pytest-dev/pytest",
+      "evaluation": {
+        "reward": null,
+        "valid": false,
+        "reason": "not_completed"
+      },
+      "family": "expression_and_report_parsing"
+    }
+  ],
+  "shutdown_confirmed": true
+}

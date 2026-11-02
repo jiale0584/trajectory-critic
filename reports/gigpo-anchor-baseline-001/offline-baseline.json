@@ -1,0 +1,709 @@
+{
+  "schema": "tc-gigpo-audit-v1",
+  "specification": {
+    "version": "tc-gigpo-strict-terminal-v1",
+    "paper": "https://arxiv.org/html/2505.10978v1#S4.E7",
+    "normalization": "mean_centered_F_norm_1_paper_v1_wo_std",
+    "gamma": 1.0,
+    "omega": 1.0,
+    "initial_exclusion": "step_zero_or_environment_equal_to_task_initial",
+    "local_group_requirements": "same_batch_behavior_task_initial_repository_strict_state; at_least_two_episodes; different_raw_action_token_ids; positive_return_variance"
+  },
+  "batch_id": "multistep-actor-cispo-004",
+  "behavior_version": "2259b5f7c971ce99ba4627656659bc0648a71d4e949aa7ab6f6d9c9df5c439f7",
+  "step_file_semantic_hash": "8aa316000bc6e58fd17d8e67ed22a64e243bf3b0b2c9f7835bbb875ccd92d693",
+  "episodes": 4,
+  "decisions": 16,
+  "step_zero_excluded": 4,
+  "initial_environment_replays_excluded": 4,
+  "initial_replay_indices": [
+    1,
+    5,
+    9,
+    13
+  ],
+  "eligible_indices": [
+    2,
+    3,
+    6,
+    7,
+    10,
+    11,
+    14,
+    15
+  ],
+  "noninitial_decisions": 8,
+  "noninitial_tokens": 218,
+  "strict": {
+    "group_count": 8,
+    "size_distribution": {
+      "1": 8
+    },
+    "singleton_groups": 8,
+    "cross_episode_same_action_groups": 0,
+    "cross_episode_different_action_groups": 0,
+    "cross_episode": {
+      "groups": 0,
+      "decisions": 0,
+      "tokens": 0,
+      "decision_coverage": 0.0,
+      "token_coverage": 0.0
+    },
+    "effective": {
+      "groups": 0,
+      "decisions": 0,
+      "tokens": 0,
+      "decision_coverage": 0.0,
+      "token_coverage": 0.0
+    },
+    "effective_group_fraction_all": 0.0,
+    "effective_group_fraction_cross_episode": 0.0,
+    "groups": [
+      {
+        "anchor": "069310053c21992739d05e5d117fd9368dda4dc4926b0998643b937ca4661f9b",
+        "members": [
+          7
+        ],
+        "decisions": [
+          {
+            "episode_id": "e001",
+            "step_id": 3
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e001"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          1.0
+        ],
+        "return_mean": 1.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 3
+      },
+      {
+        "anchor": "98f58e88e28135ab83850e4022059667a1a5081ec4b9ce29e5bd39623bae6a2d",
+        "members": [
+          3
+        ],
+        "decisions": [
+          {
+            "episode_id": "e000",
+            "step_id": 3
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e000"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "548dc9f67333b1853c0d5b04fc7314e80c2a0382965da42dc20a8e95b312d6f9": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 24
+      },
+      {
+        "anchor": "a6252ba2408ca017add72d20a83acd9ce8d921e24ca61b84963b83278038ec4f",
+        "members": [
+          10
+        ],
+        "decisions": [
+          {
+            "episode_id": "e002",
+            "step_id": 2
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e002"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "548dc9f67333b1853c0d5b04fc7314e80c2a0382965da42dc20a8e95b312d6f9": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 24
+      },
+      {
+        "anchor": "b09a0ffe1bf587dc9f62fb4152e2d0470ef489355ee4e43b507803911b108f81",
+        "members": [
+          6
+        ],
+        "decisions": [
+          {
+            "episode_id": "e001",
+            "step_id": 2
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e001"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "d6380dddb370c4a05432ea01c2dd5a514f71eb8d9b85d43df0f6e8ddea99f493": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          1.0
+        ],
+        "return_mean": 1.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 3
+      },
+      {
+        "anchor": "bbfed286c2a944c678098b6218bd85d84de578816a42fde2279a5d2d11d629b4",
+        "members": [
+          15
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 3
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "be3d964350faa30304361a533a6f9cef9fd49972e4a0b091b1207623e92d724c": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          1.0
+        ],
+        "return_mean": 1.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 67
+      },
+      {
+        "anchor": "db0f756457e0ac05311b266b676941d155f827f554d6ba03742e475d5f5abe74",
+        "members": [
+          14
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 2
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "be3d964350faa30304361a533a6f9cef9fd49972e4a0b091b1207623e92d724c": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          1.0
+        ],
+        "return_mean": 1.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 67
+      },
+      {
+        "anchor": "e64c765cbe90327c0c9238a535deef16430151882bba30e76d14b5d97fc7652c",
+        "members": [
+          11
+        ],
+        "decisions": [
+          {
+            "episode_id": "e002",
+            "step_id": 3
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e002"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "b940c8a475ae1592e5008c6a94bbf05190f15893e90960e013776fc34667f521": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 6
+      },
+      {
+        "anchor": "f43a41c997dda14bd62da146b155c73b09a053698754837d0142a2c8e787c921",
+        "members": [
+          2
+        ],
+        "decisions": [
+          {
+            "episode_id": "e000",
+            "step_id": 2
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e000"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "548dc9f67333b1853c0d5b04fc7314e80c2a0382965da42dc20a8e95b312d6f9": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 24
+      }
+    ]
+  },
+  "environment_only": {
+    "group_count": 5,
+    "size_distribution": {
+      "1": 2,
+      "2": 3
+    },
+    "singleton_groups": 2,
+    "cross_episode_same_action_groups": 0,
+    "cross_episode_different_action_groups": 0,
+    "cross_episode": {
+      "groups": 0,
+      "decisions": 0,
+      "tokens": 0,
+      "decision_coverage": 0.0,
+      "token_coverage": 0.0
+    },
+    "effective": {
+      "groups": 0,
+      "decisions": 0,
+      "tokens": 0,
+      "decision_coverage": 0.0,
+      "token_coverage": 0.0
+    },
+    "effective_group_fraction_all": 0.0,
+    "effective_group_fraction_cross_episode": 0.0,
+    "groups": [
+      {
+        "anchor": "464b3b9fcb32d7e0b603a791db65a9cdded5a6e752f5f33e33cf134ede784a8e",
+        "members": [
+          15
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 3
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "be3d964350faa30304361a533a6f9cef9fd49972e4a0b091b1207623e92d724c": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          1.0
+        ],
+        "return_mean": 1.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 67
+      },
+      {
+        "anchor": "527ee2e3514f0047dcc0a3bd78f8f506c8d1828f540021beb805ac5037d0ead0",
+        "members": [
+          6,
+          7
+        ],
+        "decisions": [
+          {
+            "episode_id": "e001",
+            "step_id": 2
+          },
+          {
+            "episode_id": "e001",
+            "step_id": 3
+          }
+        ],
+        "size": 2,
+        "episodes": [
+          "e001"
+        ],
+        "distinct_actions": 2,
+        "action_counts": {
+          "d6380dddb370c4a05432ea01c2dd5a514f71eb8d9b85d43df0f6e8ddea99f493": 1,
+          "b4b0212db8369a4edb7f98b21b76864296ac68a3e4e3cb251aff14bf5f73eebc": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 1,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          1.0,
+          1.0
+        ],
+        "return_mean": 1.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 6
+      },
+      {
+        "anchor": "90f67bc6a6fe271a97b06e7c90ec656ab3e531319f4b4d85497b98badc73245b",
+        "members": [
+          14
+        ],
+        "decisions": [
+          {
+            "episode_id": "e003",
+            "step_id": 2
+          }
+        ],
+        "size": 1,
+        "episodes": [
+          "e003"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "be3d964350faa30304361a533a6f9cef9fd49972e4a0b091b1207623e92d724c": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          1.0
+        ],
+        "return_mean": 1.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 67
+      },
+      {
+        "anchor": "b362d8a6af92103344ea4460ebf6f801651aae4e7303ac54bde821dcdb7073e6",
+        "members": [
+          10,
+          11
+        ],
+        "decisions": [
+          {
+            "episode_id": "e002",
+            "step_id": 2
+          },
+          {
+            "episode_id": "e002",
+            "step_id": 3
+          }
+        ],
+        "size": 2,
+        "episodes": [
+          "e002"
+        ],
+        "distinct_actions": 2,
+        "action_counts": {
+          "548dc9f67333b1853c0d5b04fc7314e80c2a0382965da42dc20a8e95b312d6f9": 1,
+          "b940c8a475ae1592e5008c6a94bbf05190f15893e90960e013776fc34667f521": 1
+        },
+        "same_action_pairs": 0,
+        "different_action_pairs": 1,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0,
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 30
+      },
+      {
+        "anchor": "c362e66acf88698cdcc7b4f798c85193a07f0158a2eed86787b805893c9edcf3",
+        "members": [
+          2,
+          3
+        ],
+        "decisions": [
+          {
+            "episode_id": "e000",
+            "step_id": 2
+          },
+          {
+            "episode_id": "e000",
+            "step_id": 3
+          }
+        ],
+        "size": 2,
+        "episodes": [
+          "e000"
+        ],
+        "distinct_actions": 1,
+        "action_counts": {
+          "548dc9f67333b1853c0d5b04fc7314e80c2a0382965da42dc20a8e95b312d6f9": 2
+        },
+        "same_action_pairs": 1,
+        "different_action_pairs": 0,
+        "cross_episode_same_action_pairs": 0,
+        "cross_episode_different_action_pairs": 0,
+        "returns": [
+          0.0,
+          0.0
+        ],
+        "return_mean": 0.0,
+        "return_variance": 0.0,
+        "cross_episode": false,
+        "effective": false,
+        "tokens": 48
+      }
+    ]
+  },
+  "environment_groups_never_used_for_advantages": true,
+  "A_E": [
+    -0.5,
+    -0.5,
+    -0.5,
+    -0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    -0.5,
+    -0.5,
+    -0.5,
+    -0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "A_S": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "combined": [
+    -0.5,
+    -0.5,
+    -0.5,
+    -0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    -0.5,
+    -0.5,
+    -0.5,
+    -0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "statistics": {
+    "A_E": {
+      "min": -0.5,
+      "max": 0.5,
+      "mean": 0.0,
+      "nonzero_decisions": 16,
+      "nonzero_tokens": 394
+    },
+    "A_S": {
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "nonzero_decisions": 0,
+      "nonzero_tokens": 0
+    },
+    "combined": {
+      "min": -0.5,
+      "max": 0.5,
+      "mean": 0.0,
+      "nonzero_decisions": 16,
+      "nonzero_tokens": 394
+    }
+  },
+  "fallback_exact": true,
+  "identities": [
+    {
+      "episode_id": "e000",
+      "step_id": 0,
+      "decision_anchor_sha256": "962cbf35a2c6d33ea608b70d3fc28a0b7cd2c0a7836e88b1b41c3b7e196be786",
+      "environment_only_sha256": "8c2bbd84cc10ddd090eed0b7d93cfd61702c0753ba11b7219fffcc11146c2dae"
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 1,
+      "decision_anchor_sha256": "22f067a28838618267305d52f7d0f2a146f3fd320694be5f7cfea1cb0ded8e5f",
+      "environment_only_sha256": "8c2bbd84cc10ddd090eed0b7d93cfd61702c0753ba11b7219fffcc11146c2dae"
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 2,
+      "decision_anchor_sha256": "f43a41c997dda14bd62da146b155c73b09a053698754837d0142a2c8e787c921",
+      "environment_only_sha256": "c362e66acf88698cdcc7b4f798c85193a07f0158a2eed86787b805893c9edcf3"
+    },
+    {
+      "episode_id": "e000",
+      "step_id": 3,
+      "decision_anchor_sha256": "98f58e88e28135ab83850e4022059667a1a5081ec4b9ce29e5bd39623bae6a2d",
+      "environment_only_sha256": "c362e66acf88698cdcc7b4f798c85193a07f0158a2eed86787b805893c9edcf3"
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 0,
+      "decision_anchor_sha256": "962cbf35a2c6d33ea608b70d3fc28a0b7cd2c0a7836e88b1b41c3b7e196be786",
+      "environment_only_sha256": "8c2bbd84cc10ddd090eed0b7d93cfd61702c0753ba11b7219fffcc11146c2dae"
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 1,
+      "decision_anchor_sha256": "22f067a28838618267305d52f7d0f2a146f3fd320694be5f7cfea1cb0ded8e5f",
+      "environment_only_sha256": "8c2bbd84cc10ddd090eed0b7d93cfd61702c0753ba11b7219fffcc11146c2dae"
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 2,
+      "decision_anchor_sha256": "b09a0ffe1bf587dc9f62fb4152e2d0470ef489355ee4e43b507803911b108f81",
+      "environment_only_sha256": "527ee2e3514f0047dcc0a3bd78f8f506c8d1828f540021beb805ac5037d0ead0"
+    },
+    {
+      "episode_id": "e001",
+      "step_id": 3,
+      "decision_anchor_sha256": "069310053c21992739d05e5d117fd9368dda4dc4926b0998643b937ca4661f9b",
+      "environment_only_sha256": "527ee2e3514f0047dcc0a3bd78f8f506c8d1828f540021beb805ac5037d0ead0"
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 0,
+      "decision_anchor_sha256": "06cbfaa5b5d7e272e04b815dcb454cca575e3951c55ade1d17d58145ca6bfebd",
+      "environment_only_sha256": "d3e305af15cadf4875b3410d24370fb32ff0d0d5d6ca8084159165afbbce8bff"
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 1,
+      "decision_anchor_sha256": "40658bc883d6a46a612dceb10db8a52c0a5369dfcc4ffd4695d9d0be65b86075",
+      "environment_only_sha256": "d3e305af15cadf4875b3410d24370fb32ff0d0d5d6ca8084159165afbbce8bff"
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 2,
+      "decision_anchor_sha256": "a6252ba2408ca017add72d20a83acd9ce8d921e24ca61b84963b83278038ec4f",
+      "environment_only_sha256": "b362d8a6af92103344ea4460ebf6f801651aae4e7303ac54bde821dcdb7073e6"
+    },
+    {
+      "episode_id": "e002",
+      "step_id": 3,
+      "decision_anchor_sha256": "e64c765cbe90327c0c9238a535deef16430151882bba30e76d14b5d97fc7652c",
+      "environment_only_sha256": "b362d8a6af92103344ea4460ebf6f801651aae4e7303ac54bde821dcdb7073e6"
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 0,
+      "decision_anchor_sha256": "06cbfaa5b5d7e272e04b815dcb454cca575e3951c55ade1d17d58145ca6bfebd",
+      "environment_only_sha256": "d3e305af15cadf4875b3410d24370fb32ff0d0d5d6ca8084159165afbbce8bff"
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 1,
+      "decision_anchor_sha256": "40658bc883d6a46a612dceb10db8a52c0a5369dfcc4ffd4695d9d0be65b86075",
+      "environment_only_sha256": "d3e305af15cadf4875b3410d24370fb32ff0d0d5d6ca8084159165afbbce8bff"
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 2,
+      "decision_anchor_sha256": "db0f756457e0ac05311b266b676941d155f827f554d6ba03742e475d5f5abe74",
+      "environment_only_sha256": "90f67bc6a6fe271a97b06e7c90ec656ab3e531319f4b4d85497b98badc73245b"
+    },
+    {
+      "episode_id": "e003",
+      "step_id": 3,
+      "decision_anchor_sha256": "bbfed286c2a944c678098b6218bd85d84de578816a42fde2279a5d2d11d629b4",
+      "environment_only_sha256": "464b3b9fcb32d7e0b603a791db65a9cdded5a6e752f5f33e33cf134ede784a8e"
+    }
+  ],
+  "offline_only": true,
+  "source_steps_sha256": "551a0dbd4a178223f62d6f00a57a02b67979f1155d1ce076e7785861adcb367e",
+  "reconstructed_historical_payload": true,
+  "historical_limitations": "platform/environment not recorded; assumed uniform executor contract within old batch"
+}

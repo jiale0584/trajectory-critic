@@ -1,0 +1,515 @@
+[
+  {
+    "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0001",
+    "step": 1,
+    "B": true,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type f -name \\\"*.md\\\" | head -20\"}"
+    ]
+  },
+  {
+    "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0002",
+    "step": 2,
+    "B": false,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type f -name \\\"*.md\\\" | head -20\"}",
+      "{\"command\": \"cd /app && ls src/controllers/write/ && echo \\\"---API---\\\" && ls src/api/ && echo \\\"---\\\" && grep -rn \\\"topics\\\" src/routes/write/*.js | head -20\"}"
+    ]
+  },
+  {
+    "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0003",
+    "step": 3,
+    "B": false,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type f -name \\\"*.md\\\" | head -20\"}",
+      "{\"command\": \"cd /app && ls src/controllers/write/ && echo \\\"---API---\\\" && ls src/api/ && echo \\\"---\\\" && grep -rn \\\"topics\\\" src/routes/write/*.js | head -20\"}",
+      "{\"command\": \"cd /app && cat src/controllers/write/topics.js\"}"
+    ]
+  },
+  {
+    "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b03/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-004/step-0004",
+    "step": 4,
+    "B": false,
+    "C": true,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type f -name \\\"*.md\\\" | head -20\"}",
+      "{\"command\": \"cd /app && ls src/controllers/write/ && echo \\\"---API---\\\" && ls src/api/ && echo \\\"---\\\" && grep -rn \\\"topics\\\" src/routes/write/*.js | head -20\"}",
+      "{\"command\": \"cd /app && cat src/controllers/write/topics.js\"}",
+      "{\"command\": \"cd /app && sed -n '1,200p' src/api/topics.js\"}"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0001",
+    "step": 1,
+    "B": true,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -path ./node_modules -prune -o -name \\\"urls.py\\\" -print 2>/dev/null\"}"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0002",
+    "step": 2,
+    "B": false,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -path ./node_modules -prune -o -name \\\"urls.py\\\" -print 2>/dev/null\"}",
+      "{\"command\": \"cd /app && grep -n \\\"prepare_multipart\\\\|multipart\\\\|Content-Transfer-Encoding\\\\|base64\\\" lib/ansible/module_utils/urls.py\"}"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0003",
+    "step": 3,
+    "B": false,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -path ./node_modules -prune -o -name \\\"urls.py\\\" -print 2>/dev/null\"}",
+      "{\"command\": \"cd /app && grep -n \\\"prepare_multipart\\\\|multipart\\\\|Content-Transfer-Encoding\\\\|base64\\\" lib/ansible/module_utils/urls.py\"}",
+      "{\"command\": \"cd /app && sed -n '1,60p' lib/ansible/module_utils/urls.py && echo \\\"=====PREPARE_MULTIPART=====\\\" && sed -n '1000,1100p' lib/ansible/module_utils/urls.py\"}"
+    ]
+  },
+  {
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-001/step-0004",
+    "step": 4,
+    "B": false,
+    "C": true,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -path ./node_modules -prune -o -name \\\"urls.py\\\" -print 2>/dev/null\"}",
+      "{\"command\": \"cd /app && grep -n \\\"prepare_multipart\\\\|multipart\\\\|Content-Transfer-Encoding\\\\|base64\\\" lib/ansible/module_utils/urls.py\"}",
+      "{\"command\": \"cd /app && sed -n '1,60p' lib/ansible/module_utils/urls.py && echo \\\"=====PREPARE_MULTIPART=====\\\" && sed -n '1000,1100p' lib/ansible/module_utils/urls.py\"}",
+      "{\"command\": \"cd /app && sed -n '1100,1120p' lib/ansible/module_utils/urls.py\"}"
+    ]
+  },
+  {
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-005/step-0001",
+    "step": 1,
+    "B": false,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo '---' && find . -maxdepth 3 -type f | sed 's#^./##' | head -200\"}"
+    ]
+  },
+  {
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/trace_contrastive-seed-20261009/extracted-prefixes/root-action-005/step-0002",
+    "step": 2,
+    "B": true,
+    "C": true,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo '---' && find . -maxdepth 3 -type f | sed 's#^./##' | head -200\"}",
+      "{\"command\": \"cd /app && grep -R \\\"SetIntegrationManager\\\\|IntegrationManager\\\\|integrationProvisioning\\\" -n src test __mocks__ 2>/dev/null | head -200\"}",
+      "{\"command\": \"cd /app && grep -R \\\"UIFeature.Widgets\\\" -n src test | head -200\"}"
+    ]
+  },
+  {
+    "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b06/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-002/step-0001",
+    "step": 1,
+    "B": true,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type d -not -path '*/\\\\.git*' | head -50\"}"
+    ]
+  },
+  {
+    "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b06/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-002/step-0002",
+    "step": 2,
+    "B": false,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type d -not -path '*/\\\\.git*' | head -50\"}",
+      "{\"command\": \"cd /app && grep -rn \\\"Segment\\\" --include=\\\"*.go\\\" internal/ | grep -i \\\"rule\\\\|yaml\\\" | head -50\"}",
+      "{\"command\": \"cd /app && find . -path ./.git -prune -o -name \\\"*.go\\\" -print | xargs grep -ln \\\"SEGMENT_OPERATOR\\\\|SegmentOperator\\\" 2>/dev/null | head -50\"}"
+    ]
+  },
+  {
+    "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b06/results/cost_aware_contrastive-seed-20261009/extracted-prefixes/root-action-002/step-0003",
+    "step": 3,
+    "B": false,
+    "C": true,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type d -not -path '*/\\\\.git*' | head -50\"}",
+      "{\"command\": \"cd /app && grep -rn \\\"Segment\\\" --include=\\\"*.go\\\" internal/ | grep -i \\\"rule\\\\|yaml\\\" | head -50\"}",
+      "{\"command\": \"cd /app && find . -path ./.git -prune -o -name \\\"*.go\\\" -print | xargs grep -ln \\\"SEGMENT_OPERATOR\\\\|SegmentOperator\\\" 2>/dev/null | head -50\"}",
+      "{\"command\": \"cd /app && cat internal/ext/common.go\"}",
+      "{\"command\": \"cd /app && sed -n '1,200p' internal/ext/importer.go\"}"
+    ]
+  },
+  {
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b07/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0001",
+    "step": 1,
+    "B": true,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -type f -name \\\"*.go\\\" | head -50\"}"
+    ]
+  },
+  {
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b07/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0002",
+    "step": 2,
+    "B": false,
+    "C": true,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -type f -name \\\"*.go\\\" | head -50\"}",
+      "{\"command\": \"cd /app && cat gost/ubuntu.go\"}",
+      "{\"command\": \"cd /app && grep -rn \\\"20.04\\\" --include=\\\"*.go\\\" . | head -50\"}"
+    ]
+  },
+  {
+    "task_id": "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/trace_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0001",
+    "step": 1,
+    "B": true,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type d -name \\\"*ssh*\\\" 2>/dev/null | head -50\"}",
+      "{\"command\": \"cd /app && grep -rn \\\"multiplexer\\\\|Multiplexer\\\" --include=\\\"*.go\\\" -l . 2>/dev/null | head -50\"}"
+    ]
+  },
+  {
+    "task_id": "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b01/results/trace_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0002",
+    "step": 2,
+    "B": false,
+    "C": true,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type d -name \\\"*ssh*\\\" 2>/dev/null | head -50\"}",
+      "{\"command\": \"cd /app && grep -rn \\\"multiplexer\\\\|Multiplexer\\\" --include=\\\"*.go\\\" -l . 2>/dev/null | head -50\"}",
+      "{\"command\": \"cd /app && grep -rni \\\"multiplex\\\" --include=\\\"*.go\\\" -l . 2>/dev/null | head -50\"}",
+      "{\"command\": \"cd /app && grep -rn \\\"Teleport-Proxy\\\" --include=\\\"*.go\\\" . 2>/dev/null | head -50\"}",
+      "{\"command\": \"cd /app && ls -la lib/sshutils/ && echo \\\"---\\\" && ls -la lib/multiplexer/ 2>/dev/null\"}"
+    ]
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b05/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-001/step-0001",
+    "step": 1,
+    "B": true,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type d | head -50\"}"
+    ]
+  },
+  {
+    "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b05/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-001/step-0002",
+    "step": 2,
+    "B": false,
+    "C": true,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -maxdepth 2 -type d | head -50\"}",
+      "{\"command\": \"cd /app && grep -rn \\\"ListMixin\\\" --include=\\\"*.py\\\" openlibrary/ tests/ | head -50\"}",
+      "{\"command\": \"cd /app && find openlibrary -path \\\"*lists*\\\" -type f -name \\\"*.py\\\" | head -50\"}"
+    ]
+  },
+  {
+    "task_id": "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0001",
+    "step": 1,
+    "B": true,
+    "C": false,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -type f -name \\\"*.go\\\" | head -100\"}"
+    ]
+  },
+  {
+    "task_id": "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+    "path": "/Users/Apple/Projects/adaptive-rollout-engine/datasets/expanded-comparison-trace-v0.7.1-r3/suites/v0.7-b09/results/cost_aware_contrastive-seed-20261011/extracted-prefixes/root-action-002/step-0002",
+    "step": 2,
+    "B": false,
+    "C": true,
+    "staged_patch_bytes": 0,
+    "unstaged_patch_bytes": 0,
+    "untracked_files": [],
+    "runtime_keys": [
+      "cost",
+      "cost_last_confirmed",
+      "elapsed_seconds",
+      "extra_template_vars",
+      "model_seconds",
+      "n_calls",
+      "n_consecutive_format_errors",
+      "tool_seconds"
+    ],
+    "commands": [
+      "{\"command\": \"cd /app && ls -la && echo \\\"---\\\" && find . -type f -name \\\"*.go\\\" | head -100\"}",
+      "{\"command\": \"cd /app && echo \\\"=== db ===\\\" && ls -la db/ && echo \\\"=== persistence ===\\\" && ls -la persistence/\"}"
+    ]
+  }
+]

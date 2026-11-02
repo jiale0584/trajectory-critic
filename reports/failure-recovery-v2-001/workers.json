@@ -1,0 +1,35 @@
+{
+  "initial_runner_pid": 70419,
+  "workers": [
+    {
+      "task_index": 1,
+      "pid": 70636
+    },
+    {
+      "task_index": 2,
+      "pid": 70637
+    },
+    {
+      "task_index": 3,
+      "pid": 70638
+    },
+    {
+      "task_index": 4,
+      "pid": 70639
+    },
+    {
+      "task_index": 5,
+      "pid": 70640
+    },
+    {
+      "task_index": 6,
+      "pid": 70641
+    },
+    {
+      "task_index": 7,
+      "pid": 70642
+    }
+  ],
+  "initial_intent": "task0 original coordinator stops on an existing incomplete admission rather than duplicate paid work; per-task workers consume frozen remaining arms",
+  "observed_deviation": "A durable rollout-state allowed the original coordinator to enter t01-a regrade concurrently with its worker. This duplicated regrade, not the paid model rollout. See incidents/duplicate-regrade-reconciliation.json. Shared per-task locking was then fixed and checked against active workers."
+}

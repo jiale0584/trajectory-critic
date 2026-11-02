@@ -1,0 +1,9 @@
+{
+  "status": "blocked",
+  "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "arm": "base",
+  "reward": null,
+  "error_type": "ContinuationFailure",
+  "error": "Continuation phase result is missing budget state",
+  "seconds": 1665.7194397449493
+}

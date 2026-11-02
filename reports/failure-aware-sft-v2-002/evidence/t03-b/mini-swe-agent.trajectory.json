@@ -1,0 +1,295 @@
+{
+  "info": {
+    "model_stats": {
+      "instance_cost": 0.0,
+      "api_calls": 4
+    },
+    "config": {
+      "agent": {
+        "system_template": "You are a helpful assistant that can interact with a computer.\n",
+        "instance_template": "Please solve this issue: {{task}}\n\nYou can execute bash commands and edit files to implement the necessary changes.\n\n## Recommended Workflow\n\nThis workflow should be done step-by-step so that you can iterate on your changes and any possible problems.\n\n1. Analyze the codebase by finding and reading relevant files\n2. Create a script to reproduce the issue\n3. Edit the source code to resolve the issue\n4. Verify your fix works by running your script again\n5. Test edge cases to ensure your fix is robust\n6. Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.\n   Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>\n\n## Command Execution Rules\n\nYou are operating in an environment where\n\n1. You issue at least one command\n2. The system executes the command(s) in a subshell\n3. You see the result(s)\n4. You write your next command(s)\n\nEach response should include:\n\n1. **Reasoning text** where you explain your analysis and plan\n2. At least one tool call with your command\n\n**CRITICAL REQUIREMENTS:**\n\n- Your response SHOULD include reasoning text explaining what you're doing\n- Your response MUST include AT LEAST ONE bash tool call\n- Directory or environment variable changes are not persistent. Every action is executed in a new subshell.\n- However, you can prefix any action with `MY_ENV_VAR=MY_VALUE cd /path/to/working/dir && ...` or write/load environment variables from files\n- Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.\n  Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>\n\nExample of a CORRECT response:\n<example_response>\nI need to understand the structure of the repository first. Let me check what files are in the current directory to get a better understanding of the codebase.\n\n[Makes bash tool call with {\"command\": \"ls -la\"} as arguments]\n</example_response>\n\n<system_information>\n{{system}} {{release}} {{version}} {{machine}}\n</system_information>\n\n## Useful command examples\n\n### Create a new file:\n\n```bash\ncat <<'EOF' > newfile.py\nimport numpy as np\nhello = \"world\"\nprint(hello)\nEOF\n```\n\n### Edit files with sed:\n\n{%- if system == \"Darwin\" -%}\n<important>\nYou are on MacOS. For all the below examples, you need to use `sed -i ''` instead of `sed -i`.\n</important>\n{%- endif -%}\n\n```bash\n# Replace all occurrences\nsed -i 's/old_string/new_string/g' filename.py\n\n# Replace only first occurrence\nsed -i 's/old_string/new_string/' filename.py\n\n# Replace first occurrence on line 1\nsed -i '1s/old_string/new_string/' filename.py\n\n# Replace all occurrences in lines 1-10\nsed -i '1,10s/old_string/new_string/g' filename.py\n```\n\n### View file content:\n\n```bash\n# View specific lines with numbers\nnl -ba filename.py | sed -n '10,20p'\n```\n\n### Any other command you want to run\n\n```bash\nanything\n```\n",
+        "step_limit": 20,
+        "cost_limit": 3.0,
+        "wall_time_limit_seconds": 1500,
+        "max_consecutive_format_errors": 3,
+        "output_path": "/logs/agent/mini-swe-agent.trajectory.json",
+        "mode": "yolo",
+        "whitelist_actions": [],
+        "confirm_exit": false,
+        "checkpoint_every": 1,
+        "checkpoint_dir": "/logs/agent/checkpoints",
+        "checkpoint_repo_root": "",
+        "checkpoint_task_id": "",
+        "checkpoint_run_id": "",
+        "stop_after_checkpoint_step": 0
+      },
+      "agent_type": "adaptive_rollout.checkpoint_agent.CheckpointAgent",
+      "model": {
+        "model_name": "openai/B",
+        "model_kwargs": {
+          "drop_params": true,
+          "reasoning_effort": "high",
+          "timeout": 3600,
+          "temperature": 0.0,
+          "max_tokens": 2048,
+          "api_base": "https://model-service-99b460b2.example.invalid/v1",
+          "user": "tc-failure-aware-sft-v2-002:t03-b"
+        },
+        "litellm_model_registry": null,
+        "set_cache_control": null,
+        "cost_tracking": "ignore_errors",
+        "format_error_template": "Tool call error:\n\n<error>\n{{error}}\n</error>\n\nHere is general guidance on how to submit correct toolcalls:\n\nEvery response needs to use the 'bash' tool at least once to execute commands.\n\nCall the bash tool with your command as the argument:\n- Tool: bash\n- Arguments: {\"command\": \"your_command_here\"}\n\nIf you want to end the task, please issue the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\nwithout any other command.\n",
+        "observation_template": "{%- if output.output | length < 10000 -%}\n{\n  \"returncode\": {{ output.returncode }},\n  \"output\": {{ output.output | tojson }}\n  {%- if output.exception_info %}, \"exception_info\": {{ output.exception_info | tojson }}{% endif %}\n}\n{%- else -%}\n{\n  \"returncode\": {{ output.returncode }},\n  \"output_head\": {{ output.output[:5000] | tojson }},\n  \"output_tail\": {{ output.output[-5000:] | tojson }},\n  \"elided_chars\": {{ output.output | length - 10000 }},\n  \"warning\": \"Output too long.\"\n  {%- if output.exception_info %}, \"exception_info\": {{ output.exception_info | tojson }}{% endif %}\n}\n{%- endif -%}\n",
+        "multimodal_regex": ""
+      },
+      "model_type": "minisweagent.models.litellm_model.LitellmModel",
+      "environment": {
+        "cwd": "/app",
+        "env": {
+          "PAGER": "cat",
+          "MANPAGER": "cat",
+          "LESS": "-R",
+          "PIP_PROGRESS_BAR": "off",
+          "TQDM_DISABLE": "1"
+        },
+        "timeout": 30
+      },
+      "environment_type": "minisweagent.environments.local.LocalEnvironment"
+    },
+    "mini_version": "2.4.6",
+    "exit_status": "RepeatedFormatError",
+    "submission": ""
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant that can interact with a computer."
+    },
+    {
+      "role": "user",
+      "content": "Please solve this issue: A code repository is available in the `/app` directory. Your task is to implement the changes necessary to satisfy the following Pull Request (PR) description:\n\n<pr_description>\n# Title\nThe `:open` completion offers no suggestions for local filesystem paths\n\n## Description\nThe `:open` command completes only web oriented categories: search engines, quickmarks, bookmarks and history. Nothing in its completion covers the local filesystem, so a user who wants to open a local page has to type the whole path or the whole `file://` URL by hand, with no suggestions while typing and no way to keep a set of frequently used paths within reach. Because no such category exists, a user also has no way to decide where filesystem suggestions would sit among the categories the completion already shows.\n\n## Requirements\n- The `completion.open_categories` setting must accept `filesystem` as one of its values.\n\n- The default value of `completion.open_categories` must contain `filesystem` in addition to `searchengines`, `quickmarks`, `bookmarks` and `history`, and must contain it regardless of any other completion setting.\n\n- A `completion.favorite_paths` setting must exist, must hold a list of strings, and must default to an empty list.\n\n- When `filesystem` is present in `completion.open_categories`, the URL completion model must expose a category named exactly `Filesystem`, and when it is absent the model must not expose that category.\n\n- When the `Filesystem` category is enabled it must be present in the model even while it has no entries, in which case it appears as an empty category.\n\n- The presence or absence of the `Filesystem` category must not change the other categories, so `Quickmarks`, `Bookmarks` and `History` must keep exposing exactly the entries and the shape they expose today.\n\n- When the completion pattern is set to the empty string, the `Filesystem` category must list exactly the paths configured in `completion.favorite_paths`, one entry per configured path, each entry carrying the configured path string unchanged and carrying no description and no further column data.\n\n- When the completion pattern is set to an absolute directory path ending with the path separator, the `Filesystem` category must list the entries contained directly under that directory, sorted in ascending order by name, each entry carrying the typed pattern followed by the entry name and carrying no description and no further column data.\n\n- The `completion.open_categories` configuration must accept the value `filesystem` within its `valid_values`, and the default value of `completion.open_categories` must include `filesystem` alongside `searchengines`, `quickmarks`, `bookmarks`, and `history`. This applies unconditionally: `filesystem` must be present in the default even when `completion.favorite_paths` is empty, and independently of any other configuration state.\n\n- A `completion.favorite_paths` option must exist as a list of strings (`List/String`) with default value `[]` in `qutebrowser/config/configdata.yml`.\n\n- The `:open` URL completion model must include a category named exactly `Filesystem` whenever `filesystem` is present in `completion.open_categories`, and must omit that category otherwise. When the category is enabled it must always be present in the model even if it currently has no matching entries (in which case it appears as an empty category). The presence or absence of the `Filesystem` category must not alter the representation of the other categories (for example, the model must still expose `Quickmarks`, `Bookmarks`, and `History` exactly as before).\n\n- When the completion search pattern is updated to the empty string (`''`), the `Filesystem` category must display exactly the elements of `completion.favorite_paths`, one entry per configured path, with no decoration or extra fields. Each entry must be a three-element tuple of the form `(path, None, None)`, where `path` is the favorite path string exactly as configured. For example, with `completion.favorite_paths = ['/some/dir']` the category must contain exactly `[('/some/dir', None, None)]`.\n\n- When the completion search pattern is updated to an absolute directory path ending with the path separator (for example `'<dir>' + os.sep`), the `Filesystem` category must suggest the entries contained directly under that directory, in ascending (sorted) order by name. Each suggestion must be a three-element tuple `(path, None, None)`, where `path` is the typed pattern concatenated with the entry name. For example, for a directory containing `file1.txt` and `file2.txt` and pattern `val = '<dir>' + os.sep`, the category must contain exactly `[(val + 'file1.txt', None, None), (val + 'file2.txt', None, None)]` in that order.\n\n## New Interfaces\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `filepathcategory`\n\n- Type: file\n\n- Input: NA\n\n- Output: NA\n\n- Description: Module providing a completion category for filesystem paths for the ':open' completion model.\n\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `filepathcategory.FilePathCategory`\n\n- Type: class\n\n- Input: NA\n\n- Output: NA\n\n- Description: Completion category representing filesystem paths, extending QAbstractListModel.\n\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `FilePathCategory.set_pattern`\n\n- Type: method\n\n- Input: self, val: str\n\n- Output: NA\n\n- Description: Computes list of suggested paths based on the user's partially typed URL/path.\n\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `FilePathCategory.data`\n\n- Type: method\n\n- Input: self, index: QModelIndex, role: int = Qt.DisplayRole\n\n- Output: Optional[str]\n\n- Description: Implements abstract method in QAbstractListModel, returns path string for display role.\n\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `FilePathCategory.rowCount`\n\n- Type: method\n\n- Input: self, parent: QModelIndex = QModelIndex()\n\n- Output: int\n\n- Description: Implements abstract method in QAbstractListModel, returns number of path suggestion rows.\n\n- Input: N/A\n\n- Output: N/A\n\n- Output: None\n</pr_description>\n\nConstraints:\n\n* Do not reference, look up, or copy existing solutions, external PRs, or online workarounds. The implementation must be entirely your own independent work.\n\n\nYou can execute bash commands and edit files to implement the necessary changes.\n\n## Recommended Workflow\n\nThis workflow should be done step-by-step so that you can iterate on your changes and any possible problems.\n\n1. Analyze the codebase by finding and reading relevant files\n2. Create a script to reproduce the issue\n3. Edit the source code to resolve the issue\n4. Verify your fix works by running your script again\n5. Test edge cases to ensure your fix is robust\n6. Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.\n   Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>\n\n## Command Execution Rules\n\nYou are operating in an environment where\n\n1. You issue at least one command\n2. The system executes the command(s) in a subshell\n3. You see the result(s)\n4. You write your next command(s)\n\nEach response should include:\n\n1. **Reasoning text** where you explain your analysis and plan\n2. At least one tool call with your command\n\n**CRITICAL REQUIREMENTS:**\n\n- Your response SHOULD include reasoning text explaining what you're doing\n- Your response MUST include AT LEAST ONE bash tool call\n- Directory or environment variable changes are not persistent. Every action is executed in a new subshell.\n- However, you can prefix any action with `MY_ENV_VAR=MY_VALUE cd /path/to/working/dir && ...` or write/load environment variables from files\n- Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.\n  Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>\n\nExample of a CORRECT response:\n<example_response>\nI need to understand the structure of the repository first. Let me check what files are in the current directory to get a better understanding of the codebase.\n\n[Makes bash tool call with {\"command\": \"ls -la\"} as arguments]\n</example_response>\n\n<system_information>\nLinux 5.10.134-013.15.kangaroo.al8.x86_64 #1 SMP Thu Jul 30 12:54:59 UTC 2026 x86_64\n</system_information>\n\n## Useful command examples\n\n### Create a new file:\n\n```bash\ncat <<'EOF' > newfile.py\nimport numpy as np\nhello = \"world\"\nprint(hello)\nEOF\n```\n\n### Edit files with sed:```bash\n# Replace all occurrences\nsed -i 's/old_string/new_string/g' filename.py\n\n# Replace only first occurrence\nsed -i 's/old_string/new_string/' filename.py\n\n# Replace first occurrence on line 1\nsed -i '1s/old_string/new_string/' filename.py\n\n# Replace all occurrences in lines 1-10\nsed -i '1,10s/old_string/new_string/g' filename.py\n```\n\n### View file content:\n\n```bash\n# View specific lines with numbers\nnl -ba filename.py | sed -n '10,20p'\n```\n\n### Any other command you want to run\n\n```bash\nanything\n```"
+    },
+    {
+      "content": "",
+      "role": "assistant",
+      "tool_calls": [
+        {
+          "function": {
+            "arguments": "{\"command\": \"ls -la /app/qutebrowser/completion/models/\"}",
+            "name": "bash"
+          },
+          "id": "call_1793124447870124741_0",
+          "type": "function"
+        }
+      ],
+      "function_call": null,
+      "provider_specific_fields": {
+        "refusal": null
+      },
+      "extra": {
+        "actions": [
+          {
+            "command": "ls -la /app/qutebrowser/completion/models/",
+            "tool_call_id": "call_1793124447870124741_0"
+          }
+        ],
+        "response": {
+          "id": "chatcmpl-1793124447870721573",
+          "created": 1793124447,
+          "model": "B",
+          "object": "chat.completion",
+          "system_fingerprint": null,
+          "choices": [
+            {
+              "finish_reason": "tool_calls",
+              "index": 0,
+              "message": {
+                "content": "",
+                "role": "assistant",
+                "tool_calls": [
+                  {
+                    "function": {
+                      "arguments": "{\"command\": \"ls -la /app/qutebrowser/completion/models/\"}",
+                      "name": "bash"
+                    },
+                    "id": "call_1793124447870124741_0",
+                    "type": "function"
+                  }
+                ],
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "provider_specific_fields": {}
+            }
+          ],
+          "usage": {
+            "completion_tokens": 20,
+            "prompt_tokens": 2218,
+            "total_tokens": 2238,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "moderation": null,
+          "service_tier": null
+        },
+        "cost": 0.0,
+        "timestamp": 1793124448.1730695
+      }
+    },
+    {
+      "content": "{\n  \"returncode\": 0,\n  \"output\": \"total 52\\n-rw-r--r-- 1 root 1001   840 Jun 19 08:09 __init__.py\\n-rw-r--r-- 1 root 1001  8038 Jun 19 08:09 completionmodel.py\\n-rw-r--r-- 1 root 1001  5513 Jun 19 08:09 configmodel.py\\n-rw-r--r-- 1 root 1001  5799 Jun 19 08:09 histcategory.py\\n-rw-r--r-- 1 root 1001  3944 Jun 19 08:09 listcategory.py\\n-rw-r--r-- 1 root 1001 10491 Jun 19 08:09 miscmodels.py\\n-rw-r--r-- 1 root 1001  3510 Jun 19 08:09 urlmodel.py\\n-rw-r--r-- 1 root 1001  2222 Jun 19 08:09 util.py\\n\"\n}",
+      "extra": {
+        "raw_output": "total 52\n-rw-r--r-- 1 root 1001   840 Jun 19 08:09 __init__.py\n-rw-r--r-- 1 root 1001  8038 Jun 19 08:09 completionmodel.py\n-rw-r--r-- 1 root 1001  5513 Jun 19 08:09 configmodel.py\n-rw-r--r-- 1 root 1001  5799 Jun 19 08:09 histcategory.py\n-rw-r--r-- 1 root 1001  3944 Jun 19 08:09 listcategory.py\n-rw-r--r-- 1 root 1001 10491 Jun 19 08:09 miscmodels.py\n-rw-r--r-- 1 root 1001  3510 Jun 19 08:09 urlmodel.py\n-rw-r--r-- 1 root 1001  2222 Jun 19 08:09 util.py\n",
+        "returncode": 0,
+        "timestamp": 1793124448.1840284,
+        "exception_info": ""
+      },
+      "tool_call_id": "call_1793124447870124741_0",
+      "role": "tool"
+    },
+    {
+      "role": "user",
+      "content": "Tool call error:\n\n<error>\nNo tool calls found in the response. Every response MUST include at least one tool call.\n</error>\n\nHere is general guidance on how to submit correct toolcalls:\n\nEvery response needs to use the 'bash' tool at least once to execute commands.\n\nCall the bash tool with your command as the argument:\n- Tool: bash\n- Arguments: {\"command\": \"your_command_here\"}\n\nIf you want to end the task, please issue the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\nwithout any other command.",
+      "extra": {
+        "interrupt_type": "FormatError",
+        "cost": 0.0,
+        "response": {
+          "id": "chatcmpl-1793124451045376822",
+          "created": 1793124451,
+          "model": "B",
+          "object": "chat.completion",
+          "system_fingerprint": null,
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"grep -E 'class|def' /app/qutebrowser/completion/models/*\"}}\n</tool_response>",
+                "role": "assistant",
+                "tool_calls": null,
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "provider_specific_fields": {}
+            }
+          ],
+          "usage": {
+            "completion_tokens": 27,
+            "prompt_tokens": 2428,
+            "total_tokens": 2455,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "moderation": null,
+          "service_tier": null
+        }
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tool call error:\n\n<error>\nNo tool calls found in the response. Every response MUST include at least one tool call.\n</error>\n\nHere is general guidance on how to submit correct toolcalls:\n\nEvery response needs to use the 'bash' tool at least once to execute commands.\n\nCall the bash tool with your command as the argument:\n- Tool: bash\n- Arguments: {\"command\": \"your_command_here\"}\n\nIf you want to end the task, please issue the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\nwithout any other command.",
+      "extra": {
+        "interrupt_type": "FormatError",
+        "cost": 0.0,
+        "response": {
+          "id": "chatcmpl-1793124453973617777",
+          "created": 1793124453,
+          "model": "B",
+          "object": "chat.completion",
+          "system_fingerprint": null,
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/qutebrowser/completion/models/\" }}\n</response>",
+                "role": "assistant",
+                "tool_calls": null,
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "provider_specific_fields": {}
+            }
+          ],
+          "usage": {
+            "completion_tokens": 21,
+            "prompt_tokens": 2546,
+            "total_tokens": 2567,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "moderation": null,
+          "service_tier": null
+        }
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tool call error:\n\n<error>\nNo tool calls found in the response. Every response MUST include at least one tool call.\n</error>\n\nHere is general guidance on how to submit correct toolcalls:\n\nEvery response needs to use the 'bash' tool at least once to execute commands.\n\nCall the bash tool with your command as the argument:\n- Tool: bash\n- Arguments: {\"command\": \"your_command_here\"}\n\nIf you want to end the task, please issue the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\nwithout any other command.",
+      "extra": {
+        "interrupt_type": "FormatError",
+        "cost": 0.0,
+        "response": {
+          "id": "chatcmpl-1793124457016997949",
+          "created": 1793124457,
+          "model": "B",
+          "object": "chat.completion",
+          "system_fingerprint": null,
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app/qutebrowser/completion/models/\" }}\n</response>",
+                "role": "assistant",
+                "tool_calls": null,
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "provider_specific_fields": {}
+            }
+          ],
+          "usage": {
+            "completion_tokens": 21,
+            "prompt_tokens": 2664,
+            "total_tokens": 2685,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "moderation": null,
+          "service_tier": null
+        }
+      }
+    },
+    {
+      "role": "exit",
+      "content": "RepeatedFormatError",
+      "extra": {
+        "exit_status": "RepeatedFormatError",
+        "submission": ""
+      }
+    }
+  ],
+  "trajectory_format": "mini-swe-agent-1.1",
+  "runtime_state": {
+    "n_calls": 4,
+    "cost": 0.0,
+    "extra_template_vars": {
+      "task": "A code repository is available in the `/app` directory. Your task is to implement the changes necessary to satisfy the following Pull Request (PR) description:\n\n<pr_description>\n# Title\nThe `:open` completion offers no suggestions for local filesystem paths\n\n## Description\nThe `:open` command completes only web oriented categories: search engines, quickmarks, bookmarks and history. Nothing in its completion covers the local filesystem, so a user who wants to open a local page has to type the whole path or the whole `file://` URL by hand, with no suggestions while typing and no way to keep a set of frequently used paths within reach. Because no such category exists, a user also has no way to decide where filesystem suggestions would sit among the categories the completion already shows.\n\n## Requirements\n- The `completion.open_categories` setting must accept `filesystem` as one of its values.\n\n- The default value of `completion.open_categories` must contain `filesystem` in addition to `searchengines`, `quickmarks`, `bookmarks` and `history`, and must contain it regardless of any other completion setting.\n\n- A `completion.favorite_paths` setting must exist, must hold a list of strings, and must default to an empty list.\n\n- When `filesystem` is present in `completion.open_categories`, the URL completion model must expose a category named exactly `Filesystem`, and when it is absent the model must not expose that category.\n\n- When the `Filesystem` category is enabled it must be present in the model even while it has no entries, in which case it appears as an empty category.\n\n- The presence or absence of the `Filesystem` category must not change the other categories, so `Quickmarks`, `Bookmarks` and `History` must keep exposing exactly the entries and the shape they expose today.\n\n- When the completion pattern is set to the empty string, the `Filesystem` category must list exactly the paths configured in `completion.favorite_paths`, one entry per configured path, each entry carrying the configured path string unchanged and carrying no description and no further column data.\n\n- When the completion pattern is set to an absolute directory path ending with the path separator, the `Filesystem` category must list the entries contained directly under that directory, sorted in ascending order by name, each entry carrying the typed pattern followed by the entry name and carrying no description and no further column data.\n\n- The `completion.open_categories` configuration must accept the value `filesystem` within its `valid_values`, and the default value of `completion.open_categories` must include `filesystem` alongside `searchengines`, `quickmarks`, `bookmarks`, and `history`. This applies unconditionally: `filesystem` must be present in the default even when `completion.favorite_paths` is empty, and independently of any other configuration state.\n\n- A `completion.favorite_paths` option must exist as a list of strings (`List/String`) with default value `[]` in `qutebrowser/config/configdata.yml`.\n\n- The `:open` URL completion model must include a category named exactly `Filesystem` whenever `filesystem` is present in `completion.open_categories`, and must omit that category otherwise. When the category is enabled it must always be present in the model even if it currently has no matching entries (in which case it appears as an empty category). The presence or absence of the `Filesystem` category must not alter the representation of the other categories (for example, the model must still expose `Quickmarks`, `Bookmarks`, and `History` exactly as before).\n\n- When the completion search pattern is updated to the empty string (`''`), the `Filesystem` category must display exactly the elements of `completion.favorite_paths`, one entry per configured path, with no decoration or extra fields. Each entry must be a three-element tuple of the form `(path, None, None)`, where `path` is the favorite path string exactly as configured. For example, with `completion.favorite_paths = ['/some/dir']` the category must contain exactly `[('/some/dir', None, None)]`.\n\n- When the completion search pattern is updated to an absolute directory path ending with the path separator (for example `'<dir>' + os.sep`), the `Filesystem` category must suggest the entries contained directly under that directory, in ascending (sorted) order by name. Each suggestion must be a three-element tuple `(path, None, None)`, where `path` is the typed pattern concatenated with the entry name. For example, for a directory containing `file1.txt` and `file2.txt` and pattern `val = '<dir>' + os.sep`, the category must contain exactly `[(val + 'file1.txt', None, None), (val + 'file2.txt', None, None)]` in that order.\n\n## New Interfaces\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `filepathcategory`\n\n- Type: file\n\n- Input: NA\n\n- Output: NA\n\n- Description: Module providing a completion category for filesystem paths for the ':open' completion model.\n\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `filepathcategory.FilePathCategory`\n\n- Type: class\n\n- Input: NA\n\n- Output: NA\n\n- Description: Completion category representing filesystem paths, extending QAbstractListModel.\n\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `FilePathCategory.set_pattern`\n\n- Type: method\n\n- Input: self, val: str\n\n- Output: NA\n\n- Description: Computes list of suggested paths based on the user's partially typed URL/path.\n\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `FilePathCategory.data`\n\n- Type: method\n\n- Input: self, index: QModelIndex, role: int = Qt.DisplayRole\n\n- Output: Optional[str]\n\n- Description: Implements abstract method in QAbstractListModel, returns path string for display role.\n\n- Path: `qutebrowser/completion/models/filepathcategory.py`\n\n- Name: `FilePathCategory.rowCount`\n\n- Type: method\n\n- Input: self, parent: QModelIndex = QModelIndex()\n\n- Output: int\n\n- Description: Implements abstract method in QAbstractListModel, returns number of path suggestion rows.\n\n- Input: N/A\n\n- Output: N/A\n\n- Output: None\n</pr_description>\n\nConstraints:\n\n* Do not reference, look up, or copy existing solutions, external PRs, or online workarounds. The implementation must be entirely your own independent work.\n"
+    },
+    "n_consecutive_format_errors": 3,
+    "cost_last_confirmed": 0.0,
+    "elapsed_seconds": 13.605055093765259,
+    "model_seconds": 13.567830560999997,
+    "tool_seconds": 0.010729605999999947,
+    "checkpoint_seconds": 0.0
+  }
+}

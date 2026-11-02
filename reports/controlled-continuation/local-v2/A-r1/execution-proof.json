@@ -1,0 +1,72 @@
+{
+  "schema": "tc-controlled-verified-v1",
+  "status": "completed",
+  "checkpoint": "45ac3713a46713a26af8fe6e188d79b5f37dd525a4212fba78eb8047a21243d6",
+  "prefix_hash": "83a34e5d79446d9d273c06a070fc86f2287766ed62c97cc809d0c7fee3658dbf",
+  "executable_hash": "52c6f688d3e591547a8b8825d1fca4de80c1f7e147836f0f964081624f034102",
+  "initial_budget": {
+    "decision_slots": 3,
+    "model_calls": 2,
+    "tool_calls": 3,
+    "wall_seconds": 15,
+    "tool_timeout": 3,
+    "context_tokens": 65536,
+    "output_tokens": 4096
+  },
+  "source_model_calls": 1,
+  "actual_dispatches": [
+    {
+      "phase": "forced_first_action",
+      "arguments": {
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'"
+      },
+      "started_epoch": 1793441735.597087,
+      "output": {
+        "output": "",
+        "returncode": 0,
+        "exception_info": ""
+      },
+      "ended_epoch": 1793441735.626096
+    },
+    {
+      "phase": "fixed_policy_suffix",
+      "arguments": {
+        "command": "cat calc.py"
+      },
+      "started_epoch": 1793441735.63068,
+      "output": {
+        "output": "def add(a, b):\n    return a + b\n",
+        "returncode": 0,
+        "exception_info": ""
+      },
+      "ended_epoch": 1793441735.640397
+    },
+    {
+      "phase": "fixed_policy_suffix",
+      "arguments": {
+        "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT"
+      },
+      "started_epoch": 1793441735.643774,
+      "ended_epoch": 1793441735.65008
+    }
+  ],
+  "injected_model_calls": 0,
+  "first_action_feedback": [
+    {
+      "role": "user",
+      "content": "<returncode>0</returncode>\n<output></output>",
+      "extra": {
+        "raw_output": "",
+        "returncode": 0,
+        "timestamp": 1793441735.627827,
+        "exception_info": ""
+      }
+    }
+  ],
+  "exit": {
+    "exit_status": "Submitted",
+    "submission": ""
+  },
+  "agent_counter_delta": 2,
+  "elapsed_seconds": 0.0570313751231879
+}

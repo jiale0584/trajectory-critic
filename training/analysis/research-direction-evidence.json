@@ -1,0 +1,129 @@
+{
+  "schema": "tc-research-direction-evidence-v1",
+  "source_rows": 855,
+  "source_snapshot": "data/0b543e15ef46e1a5/continuations.jsonl",
+  "source_sha256": "25dd3c45a4befebcc497ff9574a33527846dc85259179647d27e004f3697f474",
+  "lexical_flags": {
+    "first_action": {
+      "available": 855,
+      "write_like": 23,
+      "test_like": 5
+    },
+    "third_action": {
+      "available": 854,
+      "write_like": 42,
+      "test_like": 39,
+      "submit_like": 1
+    },
+    "any_suffix": {
+      "available": 855,
+      "write_like": 323,
+      "test_like": 264,
+      "submit_like": 76
+    }
+  },
+  "checkpoint_step_histogram": {
+    "1": 186,
+    "2": 186,
+    "3": 219,
+    "4": 186,
+    "7": 32,
+    "12": 35,
+    "13": 8,
+    "17": 1,
+    "22": 1,
+    "23": 1
+  },
+  "write_like_first_action_examples": [
+    {
+      "sample_id": "ca2e5861cb22ed12911829bd1715666bc1e4d17cd30f40d7bfdc7c64400f9fdd",
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "command_excerpt": "cd /app && cat > /tmp/proto.py <<'PYEOF'\nimport base64\nimport email.mime.application\nimport email.mime.multipart\nimport email.mime.nonmultipart\nimport email.policy\nfrom ansible.module_utils.common.text.converters import to_bytes\n\ndef encode_base64(part):\n    part.set_payload(base64.encodebytes(to_bytes(part.get_payload())))\n    part['Content-Transfer-Encoding'] = 'base64'\n\ndef encode_7or8bit(part):\n    payload = part.get_payload()\n    if isinstance(payload, bytes):\n        ascii_ok = True\n      "
+    },
+    {
+      "sample_id": "57b19c290e1e850604109d2eb4646db88568cfa6f5b130a51c2e129ddf9b0a12",
+      "task_id": "instance_gravitational__teleport-fb0ab2b9b771377a689fd0d0374777c251e58bbf",
+      "command_excerpt": "cd /app && cat > lib/utils/circular_buffer.go <<'EOF'\n// Copyright 2022 Gravitational, Inc\n//\n// Licensed under the Apache License, Version 2.0 (the \"License\");\n// you may not use this file except in compliance with the License.\n// You may obtain a copy of the License at\n//\n//      http://www.apache.org/licenses/LICENSE-2.0\n//\n// Unless required by applicable law or agreed to in writing, software\n// distributed under the License is distributed on an \"AS IS\" BASIS,\n// WITHOUT WARRANTIES OR CONDIT"
+    },
+    {
+      "sample_id": "108dc3b9dbebdee56a0fa6e83707ea1c2a7e94e4d323631305eef38549f7fd47",
+      "task_id": "instance_gravitational__teleport-fb0ab2b9b771377a689fd0d0374777c251e58bbf",
+      "command_excerpt": "cd /app && cat > lib/utils/circular_buffer_verify_test.go <<'EOF'\npackage utils\n\nimport (\n\t\"reflect\"\n\t\"testing\"\n)\n\nfunc TestVerifyCircularBufferInvalidSize(t *testing.T) {\n\tfor _, size := range []int{0, -1, -100} {\n\t\tcb, err := NewCircularBuffer(size)\n\t\tif cb != nil {\n\t\t\tt.Fatalf(\"size %d: expected nil buffer, got %v\", size, cb)\n\t\t}\n\t\tif err == nil {\n\t\t\tt.Fatalf(\"size %d: expected error, got nil\", size)\n\t\t}\n\t}\n}\n\nfunc TestVerifyCircularBufferValidSize(t *testing.T) {\n\tcb, err := NewCircularBuffe"
+    },
+    {
+      "sample_id": "f237c42ba8156864348db3ef68df7e54c933d62118541fa6516391bff3d1311a",
+      "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "command_excerpt": "cd /app && sed -i 's/^from PyQt5.QtCore import QUrl, QVersionNumber, QRect$/from PyQt5.QtCore import QUrl, QVersionNumber, QRect, QPoint/' qutebrowser/utils/utils.py && grep -n \"from PyQt5.QtCore\" qutebrowser/utils/utils.py"
+    },
+    {
+      "sample_id": "6c4257e3b648d3e685bc9a05360423ee756ad24c69368aa3ba712bf926428809",
+      "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+      "command_excerpt": "cd /app && sed -i 's/^_DEFAULT_PERM = 0o0666       # default file permission bits$/_DEFAULT_PERM = 0o0600       # default file permission bits/' lib/ansible/module_utils/common/file.py && grep -n \"_DEFAULT_PERM\" lib/ansible/module_utils/common/file.py"
+    },
+    {
+      "sample_id": "0e91fcc3afac90a176c66b4cfe576e31b3658852bee423d817b0d2b0deb3cafe",
+      "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+      "command_excerpt": "cd /app && sed -i 's/^_DEFAULT_PERM = 0o0666       # default file permission bits$/_DEFAULT_PERM = 0o0600       # default file permission bits/' lib/ansible/module_utils/common/file.py && sed -n '60,63p' lib/ansible/module_utils/common/file.py"
+    }
+  ],
+  "later_checkpoint_spot_checks": [
+    {
+      "sample_id": "d6e9fa033781930c8cc1944658500285824622a880a39c8790314c8c32561936",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-016/instance_qutebrowser__qutebrowse__hXijXJv/agent/checkpoints/step-0006",
+      "step": 6,
+      "api_calls": 6,
+      "messages": 14,
+      "prefix_matches_raw_trace": true,
+      "payload_hashes_ok": true,
+      "manifest_sha256": "ee087feb2db6a6f70ae3c5b6e7902f698a9d136a7a6bcc3ca0578a7f8cfa3257",
+      "next_action_flags": {
+        "write_like": true,
+        "test_like": false,
+        "submit_like": false
+      },
+      "next_action_excerpt": "cd /app && python - <<'PY'\nfrom pathlib import Path\npath = Path('qutebrowser/utils/utils.py')\ntext = path.read_text()\ntext = text.replace(\n    'from PyQt5.QtCore import QUrl, QVersionNumber, QRect\\n',\n    'from PyQt5.QtCore import QUrl, QVersionNumber, QRect, QPoint\\n',\n)\nold = '''def parse_rect(s: str) -> QRect:\n    \"\"\"Parse a rectangle string like 20x20+5+3.\n\n    Negative offsets aren't supported, and neither is leaving off parts of the string.\n    \"\"\"\n    match = _RECT_PATTERN.match(s)\n    if not match:\n        raise ValueError(f\"String {s} does not match WxH+X+Y\")\n\n    w = int(match.group('w'))\n    h = int(match.group('h'))\n    x = int(match.group('x'))\n    y = int(match.group('y'))\n\n    try:\n        rect = QRect(x, y, w, h)\n    except OverflowError as e:\n        raise ValueError(e)\n\n ",
+      "provenance": "post-action periodic checkpoint; next assistant action and its feedback are not in this saved prefix"
+    },
+    {
+      "sample_id": "d6e9fa033781930c8cc1944658500285824622a880a39c8790314c8c32561936",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-016/instance_qutebrowser__qutebrowse__hXijXJv/agent/checkpoints/step-0007",
+      "step": 7,
+      "api_calls": 7,
+      "messages": 16,
+      "prefix_matches_raw_trace": true,
+      "payload_hashes_ok": true,
+      "manifest_sha256": "e95940386d5a83616208ef1f8313834c3aacb0ba5e447e6c17906904c197627a",
+      "next_action_flags": {
+        "write_like": false,
+        "test_like": true,
+        "submit_like": false
+      },
+      "next_action_excerpt": "cd /app && python - <<'PY'\nfrom PyQt5.QtCore import QPoint\nfrom qutebrowser.utils import utils\n\nvalid = {\n    '123,789': QPoint(123, 789),\n    '-123,-789': QPoint(-123, -789),\n    '13,-42': QPoint(13, -42),\n    '2147483647,-2147483648': QPoint(2147483647, -2147483648),\n}\nfor s, expected in valid.items():\n    result = utils.parse_point(s)\n    assert result == expected, (s, result, expected)\n    print(f'{s!r} -> {result}')\n\ninvalid = ['', '123', '1,2,3', 'a,b', '1.5,2', '1,', ',2', '2147483648,0', '0,-2147483649', '9' * 100 + ',0']\nfor s in invalid:\n    try:\n        utils.parse_point(s)\n    except ValueError as e:\n        print(f'{s!r} -> ValueError: {e}')\n    else:\n        raise AssertionError(f'{s!r} did not raise ValueError')\nPY\necho \"--- pytest ---\"\npython -m pytest tests/unit/utils/test",
+      "provenance": "post-action periodic checkpoint; next assistant action and its feedback are not in this saved prefix"
+    }
+  ],
+  "limitations": [
+    "Lexical flags are nonexclusive inspection aids, not semantic stage labels. Temporary reproduction code and matching command text may be flagged.",
+    "any_suffix reports whether a row contains a flag anywhere; it is not an independent-decision count or valid advantage label.",
+    "Two reward-exposed historical spot checks establish artifact existence only, not restore-in-cloud success, candidate alternatives, fresh confirmation data or a new counterfactual experiment.",
+    "No rerun of predictions, full evidence audit, checkpoint restoration, model fitting or paid execution."
+  ],
+  "project_one_read_only_snapshot": {
+    "head": "3f6487590841cc1513d0c73678917f8861ba4875",
+    "status_sha256": "f1fea4025cf610fdab9c477f6be8299e124e1fcbf694cdb8a91792cd46acb9a8",
+    "files": {
+      "README.md": "9e413368fe1fa0d6167b2c8c91aa651a8729d057ec04c02f85dd245ab6839267",
+      "docs/formal-three-strategy-results.md": "cedc258e0eff1d3543e7a458f7911a1480eab90b4a7c7f795afb03acac1ae2d8",
+      "configs/agentic-rl-three-strategy-v1.json": "3c51fe1b45c53e1c73e2dfcf1f8e13e725b703dce27b35e26da7a902e72a8c85",
+      "evidence/posthoc-prefix-estimator-v1/REPORT.md": "519d6118ab426c0d47cc88641059f6480e4274d070a275da2ffe9768bdf61e86",
+      "evidence/estimator-controller-validation-v1/REPORT.md": "7c99081937084e88c247e2ec374f8570a5740453b0ed557b0eea78aa355ad403",
+      "src/adaptive_rollout/features.py": "f274ccd0cdc6c3ed5e313f0c27237752a4c5a77b48b7789a2a61838bdf0e6619",
+      "src/adaptive_rollout/estimator.py": "0a269035a756e69c9e22d7f0910e140df84da61cf9d3319cb19737be805779e7",
+      "src/adaptive_rollout/budget_estimator.py": "d2ba7eacacbfd78ae3d2d5996cee27c673774e5bfca70bfc514191d66c1c1fc9",
+      "src/adaptive_rollout/controller.py": "4ae02176109ada9953f0b7916a1c6a85b924072067aba9ccadab26811d5bb0c5",
+      "src/adaptive_rollout/controller_runtime.py": "5594d053e322609ed946c8768e6f30ac6ffdc1b58c0c15f4c4bd944cec1b559f",
+      "src/adaptive_rollout/checkpoint_agent.py": "98aa7e613c1540cb4eb0344264644cf563a9cfa64534122470a4263f21eeb4ff"
+    },
+    "note": "Current local working tree, including pre-existing user edits; not an inferred formal-experiment source revision."
+  }
+}

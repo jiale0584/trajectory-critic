@@ -1,0 +1,16 @@
+{
+  "instance_id": "gpu-instance-f7cfb46e",
+  "state": "Stopped",
+  "start_epoch": 1793095450,
+  "usage_seconds": 51170,
+  "card_text": "host\n容器\n关机\nAI 助手\nID: gpu-instance-f7cfb46e\n|\n密码:\n*****\n启动无卡模式启动更多操作\n规格详情\nRTX40系 * 1\n华北一C\n使用率查询\n镜像\ncuda132_torch2130_py312\nCPU\n14 核0.08%\n内存\n64 GB0.86%\n系统盘\n50 GB70.18%\n定时关机时间\n设置定时关机\n收费项\n实例：0/小时 按量\n|\n系统盘：0 元\n创建时间: 2026-10-26 07:46",
+  "observed_utc": "2026-10-27T10:30:38.317Z",
+  "stop_requested_utc": "2026-10-27T10:30:27.075Z",
+  "remote_archive_confirmed_before_stop": true,
+  "archive_sha256": "b69ba46ae304de56cbb474be98dbe31cb597fb90fd76759ff863be73267c47fa",
+  "waited_for_bulk_mac_download": true,
+  "mac_raw_archive_verified_before_stop": true,
+  "instance_deleted": false,
+  "system_disk_destroyed": false,
+  "cpu_only_export_session": false
+}

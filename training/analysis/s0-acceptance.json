@@ -1,0 +1,538 @@
+{
+  "schema": "tc-s0-acceptance-v1",
+  "s0_mock_contract_passed": true,
+  "ready_for_16_live_continuations": false,
+  "tests_run": 17,
+  "test_failures": 0,
+  "test_errors": 0,
+  "tests_skipped": 0,
+  "plan_sha256": "33acd5184388ccf6183679c9c015f74680c214acae1f061d937a36235e829699",
+  "implementation_sha256": {
+    "__init__.py": "df5863566e16d2e916ee8167b9135ac102852ef304a72b68f4dd92697ea33a60",
+    "acceptance.py": "57f5af7126aa59843bba78129148c1ddbb0cb44abe3ee3e6e379fbbc4867e421",
+    "contract.py": "aa95a43817e143a58bac992a140dd5090f8843d9f2f569183a7b5c5e86a03339",
+    "development.py": "fd55966444536246b4b72b6967878a69333209c46e0e637622ddd98b6706b25e",
+    "representation.py": "8cd7ff66b2afd6b3587a279015a117eddd8f1826b5fd9c47413520ff2171560e",
+    "tests.py": "3cd0c42842b1d7c48e3a2b31e08a1905efa7bbc5e789ead8bb801b1f07bec06b"
+  },
+  "tokenization_contract": {
+    "state_capacity": 6144,
+    "action_capacity": 2048,
+    "pad_id": 151643,
+    "tokenizer_sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+    "model_loaded": false,
+    "state_only_action_region": "all padding with attention mask zero; independent of candidate"
+  },
+  "development_states": 8,
+  "development_tasks": 4,
+  "development_parents": 8,
+  "stage_counts": {
+    "information": 4,
+    "verification": 4
+  },
+  "candidate_count": 16,
+  "historical_mock_action_attempts": 32,
+  "paid_model_calls": 0,
+  "gpu_runs": 0,
+  "cloud_sandboxes": 0,
+  "new_real_rewards": 0,
+  "project_one_unchanged": true,
+  "paid_execution_modules_absent": true,
+  "project_one_snapshot": {
+    "head": "3f6487590841cc1513d0c73678917f8861ba4875",
+    "status_sha256": "f1fea4025cf610fdab9c477f6be8299e124e1fcbf694cdb8a91792cd46acb9a8",
+    "files": {
+      "README.md": "9e413368fe1fa0d6167b2c8c91aa651a8729d057ec04c02f85dd245ab6839267",
+      "docs/formal-three-strategy-results.md": "cedc258e0eff1d3543e7a458f7911a1480eab90b4a7c7f795afb03acac1ae2d8",
+      "configs/agentic-rl-three-strategy-v1.json": "3c51fe1b45c53e1c73e2dfcf1f8e13e725b703dce27b35e26da7a902e72a8c85",
+      "evidence/posthoc-prefix-estimator-v1/REPORT.md": "519d6118ab426c0d47cc88641059f6480e4274d070a275da2ffe9768bdf61e86",
+      "evidence/estimator-controller-validation-v1/REPORT.md": "7c99081937084e88c247e2ec374f8570a5740453b0ed557b0eea78aa355ad403",
+      "src/adaptive_rollout/features.py": "f274ccd0cdc6c3ed5e313f0c27237752a4c5a77b48b7789a2a61838bdf0e6619",
+      "src/adaptive_rollout/estimator.py": "0a269035a756e69c9e22d7f0910e140df84da61cf9d3319cb19737be805779e7",
+      "src/adaptive_rollout/budget_estimator.py": "d2ba7eacacbfd78ae3d2d5996cee27c673774e5bfca70bfc514191d66c1c1fc9",
+      "src/adaptive_rollout/controller.py": "4ae02176109ada9953f0b7916a1c6a85b924072067aba9ccadab26811d5bb0c5",
+      "src/adaptive_rollout/controller_runtime.py": "5594d053e322609ed946c8768e6f30ac6ffdc1b58c0c15f4c4bd944cec1b559f",
+      "src/adaptive_rollout/checkpoint_agent.py": "98aa7e613c1540cb4eb0344264644cf563a9cfa64534122470a4263f21eeb4ff"
+    },
+    "note": "Current local working tree, including pre-existing user edits; not an inferred formal-experiment source revision."
+  },
+  "additional_read_only_source_hashes": {
+    "src/adaptive_rollout/checkpoint.py": "9b86365ab7246a484d1449b625cfad04a76b53d11a840acccd47fd099a9f821f",
+    "src/adaptive_rollout/restore.py": "08920d9d69c04030f463a0c95c0b71791fe7679653b47d5a3eeebab8e2b99cc5"
+  },
+  "historical_representation_and_mock_records": [
+    {
+      "state_id": "S0-01",
+      "stage": "information",
+      "candidate": "A",
+      "executable_hash": "4e306993fa8cc1b2a5532e40cf360700cd540156b03a036389d4bd5d8c452cd2",
+      "state_token_hash": "2ce486b1e1bbe807e70a40bda05dcda0f203e1121cd447376c5f8e3d2573d55b",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 6878,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-01",
+      "stage": "information",
+      "candidate": "B",
+      "executable_hash": "fe77cf50d4bdc50cf889f8fced23f991de38347163729897839c7fb976c48dde",
+      "state_token_hash": "2ce486b1e1bbe807e70a40bda05dcda0f203e1121cd447376c5f8e3d2573d55b",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 6878,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-02",
+      "stage": "verification",
+      "candidate": "A",
+      "executable_hash": "b22caabb6e33ae282e1ae095771ebbf98dc99f622f32a5377cd4babcfdea9a68",
+      "state_token_hash": "992aa4d77b4238214cd3d367838663d5adc89e3ccaf21afbf05f5d3ab8e97e49",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 21797,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-02",
+      "stage": "verification",
+      "candidate": "B",
+      "executable_hash": "257eede792dcea3d555b188a1b511acf89710ad2fb42075f280618ae5836937b",
+      "state_token_hash": "992aa4d77b4238214cd3d367838663d5adc89e3ccaf21afbf05f5d3ab8e97e49",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 21797,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-03",
+      "stage": "information",
+      "candidate": "A",
+      "executable_hash": "8b3612891030865978f7bf821f453a18eb477554338d7b3108d570850619bf04",
+      "state_token_hash": "804e9fe4f2c4c36225beedb0a77c38921f237f98b4fa4c8fa5a841ea27f87fba",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 10041,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-03",
+      "stage": "information",
+      "candidate": "B",
+      "executable_hash": "f7a16387cd73de3e5e85fc390e8e1a93d5034e7aa83b3561a110df42b034e75e",
+      "state_token_hash": "804e9fe4f2c4c36225beedb0a77c38921f237f98b4fa4c8fa5a841ea27f87fba",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 10041,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-04",
+      "stage": "verification",
+      "candidate": "A",
+      "executable_hash": "a320ec237c87c871ff6de5029d2f3a84ea44ece24a8df60c52a42a96bc6947e6",
+      "state_token_hash": "bad45df977ebb420317346135b4aaadcadcd462ef67479a92816eccaf3d6a8f6",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 36433,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-04",
+      "stage": "verification",
+      "candidate": "B",
+      "executable_hash": "ace3248c6644787d1cbc1e6e58a56fad946aeae810ded90c5be395b4f752023e",
+      "state_token_hash": "bad45df977ebb420317346135b4aaadcadcd462ef67479a92816eccaf3d6a8f6",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 36433,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-05",
+      "stage": "information",
+      "candidate": "A",
+      "executable_hash": "41748cf056aac96ee875240699e59bd3f546fefd8512734cdd4abb62faa753f9",
+      "state_token_hash": "79db8316cef2a9f870630b7b39e5e9b16926d0250b69efcd43fe6a567da44bb9",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 8882,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-05",
+      "stage": "information",
+      "candidate": "B",
+      "executable_hash": "18662e93f33cbc035e7b7ad44e484e49f8507b17db7cc1a59d97852931d9a48d",
+      "state_token_hash": "79db8316cef2a9f870630b7b39e5e9b16926d0250b69efcd43fe6a567da44bb9",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 8882,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-06",
+      "stage": "verification",
+      "candidate": "A",
+      "executable_hash": "9afdf694f813bb317e108e9800645009bf30f8f8e55106c2550e42b627b1d0bc",
+      "state_token_hash": "de411c8f184dad2bc27aaea5ec17ee2df37986f11b44cf34b4d6447d2ac51a5d",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 41078,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-06",
+      "stage": "verification",
+      "candidate": "B",
+      "executable_hash": "f647c0b527afe286f2045f1cb31841ca7ac8ffdec51e9667e076685216a00bbe",
+      "state_token_hash": "de411c8f184dad2bc27aaea5ec17ee2df37986f11b44cf34b4d6447d2ac51a5d",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 41078,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-07",
+      "stage": "information",
+      "candidate": "A",
+      "executable_hash": "84e85fb11c40887d5aaf107c932fb52829a1c908d9c6a80efae2c1e3714cfafd",
+      "state_token_hash": "cc8f94ddf555e2c1d7e1ab951ddaa003526e8b84de08a889b2ca27f3c9c68515",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 6821,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-07",
+      "stage": "information",
+      "candidate": "B",
+      "executable_hash": "5c146a85d6a9c8eb933bf41b36803f14e2be3938f4ba862228a1765d4838e9ae",
+      "state_token_hash": "cc8f94ddf555e2c1d7e1ab951ddaa003526e8b84de08a889b2ca27f3c9c68515",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 6821,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-08",
+      "stage": "verification",
+      "candidate": "A",
+      "executable_hash": "7f437075cf1f12d28d69b956ceea0e382a2ffcc0bd9ecbeb1c1f8a3d7078fba3",
+      "state_token_hash": "187c3c37702d2b8f5541254686e841165fd880474db77fc49afe6ebf563f8a62",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 11823,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    },
+    {
+      "state_id": "S0-08",
+      "stage": "verification",
+      "candidate": "B",
+      "executable_hash": "7c580d617bf511335d89539581d62ff47fee4f0a9f8f92f56fe2a83d25a73797",
+      "state_token_hash": "187c3c37702d2b8f5541254686e841165fd880474db77fc49afe6ebf563f8a62",
+      "state_mask_hash": "9d1dd4fc988bea04870aaf48298a1968b425ef8cd7d5494882d3bd4c8d9f0038",
+      "state_original_tokens": 11823,
+      "shared_state_equal": true,
+      "mock_repeats": 2,
+      "model_queries": 0,
+      "historical_command_executed": false,
+      "reward": null,
+      "repository_restore_scope": "historical messages/identity only; synthetic empty workspace"
+    }
+  ],
+  "synthetic_example": {
+    "kind": "synthetic mock example, NOT a task rollout",
+    "messages": [
+      {
+        "content": "Synthetic coding task.",
+        "role": "system"
+      },
+      {
+        "content": "Inspect code.txt; no result is known.",
+        "role": "user"
+      },
+      {
+        "role": "assistant",
+        "content": "Execute the frozen candidate action.",
+        "tool_calls": [
+          {
+            "id": "s0-4cfdfffa66e695e4-0",
+            "type": "function",
+            "function": {
+              "name": "bash",
+              "arguments": "{\"command\":\"first\"}"
+            }
+          },
+          {
+            "id": "s0-4cfdfffa66e695e4-1",
+            "type": "function",
+            "function": {
+              "name": "bash",
+              "arguments": "{\"command\":\"second\"}"
+            }
+          }
+        ],
+        "extra": {
+          "actions": [
+            {
+              "command": "first",
+              "tool_call_id": "s0-4cfdfffa66e695e4-0"
+            },
+            {
+              "command": "second",
+              "tool_call_id": "s0-4cfdfffa66e695e4-1"
+            }
+          ]
+        }
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "s0-4cfdfffa66e695e4-0",
+        "content": "{\"output\":\"MOCK ONLY: command recorded, not executed.\",\"returncode\":0,\"status\":\"ok\"}",
+        "extra": {
+          "s0_mock_feedback": true
+        }
+      },
+      {
+        "role": "tool",
+        "tool_call_id": "s0-4cfdfffa66e695e4-1",
+        "content": "{\"output\":\"MOCK ONLY: command recorded, not executed.\",\"returncode\":0,\"status\":\"ok\"}",
+        "extra": {
+          "s0_mock_feedback": true
+        }
+      }
+    ],
+    "ledger": {
+      "initial": {
+        "model_calls": 2,
+        "tool_calls": 2,
+        "wall_seconds": 5.0,
+        "tool_timeout": 1.0,
+        "action_decisions": 1
+      },
+      "model_calls": 0,
+      "model_input_tokens": 0,
+      "model_output_tokens": 0,
+      "model_usd": "0",
+      "action_decisions": 1,
+      "tool_attempts": 2,
+      "wall_seconds": 0.0006926669739186764,
+      "simulation_only": true,
+      "remaining_model_calls": 2,
+      "remaining_tool_calls": 0,
+      "remaining_action_decisions": 0,
+      "remaining_wall_seconds": 4.999307333026081
+    },
+    "reward": null,
+    "status": "completed_mock_action",
+    "events": [
+      {
+        "event": "attempt_started",
+        "ledger": {
+          "action_decisions": 0,
+          "initial": {
+            "action_decisions": 1,
+            "model_calls": 2,
+            "tool_calls": 2,
+            "tool_timeout": 1.0,
+            "wall_seconds": 5.0
+          },
+          "model_calls": 0,
+          "model_input_tokens": 0,
+          "model_output_tokens": 0,
+          "model_usd": "0",
+          "simulation_only": true,
+          "tool_attempts": 0,
+          "wall_seconds": 0.0
+        },
+        "prefix_hash": "212086ba2d684e6af50bc082dd5d29eadac52c2085283e1fe790ada221c3501c"
+      },
+      {
+        "event": "action_validated",
+        "executable": [
+          {
+            "arguments": {
+              "command": "first"
+            },
+            "name": "bash"
+          },
+          {
+            "arguments": {
+              "command": "second"
+            },
+            "name": "bash"
+          }
+        ],
+        "executable_hash": "4cfdfffa66e695e4c7e6003ee2892287f88a12f5b604bb76ebf1f10ff7a8ee16",
+        "treatment_hash": "39870e9c6b0905c0b4bc263a64084fa7654c14ad0c67ccf0b04f3f5cb5d57168"
+      },
+      {
+        "arguments": {
+          "command": "first",
+          "tool_call_id": "s0-4cfdfffa66e695e4-0"
+        },
+        "event": "tool_attempt_started",
+        "index": 0,
+        "ledger": {
+          "action_decisions": 1,
+          "initial": {
+            "action_decisions": 1,
+            "model_calls": 2,
+            "tool_calls": 2,
+            "tool_timeout": 1.0,
+            "wall_seconds": 5.0
+          },
+          "model_calls": 0,
+          "model_input_tokens": 0,
+          "model_output_tokens": 0,
+          "model_usd": "0",
+          "simulation_only": true,
+          "tool_attempts": 1,
+          "wall_seconds": 0.0
+        }
+      },
+      {
+        "event": "tool_attempt_finished",
+        "feedback": {
+          "output": "MOCK ONLY: command recorded, not executed.",
+          "returncode": 0,
+          "status": "ok"
+        },
+        "index": 0
+      },
+      {
+        "arguments": {
+          "command": "second",
+          "tool_call_id": "s0-4cfdfffa66e695e4-1"
+        },
+        "event": "tool_attempt_started",
+        "index": 1,
+        "ledger": {
+          "action_decisions": 1,
+          "initial": {
+            "action_decisions": 1,
+            "model_calls": 2,
+            "tool_calls": 2,
+            "tool_timeout": 1.0,
+            "wall_seconds": 5.0
+          },
+          "model_calls": 0,
+          "model_input_tokens": 0,
+          "model_output_tokens": 0,
+          "model_usd": "0",
+          "simulation_only": true,
+          "tool_attempts": 2,
+          "wall_seconds": 0.0
+        }
+      },
+      {
+        "event": "tool_attempt_finished",
+        "feedback": {
+          "output": "MOCK ONLY: command recorded, not executed.",
+          "returncode": 0,
+          "status": "ok"
+        },
+        "index": 1
+      },
+      {
+        "event": "attempt_finished",
+        "ledger": {
+          "action_decisions": 1,
+          "initial": {
+            "action_decisions": 1,
+            "model_calls": 2,
+            "tool_calls": 2,
+            "tool_timeout": 1.0,
+            "wall_seconds": 5.0
+          },
+          "model_calls": 0,
+          "model_input_tokens": 0,
+          "model_output_tokens": 0,
+          "model_usd": "0",
+          "remaining_action_decisions": 0,
+          "remaining_model_calls": 2,
+          "remaining_tool_calls": 0,
+          "remaining_wall_seconds": 4.999307333026081,
+          "simulation_only": true,
+          "tool_attempts": 2,
+          "wall_seconds": 0.0006926669739186764
+        },
+        "status": "completed_mock_action"
+      }
+    ]
+  },
+  "supported_scope": [
+    "Real ARE repository restore on a synthetic local Git fixture, including staged/unstaged/untracked state.",
+    "Historical checkpoint payload/context admission and mock-only frozen action injection, NOT restoration of the four original task repositories.",
+    "Fixed state token block; ordered tools; durable at-most-once attempt; no model query; explicit failure and budget records."
+  ],
+  "live_gaps": [
+    "No historical task-image/base repository restoration or real tool execution acceptance.",
+    "No production mini-swe-agent observation formatter and suffix/resume bridge; mock JSON feedback is not claimed template-identical.",
+    "No immutable behavior weights/runtime-environment pin or live request-level token/cost reservation and settlement.",
+    "Mock timeout contract plus overrun detection is not a real process-tree timeout/cancellation implementation.",
+    "No pristine regrade, true terminal reward or 16-run frozen live execution protocol."
+  ]
+}

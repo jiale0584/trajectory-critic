@@ -1,0 +1,127 @@
+{
+  "status": "completed",
+  "arm": "C",
+  "task_id": "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+  "repository": "navidrome__navidrome",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t07-c",
+    "harbor_job": "tc-failure-recovery-v2-001-t07-c",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_navidrome__navidrome-39__XvTdd5X",
+    "first_resumed_api_call": 3,
+    "final_api_calls": 22,
+    "incremental_calls": 20,
+    "final_cost": 0.012825761999999997,
+    "incremental_cost": 0.012642785999999998,
+    "first_effective_modification": {
+      "absolute_api_call": 20,
+      "suffix_api_call": 18,
+      "git_status": [
+        "M db/db.go"
+      ]
+    },
+    "rollout_reward": 1.0,
+    "regrade_reward": 1.0,
+    "resolved": true,
+    "patch_sha256": "a4929fb414943cc9548d07c6ce365a12fdd777d35bb66d319f6ad2c829305d95",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 7116,
+      "sha256": "a4929fb414943cc9548d07c6ce365a12fdd777d35bb66d319f6ad2c829305d95",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 0.23449973099999966,
+    "timing": {
+      "rollout_wall_seconds": 109.78681104187854,
+      "restore_seconds": 0.23449973099999966,
+      "agent_seconds": 66.696814191,
+      "model_seconds": 62.12098525900002,
+      "tool_seconds": 3.9331566479999918,
+      "patch_export_seconds": 0.08783974987454712,
+      "sandbox_and_harbor_overhead_seconds": 42.76765737000399,
+      "regrade_wall_seconds": 31.334534916095436,
+      "checkpoint_seconds": 0.5757145959999885,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 109.78618254209869,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 108.165176,
+            "sandbox_create_ready_seconds": 1.806567,
+            "agent_setup_seconds": 0.878858,
+            "agent_execution_seconds": 75.593509,
+            "verifier_seconds": 23.262807,
+            "harbor_unattributed_seconds": 6.623435000000001,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 31.3330070420634,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 29.702722,
+            "sandbox_create_ready_seconds": 3.081112,
+            "agent_setup_seconds": 0.000114,
+            "agent_execution_seconds": 0.98711,
+            "verifier_seconds": 25.375197,
+            "harbor_unattributed_seconds": 0.2591890000000028,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t07-c/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t07-c/instance_navidrome__navidrome-39__XvTdd5X/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t07-c-regrade",
+  "prefix_matches": true,
+  "tool_calls": 20,
+  "appended_cost": {
+    "model_usd": 0.012642785999999998,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.00917288748726831,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108840.5823302,
+  "finished_at_epoch": 1793108981.711044,
+  "new_process_events": [
+    {
+      "message": 34,
+      "kind": "edit_command"
+    },
+    {
+      "message": 36,
+      "kind": "edit_command"
+    },
+    {
+      "message": 38,
+      "kind": "edit_command"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "epoch": 1793254310.609337,
+  "task": "pytest-dev__pytest-6202",
+  "archive_sha256": "9a7c9fabf821e9f4a5bbb6beb47cb191c49f19ccbc81eb5f636f7cf859ec283b",
+  "wheels": {
+    "packaging-23.1-py3-none-any.whl": "994793af429502c4ea2ebf6bf664629d07c1a9fe974af92966e4b8d2df7edc61",
+    "setuptools-75.1.0-py3-none-any.whl": "35ab7fd3bcd95e6b7fd704e4a1539513edad446c097797f2985e0e4b960772f2",
+    "setuptools_scm-8.1.0-py3-none-any.whl": "897a3226a6fd4a6eb2f068745e49733261a21f70b1bb28fce0339feb978d9af3",
+    "tomli-2.2.1-py3-none-any.whl": "cb55c73c5f4408779d0cf3eef9f762b9c9f147a77de7b258bef0a5628adc85cc",
+    "typing_extensions-4.12.2-py3-none-any.whl": "04e5ca0351e0f3f85c6853954072df659d0d13fac324d0072316b67d7794700d",
+    "wheel-0.44.0-py3-none-any.whl": "2376a90c98cc337d18623527a97c31797bd02bad0033d41547043a1cbfbe448f"
+  },
+  "image_existing_versions": {
+    "setuptools": "75.1.0",
+    "wheel": "0.44.0",
+    "packaging": "23.1"
+  },
+  "reason": "PEP517 isolated build was waiting for external PyPI in a no-network sandbox",
+  "official_pip_install_command_changed": false,
+  "initial_actor_rollouts": 0
+}

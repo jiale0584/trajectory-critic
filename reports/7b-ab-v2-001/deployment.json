@@ -1,0 +1,11 @@
+{
+  "instance_id": "gpu-instance-f7cfb46e",
+  "source_commit": "93de390320fe88edf91d6ebbf85124c881433508",
+  "started_epoch": 1792972670.0596159,
+  "compute_cny_hour": 2.15,
+  "boot_disk_quoted_cny_hour": 0,
+  "disk_gb": 50,
+  "persistent_process": true,
+  "runtime_identity_matches_prior": true,
+  "protocol_changed": false
+}

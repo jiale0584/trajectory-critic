@@ -1,0 +1,1 @@
+{"epoch": 1793211489.2192729, "caffeinate_pid": 88220, "session_pid": 80241, "prevents_idle_sleep_for_session": true, "local_stop_only_guard_deadline": 1793237966, "platform_scheduler_configured": false, "scheduler_attempts": [{"RetCode": 230, "reason": "ProjectID unavailable when omitted"}, {"RetCode": 230, "reason": "StopTime unavailable with explicit default project"}]}

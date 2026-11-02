@@ -1,0 +1,11 @@
+{
+  "epoch": 1793255230.850646,
+  "gpu_cny_hour": 3.8,
+  "actor_and_verifier_ttl_reserve_cny": 21.6,
+  "preparation_reserve_cny": 7.2,
+  "registry_and_other_reserve_cny": 15,
+  "prior_accounted_plus_reserves_cny": 112.64162830754121,
+  "cumulative_reserved_cny": 179.2416283075412,
+  "limit_cny": 200,
+  "gpu_hours_cap": 6
+}

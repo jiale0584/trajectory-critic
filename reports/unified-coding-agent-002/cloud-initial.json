@@ -1,0 +1,20 @@
+{
+  "observed_epoch": 1793181665.446134,
+  "instance_id": "gpu-instance-f7cfb46e",
+  "autostart": {"launchd_loaded": false, "process_running": false},
+  "start_requests": 0,
+  "before": {
+    "UHostId": "gpu-instance-f7cfb46e",
+    "Name": "host",
+    "State": "Running",
+    "Region": "cn-bj2",
+    "Zone": "cn-bj2-03",
+    "CPU": 14,
+    "Memory": 65536,
+    "GPU": 1,
+    "GpuType": "4090",
+    "StartTime": 1793181309,
+    "UsageSeconds": 65725
+  },
+  "start_skipped_state": "Running"
+}

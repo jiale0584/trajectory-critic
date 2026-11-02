@@ -1,0 +1,1 @@
+{"epoch": 1793211148.224551, "RetCode": 0, "reason": "read-only boot SSH transport closed before any formal rollout; private HTTP readiness and finite read-only retry corrected", "automatic_additional_gpu_restarts_allowed": false}

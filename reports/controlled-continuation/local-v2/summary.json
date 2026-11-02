@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "synthetic": true,
+  "real_model_api_calls": 0,
+  "paid_resources_used": false,
+  "restored_branches": 4,
+  "forced_actions_executed": 4,
+  "independent_valid_grades": 4,
+  "distinct_initial_repository_states": 1,
+  "distinct_prefixes": 1,
+  "state_isolation": true,
+  "duplicate_injection_refused": true,
+  "source_checkpoint_manifest_sha256": "f0cdf6a72d3651817f556f33fb095043bc64c3d6b67025f282901672e7f77aec",
+  "statistics": {
+    "schema": "tc-controlled-verified-v1",
+    "results": 4,
+    "groups": [
+      {
+        "state_id": "fixture",
+        "critic_split": "acceptance_only",
+        "actions": {
+          "A": {
+            "attempts": 2,
+            "valid_returns": [
+              1,
+              1
+            ],
+            "n_valid": 2,
+            "Q_mean": 1,
+            "sample_variance": 0
+          },
+          "B": {
+            "attempts": 2,
+            "valid_returns": [
+              0,
+              0
+            ],
+            "n_valid": 2,
+            "Q_mean": 0,
+            "sample_variance": 0
+          }
+        },
+        "observed_B_minus_A": -1,
+        "stable_causal_effect_claimed": false
+      }
+    ],
+    "critic_training_executed": false
+  },
+  "labels_are_not_real_model_action_values": true
+}

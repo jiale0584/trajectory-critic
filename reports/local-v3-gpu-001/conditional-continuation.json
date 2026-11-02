@@ -1,0 +1,12 @@
+{
+  "observed_utc": "2026-10-26T14:40:57.588751+00:00",
+  "frozen_ready_for_paired_short": false,
+  "signal_checks": {
+    "complete_roster": true,
+    "mixed_independent_families": false,
+    "semantic_failure_observed": true,
+    "natural_successful_read_edit_test_finish": true
+  },
+  "explicit_user_authorization": true,
+  "policy": "run paired immediately iff frozen calibration permits; no task/seed/reward changes"
+}

@@ -1,0 +1,15 @@
+{
+  "observed_epoch": 1793161799.890568,
+  "UHostId": "gpu-instance-f7cfb46e",
+  "Name": "host",
+  "State": "Running",
+  "Region": "cn-bj2",
+  "Zone": "cn-bj2-03",
+  "CPU": 14,
+  "Memory": 65536,
+  "GPU": 1,
+  "GpuType": "4090",
+  "StartTime": 1793156615,
+  "StopTime": null,
+  "UsageSeconds": 65265
+}

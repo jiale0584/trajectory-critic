@@ -1,0 +1,102 @@
+{
+  "epoch": 1793210225.061256,
+  "instances": [
+    {
+      "UHostId": "gpu-instance-38e4d58d",
+      "State": "Running",
+      "Region": "cn-sh2",
+      "Zone": "cn-sh2-03",
+      "CPU": 20,
+      "Memory": 92160,
+      "GPU": 1,
+      "GpuType": "4090_48G",
+      "GPUTypeDesc": "48G RTX40\u7cfb",
+      "GraphicsMemory": {
+        "Value": 48,
+        "Rate": 3
+      },
+      "DiskSet": [
+        {
+          "DiskId": "gpu-volume-70aae523",
+          "DiskType": "CVolume",
+          "Type": "Boot",
+          "Size": 50,
+          "IsBoot": "True",
+          "Drive": ""
+        }
+      ],
+      "StartTime": 1793209169,
+      "StopTime": null,
+      "UsageSeconds": 3040,
+      "WithoutGpuSpec": null
+    },
+    {
+      "UHostId": "gpu-instance-f7cfb46e",
+      "State": "Running",
+      "Region": "cn-bj2",
+      "Zone": "cn-bj2-03",
+      "CPU": 2,
+      "Memory": 4096,
+      "GPU": 0,
+      "GpuType": "4090",
+      "GPUTypeDesc": "RTX40\u7cfb",
+      "GraphicsMemory": null,
+      "DiskSet": [
+        {
+          "DiskId": "gpu-volume-7540a407",
+          "DiskType": "CVolume",
+          "Type": "Boot",
+          "Size": 50,
+          "IsBoot": "True",
+          "Drive": ""
+        }
+      ],
+      "StartTime": 1793209092,
+      "StopTime": null,
+      "UsageSeconds": 77416,
+      "WithoutGpuSpec": {
+        "Spec": "A",
+        "Cpu": 2,
+        "Memory": 4096,
+        "Gpu": 0
+      }
+    }
+  ],
+  "target_quote": {
+    "Action": "GetCompShareInstanceUserPriceResponse",
+    "RetCode": 0,
+    "request_uuid": "d5a3053e-4aa1-4d53-b385-42d3898e2ac2",
+    "PriceDetails": [
+      {
+        "ChargeType": "Postpay",
+        "Instance": 3.8,
+        "Disks": 0,
+        "SystemDisks": 0
+      }
+    ],
+    "OriginalPriceDetails": [
+      {
+        "ChargeType": "Postpay",
+        "Instance": 3.8,
+        "Disks": 0,
+        "SystemDisks": 0
+      }
+    ],
+    "ListPriceDetails": [
+      {
+        "ChargeType": "Postpay",
+        "Instance": 3.8,
+        "Disks": 0,
+        "SystemDisks": 0
+      }
+    ]
+  },
+  "target_gpu_hourly_cny": 3.8,
+  "old_cpu_hourly_cny": 0.15,
+  "preexisting_docker_images_at_daemon_start": 0,
+  "autostart_loaded": false,
+  "autostart_running": false,
+  "target_start_epoch": 1793209166.4029481,
+  "old_cpu_start_epoch": 1793209092,
+  "account_balance_observed_cny": 65.11
+}

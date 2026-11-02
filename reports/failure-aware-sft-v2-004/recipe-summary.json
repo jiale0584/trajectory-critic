@@ -1,0 +1,244 @@
+{
+  "frozen_evaluation_sha256": "d33879e97d593c60a9da8adad1aa45a5a609b65bf4a8860cce7b6c98292ed530",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "protocol": "mandatory native sole-bash prefix; command unchanged; complete JSON remainder labels only",
+  "window_policy": "all fixed task messages, most recent complete Actor/tool groups; observation diagnostic excerpts; no target truncation",
+  "recovery": {
+    "examples": 220,
+    "tasks": 5,
+    "loss_tokens": 32123,
+    "input_tokens": 1448964,
+    "categories": {
+      "investigation": {
+        "actions": 158,
+        "actor_turns": 111,
+        "loss_tokens": 8454,
+        "loss_share": 0.26317591756685244
+      },
+      "post_edit_validation": {
+        "actions": 28,
+        "actor_turns": 27,
+        "loss_tokens": 2635,
+        "loss_share": 0.082028453133269
+      },
+      "pre_edit_validation": {
+        "actions": 4,
+        "actor_turns": 4,
+        "loss_tokens": 140,
+        "loss_share": 0.004358247984310307
+      },
+      "repo_edit": {
+        "actions": 15,
+        "actor_turns": 15,
+        "loss_tokens": 13098,
+        "loss_share": 0.4077452292749743
+      },
+      "repo_test_edit": {
+        "actions": 1,
+        "actor_turns": 1,
+        "loss_tokens": 818,
+        "loss_share": 0.025464620365470224
+      },
+      "submit": {
+        "actions": 1,
+        "actor_turns": 1,
+        "loss_tokens": 13,
+        "loss_share": 0.0004046944556859571
+      },
+      "verification_script": {
+        "actions": 13,
+        "actor_turns": 13,
+        "loss_tokens": 6965,
+        "loss_share": 0.2168228372194378
+      }
+    }
+  },
+  "restored_production_turns": 13,
+  "old_selected_production_turns": 2,
+  "all_production_turns": 15,
+  "sources": {
+    "budget_success_restart": {
+      "examples": 48,
+      "tasks": 2,
+      "loss_tokens": 7860,
+      "input_tokens": 282744,
+      "categories": {
+        "investigation": {
+          "actions": 33,
+          "actor_turns": 26,
+          "loss_tokens": 1827,
+          "loss_share": 0.23244274809160306
+        },
+        "post_edit_validation": {
+          "actions": 4,
+          "actor_turns": 4,
+          "loss_tokens": 207,
+          "loss_share": 0.02633587786259542
+        },
+        "pre_edit_validation": {
+          "actions": 4,
+          "actor_turns": 2,
+          "loss_tokens": 210,
+          "loss_share": 0.026717557251908396
+        },
+        "repo_edit": {
+          "actions": 2,
+          "actor_turns": 2,
+          "loss_tokens": 2847,
+          "loss_share": 0.36221374045801524
+        },
+        "verification_script": {
+          "actions": 5,
+          "actor_turns": 5,
+          "loss_tokens": 2769,
+          "loss_share": 0.3522900763358779
+        }
+      }
+    },
+    "natural_submitted": {
+      "examples": 35,
+      "tasks": 2,
+      "loss_tokens": 7087,
+      "input_tokens": 229479,
+      "categories": {
+        "investigation": {
+          "actions": 16,
+          "actor_turns": 16,
+          "loss_tokens": 1313,
+          "loss_share": 0.18526880203188936
+        },
+        "post_edit_validation": {
+          "actions": 6,
+          "actor_turns": 6,
+          "loss_tokens": 1061,
+          "loss_share": 0.1497107379709327
+        },
+        "pre_edit_validation": {
+          "actions": 2,
+          "actor_turns": 2,
+          "loss_tokens": 165,
+          "loss_share": 0.023282065754197827
+        },
+        "repo_edit": {
+          "actions": 3,
+          "actor_turns": 3,
+          "loss_tokens": 1180,
+          "loss_share": 0.1665020459997178
+        },
+        "repo_test_edit": {
+          "actions": 1,
+          "actor_turns": 1,
+          "loss_tokens": 815,
+          "loss_share": 0.11499929448285594
+        },
+        "submit": {
+          "actions": 2,
+          "actor_turns": 2,
+          "loss_tokens": 26,
+          "loss_share": 0.0036686891491463243
+        },
+        "verification_script": {
+          "actions": 5,
+          "actor_turns": 5,
+          "loss_tokens": 2527,
+          "loss_share": 0.35656836461126007
+        }
+      }
+    },
+    "recovery_B": {
+      "examples": 93,
+      "tasks": 4,
+      "loss_tokens": 13163,
+      "input_tokens": 595762,
+      "categories": {
+        "investigation": {
+          "actions": 69,
+          "actor_turns": 50,
+          "loss_tokens": 3604,
+          "loss_share": 0.27379776646661097
+        },
+        "post_edit_validation": {
+          "actions": 8,
+          "actor_turns": 8,
+          "loss_tokens": 918,
+          "loss_share": 0.06974094051508015
+        },
+        "pre_edit_validation": {
+          "actions": 1,
+          "actor_turns": 1,
+          "loss_tokens": 37,
+          "loss_share": 0.0028109093671655396
+        },
+        "repo_edit": {
+          "actions": 7,
+          "actor_turns": 7,
+          "loss_tokens": 5159,
+          "loss_share": 0.39193193041100055
+        },
+        "repo_test_edit": {
+          "actions": 1,
+          "actor_turns": 1,
+          "loss_tokens": 818,
+          "loss_share": 0.0621438881713895
+        },
+        "submit": {
+          "actions": 1,
+          "actor_turns": 1,
+          "loss_tokens": 13,
+          "loss_share": 0.0009876168046797841
+        },
+        "verification_script": {
+          "actions": 6,
+          "actor_turns": 6,
+          "loss_tokens": 2614,
+          "loss_share": 0.19858694826407353
+        }
+      }
+    },
+    "recovery_C": {
+      "examples": 127,
+      "tasks": 5,
+      "loss_tokens": 18960,
+      "input_tokens": 853202,
+      "categories": {
+        "investigation": {
+          "actions": 89,
+          "actor_turns": 61,
+          "loss_tokens": 4850,
+          "loss_share": 0.2558016877637131
+        },
+        "post_edit_validation": {
+          "actions": 20,
+          "actor_turns": 19,
+          "loss_tokens": 1717,
+          "loss_share": 0.09055907172995781
+        },
+        "pre_edit_validation": {
+          "actions": 3,
+          "actor_turns": 3,
+          "loss_tokens": 103,
+          "loss_share": 0.005432489451476793
+        },
+        "repo_edit": {
+          "actions": 8,
+          "actor_turns": 8,
+          "loss_tokens": 7939,
+          "loss_share": 0.4187236286919831
+        },
+        "verification_script": {
+          "actions": 7,
+          "actor_turns": 7,
+          "loss_tokens": 4351,
+          "loss_share": 0.2294831223628692
+        }
+      }
+    }
+  },
+  "unique_command_counts_by_source": {
+    "budget_success_restart": 48,
+    "natural_submitted": 34,
+    "recovery_B": 93,
+    "recovery_C": 126
+  },
+  "candidate_sha256": "672e3b472334be5fdc5aebe5d0ade7e351f2a1343f7792e54dbefa81341eaa93"
+}

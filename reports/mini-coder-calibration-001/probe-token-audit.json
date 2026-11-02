@@ -1,0 +1,19 @@
+{
+  "prompt_and_generation_roundtrip_passed": true,
+  "probes": {
+    "protocol-toolcall-probe": {
+      "recorded_generation_count": 3,
+      "generated_tokens": 185,
+      "legal_actions": 0,
+      "feedback_count": 0,
+      "reward": 0.0
+    },
+    "protocol-text-probe": {
+      "recorded_generation_count": 3,
+      "generated_tokens": 181,
+      "legal_actions": 3,
+      "feedback_count": 3,
+      "reward": 0.0
+    }
+  }
+}

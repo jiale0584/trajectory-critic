@@ -1,0 +1,27 @@
+{
+  "epoch": 1793253993.9320772,
+  "service": "official httpbin PyPI package",
+  "version": "0.7.0",
+  "python": "/usr/bin/python3 (CPython 3.10 Linux x86_64)",
+  "archive_sha256": "96640a968dd6ce4dc3020916c93b4b311f9e16833efb1e9941e242a5331c41f3",
+  "wheels": {
+    "Flask-1.1.4-py2.py3-none-any.whl": "c34f04500f2cbbea882b1acb02002ad6fe6b7ffa64a6164577995657f50aed22",
+    "Jinja2-2.11.3-py2.py3-none-any.whl": "03e47ad063331dd6a3f04a43eddca8a966a26ba0c5b7207a9a9e4e08f1b29419",
+    "MarkupSafe-2.0.1-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_12_x86_64.manylinux2010_x86_64.whl": "168cd0a3642de83558a5153c8bd34f175a9a6e7f6dc6384b9655d2697312a646",
+    "Werkzeug-1.0.1-py2.py3-none-any.whl": "2de2a5db0baeae7b2d2664949077c2ac63fbd16d98da0ff71837f7d1dea3fd43",
+    "blinker-1.9.0-py3-none-any.whl": "ba0efaa9080b619ff2f3459d1d500c57bddea4a6b424b60a91141db6fd2f08bc",
+    "brotlipy-0.7.0-cp35-abi3-manylinux2010_x86_64.whl": "b7cf5bb69e767a59acc3da0d199d4b5d0c9fed7bef3ffa3efa80c6f39095686b",
+    "cffi-2.1.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "194cffa889098ced9976c3fc6340305e43f6303657d298da55366907c05c22d6",
+    "click-7.1.2-py2.py3-none-any.whl": "dacca89f4bfadd5de3d7489b7c8a566eee0d3676333fbb50030263894c38c0dc",
+    "decorator-5.3.1-py3-none-any.whl": "f47fe6fdbd2edd623ecfe36875d37aba411624e2670dd395dddae1358689bb3c",
+    "httpbin-0.7.0-py2.py3-none-any.whl": "7a04b5904c80b7aa04dd0a6af6520d68ce17a5db175e66a64b971f8e93d73a26",
+    "itsdangerous-1.1.0-py2.py3-none-any.whl": "b12271b2047cb23eeb98c8b5622e2e5c5e9abd9784a153e9d8ef9cb4dd09d749",
+    "pycparser-3.11-py3-none-any.whl": "51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80",
+    "raven-6.10.0-py2.py3-none-any.whl": "44a13f87670836e153951af9a3c80405d36b43097db869a36e92809673692ce4",
+    "six-1.17.0-py2.py3-none-any.whl": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+  },
+  "task": "psf__requests-1724",
+  "endpoint": "http://127.0.0.1:18080/",
+  "new_model_rollouts_at_freeze": 0,
+  "official_script_and_grader_changed": false
+}

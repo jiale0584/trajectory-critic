@@ -1,0 +1,7 @@
+{
+  "changed_modules_compiled": 10,
+  "harbor_e2b_source_sha256": "44d623f99a9af9318672ea2c7523527e498ffae04defa36c58f478ce5c076e0d",
+  "matches_existing_project1_tool_runtime": true,
+  "checks_scope": "syntax of changed modules and exact reused execution-adapter source only",
+  "remote_scripts_compiled": 2
+}

@@ -1,0 +1,10 @@
+# Match existing training/requirements-gpu.txt; Actor needs no bitsandbytes.
+# Python 3.11/3.12; install torch from cu124 index first on the GPU host.
+torch==2.6.0
+transformers==4.48.3
+peft==0.14.0
+accelerate==1.3.0
+numpy==2.2.6
+safetensors==0.5.3
+huggingface-hub==0.28.1
+tokenizers==0.21.4

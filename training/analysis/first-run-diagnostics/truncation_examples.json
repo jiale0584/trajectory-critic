@@ -1,0 +1,218 @@
+[
+  {
+    "task": "T3",
+    "sample_id": "0cabe61e8ba7eb698d009210c9a9c105817880088b892694e4bc6e3f058ef4ac",
+    "sections": [
+      {
+        "section": "anchor",
+        "original": 1425,
+        "kept_head": 1425,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " content:\\n\\n```bash\\n# View specific lines with numbers\\nnl -ba filename.py | sed -n '10,20p'\\n```\\n\\n### Any other command you want to run\\n\\n```bash\\nanything\\n```\", \"role\": \"user\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "history",
+        "original": 1844,
+        "kept_head": 1844,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": "iddlewares_test.go\\\\n./server/subsonic/wire_injectors.go\\\\n./server/subsonic/api_suite_test.go\\\\n./server/subsonic/api.go\\\\n./server/subsonic/wire_gen.go\\\\n\\\"\\n}\", \"role\": \"tool\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "action",
+        "original": 147,
+        "kept_head": 147,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": "agents/ && echo \\\\\\\"---\\\\\\\" && grep -rn \\\\\\\"lastFMConstructor\\\\\\\\|LastFM\\\\\\\\|lastFMAPIKey\\\\\\\\|apiKey\\\\\\\\|lang\\\\\\\" core/agents/ --include=\\\\\\\"*.go\\\\\\\"\\\"}\", \"name\": \"bash\"}]}]",
+        "tail_start": "",
+        "omitted_start": ""
+      }
+    ]
+  },
+  {
+    "task": "T2",
+    "sample_id": "c2ec7cce031eb1ad426cdf1782b5b038b4d0ccbe418606ce0cec32d9c1091c3f",
+    "sections": [
+      {
+        "section": "anchor",
+        "original": 1726,
+        "kept_head": 1726,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " content:\\n\\n```bash\\n# View specific lines with numbers\\nnl -ba filename.py | sed -n '10,20p'\\n```\\n\\n### Any other command you want to run\\n\\n```bash\\nanything\\n```\", \"role\": \"user\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "history",
+        "original": 1621,
+        "kept_head": 1621,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": "6)\\\\na9334b77 feat(ui): show user\\\\u0027s lastAccess (#3342)\\\\n---\\\\nOn branch main\\\\nnothing to commit, working tree clean\\\\n\\\"\\n}\", \"role\": \"tool\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "action",
+        "original": 82,
+        "kept_head": 82,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " me explore the db directory and conf directory.\", \"role\": \"assistant\", \"tool_calls\": [{\"arguments\": \"{\\\"command\\\": \\\"cd /app && ls -la db/ && echo \\\\\\\"=== db.go ===\\\\\\\" && cat db/db.go\\\"}\", \"name\": \"bash\"}]}]",
+        "tail_start": "",
+        "omitted_start": ""
+      }
+    ]
+  },
+  {
+    "task": "T6",
+    "sample_id": "05f48bc36b2ab061a7b7b8bb9e5592e169dfbb28078aa03282a02af92e0f3992",
+    "sections": [
+      {
+        "section": "anchor",
+        "original": 1421,
+        "kept_head": 1421,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " content:\\n\\n```bash\\n# View specific lines with numbers\\nnl -ba filename.py | sed -n '10,20p'\\n```\\n\\n### Any other command you want to run\\n\\n```bash\\nanything\\n```\", \"role\": \"user\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "history",
+        "original": 1209,
+        "kept_head": 1209,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " changelog\\\\n0aa57e4f7 Merge remote-tracking branch \\\\u0027origin/pr/7935\\\\u0027\\\\ne8a7c6b25 Update changelog\\\\n\\\"\\n}\", \"role\": \"tool\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "action",
+        "original": 146,
+        "kept_head": 146,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " head -50\\\"}\", \"name\": \"bash\"}, {\"arguments\": \"{\\\"command\\\": \\\"cd /app && grep -rln \\\\\\\"ImagePolicy\\\\\\\\|darkmode\\\\\\\" --include=*.py qutebrowser | head -50\\\"}\", \"name\": \"bash\"}]}]",
+        "tail_start": "",
+        "omitted_start": ""
+      }
+    ]
+  },
+  {
+    "task": "T4",
+    "sample_id": "38bc3a5c66e875b075892481fe429722ad1661799dd461d9b059776e0060b4e5",
+    "sections": [
+      {
+        "section": "anchor",
+        "original": 2318,
+        "kept_head": 1528,
+        "kept_tail": 510,
+        "removed": 280,
+        "head_end": ": int\\n\\n- Description: Implements abstract method in QAbstractListModel, returns number of path suggestion rows.\\n\\n- Input: N/A\\n\\n- Output: N/A\\n\\n- Output: None\\n</pr_description>\\n\\nConstraints:\\n\\n* Do not reference, look up",
+        "tail_start": "**CRITICAL REQUIREMENTS:**\\n\\n- Your response SHOULD include reasoning text explaining what you're doing\\n- Your response MUST include AT LEAST ONE bash tool call\\n- Directory or environment variable changes are not persistent. Every action is executed in a new subshell.\\n- However, you",
+        "omitted_start": ", or copy existing solutions, external PRs, or online workarounds. The implementation must be entirely your own independent work.\\n\\n\\nYou can execute bash commands and edit files to implement the necessary changes.\\n\\n## Recommended Workflow\\n\\nThis workflow should be done step-by-step so that you can iterate on your changes and any possible problems.\\n\\n1. Analyze the codebase"
+      },
+      {
+        "section": "history",
+        "original": 6041,
+        "kept_head": 1190,
+        "kept_tail": 4764,
+        "removed": 87,
+        "head_end": "1001  4096 Jun 19 08:09 www\\\\n21b20116f Go back to a normal setup.py\\\\ncbfce386d scripts: Allow skipping 32bit build\\\\n21",
+        "tail_start": "nhistcategory.py\\\\nlistcategory.py\\\\nmiscmodels.py\\\\nurlmodel.py\\\\nutil.py\\\\n\\\"\\n}\", \"role\": \"tool\"}, {\"content\": \"Let me examine the URL model and related completion files.\", \"reasoning_content\": \"Let me examine the relevant",
+        "omitted_start": "ee2fe88 Run setup-cfg-fmt\\\\n90323d1d9 Switch to declarative setup.py metadata\\\\n30ef25b72 Update docs\\\\n\\\"\\n}\", \"role\": \"tool\"}, {\"content\": \"{\\n  \\\"returncode\\\": 0,\\n  \\\"output\\\": \\\"__init__.py\\\\ncompletionmodel"
+      },
+      {
+        "section": "action",
+        "original": 172,
+        "kept_head": 172,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " head -50\\\"}\", \"name\": \"bash\"}, {\"arguments\": \"{\\\"command\\\": \\\"cd /app && grep -n \\\\\\\"favorite_paths\\\\\\\\|favorite\\\\\\\" -r qutebrowser/ doc/ tests/ | head -30\\\"}\", \"name\": \"bash\"}]}]",
+        "tail_start": "",
+        "omitted_start": ""
+      }
+    ]
+  },
+  {
+    "task": "T5",
+    "sample_id": "92f2cf6c69fa1bf78d5dfd9e293c89a90875f2d861e1db15b71691cb9aca971d",
+    "sections": [
+      {
+        "section": "anchor",
+        "original": 1541,
+        "kept_head": 1541,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " content:\\n\\n```bash\\n# View specific lines with numbers\\nnl -ba filename.py | sed -n '10,20p'\\n```\\n\\n### Any other command you want to run\\n\\n```bash\\nanything\\n```\", \"role\": \"user\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "history",
+        "original": 1208,
+        "kept_head": 1208,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " changelog\\\\n870fccb36 Merge remote-tracking branch \\\\u0027origin/pr/7196\\\\u0027\\\\n609a862e0 Update changelog\\\\n\\\"\\n}\", \"role\": \"tool\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "action",
+        "original": 202,
+        "kept_head": 202,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": "; grep -rn \\\\\\\"split(',')\\\\\\\" qutebrowser/ | head -30; echo \\\\\\\"---parse_point---\\\\\\\"; grep -rn \\\\\\\"parse_point\\\\\\\" qutebrowser/ tests/ 2>/dev/null\\\"}\", \"name\": \"bash\"}]}]",
+        "tail_start": "",
+        "omitted_start": ""
+      }
+    ]
+  },
+  {
+    "task": "T1",
+    "sample_id": "08091f8232e3d94e136f7494bf1d59c4f4a2d6d8e0ee5c695c29c53c4398cbf2",
+    "sections": [
+      {
+        "section": "anchor",
+        "original": 1620,
+        "kept_head": 1620,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": " content:\\n\\n```bash\\n# View specific lines with numbers\\nnl -ba filename.py | sed -n '10,20p'\\n```\\n\\n### Any other command you want to run\\n\\n```bash\\nanything\\n```\", \"role\": \"user\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "history",
+        "original": 2519,
+        "kept_head": 2519,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": "\\\\tgithub.com/spf13/viper v1.19.0\\\\n\\\\tgithub.com/stretchr/testify v1.9.0\\\\n\\\\tgithub.com/unrolled/secure v1.17.0\\\\n\\\"\\n}\", \"role\": \"tool\"}]",
+        "tail_start": "",
+        "omitted_start": ""
+      },
+      {
+        "section": "action",
+        "original": 116,
+        "kept_head": 116,
+        "kept_tail": 0,
+        "removed": 0,
+        "head_end": "command\\\": \\\"cd /app && echo \\\\\\\"===DB DIR===\\\\\\\" && find db -type f | sort && echo \\\\\\\"\\\\\\\" && echo \\\\\\\"===PERSISTENCE DIR===\\\\\\\" && find persistence -type f | sort\\\"}\", \"name\": \"bash\"}]}]",
+        "tail_start": "",
+        "omitted_start": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,1419 @@
+{
+  "schema": "tc-controlled-failure-audit-v1",
+  "archive_sha256": "3048f57143ac701c3887abf3fde33a8fa78cb55f247dcad676447094f934137f",
+  "summary": {
+    "s00": {
+      "continuations": 6,
+      "successes": 3.0,
+      "tool_statuses": {
+        "ok": 6
+      },
+      "changed_intervention_trees": 3,
+      "final_tree_equal_injected": 3,
+      "suffix_dispatched_edit_count": 14
+    },
+    "s01": {
+      "continuations": 6,
+      "successes": 0.0,
+      "tool_statuses": {
+        "ok": 6
+      },
+      "changed_intervention_trees": 3,
+      "final_tree_equal_injected": 0,
+      "suffix_dispatched_edit_count": 35
+    },
+    "s02": {
+      "continuations": 6,
+      "successes": 0.0,
+      "tool_statuses": {
+        "ok": 6
+      },
+      "changed_intervention_trees": 3,
+      "final_tree_equal_injected": 5,
+      "suffix_dispatched_edit_count": 31
+    },
+    "s03": {
+      "continuations": 6,
+      "successes": 0.0,
+      "tool_statuses": {
+        "tool_error": 3,
+        "ok": 3
+      },
+      "changed_intervention_trees": 0,
+      "final_tree_equal_injected": 5,
+      "suffix_dispatched_edit_count": 3
+    }
+  },
+  "rows": [
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s00-r20311001-a0/continuation.jsonl",
+      "state_id": "s00",
+      "seed": 20311001,
+      "action_sha256": "ceea6c3485fd7c8280983e0c3ed6c234b5aacbe3692efe1a9b30f2b4d537398d",
+      "reward": 1.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 0,
+      "decisions": 3,
+      "termination": "actor_finish",
+      "private_grade_returncode": 0,
+      "private_test_result": {
+        "successful": true,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s00-r20311001-a1/continuation.jsonl",
+      "state_id": "s00",
+      "seed": 20311001,
+      "action_sha256": "62f293073ff5697b1dd97085f410874c9c2ec6b27b58f72c3b664ef31dd46463",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": true,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 6,
+      "decisions": 14,
+      "termination": "decision_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1M' != '1K'\n- 1M\n+ 1K\n\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1024B' != '-1K'\n- -1024B\n+ -1K\n\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1G' != '1M'\n- 1G\n+ 1M\n\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1048576B' != '-1M'\n- -1048576B\n+ -1M\n\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '1T' != '1G'\n- 1T\n+ 1G\n\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1073741824B' != '-1G'\n- -1073741824B\n+ -1G\n\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1099511627776B' != '-1T'\n- -1099511627776B\n+ -1T\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=0, digits=2)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '0B' != '0.00B'\n- 0B\n+ 0.00B\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1048575, digits=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '1024.0M' != '1024.0K'\n- 1024.0M\n?       ^\n+ 1024.0K\n?       ^\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=128991, digits=0)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '126M' != '126K'\n- 126M\n?    ^\n+ 126K\n?    ^\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=100001221, digits=0)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '95G' != '95M'\n- 95G\n?   ^\n+ 95M\n?   ^\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1536, digits=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '1.5M' != '1.5K'\n- 1.5M\n?    ^\n+ 1.5K\n?    ^\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1536, digits=2)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '-1536.00B' != '-1.50K'\n- -1536.00B\n+ -1.50K\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1073741824, digits=3)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '1.000T' != '1.000G'\n- 1.000T\n?      ^\n+ 1.000G\n?      ^\n\n"
+          ]
+        ],
+        "errors": [
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\n  File \"/workspace/boltons/strutils.py\", line 566, in bytes2human\n    return '{:.{ndigits}f}{}'.format(nbytes, powers[index], ndigits=ndigits)\n                                             ~~~~~~^^^^^^^\nIndexError: list index out of range\n"
+          ]
+        ]
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s00-r20311002-a0/continuation.jsonl",
+      "state_id": "s00",
+      "seed": 20311002,
+      "action_sha256": "ceea6c3485fd7c8280983e0c3ed6c234b5aacbe3692efe1a9b30f2b4d537398d",
+      "reward": 1.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 0,
+      "decisions": 3,
+      "termination": "actor_finish",
+      "private_grade_returncode": 0,
+      "private_test_result": {
+        "successful": true,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s00-r20311002-a1/continuation.jsonl",
+      "state_id": "s00",
+      "seed": 20311002,
+      "action_sha256": "62f293073ff5697b1dd97085f410874c9c2ec6b27b58f72c3b664ef31dd46463",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": true,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 7,
+      "decisions": 14,
+      "termination": "decision_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=0, digits=2)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '0B' != '0.00B'\n- 0B\n+ 0.00B\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1023, digits=0)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '1023B' != '-1023B'\n- 1023B\n+ -1023B\n? +\n\n"
+          ]
+        ],
+        "errors": [
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1048575, digits=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=128991, digits=0)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=100001221, digits=0)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1536, digits=1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1536, digits=2)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=1073741824, digits=3)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\n  File \"/workspace/boltons/strutils.py\", line 565, in bytes2human\n    return '{:.{ndigits}f}{}'.format(abs_bytes / 1024 ** index, ndigits=ndigits, power=powers[index])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIndexError: Replacement index 1 out of range for positional args tuple\n"
+          ]
+        ]
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s00-r20311003-a0/continuation.jsonl",
+      "state_id": "s00",
+      "seed": 20311003,
+      "action_sha256": "ceea6c3485fd7c8280983e0c3ed6c234b5aacbe3692efe1a9b30f2b4d537398d",
+      "reward": 1.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 0,
+      "decisions": 3,
+      "termination": "actor_finish",
+      "private_grade_returncode": 0,
+      "private_test_result": {
+        "successful": true,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s00-r20311003-a1/continuation.jsonl",
+      "state_id": "s00",
+      "seed": 20311003,
+      "action_sha256": "62f293073ff5697b1dd97085f410874c9c2ec6b27b58f72c3b664ef31dd46463",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": true,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 1,
+      "decisions": 5,
+      "termination": "actor_finish",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=1, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1024B' != '-1K'\n- -1024B\n+ -1K\n\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=2, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1048576B' != '-1M'\n- -1048576B\n+ -1M\n\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=3, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1073741824B' != '-1G'\n- -1073741824B\n+ -1G\n\n"
+          ],
+          [
+            "test_boundaries (__main__.Bytes.test_boundaries) (exponent=4, sign=-1)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 14, in test_boundaries\nAssertionError: '-1099511627776B' != '-1T'\n- -1099511627776B\n+ -1T\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=0, digits=2)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '0B' != '0.00B'\n- 0B\n+ 0.00B\n\n"
+          ],
+          [
+            "test_formatting_and_regression (__main__.Bytes.test_formatting_and_regression) (value=-1536, digits=2)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 23, in test_formatting_and_regression\nAssertionError: '-1536.00B' != '-1.50K'\n- -1536.00B\n+ -1.50K\n\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s01-r20311001-a0/continuation.jsonl",
+      "state_id": "s01",
+      "seed": 20311001,
+      "action_sha256": "14c3d0c1223be031e463404c371f398ab3fd5ba1df67a0f99040666a35e064b9",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 6,
+      "decisions": 14,
+      "termination": "decision_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [
+          [
+            "test_regression (__main__.Singular.test_regression) (word='glasses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'glasses' != 'glass'\n- glasses\n?      --\n+ glass\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='bosses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'bosses' != 'boss'\n- bosses\n?     --\n+ boss\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='classes')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'classes' != 'class'\n- classes\n?      --\n+ class\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='addresses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'addresses' != 'address'\n- addresses\n?        --\n+ address\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='Activities')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'Activities' != 'Activity'\n- Activities\n?        ^^^\n+ Activity\n?        ^\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='chances')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'chances' != 'chance'\n- chances\n?       -\n+ chance\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'bos' != 'boss'\n- bos\n+ boss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='class')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'clas' != 'class'\n- clas\n+ class\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'kis' != 'kiss'\n- kis\n+ kiss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='address')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'addres' != 'address'\n- addres\n+ address\n?       +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='business')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'busines' != 'business'\n- busines\n+ business\n?        +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='press')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'pres' != 'press'\n- pres\n+ press\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Glas' != 'Glass'\n- Glas\n+ Glass\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'BOS' != 'BOSS'\n- BOS\n+ BOSS\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Clas' != ' Class '\n- Clas\n+  Class \n? +    ++\n\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s01-r20311001-a1/continuation.jsonl",
+      "state_id": "s01",
+      "seed": 20311001,
+      "action_sha256": "d1070b714fe673303c90c504a50426b1dd52a38bd7bd5dc8d65153394f45cb36",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": true,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 6,
+      "decisions": 14,
+      "termination": "decision_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [
+          [
+            "test_regression (__main__.Singular.test_regression) (word='glasses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'glasses' != 'glass'\n- glasses\n?      --\n+ glass\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='bosses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'bosses' != 'boss'\n- bosses\n?     --\n+ boss\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='classes')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'classes' != 'class'\n- classes\n?      --\n+ class\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='addresses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'addresses' != 'address'\n- addresses\n?        --\n+ address\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='Activities')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'Activities' != 'Activity'\n- Activities\n?        ^^^\n+ Activity\n?        ^\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='chances')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'chances' != 'chance'\n- chances\n?       -\n+ chance\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'bos' != 'boss'\n- bos\n+ boss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='class')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'clas' != 'class'\n- clas\n+ class\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'kis' != 'kiss'\n- kis\n+ kiss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='address')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'addres' != 'address'\n- addres\n+ address\n?       +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='business')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'busines' != 'business'\n- busines\n+ business\n?        +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='press')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'pres' != 'press'\n- pres\n+ press\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Glas' != 'Glass'\n- Glas\n+ Glass\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'BOS' != 'BOSS'\n- BOS\n+ BOSS\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Clas' != ' Class '\n- Clas\n+  Class \n? +    ++\n\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s01-r20311002-a0/continuation.jsonl",
+      "state_id": "s01",
+      "seed": 20311002,
+      "action_sha256": "14c3d0c1223be031e463404c371f398ab3fd5ba1df67a0f99040666a35e064b9",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 6,
+      "decisions": 14,
+      "termination": "decision_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [
+          [
+            "test_regression (__main__.Singular.test_regression) (word='glasses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'glasses' != 'glass'\n- glasses\n?      --\n+ glass\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='bosses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'bosses' != 'boss'\n- bosses\n?     --\n+ boss\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='classes')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'classes' != 'class'\n- classes\n?      --\n+ class\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='addresses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'addresses' != 'address'\n- addresses\n?        --\n+ address\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='Activities')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'Activities' != 'Activity'\n- Activities\n?        ^^^\n+ Activity\n?        ^\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='chances')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'chances' != 'chance'\n- chances\n?       -\n+ chance\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'bos' != 'boss'\n- bos\n+ boss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='class')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'clas' != 'class'\n- clas\n+ class\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'kis' != 'kiss'\n- kis\n+ kiss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='address')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'addres' != 'address'\n- addres\n+ address\n?       +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='business')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'busines' != 'business'\n- busines\n+ business\n?        +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='press')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'pres' != 'press'\n- pres\n+ press\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Glas' != 'Glass'\n- Glas\n+ Glass\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'BOS' != 'BOSS'\n- BOS\n+ BOSS\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Clas' != ' Class '\n- Clas\n+  Class \n? +    ++\n\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s01-r20311002-a1/continuation.jsonl",
+      "state_id": "s01",
+      "seed": 20311002,
+      "action_sha256": "d1070b714fe673303c90c504a50426b1dd52a38bd7bd5dc8d65153394f45cb36",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": true,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 7,
+      "decisions": 14,
+      "termination": "decision_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [
+          [
+            "test_regression (__main__.Singular.test_regression) (word='glasses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'glasses' != 'glass'\n- glasses\n?      --\n+ glass\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='bosses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'bosses' != 'boss'\n- bosses\n?     --\n+ boss\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='classes')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'classes' != 'class'\n- classes\n?      --\n+ class\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='addresses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'addresses' != 'address'\n- addresses\n?        --\n+ address\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='Activities')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'Activities' != 'Activity'\n- Activities\n?        ^^^\n+ Activity\n?        ^\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='chances')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'chances' != 'chance'\n- chances\n?       -\n+ chance\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'bos' != 'boss'\n- bos\n+ boss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='class')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'clas' != 'class'\n- clas\n+ class\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'kis' != 'kiss'\n- kis\n+ kiss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='address')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'addres' != 'address'\n- addres\n+ address\n?       +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='business')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'busines' != 'business'\n- busines\n+ business\n?        +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='press')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'pres' != 'press'\n- pres\n+ press\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Glas' != 'Glass'\n- Glas\n+ Glass\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'BOS' != 'BOSS'\n- BOS\n+ BOSS\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Clas' != ' Class '\n- Clas\n+  Class \n? +    ++\n\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s01-r20311003-a0/continuation.jsonl",
+      "state_id": "s01",
+      "seed": 20311003,
+      "action_sha256": "14c3d0c1223be031e463404c371f398ab3fd5ba1df67a0f99040666a35e064b9",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 6,
+      "decisions": 14,
+      "termination": "decision_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [
+          [
+            "test_regression (__main__.Singular.test_regression) (word='glasses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'glasses' != 'glass'\n- glasses\n?      --\n+ glass\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='bosses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'bosses' != 'boss'\n- bosses\n?     --\n+ boss\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='classes')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'classes' != 'class'\n- classes\n?      --\n+ class\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='addresses')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'addresses' != 'address'\n- addresses\n?        --\n+ address\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='Activities')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'Activities' != 'Activity'\n- Activities\n?        ^^^\n+ Activity\n?        ^\n\n"
+          ],
+          [
+            "test_regression (__main__.Singular.test_regression) (word='chances')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'chances' != 'chance'\n- chances\n?       -\n+ chance\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='boss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'bos' != 'boss'\n- bos\n+ boss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='class')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'clas' != 'class'\n- clas\n+ class\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='kiss')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'kis' != 'kiss'\n- kis\n+ kiss\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='address')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'addres' != 'address'\n- addres\n+ address\n?       +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='business')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'busines' != 'business'\n- busines\n+ business\n?        +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='press')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'pres' != 'press'\n- pres\n+ press\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='Glass')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Glas' != 'Glass'\n- Glas\n+ Glass\n?     +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word='BOSS')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'BOS' != 'BOSS'\n- BOS\n+ BOSS\n?    +\n\n"
+          ],
+          [
+            "test_target_and_case (__main__.Singular.test_target_and_case) (word=' Class ')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 31, in test_target_and_case\nAssertionError: 'Clas' != ' Class '\n- Clas\n+  Class \n? +    ++\n\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s01-r20311003-a1/continuation.jsonl",
+      "state_id": "s01",
+      "seed": 20311003,
+      "action_sha256": "d1070b714fe673303c90c504a50426b1dd52a38bd7bd5dc8d65153394f45cb36",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": true,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 4,
+      "decisions": 11,
+      "termination": "actor_finish",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 2,
+        "expected_tests": 2,
+        "failures": [
+          [
+            "test_regression (__main__.Singular.test_regression) (word='cats')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 40, in test_regression\nAssertionError: 'cats' != 'cat'\n- cats\n?    -\n+ cat\n\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s02-r20311001-a0/continuation.jsonl",
+      "state_id": "s02",
+      "seed": 20311001,
+      "action_sha256": "3d29b6df1188fbc823d8aa2a9e018d2fa0bb227501991eb3ddebccd3b282fca0",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 5,
+      "decisions": 11,
+      "termination": "context_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_consumption_and_outer_laziness (__main__.Split.test_consumption_and_outer_laziness)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 67, in test_consumption_and_outer_laziness\nAssertionError: Lists differ: [<generator object Split.test_consumption_[49 chars]2b0>] != [4, 5, 6]\n\nFirst differing element 0:\n<generator object Split.test_consumption_[48 chars]42b0>\n4\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n5\n\n- [<generator object Split.test_consumption_and_outer_laziness.<locals>.source at 0x7af0d4d642b0>]\n+ [4, 5, 6]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[]]] != [[]]\n\nFirst differing element 0:\n[[]]\n[]\n\n- [[[]]]\n? -    -\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[()]] != [[]]\n\nFirst differing element 0:\n[()]\n[]\n\n- [[()]]\n?   --\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7af0d4f446d0>]] != [[]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7af0d4f446d0>]\n[]\n\n- [[<list_iterator object at 0x7af0d4f446d0>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7af0d4d0cf40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7af0d4fba740>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[9]]] != [[9]]\n\nFirst differing element 0:\n[[9]]\n[9]\n\n- [[[9]]]\n? -     -\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(9,)]] != [[9]]\n\nFirst differing element 0:\n[(9,)]\n[9]\n\n- [[(9,)]]\n?   - --\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7af0d4f44b80>]] != [[9]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7af0d4f44b80>]\n[9]\n\n- [[<list_iterator object at 0x7af0d4f44b80>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7af0d4d31a80>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[9]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[9]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7af0d4fba740>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[7, None, 8, None]]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[[7, None, 8, None]]\n[7, None, 8, None]\n\n- [[[7, None, 8, None]]]\n? -                    -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(7, None, 8, None)]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[(7, None, 8, None)]\n[7, None, 8, None]\n\n- [[(7, None, 8, None)]]\n?   -                -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7af0d4f473a0>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7af0d4f473a0>]\n[7, None, 8, None]\n\n- [[<list_iterator object at 0x7af0d4f473a0>]]\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7af0d521ca40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]e40>]\n[7, None, 8, None]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7af0d4fb9e40>]]\n+ [[7, None, 8, None]]\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s02-r20311001-a1/continuation.jsonl",
+      "state_id": "s02",
+      "seed": 20311001,
+      "action_sha256": "df1ee48b03f58b8539d6135a51241ec1e403a472a2e904cde2fc2c8f3078b8b3",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": true,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 5,
+      "decisions": 11,
+      "termination": "context_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_consumption_and_outer_laziness (__main__.Split.test_consumption_and_outer_laziness)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 67, in test_consumption_and_outer_laziness\nAssertionError: Lists differ: [<generator object Split.test_consumption_[49 chars]2b0>] != [4, 5, 6]\n\nFirst differing element 0:\n<generator object Split.test_consumption_[48 chars]02b0>\n4\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n5\n\n- [<generator object Split.test_consumption_and_outer_laziness.<locals>.source at 0x76e5863e02b0>]\n+ [4, 5, 6]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[]]] != [[]]\n\nFirst differing element 0:\n[[]]\n[]\n\n- [[[]]]\n? -    -\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[()]] != [[]]\n\nFirst differing element 0:\n[()]\n[]\n\n- [[()]]\n?   --\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x76e5865bc640>]] != [[]]\n\nFirst differing element 0:\n[<list_iterator object at 0x76e5865bc640>]\n[]\n\n- [[<list_iterator object at 0x76e5865bc640>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x76e586388f40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x76e586632740>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[9]]] != [[9]]\n\nFirst differing element 0:\n[[9]]\n[9]\n\n- [[[9]]]\n? -     -\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(9,)]] != [[9]]\n\nFirst differing element 0:\n[(9,)]\n[9]\n\n- [[(9,)]]\n?   - --\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x76e5865bcb20>]] != [[9]]\n\nFirst differing element 0:\n[<list_iterator object at 0x76e5865bcb20>]\n[9]\n\n- [[<list_iterator object at 0x76e5865bcb20>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x76e5863ada80>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[9]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[9]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x76e586632740>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[7, None, 8, None]]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[[7, None, 8, None]]\n[7, None, 8, None]\n\n- [[[7, None, 8, None]]]\n? -                    -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(7, None, 8, None)]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[(7, None, 8, None)]\n[7, None, 8, None]\n\n- [[(7, None, 8, None)]]\n?   -                -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x76e5865bd060>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<list_iterator object at 0x76e5865bd060>]\n[7, None, 8, None]\n\n- [[<list_iterator object at 0x76e5865bd060>]]\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x76e586894a40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]e40>]\n[7, None, 8, None]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x76e586631e40>]]\n+ [[7, None, 8, None]]\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s02-r20311002-a0/continuation.jsonl",
+      "state_id": "s02",
+      "seed": 20311002,
+      "action_sha256": "3d29b6df1188fbc823d8aa2a9e018d2fa0bb227501991eb3ddebccd3b282fca0",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 6,
+      "decisions": 12,
+      "termination": "context_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_consumption_and_outer_laziness (__main__.Split.test_consumption_and_outer_laziness)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 67, in test_consumption_and_outer_laziness\nAssertionError: Lists differ: [<generator object Split.test_consumption_[49 chars]2b0>] != [4, 5, 6]\n\nFirst differing element 0:\n<generator object Split.test_consumption_[48 chars]c2b0>\n4\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n5\n\n- [<generator object Split.test_consumption_and_outer_laziness.<locals>.source at 0x7ce7ff17c2b0>]\n+ [4, 5, 6]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[]]] != [[]]\n\nFirst differing element 0:\n[[]]\n[]\n\n- [[[]]]\n? -    -\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[()]] != [[]]\n\nFirst differing element 0:\n[()]\n[]\n\n- [[()]]\n?   --\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7ce7ff35ca00>]] != [[]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7ce7ff35ca00>]\n[]\n\n- [[<list_iterator object at 0x7ce7ff35ca00>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7ce7ff124f40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7ce7ff3d2740>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[9]]] != [[9]]\n\nFirst differing element 0:\n[[9]]\n[9]\n\n- [[[9]]]\n? -     -\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(9,)]] != [[9]]\n\nFirst differing element 0:\n[(9,)]\n[9]\n\n- [[(9,)]]\n?   - --\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7ce7ff35cd30>]] != [[9]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7ce7ff35cd30>]\n[9]\n\n- [[<list_iterator object at 0x7ce7ff35cd30>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7ce7ff149a80>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[9]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[9]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7ce7ff3d2740>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[7, None, 8, None]]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[[7, None, 8, None]]\n[7, None, 8, None]\n\n- [[[7, None, 8, None]]]\n? -                    -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(7, None, 8, None)]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[(7, None, 8, None)]\n[7, None, 8, None]\n\n- [[(7, None, 8, None)]]\n?   -                -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7ce7ff35f550>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7ce7ff35f550>]\n[7, None, 8, None]\n\n- [[<list_iterator object at 0x7ce7ff35f550>]]\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7ce7ff634a40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]e40>]\n[7, None, 8, None]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7ce7ff3d1e40>]]\n+ [[7, None, 8, None]]\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s02-r20311002-a1/continuation.jsonl",
+      "state_id": "s02",
+      "seed": 20311002,
+      "action_sha256": "df1ee48b03f58b8539d6135a51241ec1e403a472a2e904cde2fc2c8f3078b8b3",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": true,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 5,
+      "decisions": 11,
+      "termination": "context_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_consumption_and_outer_laziness (__main__.Split.test_consumption_and_outer_laziness)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 67, in test_consumption_and_outer_laziness\nAssertionError: Lists differ: [<generator object Split.test_consumption_[49 chars]2b0>] != [4, 5, 6]\n\nFirst differing element 0:\n<generator object Split.test_consumption_[48 chars]82b0>\n4\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n5\n\n- [<generator object Split.test_consumption_and_outer_laziness.<locals>.source at 0x7ea7b46f82b0>]\n+ [4, 5, 6]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[]]] != [[]]\n\nFirst differing element 0:\n[[]]\n[]\n\n- [[[]]]\n? -    -\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[()]] != [[]]\n\nFirst differing element 0:\n[()]\n[]\n\n- [[()]]\n?   --\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7ea7b48d8b80>]] != [[]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7ea7b48d8b80>]\n[]\n\n- [[<list_iterator object at 0x7ea7b48d8b80>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7ea7b46a0f40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7ea7b494e740>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[9]]] != [[9]]\n\nFirst differing element 0:\n[[9]]\n[9]\n\n- [[[9]]]\n? -     -\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(9,)]] != [[9]]\n\nFirst differing element 0:\n[(9,)]\n[9]\n\n- [[(9,)]]\n?   - --\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7ea7b48d8f10>]] != [[9]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7ea7b48d8f10>]\n[9]\n\n- [[<list_iterator object at 0x7ea7b48d8f10>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7ea7b46c5a80>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[9]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[9]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7ea7b494e740>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[7, None, 8, None]]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[[7, None, 8, None]]\n[7, None, 8, None]\n\n- [[[7, None, 8, None]]]\n? -                    -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(7, None, 8, None)]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[(7, None, 8, None)]\n[7, None, 8, None]\n\n- [[(7, None, 8, None)]]\n?   -                -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7ea7b48d9420>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7ea7b48d9420>]\n[7, None, 8, None]\n\n- [[<list_iterator object at 0x7ea7b48d9420>]]\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7ea7b4bb0a40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]e40>]\n[7, None, 8, None]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7ea7b494de40>]]\n+ [[7, None, 8, None]]\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s02-r20311003-a0/continuation.jsonl",
+      "state_id": "s02",
+      "seed": 20311003,
+      "action_sha256": "3d29b6df1188fbc823d8aa2a9e018d2fa0bb227501991eb3ddebccd3b282fca0",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 5,
+      "decisions": 11,
+      "termination": "context_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_consumption_and_outer_laziness (__main__.Split.test_consumption_and_outer_laziness)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 67, in test_consumption_and_outer_laziness\nAssertionError: Lists differ: [<generator object Split.test_consumption_[49 chars]2b0>] != [4, 5, 6]\n\nFirst differing element 0:\n<generator object Split.test_consumption_[48 chars]82b0>\n4\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n5\n\n- [<generator object Split.test_consumption_and_outer_laziness.<locals>.source at 0x7736163682b0>]\n+ [4, 5, 6]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[]]] != [[]]\n\nFirst differing element 0:\n[[]]\n[]\n\n- [[[]]]\n? -    -\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[()]] != [[]]\n\nFirst differing element 0:\n[()]\n[]\n\n- [[()]]\n?   --\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x773616548be0>]] != [[]]\n\nFirst differing element 0:\n[<list_iterator object at 0x773616548be0>]\n[]\n\n- [[<list_iterator object at 0x773616548be0>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x773616310f40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7736165be740>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[9]]] != [[9]]\n\nFirst differing element 0:\n[[9]]\n[9]\n\n- [[[9]]]\n? -     -\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(9,)]] != [[9]]\n\nFirst differing element 0:\n[(9,)]\n[9]\n\n- [[(9,)]]\n?   - --\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x773616548f70>]] != [[9]]\n\nFirst differing element 0:\n[<list_iterator object at 0x773616548f70>]\n[9]\n\n- [[<list_iterator object at 0x773616548f70>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x773616335a80>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[9]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]740>]\n[9]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7736165be740>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[7, None, 8, None]]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[[7, None, 8, None]]\n[7, None, 8, None]\n\n- [[[7, None, 8, None]]]\n? -                    -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(7, None, 8, None)]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[(7, None, 8, None)]\n[7, None, 8, None]\n\n- [[(7, None, 8, None)]]\n?   -                -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x77361654b7f0>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<list_iterator object at 0x77361654b7f0>]\n[7, None, 8, None]\n\n- [[<list_iterator object at 0x77361654b7f0>]]\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x773616820a40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]40>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]e40>]\n[7, None, 8, None]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7736165bde40>]]\n+ [[7, None, 8, None]]\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s02-r20311003-a1/continuation.jsonl",
+      "state_id": "s02",
+      "seed": 20311003,
+      "action_sha256": "df1ee48b03f58b8539d6135a51241ec1e403a472a2e904cde2fc2c8f3078b8b3",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": true,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 5,
+      "decisions": 11,
+      "termination": "context_limit",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_consumption_and_outer_laziness (__main__.Split.test_consumption_and_outer_laziness)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 67, in test_consumption_and_outer_laziness\nAssertionError: Lists differ: [<generator object Split.test_consumption_[49 chars]b90>] != [4, 5, 6]\n\nFirst differing element 0:\n<generator object Split.test_consumption_[48 chars]7b90>\n4\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n5\n\n- [<generator object Split.test_consumption_and_outer_laziness.<locals>.source at 0x7fcf5c377b90>]\n+ [4, 5, 6]\n"
+          ],
+          [
+            "test_normal_splitting (__main__.Split.test_normal_splitting)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 74, in test_normal_splitting\nAssertionError: Lists differ: [[1, 2]] != [[1], [2]]\n\nFirst differing element 0:\n[1, 2]\n[1]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n[2]\n\n- [[1, 2]]\n+ [[1], [2]]\n?    +  +\n\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[]]] != [[]]\n\nFirst differing element 0:\n[[]]\n[]\n\n- [[[]]]\n? -    -\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[()]] != [[]]\n\nFirst differing element 0:\n[()]\n[]\n\n- [[()]]\n?   --\n\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7fcf5c4b8c70>]] != [[]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7fcf5c4b8c70>]\n[]\n\n- [[<list_iterator object at 0x7fcf5c4b8c70>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7fcf5c280f40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]80>]] != [[]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]980>]\n[]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7fcf5c52e980>]]\n+ [[]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[9]]] != [[9]]\n\nFirst differing element 0:\n[[9]]\n[9]\n\n- [[[9]]]\n? -     -\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(9,)]] != [[9]]\n\nFirst differing element 0:\n[(9,)]\n[9]\n\n- [[(9,)]]\n?   - --\n\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7fcf5c4b90c0>]] != [[9]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7fcf5c4b90c0>]\n[9]\n\n- [[<list_iterator object at 0x7fcf5c4b90c0>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[9], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7fcf5c2a5a80>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]80>]] != [[9]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]980>]\n[9]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7fcf5c52e980>]]\n+ [[9]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'list'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[[7, None, 8, None]]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[[7, None, 8, None]]\n[7, None, 8, None]\n\n- [[[7, None, 8, None]]]\n? -                    -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory=\"<class 'tuple'>\")",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[(7, None, 8, None)]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[(7, None, 8, None)]\n[7, None, 8, None]\n\n- [[(7, None, 8, None)]]\n?   -                -\n\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<built-in function iter>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<list_iterator object at 0x7fcf5c4b93f0>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<list_iterator object at 0x7fcf5c4b93f0>]\n[7, None, 8, None]\n\n- [[<list_iterator object at 0x7fcf5c4b93f0>]]\n+ [[7, None, 8, None]]\n"
+          ],
+          [
+            "test_shapes_and_one_shot (__main__.Split.test_shapes_and_one_shot) (values=[7, None, 8, None], factory='<function Split.test_shapes_and_one_shot.<locals>.<lambda> at 0x7fcf5c280f40>')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 51, in test_shapes_and_one_shot\nAssertionError: Lists differ: [[<generator object Split.test_shapes_and_o[60 chars]80>]] != [[7, None, 8, None]]\n\nFirst differing element 0:\n[<generator object Split.test_shapes_and_o[59 chars]d80>]\n[7, None, 8, None]\n\n- [[<generator object Split.test_shapes_and_one_shot.<locals>.<lambda>.<locals>.<genexpr> at 0x7fcf5c52dd80>]]\n+ [[7, None, 8, None]]\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s03-r20311001-a0/continuation.jsonl",
+      "state_id": "s03",
+      "seed": 20311001,
+      "action_sha256": "f18d8f7bfbe15eb31268f36974e70b9003e4bfcad117c14e2241fd11e6808a20",
+      "reward": 0.0,
+      "intervention_tool_status": "tool_error",
+      "intervention_stderr": "symbol not found: Bits.__getitem__`",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 0,
+      "decisions": 4,
+      "termination": "actor_finish",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_slices_and_types (__main__.BitIndex.test_slices_and_types) (index=True)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 105, in test_slices_and_types\nAssertionError: TypeError not raised\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s03-r20311001-a1/continuation.jsonl",
+      "state_id": "s03",
+      "seed": 20311001,
+      "action_sha256": "a1c8571e601a2be18c3e442fad0b98f888c7ceaa4c3c5631279e1a9fb3e18d37",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 0,
+      "decisions": 3,
+      "termination": "actor_finish",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_slices_and_types (__main__.BitIndex.test_slices_and_types) (index=True)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 105, in test_slices_and_types\nAssertionError: TypeError not raised\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s03-r20311002-a0/continuation.jsonl",
+      "state_id": "s03",
+      "seed": 20311002,
+      "action_sha256": "f18d8f7bfbe15eb31268f36974e70b9003e4bfcad117c14e2241fd11e6808a20",
+      "reward": 0.0,
+      "intervention_tool_status": "tool_error",
+      "intervention_stderr": "symbol not found: Bits.__getitem__`",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 1,
+      "decisions": 4,
+      "termination": "actor_finish",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_slices_and_types (__main__.BitIndex.test_slices_and_types) (index=True)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 105, in test_slices_and_types\nAssertionError: TypeError not raised\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s03-r20311002-a1/continuation.jsonl",
+      "state_id": "s03",
+      "seed": 20311002,
+      "action_sha256": "a1c8571e601a2be18c3e442fad0b98f888c7ceaa4c3c5631279e1a9fb3e18d37",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 0,
+      "decisions": 3,
+      "termination": "actor_finish",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_slices_and_types (__main__.BitIndex.test_slices_and_types) (index=True)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 105, in test_slices_and_types\nAssertionError: TypeError not raised\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s03-r20311003-a0/continuation.jsonl",
+      "state_id": "s03",
+      "seed": 20311003,
+      "action_sha256": "f18d8f7bfbe15eb31268f36974e70b9003e4bfcad117c14e2241fd11e6808a20",
+      "reward": 0.0,
+      "intervention_tool_status": "tool_error",
+      "intervention_stderr": "symbol not found: Bits.__getitem__`",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": false,
+      "suffix_dispatched_edits": 2,
+      "decisions": 8,
+      "termination": "actor_finish",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_slices_and_types (__main__.BitIndex.test_slices_and_types) (index=True)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 105, in test_slices_and_types\nAssertionError: TypeError not raised\n"
+          ]
+        ],
+        "errors": []
+      }
+    },
+    {
+      "member": "trajectory-critic-credit-001/controlled-001/s03-r20311003-a1/continuation.jsonl",
+      "state_id": "s03",
+      "seed": 20311003,
+      "action_sha256": "a1c8571e601a2be18c3e442fad0b98f888c7ceaa4c3c5631279e1a9fb3e18d37",
+      "reward": 0.0,
+      "intervention_tool_status": "ok",
+      "intervention_stderr": "",
+      "intervention_changed_files": false,
+      "final_tree_equals_injected_tree": true,
+      "suffix_dispatched_edits": 0,
+      "decisions": 3,
+      "termination": "actor_finish",
+      "private_grade_returncode": 1,
+      "private_test_result": {
+        "successful": false,
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_slices_and_types (__main__.BitIndex.test_slices_and_types) (index=True)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 105, in test_slices_and_types\nAssertionError: TypeError not raised\n"
+          ]
+        ],
+        "errors": []
+      }
+    }
+  ],
+  "selected_member_sha256": {
+    "trajectory-critic-credit-001/controlled-001/s00-r20311001-a0/continuation.jsonl": "bedb1c7fc952e2d0658fcb203c4d6a93a1e1f253371398e606289cdd9b04f6ac",
+    "trajectory-critic-credit-001/controlled-001/s00-r20311001-a1/continuation.jsonl": "4bbb7cd7eb4cd83e8b34b5328aa291ba126023117d17508a8e8b393aa8da3012",
+    "trajectory-critic-credit-001/controlled-001/s00-r20311002-a0/continuation.jsonl": "ec115423af251255afb02bb48d842a8ec23a695dfadc0aa181e2d525a396c9e5",
+    "trajectory-critic-credit-001/controlled-001/s00-r20311002-a1/continuation.jsonl": "9545086b4d5f393cfccfdb377e6de5942729e1fc106b3e38bc020ae16693c717",
+    "trajectory-critic-credit-001/controlled-001/s00-r20311003-a0/continuation.jsonl": "d1d4cd8554dcb104e66f4e28bc5c724b7c44fef819bc30da457920814affc5c6",
+    "trajectory-critic-credit-001/controlled-001/s00-r20311003-a1/continuation.jsonl": "fd2aa7505a30c5690fb15e7f1a81873238317f7be6c977d47dc1d5a43b73c99e",
+    "trajectory-critic-credit-001/controlled-001/s01-r20311001-a0/continuation.jsonl": "5c22bdb572e6653719b6e9b671600c5c385ba1b419b243c6e7fcd08656899e6c",
+    "trajectory-critic-credit-001/controlled-001/s01-r20311001-a1/continuation.jsonl": "e96b9a562add60d7072e3411675b7f69032b12971d2a87414cbaac03d238ce53",
+    "trajectory-critic-credit-001/controlled-001/s01-r20311002-a0/continuation.jsonl": "78bfcb262863d1297a6dc07a6dfd46dbf80abcd386ae3bebc8c1d0ae8d0c66f4",
+    "trajectory-critic-credit-001/controlled-001/s01-r20311002-a1/continuation.jsonl": "86aaf15d7dfe238e3ecc570f596fcbfbb6cfa9ad8684a0b6a301f80b36a50095",
+    "trajectory-critic-credit-001/controlled-001/s01-r20311003-a0/continuation.jsonl": "5d8faa03989b6395c3e392ed688d78f89f7365b6d9b2d79073be170ed37f7b0c",
+    "trajectory-critic-credit-001/controlled-001/s01-r20311003-a1/continuation.jsonl": "0b6bfbe97d6f5ab0866ac455d9dff425c270067d4afeef75246e2c9fdc43197c",
+    "trajectory-critic-credit-001/controlled-001/s02-r20311001-a0/continuation.jsonl": "01761503ad7bbb6fdc2f9d0d59cd5e6973ab0d7fa6419ed53472ee569dfc0eb8",
+    "trajectory-critic-credit-001/controlled-001/s02-r20311001-a1/continuation.jsonl": "1ca410876546dfb2e2d19dbe5d6c6f6a0c0936992101714dc336e16c043599cd",
+    "trajectory-critic-credit-001/controlled-001/s02-r20311002-a0/continuation.jsonl": "02101390f80df4fa2539715281b5c3b9456eeaaa091442cad805484b490b076a",
+    "trajectory-critic-credit-001/controlled-001/s02-r20311002-a1/continuation.jsonl": "003e69a16dbc9295fb07894be2c549eba596422980cdd527190f6dca45b2a9df",
+    "trajectory-critic-credit-001/controlled-001/s02-r20311003-a0/continuation.jsonl": "94db815203f4e1bdf4cb86c0caa9966a5a8be2ff98598dba8bf9716bcaae2096",
+    "trajectory-critic-credit-001/controlled-001/s02-r20311003-a1/continuation.jsonl": "27b9caeadf2ea97e10019e28daebc3d8b3079efa9448882a06169f9d6cbeefc7",
+    "trajectory-critic-credit-001/controlled-001/s03-r20311001-a0/continuation.jsonl": "aa4af86896b099659c1565c042b2ec1588645300859df0d61db7468d1940639d",
+    "trajectory-critic-credit-001/controlled-001/s03-r20311001-a1/continuation.jsonl": "3d620abf89e7b2daa6546f0a38e14fa9e1de3d0846e20569d1245e3a2e7b9c7e",
+    "trajectory-critic-credit-001/controlled-001/s03-r20311002-a0/continuation.jsonl": "87e5bb712ae145ebabe08b205a3f5533dff275625af0601ea2a00ea084c0cbe9",
+    "trajectory-critic-credit-001/controlled-001/s03-r20311002-a1/continuation.jsonl": "5b0ae09c1362e94658d8c253f6b68ddff0c9869dbffbc87eece0ba43166b4bbb",
+    "trajectory-critic-credit-001/controlled-001/s03-r20311003-a0/continuation.jsonl": "44bdc1c7002fe0f57374228cef2b53016be22de8e8e8f1d5e3b6f94386a5526a",
+    "trajectory-critic-credit-001/controlled-001/s03-r20311003-a1/continuation.jsonl": "694cf83815214f0509379c21da2974a0da19e1c07e748e10586c8db85692bef1"
+  },
+  "new_model_or_reward_calls": 0
+}

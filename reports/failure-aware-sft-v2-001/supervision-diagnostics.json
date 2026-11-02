@@ -1,0 +1,10 @@
+{
+  "recovery_examples": 56,
+  "recovery_trajectories": 9,
+  "recovery_tasks": 5,
+  "recovery_repositories": 5,
+  "with_prior_nonzero_tool_feedback": 16,
+  "edit_command_heuristic": 4,
+  "edit_with_prior_nonzero_tool_feedback": 2,
+  "caveat": "tool return code is process evidence, not semantic action-level correctness; recovered checkpoints precede selected failure, never append abandoned future history"
+}

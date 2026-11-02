@@ -1,0 +1,194 @@
+{
+  "archive": "runs/failure-aware-sft-v2-004/gpu-training-artifacts.tar.gz",
+  "archive_bytes": 902934923,
+  "archive_sha256": "a76dbae051d599f4bc1a019f0794cc445194f6c35ec70cac42ff49cfcdf527a4",
+  "gzip_crc_and_member_hashes_validated": true,
+  "contains_both_adapters_and_optimizer_rng_states": true,
+  "members": {
+    "training/__init__.py": {
+      "bytes": 69,
+      "sha256": "70da1a34a4bfa493747117dfe44b074073b4922312c76e4f81264d63d16c10c8"
+    },
+    "training/recovery_sft.py": {
+      "bytes": 20783,
+      "sha256": "b8b3fc9b5135e4219437d5691d2be1ce13c083270e0ac7884d1b43b72ea5f9ba"
+    },
+    "training/recovery_sft_round2.py": {
+      "bytes": 26759,
+      "sha256": "c4ecd90b862f1e2250aeb34d3e458cbfbeba08435d29ef4a481db4600ba3b842"
+    },
+    "training/recovery_sft_round2_session.py": {
+      "bytes": 2355,
+      "sha256": "73599436593a64a8415a543215abf01adb051325ba61f52a2cb438b476b4457c"
+    },
+    "training/recovery_sft_recipe.py": {
+      "bytes": 13064,
+      "sha256": "2b79ab48c671fcc4369a4601ee595e9045dbbe4840fd1932a282b43aed24a682"
+    },
+    "training/recovery_sft_protocol_diagnostic.py": {
+      "bytes": 5125,
+      "sha256": "1dd1c60ce19de020fcad73914a3bacd24f18cf10b05e52bbb391bf237a432728"
+    },
+    "training/recovery_sft_serve.py": {
+      "bytes": 10882,
+      "sha256": "1f73b5efc3c890bfc6f33d42709df3a3ebd555d14a20111cfeacb79796f7ae65"
+    },
+    "actor/__init__.py": {
+      "bytes": 80,
+      "sha256": "4c9a02280a44e2ffcdf0cd7db9f80e4fc5a12660f77e1f00490cbd3fc073ab09"
+    },
+    "actor/model_identity.py": {
+      "bytes": 1183,
+      "sha256": "58f802aafe5cbfab44cbd26829ad7aaedcc18859b70439c71936e406f48f2184"
+    },
+    "actor/config-7b.json": {
+      "bytes": 1877,
+      "sha256": "9996f29f65041cd2ab2a1ac33db48dfa5f20a739336fc3ad721b25324a9bdd4c"
+    },
+    "actor/schema.py": {
+      "bytes": 5273,
+      "sha256": "aea4ea09d7c18d718dae718d0d54b4834d9c4dadca03e7d88d44c4f73e98cc89"
+    },
+    "runs/failure-aware-sft-v2-004/A/checkpoint/README.md": {
+      "bytes": 5117,
+      "sha256": "c5f569e23343c279ada94ac6a668f7f768f33ae84f480ac1f8b99319095840ea"
+    },
+    "runs/failure-aware-sft-v2-004/A/checkpoint/adapter_model.safetensors": {
+      "bytes": 161533192,
+      "sha256": "b7ee1e51e325192e6ae8ff9f33d46591075ebad3c46552e0bce1646e113c5bad"
+    },
+    "runs/failure-aware-sft-v2-004/A/checkpoint/adapter_config.json": {
+      "bytes": 816,
+      "sha256": "9f32b9a051542d808940d9075c2d901b060ca4a4efb8cb49d9b77f595d248967"
+    },
+    "runs/failure-aware-sft-v2-004/A/checkpoint/tokenizer_config.json": {
+      "bytes": 7335,
+      "sha256": "74ecb08f77f4d27fdc01b86c03038bf0102b1395c28f2016334af062ce1ec5be"
+    },
+    "runs/failure-aware-sft-v2-004/A/checkpoint/special_tokens_map.json": {
+      "bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    "runs/failure-aware-sft-v2-004/A/checkpoint/added_tokens.json": {
+      "bytes": 605,
+      "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b"
+    },
+    "runs/failure-aware-sft-v2-004/A/checkpoint/vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "runs/failure-aware-sft-v2-004/A/checkpoint/merges.txt": {
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    "runs/failure-aware-sft-v2-004/A/checkpoint/tokenizer.json": {
+      "bytes": 11421896,
+      "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa"
+    },
+    "runs/failure-aware-sft-v2-004/A/training.pt": {
+      "bytes": 323295374,
+      "sha256": "828ccad8bc8091f808a93f4a668ccf1b4f1d60827403024b474f698051c6cbbc"
+    },
+    "runs/failure-aware-sft-v2-004/A/training-log.json": {
+      "bytes": 4952,
+      "sha256": "bd4a518ccf86ec1d40e71fc0c6c5dac289157a293f5011c7b7dfb6c0eacac180"
+    },
+    "runs/failure-aware-sft-v2-004/A/result.json": {
+      "bytes": 1141,
+      "sha256": "56ee86bfdb771a4fbb59341c8032b1acb62fc50adcc2564ea008eadab7d0a13e"
+    },
+    "runs/failure-aware-sft-v2-004/B/checkpoint/README.md": {
+      "bytes": 5117,
+      "sha256": "c5f569e23343c279ada94ac6a668f7f768f33ae84f480ac1f8b99319095840ea"
+    },
+    "runs/failure-aware-sft-v2-004/B/checkpoint/adapter_model.safetensors": {
+      "bytes": 161533192,
+      "sha256": "9c793327c16d90d5fd6857d2a4994b0cc1daed299b663ec6fca6cbef3f86e0e7"
+    },
+    "runs/failure-aware-sft-v2-004/B/checkpoint/adapter_config.json": {
+      "bytes": 816,
+      "sha256": "a5634fdbe7623fac9050d667e32fab70338be2a207ef964d9651c6ddf398e67e"
+    },
+    "runs/failure-aware-sft-v2-004/B/checkpoint/tokenizer_config.json": {
+      "bytes": 7335,
+      "sha256": "74ecb08f77f4d27fdc01b86c03038bf0102b1395c28f2016334af062ce1ec5be"
+    },
+    "runs/failure-aware-sft-v2-004/B/checkpoint/special_tokens_map.json": {
+      "bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    "runs/failure-aware-sft-v2-004/B/checkpoint/added_tokens.json": {
+      "bytes": 605,
+      "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b"
+    },
+    "runs/failure-aware-sft-v2-004/B/checkpoint/vocab.json": {
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "runs/failure-aware-sft-v2-004/B/checkpoint/merges.txt": {
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    "runs/failure-aware-sft-v2-004/B/checkpoint/tokenizer.json": {
+      "bytes": 11421896,
+      "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa"
+    },
+    "runs/failure-aware-sft-v2-004/B/training.pt": {
+      "bytes": 323295374,
+      "sha256": "3d69c0149c23e43cd9b4e62e388f80fb1aabfa43c40a8ac1e8ea6b2c7d09622a"
+    },
+    "runs/failure-aware-sft-v2-004/B/training-log.json": {
+      "bytes": 4632,
+      "sha256": "6995cc8b55b3d19268d912e8feb9228965e0f068d2c545c6f35d73e4dbe9e767"
+    },
+    "runs/failure-aware-sft-v2-004/B/result.json": {
+      "bytes": 1141,
+      "sha256": "65b5055f52c0f05688a109f97c7f678419f168fb1f15081b6faada0b7ca13df2"
+    },
+    "runs/failure-aware-sft-v2-004/freeze.json": {
+      "bytes": 2617,
+      "sha256": "cd54a3fdf6364d5f9936b130e2c44ee50272442a99212c7df4a84c08f58ea7a5"
+    },
+    "runs/failure-aware-sft-v2-004/A.tokenized.jsonl": {
+      "bytes": 1025297,
+      "sha256": "de9a2ce69674eb3c9ec9411e33b52bb4cd64ddfbfb8ee16aa594cfb1b33fce6d"
+    },
+    "runs/failure-aware-sft-v2-004/B.tokenized.jsonl": {
+      "bytes": 1037186,
+      "sha256": "627aa1583c2db70da7547ee15002ebf7ddda1da8dd6e2cced7ce4855eb6dd4b9"
+    },
+    "runs/failure-aware-sft-v2-004/training-complete.json": {
+      "bytes": 2826,
+      "sha256": "2cc0308ad2d04e8fa0c373bde16934f1b40f7b716e8a14b2c527afd8be0560a2"
+    },
+    "runs/failure-aware-sft-v2-004/training-manifest.json": {
+      "bytes": 5738,
+      "sha256": "31fdd7cebbf788ef86edd6bfc8cfd68c3e8c195f0c5cf08227b9d82c9a46b4eb"
+    },
+    "runs/failure-aware-sft-v2-004/train-A.log": {
+      "bytes": 686,
+      "sha256": "876212899f3cf79e35cc2406977ffce48dbc9bed60f7bdbafc5f5ae30b43ed95"
+    },
+    "runs/failure-aware-sft-v2-004/train-B.log": {
+      "bytes": 686,
+      "sha256": "5a0b8ac21245d89e7e7b4e81c4d224978af0d26d488103a4af23cb53458ca418"
+    },
+    "runs/failure-aware-sft-v2-004/session.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runs/failure-aware-sft-v2-004/deployment-import-failure/session.log": {
+      "bytes": 835,
+      "sha256": "1cd0fd4c6190212b7aedc6ce3595a971052bb0c06d990a3f04926ec8d2e02c50"
+    },
+    "runs/failure-aware-sft-v2-004/deployment-import-failure/train-A.log": {
+      "bytes": 742,
+      "sha256": "08306ade4e5c342bf65eed8ce9d7c0feaf19db3aa8f0224333b3667bd05f8d5d"
+    },
+    "runs/failure-aware-sft-v2-004/deployment-import-failure/training-failure.json": {
+      "bytes": 287,
+      "sha256": "222d7fe28f611450fe426f61257e56be7632a78f47dd074823655951d884ca2a"
+    }
+  },
+  "supervision_archive_sha256": "c4f754dbcc7f89d2b1552d6904d4d785d53dba4586bc293aa93213605c804a11"
+}

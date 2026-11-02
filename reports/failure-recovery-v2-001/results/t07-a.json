@@ -1,0 +1,144 @@
+{
+  "status": "completed",
+  "arm": "A",
+  "task_id": "instance_navidrome__navidrome-3982ba725883e71d4e3e618c61d5140eeb8d850a",
+  "repository": "navidrome__navidrome",
+  "reward": 0.0,
+  "summary": {
+    "branch_id": "t07-a",
+    "harbor_job": "tc-failure-recovery-v2-001-t07-a",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_navidrome__navidrome-39__uYK5Zyv",
+    "first_resumed_api_call": 1,
+    "final_api_calls": 20,
+    "incremental_calls": 20,
+    "final_cost": 0.014577875999999998,
+    "incremental_cost": 0.014577875999999998,
+    "first_effective_modification": null,
+    "first_nonempty_checkpoint_patch": null,
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "8414846c5ae32fb4526c3f2c86a4fb6920716da159f44a1383bbdca7a5c4e749",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 21723,
+      "sha256": "8414846c5ae32fb4526c3f2c86a4fb6920716da159f44a1383bbdca7a5c4e749",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": null,
+    "timing": {
+      "rollout_wall_seconds": 120.79447920899838,
+      "restore_seconds": null,
+      "agent_seconds": 92.990869128,
+      "model_seconds": 61.936102497000014,
+      "tool_seconds": 30.938119150999974,
+      "patch_export_seconds": 0.0807933749165386,
+      "sandbox_and_harbor_overhead_seconds": 27.722816706081844,
+      "regrade_wall_seconds": 25.78905495791696,
+      "checkpoint_seconds": 0.0,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 120.79291083407588,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 118.926915,
+            "sandbox_create_ready_seconds": 2.02533,
+            "agent_setup_seconds": 0.825999,
+            "agent_execution_seconds": 102.266625,
+            "verifier_seconds": 13.247819,
+            "harbor_unattributed_seconds": 0.5611419999999896,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 25.78741025016643,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 24.096364,
+            "sandbox_create_ready_seconds": 1.834865,
+            "agent_setup_seconds": 6e-05,
+            "agent_execution_seconds": 0.967889,
+            "verifier_seconds": 21.014663,
+            "harbor_unattributed_seconds": 0.278887000000001,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/roots/t07-a/root.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t07-a/instance_navidrome__navidrome-39__uYK5Zyv/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t07-a-regrade",
+  "prefix_matches": true,
+  "tool_calls": 20,
+  "appended_cost": {
+    "model_usd": 0.014577875999999998,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.009527929720849499,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108981.713734,
+  "finished_at_epoch": 1793109128.303233,
+  "new_process_events": [
+    {
+      "message": 19,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 2,\n  \"output\": \"/go/pkg/mod\\n/go/pkg/mod/github.com/pocketbase/dbx@v1.10.1/tx.go:10:type Tx struct {\\n/go/pkg/mod/github.com/pocketbase/dbx@v1.10.1/db.go:86:func NewFromDB(sqlDB *sql.DB, driverName string) *DB {\\n/go/pkg/mod/github.com/pocketbase/dbx@v1.10.1/db.go:196:func (db *DB) Transactional(f func(*Tx) error) (err error) {\\n/go/pkg/mod/github.com/pocketbase/dbx@v1.10.1/db.go:228:func (db *DB) TransactionalContext(ctx context.Context, opts *sql.TxOptions, f func(*Tx) error) (err error) {\\n\\n--- dbx.go ---\\nsed: can\\u0027t read /go/pkg/mod/github.com/pocketbase/dbx@v1.10.1"
+    },
+    {
+      "message": 26,
+      "kind": "edit_command"
+    },
+    {
+      "message": 28,
+      "kind": "edit_command"
+    },
+    {
+      "message": 30,
+      "kind": "edit_command"
+    },
+    {
+      "message": 32,
+      "kind": "edit_command"
+    },
+    {
+      "message": 38,
+      "kind": "edit_command"
+    },
+    {
+      "message": 40,
+      "kind": "test_command"
+    },
+    {
+      "message": 41,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 2,\n  \"output\": \"# github.com/navidrome/navidrome/db\\ndb/db.go:7:2: \\\"time\\\" imported and not used\\nFAIL\\tgithub.com/navidrome/navidrome/db [build failed]\\nFAIL\\tgithub.com/navidrome/navidrome/persistence [build failed]\\nFAIL\\n/bin/sh: 1: Bad substitution\\n\"\n}"
+    }
+  ]
+}

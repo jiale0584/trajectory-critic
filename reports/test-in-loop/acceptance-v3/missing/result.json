@@ -1,0 +1,218 @@
+{
+  "name": "missing",
+  "configuration": {
+    "enabled": true,
+    "source_globs": [
+      "calc.py"
+    ],
+    "tests": [
+      {
+        "command": "tc_missing_test_command_20261031",
+        "paths": [
+          "calc.py"
+        ]
+      }
+    ],
+    "max_tests": 3,
+    "timeout_seconds": 3,
+    "max_total_seconds": 6
+  },
+  "exit": {
+    "exit_status": "Submitted",
+    "submission": ""
+  },
+  "actor_calls": 3,
+  "test_attempts": 1,
+  "completed_test_executions": 0,
+  "statuses": {
+    "unavailable": 1
+  },
+  "feedback_delivered": 1,
+  "feedback_available": 1,
+  "total_seconds": 0.29659183393232524,
+  "automatic_test_seconds": 0.004646583925932646,
+  "state": {
+    "version": "tc-test-in-loop-v1",
+    "config_sha256": "f4dc983e6fa05f65e7005a513b7d3f074e38ece7b8afcbc4e388728ddfb4bdf1",
+    "tests_used": 1,
+    "test_seconds": 0.004646583925932646,
+    "probe_calls": 5,
+    "probe_seconds": 0.25160595681518316,
+    "actor_actions": 3,
+    "tested": [
+      "3601e609bc90a132aa992bb0b8d817c5b291bc5b7ca5c5624444a9490942beaa"
+    ],
+    "last_test": {
+      "source_fingerprint": "151bb23e9107a20e494549e55c422ba5643d6f47ba22682a6a638c8e0b62c0a6",
+      "status": "unavailable",
+      "returncode": 127,
+      "command": "tc_missing_test_command_20261031"
+    }
+  },
+  "final_source": "def add(a, b):\n    return a + b\n",
+  "wash": {
+    "rubric_version": "trajectory-wash-v1.1",
+    "score": 54.166667,
+    "dimension_coverage": 0.75,
+    "feedback_coverage": 0.75,
+    "dimensions": {
+      "tool_execution": {
+        "score": 0.75,
+        "support": {
+          "actions": 4,
+          "invalid_actions": 0,
+          "unavailable": 1,
+          "timeouts": 0
+        }
+      },
+      "edit_evidence": {
+        "score": null,
+        "support": {
+          "prior_read_supported": 0,
+          "assessable_edits": 0
+        },
+        "limitation": "Lexical prior-read proxy; does not certify task relevance or patch correctness."
+      },
+      "test_feedback": {
+        "score": 0.5,
+        "support": [
+          {
+            "event": 1,
+            "command": "tc_missing_test_command_20261031",
+            "feedback_message": 3,
+            "attempts": [
+              2
+            ],
+            "pass_event": null
+          }
+        ],
+        "limitation": "Same-command rc0 is not full-suite verification; read/edit is only a response attempt."
+      },
+      "verifiability": {
+        "score": 0.375,
+        "support": {
+          "known_feedback": 3,
+          "actions": 4,
+          "independent_grade_available": false
+        }
+      }
+    },
+    "unknown_dimensions": [
+      "edit_evidence"
+    ],
+    "semantic_consistency": "unknown",
+    "causal_root_cause": "unknown",
+    "failure_onset": {
+      "event": 1,
+      "message": 3,
+      "as_of_message": 3,
+      "kind": "tool_nonzero",
+      "certainty": "observed",
+      "attribution": "unknown",
+      "evidence": "returncode=127; /bin/sh: tc_missing_test_command_20261031: command not found\n",
+      "prior_event": null
+    },
+    "onset_is_causal": false,
+    "diagnostics": [
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": 3,
+        "kind": "tool_nonzero",
+        "certainty": "observed",
+        "attribution": "unknown",
+        "evidence": "returncode=127; /bin/sh: tc_missing_test_command_20261031: command not found\n",
+        "prior_event": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": 3,
+        "kind": "command_or_path_unavailable",
+        "certainty": "observed",
+        "attribution": "unknown",
+        "evidence": "/bin/sh: tc_missing_test_command_20261031: command not found\n",
+        "prior_event": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": 3,
+        "kind": "test_or_probe_nonzero",
+        "certainty": "observed",
+        "attribution": "unknown",
+        "evidence": "/bin/sh: tc_missing_test_command_20261031: command not found\n",
+        "prior_event": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "as_of_message": "trajectory_end",
+        "kind": "unresolved_test_feedback",
+        "certainty": "observed",
+        "attribution": "unknown",
+        "prior_event": null,
+        "evidence": "No later zero-return rerun of the same exact test/probe command; intervening inspection/edit attempts=1"
+      }
+    ],
+    "action_evidence": [
+      {
+        "event": 0,
+        "message": 2,
+        "origin": "actor",
+        "command": "/Users/Apple/Projects/trajectory-critic/.venv-verified/bin/python -B -c 'from pathlib import Path;Path(\"calc.py\").write_text('\"'\"'def add(a, b):\\n    return a + b\\n'\"'\"')'",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": true,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 1,
+        "message": 3,
+        "origin": "test_in_loop",
+        "command": "tc_missing_test_command_20261031",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": true,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 2,
+        "message": 4,
+        "origin": "actor",
+        "command": "cat calc.py",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      },
+      {
+        "event": 3,
+        "message": 6,
+        "origin": "actor",
+        "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+        "read_targets_before_action": [],
+        "assessable_destructive_targets": [],
+        "recognized_edit": false,
+        "recognized_test": false,
+        "edit_prior_read_supported": null
+      }
+    ],
+    "event_count": 4,
+    "error_types": [
+      "command_or_path_unavailable",
+      "test_or_probe_nonzero",
+      "tool_nonzero",
+      "unresolved_test_feedback"
+    ],
+    "content_fingerprint": "82f1773bf9623a6a30c6db7597050d39d29e910b48113234712fc164310b80f9"
+  },
+  "boundary_reasons": {
+    "source_content_changed": 1,
+    "unchanged": 1
+  },
+  "feedback_max_chars": 1042
+}

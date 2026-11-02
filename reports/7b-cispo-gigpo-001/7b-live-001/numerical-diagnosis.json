@@ -1,0 +1,358 @@
+{
+  "scope": "diagnostic only: forced replay under changed arithmetic, NOT replacement behavior logprobs; no sampling/update",
+  "torch": "2.13.0+cu132",
+  "cuda": "13.2",
+  "controls_before": {
+    "tf32": false,
+    "bf16_reduced_precision_reduction": true,
+    "float32_matmul_precision": "highest"
+  },
+  "original_actual_cached_vs_full": [
+    {
+      "index": 0,
+      "episode": "e000",
+      "step": 0,
+      "max_abs_error": 2.8400449082255363e-05,
+      "mean_abs_error": 6.766513706679689e-06
+    },
+    {
+      "index": 1,
+      "episode": "e000",
+      "step": 1,
+      "max_abs_error": 0.03960496187210083,
+      "mean_abs_error": 0.0011609019711613655
+    },
+    {
+      "index": 2,
+      "episode": "e000",
+      "step": 2,
+      "max_abs_error": 0.02355208992958069,
+      "mean_abs_error": 0.00029281130991876125
+    },
+    {
+      "index": 3,
+      "episode": "e000",
+      "step": 3,
+      "max_abs_error": 0.08579635620117188,
+      "mean_abs_error": 0.00063252606196329
+    },
+    {
+      "index": 4,
+      "episode": "e000",
+      "step": 4,
+      "max_abs_error": 0.021229028701782227,
+      "mean_abs_error": 0.00010599286906654015
+    },
+    {
+      "index": 5,
+      "episode": "e000",
+      "step": 5,
+      "max_abs_error": 0.019588470458984375,
+      "mean_abs_error": 0.00010488770203664899
+    },
+    {
+      "index": 6,
+      "episode": "e000",
+      "step": 6,
+      "max_abs_error": 0.011546343564987183,
+      "mean_abs_error": 9.052078530658036e-05
+    },
+    {
+      "index": 7,
+      "episode": "e000",
+      "step": 7,
+      "max_abs_error": 0.12198257446289062,
+      "mean_abs_error": 0.0022432550322264433
+    },
+    {
+      "index": 8,
+      "episode": "e000",
+      "step": 8,
+      "max_abs_error": 0.07464361190795898,
+      "mean_abs_error": 0.002477718982845545
+    },
+    {
+      "index": 9,
+      "episode": "e000",
+      "step": 9,
+      "max_abs_error": 0.03601109981536865,
+      "mean_abs_error": 0.007062444929033518
+    },
+    {
+      "index": 10,
+      "episode": "e000",
+      "step": 10,
+      "max_abs_error": 0.05344724655151367,
+      "mean_abs_error": 0.0002139116550097242
+    },
+    {
+      "index": 11,
+      "episode": "e000",
+      "step": 11,
+      "max_abs_error": 0.02031046152114868,
+      "mean_abs_error": 0.0002091315109282732
+    },
+    {
+      "index": 12,
+      "episode": "e000",
+      "step": 12,
+      "max_abs_error": 0.013367772102355957,
+      "mean_abs_error": 0.00010762803867692128
+    },
+    {
+      "index": 13,
+      "episode": "e000",
+      "step": 13,
+      "max_abs_error": 0.03713703155517578,
+      "mean_abs_error": 0.00028834695694968104
+    },
+    {
+      "index": 14,
+      "episode": "e000",
+      "step": 14,
+      "max_abs_error": 0.01895272731781006,
+      "mean_abs_error": 0.00014162989100441337
+    },
+    {
+      "index": 15,
+      "episode": "e000",
+      "step": 15,
+      "max_abs_error": 0.029891014099121094,
+      "mean_abs_error": 0.0009002801380120218
+    },
+    {
+      "index": 16,
+      "episode": "e001",
+      "step": 0,
+      "max_abs_error": 2.8400449082255363e-05,
+      "mean_abs_error": 6.766513706679689e-06
+    },
+    {
+      "index": 17,
+      "episode": "e001",
+      "step": 1,
+      "max_abs_error": 0.0552515983581543,
+      "mean_abs_error": 0.0011495179496705532
+    },
+    {
+      "index": 18,
+      "episode": "e001",
+      "step": 2,
+      "max_abs_error": 9.489641524851322e-05,
+      "mean_abs_error": 4.782539326697588e-05
+    },
+    {
+      "index": 19,
+      "episode": "e001",
+      "step": 3,
+      "max_abs_error": 4.749454092234373e-07,
+      "mean_abs_error": 4.115506158086646e-07
+    },
+    {
+      "index": 20,
+      "episode": "e002",
+      "step": 0,
+      "max_abs_error": 2.8400449082255363e-05,
+      "mean_abs_error": 6.766513706679689e-06
+    },
+    {
+      "index": 21,
+      "episode": "e002",
+      "step": 1,
+      "max_abs_error": 0.008643865585327148,
+      "mean_abs_error": 0.00019845968927256763
+    },
+    {
+      "index": 22,
+      "episode": "e002",
+      "step": 2,
+      "max_abs_error": 2.8659123927354813e-05,
+      "mean_abs_error": 1.4749588444828987e-05
+    },
+    {
+      "index": 23,
+      "episode": "e002",
+      "step": 3,
+      "max_abs_error": 7.149301382014528e-07,
+      "mean_abs_error": 6.342010010484955e-07
+    },
+    {
+      "index": 24,
+      "episode": "e003",
+      "step": 0,
+      "max_abs_error": 2.8400449082255363e-05,
+      "mean_abs_error": 6.766513706679689e-06
+    },
+    {
+      "index": 25,
+      "episode": "e003",
+      "step": 1,
+      "max_abs_error": 0.0434456467628479,
+      "mean_abs_error": 0.00037673598853871226
+    },
+    {
+      "index": 26,
+      "episode": "e003",
+      "step": 2,
+      "max_abs_error": 1.9564875401556492e-05,
+      "mean_abs_error": 1.1928204912692308e-05
+    },
+    {
+      "index": 27,
+      "episode": "e003",
+      "step": 3,
+      "max_abs_error": 8.748495019972324e-06,
+      "mean_abs_error": 7.712107617408037e-06
+    },
+    {
+      "index": 28,
+      "episode": "e003",
+      "step": 4,
+      "max_abs_error": 0.062027692794799805,
+      "mean_abs_error": 0.0013306712498888373
+    },
+    {
+      "index": 29,
+      "episode": "e003",
+      "step": 5,
+      "max_abs_error": 8.344650268554688e-07,
+      "mean_abs_error": 7.151929821702652e-07
+    },
+    {
+      "index": 30,
+      "episode": "e003",
+      "step": 6,
+      "max_abs_error": 1.6987323760986328e-06,
+      "mean_abs_error": 1.1615842367973528e-06
+    },
+    {
+      "index": 31,
+      "episode": "e004",
+      "step": 0,
+      "max_abs_error": 5.431077443063259e-05,
+      "mean_abs_error": 1.0739131539594382e-05
+    },
+    {
+      "index": 32,
+      "episode": "e004",
+      "step": 1,
+      "max_abs_error": 0.009925425052642822,
+      "mean_abs_error": 0.00010252522042719647
+    },
+    {
+      "index": 33,
+      "episode": "e004",
+      "step": 2,
+      "max_abs_error": 6.090407259762287e-05,
+      "mean_abs_error": 3.078917507082224e-05
+    },
+    {
+      "index": 34,
+      "episode": "e004",
+      "step": 3,
+      "max_abs_error": 1.0731218935688958e-06,
+      "mean_abs_error": 5.103047442389652e-07
+    },
+    {
+      "index": 35,
+      "episode": "e005",
+      "step": 0,
+      "max_abs_error": 5.431077443063259e-05,
+      "mean_abs_error": 1.0739131539594382e-05
+    },
+    {
+      "index": 36,
+      "episode": "e005",
+      "step": 1,
+      "max_abs_error": 0.009925425052642822,
+      "mean_abs_error": 0.00012140261242166162
+    },
+    {
+      "index": 37,
+      "episode": "e005",
+      "step": 2,
+      "max_abs_error": 9.37639269977808e-05,
+      "mean_abs_error": 4.730478394776583e-05
+    },
+    {
+      "index": 38,
+      "episode": "e005",
+      "step": 3,
+      "max_abs_error": 6.468035280704498e-07,
+      "mean_abs_error": 4.146859282627702e-07
+    },
+    {
+      "index": 39,
+      "episode": "e006",
+      "step": 0,
+      "max_abs_error": 5.431077443063259e-05,
+      "mean_abs_error": 1.0739131539594382e-05
+    },
+    {
+      "index": 40,
+      "episode": "e006",
+      "step": 1,
+      "max_abs_error": 0.07819700241088867,
+      "mean_abs_error": 0.0003978148743044585
+    },
+    {
+      "index": 41,
+      "episode": "e006",
+      "step": 2,
+      "max_abs_error": 4.589534364640713e-05,
+      "mean_abs_error": 2.3417058400809765e-05
+    },
+    {
+      "index": 42,
+      "episode": "e006",
+      "step": 3,
+      "max_abs_error": 9.522991604171693e-07,
+      "mean_abs_error": 8.312939598908997e-07
+    },
+    {
+      "index": 43,
+      "episode": "e007",
+      "step": 0,
+      "max_abs_error": 5.431077443063259e-05,
+      "mean_abs_error": 1.0739131539594382e-05
+    },
+    {
+      "index": 44,
+      "episode": "e007",
+      "step": 1,
+      "max_abs_error": 0.009925425052642822,
+      "mean_abs_error": 0.00012863246956840158
+    },
+    {
+      "index": 45,
+      "episode": "e007",
+      "step": 2,
+      "max_abs_error": 5.047139711678028e-05,
+      "mean_abs_error": 2.5370740331709385e-05
+    },
+    {
+      "index": 46,
+      "episode": "e007",
+      "step": 3,
+      "max_abs_error": 9.53914423007518e-07,
+      "mean_abs_error": 7.322317969737924e-07
+    }
+  ],
+  "worst_original": {
+    "index": 7,
+    "episode": "e000",
+    "step": 7,
+    "max_abs_error": 0.12198257446289062,
+    "mean_abs_error": 0.0022432550322264433
+  },
+  "controlled_flags": {
+    "allow_tf32": false,
+    "allow_bf16_reduced_precision_reduction": false
+  },
+  "controlled_cached_vs_full_on_worst_step": {
+    "max_abs_error": 0.031022071838378906,
+    "mean_abs_error": 0.0013860381441190839,
+    "max_ratio_deviation": 0.03150832653045654
+  },
+  "elapsed_seconds": 59.3364372253418
+}

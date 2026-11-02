@@ -1,0 +1,7 @@
+{
+  "epoch": 1793259409.701,
+  "pid": 39370,
+  "workers": 4,
+  "frozen_rollouts": 24,
+  "independent_agent_sandboxes": true
+}

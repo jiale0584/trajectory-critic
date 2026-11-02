@@ -1,0 +1,27 @@
+{
+  "observed_epoch": 1793191165.016767,
+  "source": "authenticated provider completed-orders table",
+  "rows": [
+    {
+      "cells": [
+        "20261028057486052468008",
+        "2026-10-28 20:37:14",
+        "2026-10-28 20:23:47",
+        "2026-10-28 20:37:14",
+        "后付费",
+        "gpu-instance-f7cfb46e",
+        "容器实例",
+        "后付费",
+        "0.48",
+        "查看订单"
+      ],
+      "url": "https://console.compshare.cn/uaccount/order_detail/D20261028052986052484714?tabs=done&page=1&size=25&time=CURRENT_MONTH"
+    }
+  ],
+  "startup_epoch": 1793190227,
+  "stop_epoch": 1793191034,
+  "window_seconds": 807,
+  "quote_cny_per_hour": 2.15,
+  "estimated_compute_cny": 0.48195833333333327,
+  "settled_compute_cny_observed": 0.48
+}

@@ -1,0 +1,19 @@
+{
+  "context": {
+    "decisions_checked": 16,
+    "exact_prompt_reconstruction": true,
+    "tool_feedback_in_next_context": true,
+    "prompt_history_tool_loss_mask_zero": true,
+    "action_tokens": 394,
+    "later_step_action_tokens": 378
+  },
+  "probability": {
+    "max_absolute_error": 0.0001977682113647461,
+    "tolerance": 0.001,
+    "mean_absolute_error": 1.698209780442994e-05,
+    "max_ratio_deviation": 0.0001977682113647461,
+    "current_vs_recorded_max_absolute_error": 0.0001977682113647461,
+    "scored_tokens": 394,
+    "compares": "actual sampled cached logprob vs frozen-old teacher force on exact token IDs"
+  }
+}

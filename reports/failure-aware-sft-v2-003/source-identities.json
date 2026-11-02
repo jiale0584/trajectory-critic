@@ -1,0 +1,15 @@
+{
+  "files": {
+    "training/recovery_sft_eval_v2.py": "fe97078e7a1c7aefe889424a08d84d3e199ceb67f9644dfe9c05541ecf4bd7ba",
+    "training/recovery_sft.py": "b8b3fc9b5135e4219437d5691d2be1ce13c083270e0ac7884d1b43b72ea5f9ba",
+    "training/recovery_sft_summary.py": "0cccde5c3d9091429e80d8851f90753aedc0a29519238c1d6167acf56c46e1d2",
+    "training/recovery_sft_serve.py": "1f73b5efc3c890bfc6f33d42709df3a3ebd555d14a20111cfeacb79796f7ae65",
+    "training/recovery_sft_eval.py": "acf5f5699f63f403b93fa912ee935ccb80ba9c047ccc7d684a998aa9c25580cd",
+    "training/recovery_sft_protocol_diagnostic.py": "1dd1c60ce19de020fcad73914a3bacd24f18cf10b05e52bbb391bf237a432728",
+    "training/recovery_sft_recipe.py": "2b79ab48c671fcc4369a4601ee595e9045dbbe4840fd1932a282b43aed24a682",
+    "training/recovery_sft_session.py": "77449e09781639eaf609d63587c376f8e1880409f1b0ff85b27ab7bdf0a75596",
+    "training/recovery_sft_eval_v2_summary.py": "84946f447c3bf73ce211fd3ed13e2cdd4d01f7a4dc79e73000da0e7c495abea9"
+  },
+  "server_source_matches_deployed_snapshot": true,
+  "note": "002 source snapshot is the earlier invalidated adapter; 003 is the final deployed adapter"
+}

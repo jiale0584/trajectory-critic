@@ -1,0 +1,691 @@
+{
+  "archive_sha256": "529b2f881b536c341970aea53cc857cabff3f3c4cfcec5774ff92c5569308584",
+  "archive_bytes": 241226,
+  "members": {
+    "runs/failure-aware-sft-v2-004/evaluate.log": {
+      "sha256": "ec16f57f6fdf730fc14f391fe3003fdc2669dccde43283343d8005eac97744aa",
+      "bytes": 17454
+    },
+    "runs/failure-aware-sft-v2-004/evaluation-definition.json": {
+      "sha256": "985ce36516e100d543b9c67ca6ddb87bf0796fbaa30a4931575850f4f35bdb0a",
+      "bytes": 1604
+    },
+    "runs/failure-aware-sft-v2-004/evaluation-launch.json": {
+      "sha256": "5e51de75f609667b5146332cd589cbc01c937661a84eedf9e8d36a7ea1b0b235",
+      "bytes": 259
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/are-execution-telemetry.json": {
+      "sha256": "ac970429f1860cefa054fedf7980f88299bc8d6d7c2be5af6e4031ef3430287a",
+      "bytes": 193
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoint-phase.json": {
+      "sha256": "65971d7b65a756ad789690a9cdb1aba944f74d626b1d7c3e7a2731224ceeed94",
+      "bytes": 709
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0001/agent_state.json": {
+      "sha256": "7dbc4db3bb1a1a8e66a5f927bbe627c2933006486f96486a41bc7874b3295c4c",
+      "bytes": 21249
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0001/git_status.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0001/manifest.json": {
+      "sha256": "924c11ce2370381b0c3613cede798520266ad58dee48fc2788f21eb724d067a6",
+      "bytes": 952
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0001/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0001/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0001/untracked.tar.gz": {
+      "sha256": "2ffc481f551392a0d5a348bea5af62f5d7b1754b71912ff3c28e049fef42b5cf",
+      "bytes": 59
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0002/agent_state.json": {
+      "sha256": "71cebc3fcbd6b83c2f72a912e1b8a9f16c7ab2af2e5f4051db50c2723449fdea",
+      "bytes": 23713
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0002/git_status.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0002/manifest.json": {
+      "sha256": "d70577ff039f5e16ccaa211d6752be4f2816c18781cff821ca172b1bbca06746",
+      "bytes": 952
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0002/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0002/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0002/untracked.tar.gz": {
+      "sha256": "ab8883d29aa64723685c7de1ec0028c2ec89023a91003086d024bc6b8fe7c23e",
+      "bytes": 59
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0003/agent_state.json": {
+      "sha256": "afe39b7bb78dc390a342d12152dca33995d89b54c1eaa5ca26f1716e75d83555",
+      "bytes": 26162
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0003/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0003/manifest.json": {
+      "sha256": "f0a75c6418d0798e0923975852d23ce33f64368a9e874ddcf1ad64281c4cd7d3",
+      "bytes": 1003
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0003/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0003/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0003/untracked.tar.gz": {
+      "sha256": "bd722a11506bcb605802c79aa65886bea0cbef643f80bd7f339f1d79c689b8f4",
+      "bytes": 218
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0004/agent_state.json": {
+      "sha256": "576e510bfda7a8e1fbfd1079477b85c162d9f220960e2e6104da270cd0cf5b21",
+      "bytes": 30952
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0004/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0004/manifest.json": {
+      "sha256": "69d7e4c0476c2daf3b5db8753a7592a02d2d864e836440ee0598c3e469d36840",
+      "bytes": 1004
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0004/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0004/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0004/untracked.tar.gz": {
+      "sha256": "2f7bf3b3dcd544790898466bacfc2a48c06ddc03b2b8bf457b9e005b954e97fc",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0005/agent_state.json": {
+      "sha256": "1f52ceab3750e75ec302f8261e95968404cfe42079833d35056346ea220f1ed0",
+      "bytes": 33465
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0005/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0005/manifest.json": {
+      "sha256": "e3cee2779dd08524bb2f6772f7ed557f5d6c842ea179d6ad7f45ee7c038a5210",
+      "bytes": 1004
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0005/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0005/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0005/untracked.tar.gz": {
+      "sha256": "8d93ec2bcd372c03b935411eeb25f40dad4f72b8d54c47154f31bac408439fb4",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0006/agent_state.json": {
+      "sha256": "9f98e2547910c0918899404d3f8fb462f4cc01d98cd50525255cf46d2e15cd66",
+      "bytes": 36041
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0006/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0006/manifest.json": {
+      "sha256": "5466f3b7421a0c83ecf099c431a8d149b735d6eab83afdc5420fbe2e049e5650",
+      "bytes": 1004
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0006/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0006/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0006/untracked.tar.gz": {
+      "sha256": "5fc7faaaeaa460c2116801877e72854857450cfe9ce6ff568974f8a0859d0a45",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0007/agent_state.json": {
+      "sha256": "2d7c6ee9f76b8d81f8e14e9665363fc8071d0150a602c9aa301b430517ed97c4",
+      "bytes": 41700
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0007/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0007/manifest.json": {
+      "sha256": "1319f74c32a037958cd3ddc1421d3c38325af7aaafbefdcbe5d4db28a6ce8e7f",
+      "bytes": 1004
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0007/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0007/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0007/untracked.tar.gz": {
+      "sha256": "a251f37d0e24b1c6fd3b8d82714ca18a20033167c4b12741dc30c235e94acbb4",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0008/agent_state.json": {
+      "sha256": "eb0d0aec7daa19186ff4bd97aa2714b4fc519ccb97d05af2422f6a458349d703",
+      "bytes": 47407
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0008/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0008/manifest.json": {
+      "sha256": "865158ca9c2af46de4c748df95b0d95301f451b025ac67d26074fe9743aa68cf",
+      "bytes": 1004
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0008/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0008/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0008/untracked.tar.gz": {
+      "sha256": "aaed1e14a8c313b7fb92477c85785cdf9f3bb1bb118ba4a70965698d41377050",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0009/agent_state.json": {
+      "sha256": "105f2f546877679a7457271a1b4f7e57b1037c6d00c8fc138496877e64baacf0",
+      "bytes": 50111
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0009/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0009/manifest.json": {
+      "sha256": "e49b5516ecb4e24e4ffd86efc62c8865635665172303b5cf531e8cd386636c89",
+      "bytes": 1004
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0009/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0009/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0009/untracked.tar.gz": {
+      "sha256": "3a2cb9f88f31fa60b7aca191511da2ca0274bc99cfab7e8dc4fc0bf26b50d4e3",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0010/agent_state.json": {
+      "sha256": "260c90a97397dbd7d8398b83ddfe14d64f70d0fbf4fc97f574bfcc336ceeaa8f",
+      "bytes": 55829
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0010/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0010/manifest.json": {
+      "sha256": "dfb13e3a37dee46d707dff30f26059ff157af6f880ecac4cff8d2b6ebf13cb3a",
+      "bytes": 1006
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0010/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0010/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0010/untracked.tar.gz": {
+      "sha256": "8a9dbc5501ac605eb9d81f7992541fca7ad6c601f3ae5f88bbcdaf86db1979b2",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0011/agent_state.json": {
+      "sha256": "b2bf1b9889e18f2f81621e224ca276292583d7614a464803c5b795f97e53fbd9",
+      "bytes": 58528
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0011/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0011/manifest.json": {
+      "sha256": "2e2e526417b7b5b17f636a472172aac4b2f88b57d56e9eb9759bfd444d48dbbe",
+      "bytes": 1006
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0011/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0011/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0011/untracked.tar.gz": {
+      "sha256": "51620ab2db20e1420e89de1f3f749f67ca4f8a37c603f6c5b4030b2e66e6e563",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0012/agent_state.json": {
+      "sha256": "22a8577b5b7c6a653ce79a6aece1f3c99bab4c551951bc5cf21b1f3be7c25362",
+      "bytes": 64245
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0012/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0012/manifest.json": {
+      "sha256": "6bcebc236ab63c30ef649c1e8673391a81ff944b34c80ff944e51fd629d250e1",
+      "bytes": 1006
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0012/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0012/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0012/untracked.tar.gz": {
+      "sha256": "8f586874d73c39542fdd294fc9a95c3981fc6b7bbf9750c77020b6649651527a",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0014/agent_state.json": {
+      "sha256": "5c1615c74caa48e3db9532ccfafa708499c471a9c0b0fa217ba4641e783215db",
+      "bytes": 68327
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0014/git_status.txt": {
+      "sha256": "16b38d44e5010a76d40df43dbaefc4dbfe168ad8c1e8719bfc9abf1be00be0e0",
+      "bytes": 15
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0014/manifest.json": {
+      "sha256": "78f755c185bdc9481df37be0243ea869c3e24cb1552b6167d3b039d6fe3f2fbc",
+      "bytes": 1006
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0014/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0014/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/checkpoints/step-0014/untracked.tar.gz": {
+      "sha256": "34a0387b898ef8060db014ae2e5a708a12842db462195c709b31f11948ca9796",
+      "bytes": 494
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/mini-swe-agent.trajectory.json": {
+      "sha256": "32a8e67920b988ed626c0239cc9839d2201a33d0d2dff6ee799ce3527f540dbb",
+      "bytes": 68478
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/agent/model.patch": {
+      "sha256": "1d3e4105fc59345bf3e59388440f0c449da4307a5af494d63c96b7c1371c5d72",
+      "bytes": 994
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/artifacts/manifest.json": {
+      "sha256": "a2d6f66d545a09b9110b4ed84222030b77da51bde34a61ce9b0ca18e4d51586f",
+      "bytes": 175
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/result.json": {
+      "sha256": "a8af5cc29f32396f540c4e9d6f36cab639409e725afba6ec3cb4c912a9c7070c",
+      "bytes": 5459
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/verifier/output.json": {
+      "sha256": "8fde706fc9436c9fdf433f437e9050016a5328f022a8ab2034a2c5627cf2554b",
+      "bytes": 36586
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/verifier/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/verifier/run-script-stderr.txt": {
+      "sha256": "bb2a4333ac41622e06687fac70609b6fafc52dffb80c5b1c451aee3f44da5ddd",
+      "bytes": 341
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/verifier/run-script-stdout.txt": {
+      "sha256": "bb5bf360894069a0a5a6a77a6cff6c23d5d6dbba615af7613b53ba8d863fdac5",
+      "bytes": 184563
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/instance_NodeBB__NodeBB-1ea9481a__wBLVwWt/verifier/test-stdout.txt": {
+      "sha256": "5c3a7f01b6ff9e7b46ca78d3b19bb6c6abce47e107588a44110fd356da190d5b",
+      "bytes": 473
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a/result.json": {
+      "sha256": "826d6e77981b7fa2836cd1003e38b9dc455d5c293bc159dc7caeba090ad6d28f",
+      "bytes": 1143
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/are-execution-telemetry.json": {
+      "sha256": "91111f082b3d78584a71027bbf5a129c4e9001c65c708bba8bc59c41e3e52040",
+      "bytes": 192
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/instance_NodeBB__NodeBB-1ea9481a__bG67pTV/agent/replay.json": {
+      "sha256": "1c92533a10ac764c648ba61e9a0445d08def60bf519d36c2299b2e52720e8ee0",
+      "bytes": 633
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/instance_NodeBB__NodeBB-1ea9481a__bG67pTV/artifacts/manifest.json": {
+      "sha256": "a2d6f66d545a09b9110b4ed84222030b77da51bde34a61ce9b0ca18e4d51586f",
+      "bytes": 175
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/instance_NodeBB__NodeBB-1ea9481a__bG67pTV/result.json": {
+      "sha256": "c3562851b2d8541b76af9b44669717fe6d8b76e51e895daec99542cee1a9b930",
+      "bytes": 4502
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/instance_NodeBB__NodeBB-1ea9481a__bG67pTV/verifier/output.json": {
+      "sha256": "8fde706fc9436c9fdf433f437e9050016a5328f022a8ab2034a2c5627cf2554b",
+      "bytes": 36586
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/instance_NodeBB__NodeBB-1ea9481a__bG67pTV/verifier/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/instance_NodeBB__NodeBB-1ea9481a__bG67pTV/verifier/run-script-stderr.txt": {
+      "sha256": "4dc72b4b15a2dbad41d145c7aef908076ffe75f416f9c47f4b6970c407c8a881",
+      "bytes": 339
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/instance_NodeBB__NodeBB-1ea9481a__bG67pTV/verifier/run-script-stdout.txt": {
+      "sha256": "364a74b9dffa883937e911ac39db3b30c100fbc1969df282d4edbec4c32fcffb",
+      "bytes": 184535
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/instance_NodeBB__NodeBB-1ea9481a__bG67pTV/verifier/test-stdout.txt": {
+      "sha256": "5c3a7f01b6ff9e7b46ca78d3b19bb6c6abce47e107588a44110fd356da190d5b",
+      "bytes": 473
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-a-regrade/result.json": {
+      "sha256": "09878daa32236b5282616e8ef18085042aab64f6b4d6cdf45bc118e41ac10d03",
+      "bytes": 1143
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-b/result.json": {
+      "sha256": "72b9912cc72108b03eef77f9c39e90f075ae14b64d865e290a1ecf42d5410550",
+      "bytes": 547
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/are-execution-telemetry.json": {
+      "sha256": "d4373067edc0f96d51c29b943822886e9915a186ebc300bae958490fc5fff5a3",
+      "bytes": 192
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoint-phase.json": {
+      "sha256": "243547901f0d84eae16508daac5895302de601ad4593690a2cce8fb88e5e14fa",
+      "bytes": 714
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0001/agent_state.json": {
+      "sha256": "13019c080602f3d3303d5e1081bf8ded8942a05a8ac5bc05d964f2626f9075e6",
+      "bytes": 21259
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0001/git_status.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0001/manifest.json": {
+      "sha256": "12aaa9910eea671db611e834210bbdcfff3340148b59e832781d2f87a7f617a9",
+      "bytes": 952
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0001/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0001/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0001/untracked.tar.gz": {
+      "sha256": "91a9da33ec3f17fa9bd7d7b1a074b5c4b11c9e06b7088308d8921fc66c74a672",
+      "bytes": 59
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0002/agent_state.json": {
+      "sha256": "b9f18307aee95dde02842d1cb2990afc6e0e1d0abca2d0c3bfc12bc772a8092e",
+      "bytes": 28236
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0002/git_status.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0002/manifest.json": {
+      "sha256": "95d7829d4e28293f9e81ad31f44c6ea2f6064fe5c90de0c3ac2f889763eefa58",
+      "bytes": 952
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0002/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0002/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0002/untracked.tar.gz": {
+      "sha256": "5b685d67f6ad854c8ecd8fcd29c12049bab971188d1d0b12c660f8aa8d88fe4c",
+      "bytes": 59
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0003/agent_state.json": {
+      "sha256": "a2f8c254f4db07727ca42c703d3869a698cf67265e6da93edf85a048667af391",
+      "bytes": 45867
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0003/git_status.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0003/manifest.json": {
+      "sha256": "af16b2b5d7411c7dd83a8775f40ff4f0f2803c6041e189c3e0bde8af08bddb61",
+      "bytes": 952
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0003/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0003/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0003/untracked.tar.gz": {
+      "sha256": "5eb46df09a9b063f7f62c4ddbc8ff4ee55af128677945e97ce74604488df79ea",
+      "bytes": 59
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0004/agent_state.json": {
+      "sha256": "6ac56252e3f69703c8e1f332dd2e65f271e48201813d59d6dbd932f7c6072d40",
+      "bytes": 48240
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0004/git_status.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0004/manifest.json": {
+      "sha256": "1d5fe2074fc990781a539a437c2b3f0590ea50253b61dcabf914b230e2444068",
+      "bytes": 953
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0004/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0004/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0004/untracked.tar.gz": {
+      "sha256": "ae1925c4b589eb2602017a1eeb6c2144b88dbda8cdf6fc7eba4ccf538b36f8b3",
+      "bytes": 59
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0005/agent_state.json": {
+      "sha256": "0ad928c177dd2c6c567a1eb651d3ee9fad7e23bd60eebf0b321b491f5ca2624a",
+      "bytes": 50622
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0005/git_status.txt": {
+      "sha256": "b3f3c4a06f23275be6a6bb002372d138e443bbdf51059c2e572771e3dd7e1d05",
+      "bytes": 11
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0005/manifest.json": {
+      "sha256": "b18c1e73a8300308caaf398b3aec681894a5f9681065cd209100a193779465ca",
+      "bytes": 974
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0005/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0005/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0005/untracked.tar.gz": {
+      "sha256": "b00c2622c50c326ad46686c5368f379ef60a1fc80c7ad776fb11bae689d2f806",
+      "bytes": 228
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0006/agent_state.json": {
+      "sha256": "be1322fa47e348e3e8013065c4de8cd90e7d865443f16a36df4803f77fdde98c",
+      "bytes": 52920
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0006/git_status.txt": {
+      "sha256": "b3f3c4a06f23275be6a6bb002372d138e443bbdf51059c2e572771e3dd7e1d05",
+      "bytes": 11
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0006/manifest.json": {
+      "sha256": "43ca27960bf7612243cbde0c7953fd0688aab01758ef5cfb336e3bb60b660d44",
+      "bytes": 974
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0006/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0006/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0006/untracked.tar.gz": {
+      "sha256": "8162352131a8aeb0178811f4a5564fb3e4205fe24e86dc23d758424a9977e39e",
+      "bytes": 228
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0007/agent_state.json": {
+      "sha256": "c9af45522e7ae74d113f221b8cd980da3a8fad9eeb6985294eaf132dfee7af75",
+      "bytes": 55317
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0007/git_status.txt": {
+      "sha256": "b3f3c4a06f23275be6a6bb002372d138e443bbdf51059c2e572771e3dd7e1d05",
+      "bytes": 11
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0007/manifest.json": {
+      "sha256": "bb3cf047411f131fe3496eecde1323650ce7ca11333d564cbb36c2a9f2351195",
+      "bytes": 974
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0007/staged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0007/unstaged.patch": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/checkpoints/step-0007/untracked.tar.gz": {
+      "sha256": "03e30075ba356e046fd989821c76c696f2fd45c2b347eaa2e96f118475299374",
+      "bytes": 228
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/mini-swe-agent.trajectory.json": {
+      "sha256": "07bc8f839f474eef3d5cce093e0a63c33238242741f59d4c8cdc6dc72fe9cd70",
+      "bytes": 55483
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/agent/model.patch": {
+      "sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+      "bytes": 152
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/artifacts/manifest.json": {
+      "sha256": "a2d6f66d545a09b9110b4ed84222030b77da51bde34a61ce9b0ca18e4d51586f",
+      "bytes": 175
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/result.json": {
+      "sha256": "1f57ce2dc2dd3109c66599858af0e7643ee9abf484f71011b682498551e52001",
+      "bytes": 5475
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/verifier/output.json": {
+      "sha256": "8fde706fc9436c9fdf433f437e9050016a5328f022a8ab2034a2c5627cf2554b",
+      "bytes": 36586
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/verifier/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/verifier/run-script-stderr.txt": {
+      "sha256": "056a9e6810812d91e0bca4b85637ec2e52c8506bad6138cfeaab541ee47737f5",
+      "bytes": 341
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/verifier/run-script-stdout.txt": {
+      "sha256": "ddf07829d1d6df15bd75501553605f34b8da239c374d9fdcfc3d8ec4810f8a2e",
+      "bytes": 184559
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/instance_NodeBB__NodeBB-1ea9481a__URnQ9d8/verifier/test-stdout.txt": {
+      "sha256": "5c3a7f01b6ff9e7b46ca78d3b19bb6c6abce47e107588a44110fd356da190d5b",
+      "bytes": 473
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base/result.json": {
+      "sha256": "4abc55f57f0d201984e18efde73a938547a603687b45d32281c306c71ecb7419",
+      "bytes": 1145
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/are-execution-telemetry.json": {
+      "sha256": "74925233fc51c1ef4630af71126e67b450724e67c066d181a737e0b1c982065f",
+      "bytes": 192
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__rQA4zoV/agent/replay.json": {
+      "sha256": "802440fb30ef6aded8f893901cf1176316fe3e78394f98603961d3debc714818",
+      "bytes": 576
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__rQA4zoV/artifacts/manifest.json": {
+      "sha256": "a2d6f66d545a09b9110b4ed84222030b77da51bde34a61ce9b0ca18e4d51586f",
+      "bytes": 175
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__rQA4zoV/result.json": {
+      "sha256": "9d07f71dfe4d4dc8018a30baa33260df0a1d562799edee1c16f740297a06a1a9",
+      "bytes": 4511
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__rQA4zoV/verifier/output.json": {
+      "sha256": "8fde706fc9436c9fdf433f437e9050016a5328f022a8ab2034a2c5627cf2554b",
+      "bytes": 36586
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__rQA4zoV/verifier/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__rQA4zoV/verifier/run-script-stderr.txt": {
+      "sha256": "4dc72b4b15a2dbad41d145c7aef908076ffe75f416f9c47f4b6970c407c8a881",
+      "bytes": 339
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__rQA4zoV/verifier/run-script-stdout.txt": {
+      "sha256": "8c2cbdd5e9f3fa64bf205196b7d7f9f2ec0f60269eab9e7aa5a7cc4edae010b8",
+      "bytes": 184527
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/instance_NodeBB__NodeBB-1ea9481a__rQA4zoV/verifier/test-stdout.txt": {
+      "sha256": "4da2e803b558c56db8c14358f552762ec1a0280ee2546104ce640964f5a425fb",
+      "bytes": 473
+    },
+    "runs/failure-aware-sft-v2-004/harbor/jobs/tc-failure-aware-sft-v2-004-t00-base-regrade/result.json": {
+      "sha256": "0e7695879fab16b3591be5787905a34dc5f160575aa98bd4fe69a01411b57c7b",
+      "bytes": 1143
+    },
+    "runs/failure-aware-sft-v2-004/results/t00-a.json": {
+      "sha256": "b17c468ef0a2c82ce325f67e2b7612d126a768b430d10706e766733ca07cf2f2",
+      "bytes": 4216
+    },
+    "runs/failure-aware-sft-v2-004/results/t00-b.json": {
+      "sha256": "8e64342655438ae051b5d706880660e09da97f374e007deda08c249771590ee9",
+      "bytes": 194
+    },
+    "runs/failure-aware-sft-v2-004/results/t00-base.json": {
+      "sha256": "5cb20c3d5f4f88e51e99e9ef07ece3dff1a34f2096f73443722a66dad11c08d5",
+      "bytes": 4228
+    }
+  },
+  "job_and_trial_configs_excluded": true
+}

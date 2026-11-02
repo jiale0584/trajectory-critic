@@ -1,0 +1,6356 @@
+{
+  "total_tokens": 29280,
+  "anomalous_tokens": 884,
+  "anomaly_fraction": 0.030191256830601094,
+  "valid_tokens_before": 29280,
+  "valid_tokens_after": 28396,
+  "excluded_decisions": 0,
+  "affected_episodes": 8,
+  "episodes_with_excluded_decisions": 0,
+  "excluded_episodes": 0,
+  "paths": [
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 0,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 77,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.002456651970344,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 1.0,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.6433982849121094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434000730514526,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        18,
+        20,
+        48,
+        54,
+        76
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 1,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 53,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0051380309169538,
+      "log_ratio_max": 0.0912926197052002,
+      "weight_min": 0.9999974966049194,
+      "weight_max": 1.095589518547058,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127523183822632,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 2,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 28,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0029471625909545,
+      "log_ratio_max": 0.0622745156288147,
+      "weight_min": 0.9683864116668701,
+      "weight_max": 1.0642544031143188,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 3,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 32,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0045577541563113,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9999991059303284,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.36597740650177,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 4,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 30,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9989249810269407,
+      "log_ratio_max": 0.0552445650100708,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.056799054145813,
+      "current_logprob_min": -0.7864151000976562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6931471824645996,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 5,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 24,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0023666402903635,
+      "log_ratio_max": 0.0552445650100708,
+      "weight_min": 0.9999990463256836,
+      "weight_max": 1.056799054145813,
+      "current_logprob_min": -1.4536170959472656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.4536161422729492,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 6,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 29,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0024415112495808,
+      "log_ratio_max": 0.09388422966003418,
+      "weight_min": 0.9723708033561707,
+      "weight_max": 1.0984325408935547,
+      "current_logprob_min": -1.2423954010009766,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.2143774032592773,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 7,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 122,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.997172409948084,
+      "log_ratio_max": 1.8477439880371094e-06,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0000019073486328,
+      "current_logprob_min": -1.6433982849121094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434000730514526,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        40,
+        63,
+        95
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 8,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 37,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003558543897515,
+      "log_ratio_max": 0.07740926742553711,
+      "weight_min": 0.932681143283844,
+      "weight_max": 1.08048415184021,
+      "current_logprob_min": -0.7864131927490234,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7864137887954712,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        11,
+        15
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 9,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 457,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9994123516661371,
+      "log_ratio_max": 0.03710055351257324,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0377973318099976,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        5,
+        8,
+        59,
+        91,
+        121,
+        152,
+        167,
+        460
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 10,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 399,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0004887176437358,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9109511971473694,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -1.9407310485839844,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9407331943511963,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        18,
+        26,
+        29,
+        47,
+        98,
+        137,
+        153,
+        155,
+        176,
+        246,
+        288,
+        302,
+        335,
+        355,
+        376,
+        391
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 11,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 102,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9997659549565391,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.9255154132843018,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -1.7277908325195312,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7277910709381104,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        27,
+        54,
+        73,
+        89
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 12,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 34,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000000014024684,
+      "log_ratio_max": 1.6689300537109375e-06,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0000016689300537,
+      "current_logprob_min": -0.3134479522705078,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.3134496212005615,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        25
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 13,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 79,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0027995583835612,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -2.1824188232421875,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1630008220672607,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        21,
+        31,
+        54,
+        72
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 14,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 126,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0007436669759033,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9092777371406555,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        24,
+        72,
+        78,
+        107
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 15,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 48,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999998435380324,
+      "log_ratio_max": 2.980232238769531e-07,
+      "weight_min": 0.9999963045120239,
+      "weight_max": 1.0000003576278687,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        20
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 16,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 106,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0013597842694733,
+      "log_ratio_max": 0.07971969246864319,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.0829834938049316,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236081838607788,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        47,
+        92
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 17,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 42,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9957972401195186,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 18,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 30,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.00108744899203,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.960444450378418,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.9362106323242188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9362115859985352,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 19,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 37,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9988723851735112,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6078429222106934,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 20,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 104,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003994595262597,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9524893164634705,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6931471824645996,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        30,
+        36,
+        40,
+        89
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 21,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 32,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0025150638322975,
+      "log_ratio_max": 0.0774073600769043,
+      "weight_min": 0.9999996423721313,
+      "weight_max": 1.0804821252822876,
+      "current_logprob_min": -0.9964561462402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964564442634583,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 22,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 57,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9985091154351219,
+      "log_ratio_max": 0.048675328493118286,
+      "weight_min": 0.9255146384239197,
+      "weight_max": 1.0498794317245483,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.5304362177848816,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        25
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 23,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 29,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0022235486653908,
+      "log_ratio_max": 0.06248915195465088,
+      "weight_min": 1.0,
+      "weight_max": 1.0644829273223877,
+      "current_logprob_min": -0.9306411743164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9931303262710571,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 24,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 54,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9990548373589002,
+      "log_ratio_max": 0.03710055351257324,
+      "weight_min": 0.9111645221710205,
+      "weight_max": 1.0377973318099976,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 25,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 47,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9983270212246204,
+      "log_ratio_max": 0.0694686770439148,
+      "weight_min": 0.9079862833023071,
+      "weight_max": 1.0719385147094727,
+      "current_logprob_min": -1.9407310485839844,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9407331943511963,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 26,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 81,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9994216851991901,
+      "log_ratio_max": 0.09786403179168701,
+      "weight_min": 0.9182316064834595,
+      "weight_max": 1.1028128862380981,
+      "current_logprob_min": -0.9964580535888672,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964576363563538,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        24,
+        34,
+        36,
+        38,
+        48
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 27,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 37,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0010474508659648,
+      "log_ratio_max": 0.07740652561187744,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.0804812908172607,
+      "current_logprob_min": -0.9964599609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964587688446045,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 28,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 135,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9993913356510303,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -1.4201889038085938,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.4201903343200684,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        35,
+        108,
+        114,
+        133
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 29,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 31,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0051246083314518,
+      "log_ratio_max": 0.08420252799987793,
+      "weight_min": 0.9747819900512695,
+      "weight_max": 1.0878492593765259,
+      "current_logprob_min": -1.1821269989013672,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.2663295269012451,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17,
+        20
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 30,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 57,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0006835883274747,
+      "log_ratio_max": 0.0696943998336792,
+      "weight_min": 0.9462541937828064,
+      "weight_max": 1.0721803903579712,
+      "current_logprob_min": -1.365976333618164,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659759759902954,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        30,
+        44
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 31,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 80,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0005059325180818,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -1.750244140625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7502446174621582,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 32,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 30,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001662616850681,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9999984502792358,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -1.2360820770263672,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 32,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 33,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 39,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003157655343078,
+      "log_ratio_max": 0.042616963386535645,
+      "weight_min": 0.9462536573410034,
+      "weight_max": 1.0435380935668945,
+      "current_logprob_min": -1.9202938079833984,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9425667524337769,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 33,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        10
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 34,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 66,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9990852654615706,
+      "log_ratio_max": 3.337860107421875e-06,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0000033378601074,
+      "current_logprob_min": -0.8751945495605469,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8751955628395081,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 34,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 35,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 34,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999649384651,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.25193023681640625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.25192904472351074,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 35,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 36,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 68,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003627687720194,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9524879455566406,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -0.8875770568847656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8875788450241089,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 36,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        42
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 37,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 30,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0021723658682702,
+      "log_ratio_max": 0.06313443183898926,
+      "weight_min": 0.9999991059303284,
+      "weight_max": 1.0651700496673584,
+      "current_logprob_min": -1.098611831665039,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1617462635040283,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 37,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 38,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 68,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9980992470598705,
+      "log_ratio_max": 0.07351255416870117,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.076282024383545,
+      "current_logprob_min": -2.0488529205322266,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1223654747009277,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 38,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        30,
+        43,
+        48,
+        60,
+        68
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 39,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 109,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0004633618118628,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9109511971473694,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.4441452026367188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3969180583953857,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 39,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 40,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 32,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0015586176159967,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.999996542930603,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -1.236083984375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 40,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 41,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 57,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000155226226146,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.9151554107666016,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9652984142303467,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 41,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        27
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 42,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 78,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9982141381866593,
+      "log_ratio_max": 0.05524513125419617,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0567996501922607,
+      "current_logprob_min": -2.337757110595703,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.38950777053833,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 42,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18,
+        22,
+        27,
+        29,
+        49
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 43,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 118,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9994295142389248,
+      "log_ratio_max": 0.07290065288543701,
+      "weight_min": 0.9111653566360474,
+      "weight_max": 1.075623631477356,
+      "current_logprob_min": -0.9498233795166016,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.0227240324020386,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 43,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        31,
+        43
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 44,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 31,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999961545585,
+      "log_ratio_max": 7.152557373046875e-07,
+      "weight_min": 0.9999991059303284,
+      "weight_max": 1.0000007152557373,
+      "current_logprob_min": -1.112752914428711,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127536296844482,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 44,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 45,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 67,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0009862235344118,
+      "log_ratio_max": 0.06483477354049683,
+      "weight_min": 0.9180154204368591,
+      "weight_max": 1.0669827461242676,
+      "current_logprob_min": -1.7907581329345703,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.847217082977295,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 45,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        13,
+        15,
+        17,
+        35,
+        37,
+        39,
+        46,
+        51,
+        56,
+        64
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 46,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 61,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9974236862149091,
+      "log_ratio_max": 0.04307198524475098,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0440130233764648,
+      "current_logprob_min": -1.9588985443115234,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9588993787765503,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 46,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 47,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 54,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0004760403217803,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9588713645935059,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.201772689819336,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1597743034362793,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 47,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        15
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 48,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 93,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001884320437161,
+      "log_ratio_max": 0.0942080020904541,
+      "weight_min": 0.9182326197624207,
+      "weight_max": 1.0987882614135742,
+      "current_logprob_min": -2.0770225524902344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.159069061279297,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 48,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        10,
+        25,
+        44,
+        49
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 49,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 68,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0016178521025239,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9830124378204346,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 49,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        25,
+        56
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 50,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 29,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9969437834249762,
+      "log_ratio_max": 0.03212493658065796,
+      "weight_min": 0.932469367980957,
+      "weight_max": 1.0326465368270874,
+      "current_logprob_min": -1.4201927185058594,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3502737283706665,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 50,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 51,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 57,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001062914513612,
+      "log_ratio_max": 0.0552445650100708,
+      "weight_min": 0.9181438684463501,
+      "weight_max": 1.056799054145813,
+      "current_logprob_min": -1.887369155883789,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.88736891746521,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 51,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        14
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 52,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 117,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000730274887901,
+      "log_ratio_max": 0.0859518051147461,
+      "weight_min": 0.9182326197624207,
+      "weight_max": 1.0897537469863892,
+      "current_logprob_min": -2.2535552978515625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.332636833190918,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 52,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        15,
+        27,
+        31,
+        50,
+        55,
+        61,
+        63,
+        67
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 53,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 104,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9994186914582098,
+      "log_ratio_max": 0.06986212730407715,
+      "weight_min": 0.9066581130027771,
+      "weight_max": 1.0723602771759033,
+      "current_logprob_min": -2.290853500366211,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.241340160369873,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 53,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 54,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 26,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0023025359582918,
+      "log_ratio_max": 0.05814242362976074,
+      "weight_min": 0.9999991059303284,
+      "weight_max": 1.059865951538086,
+      "current_logprob_min": -1.626382827758789,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.626383662223816,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 54,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 55,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 59,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0002424019162475,
+      "log_ratio_max": 0.055774569511413574,
+      "weight_min": 0.9489237070083618,
+      "weight_max": 1.0573593378067017,
+      "current_logprob_min": -1.700021743774414,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7000222206115723,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 55,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        15,
+        19,
+        25,
+        33,
+        37,
+        38
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 56,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 70,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0005455169216568,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9107362627983093,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.9666919708251953,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9473665952682495,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 56,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        55
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 57,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 98,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9968898162356341,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.9540843963623047,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8785936832427979,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 57,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        56,
+        59,
+        79,
+        82
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 58,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 203,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0012151339572195,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9435155391693115,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -1.6768684387207031,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6768689155578613,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 58,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        55
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 59,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 11,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9945113299664003,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.4607429504394531,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.39846813678741455,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 59,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 0,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 82,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0011922314374941,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 1.0,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.2360832691192627,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        38,
+        48
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 1,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 89,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0006381934601905,
+      "log_ratio_max": 0.0552445650100708,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.056799054145813,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        47,
+        54,
+        77,
+        83
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 2,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 70,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9992701912664145,
+      "log_ratio_max": 0.0552445650100708,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.056799054145813,
+      "current_logprob_min": -0.9831733703613281,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9831733703613281,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        32
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 3,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 186,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9992416388287303,
+      "log_ratio_max": 0.07740926742553711,
+      "weight_min": 0.9109721779823303,
+      "weight_max": 1.08048415184021,
+      "current_logprob_min": -1.6321907043457031,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6321866512298584,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        30,
+        70,
+        74,
+        81,
+        99,
+        100,
+        120,
+        173
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 4,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 115,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9981775789716625,
+      "log_ratio_max": 3.933906555175781e-06,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0000039339065552,
+      "current_logprob_min": -1.1127510070800781,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        34,
+        35,
+        38,
+        60,
+        68,
+        88
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 5,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 138,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9995597450887671,
+      "log_ratio_max": 0.04129290580749512,
+      "weight_min": 0.938817024230957,
+      "weight_max": 1.0421574115753174,
+      "current_logprob_min": -1.94073486328125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9407298564910889,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        64,
+        76,
+        109,
+        111,
+        117,
+        128
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 6,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 67,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0037010910744122,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9999986290931702,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -0.9964561462402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964564442634583,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        60
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 7,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 125,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9988941812114611,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9127488732337952,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.5341987609863281,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5833684206008911,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        24,
+        112
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 8,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 151,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9996397848470354,
+      "log_ratio_max": 0.034067437052726746,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0346543788909912,
+      "current_logprob_min": -1.9540843963623047,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.954084873199463,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        45,
+        54,
+        56,
+        58,
+        62,
+        78
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 9,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 228,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9993671775411407,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9255154132843018,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        24,
+        48,
+        55,
+        59,
+        109,
+        114,
+        133,
+        162
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 10,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 43,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0,
+      "log_ratio_max": 0.0,
+      "weight_min": 1.0,
+      "weight_max": 1.0,
+      "current_logprob_min": 0.0,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": 0.0,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 11,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 313,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0002527516268156,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6078411936759949,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        191,
+        272
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 12,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 29,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999588933729,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.9964599609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964587688446045,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 13,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 303,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9987331369191886,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9127488732337952,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -2.1274070739746094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.127406597137451,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        17,
+        49,
+        52,
+        62,
+        63,
+        74,
+        90,
+        143,
+        190,
+        200
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 14,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 27,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0032981598428088,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 1.0,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6931471824645996,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 15,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 129,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0018128065398157,
+      "log_ratio_max": 0.0963287353515625,
+      "weight_min": 0.9111654162406921,
+      "weight_max": 1.101120948791504,
+      "current_logprob_min": -1.7053661346435547,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8016948699951172,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        88,
+        92,
+        115
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 16,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 106,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9994892006474488,
+      "log_ratio_max": 0.07740926742553711,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.08048415184021,
+      "current_logprob_min": -1.1127510070800781,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        28,
+        39
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 17,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 275,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0010061657186176,
+      "log_ratio_max": 0.08576679229736328,
+      "weight_min": 0.922966718673706,
+      "weight_max": 1.0895521640777588,
+      "current_logprob_min": -2.1467666625976562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.2325334548950195,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        13,
+        31,
+        35,
+        37,
+        51,
+        57,
+        93,
+        101,
+        122,
+        129,
+        133,
+        150,
+        153,
+        157,
+        205
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 18,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 110,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0005460845835106,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.643402099609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434000730514526,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        24,
+        30,
+        39,
+        41,
+        43,
+        50,
+        90,
+        94,
+        104
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 19,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 222,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9992792452861042,
+      "log_ratio_max": 0.07740926742553711,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.08048415184021,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        55,
+        116,
+        123,
+        140,
+        171,
+        181,
+        196,
+        203,
+        211,
+        223
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 20,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 19,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0,
+      "log_ratio_max": 0.0,
+      "weight_min": 1.0,
+      "weight_max": 1.0,
+      "current_logprob_min": 0.0,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": 0.0,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 21,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 13,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999083006013,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.25193023681640625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.25192904472351074,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 22,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 331,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000839125035989,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9127488732337952,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        30,
+        88,
+        220,
+        282
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 23,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 12,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999701976829,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9999996423721313,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.7835426330566406,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.783542275428772,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 24,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 327,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000107543738,
+      "log_ratio_max": 3.516674041748047e-06,
+      "weight_min": 1.0,
+      "weight_max": 1.0000035762786865,
+      "current_logprob_min": -0.7864112854003906,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7864148020744324,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 0,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 109,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000988957449676,
+      "log_ratio_max": 0.0622745156288147,
+      "weight_min": 0.9999992847442627,
+      "weight_max": 1.0642544031143188,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        21,
+        33,
+        58,
+        60,
+        82,
+        91
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 1,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 71,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0002679689590805,
+      "log_ratio_max": 0.08851867914199829,
+      "weight_min": 0.9080373048782349,
+      "weight_max": 1.0925546884536743,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.36597740650177,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16,
+        61
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 2,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 61,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0019235548744962,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.999997615814209,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.365976333618164,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659759759902954,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        14,
+        31,
+        37
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 3,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 80,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0023226435711015,
+      "log_ratio_max": 0.06922411918640137,
+      "weight_min": 1.0,
+      "weight_max": 1.0716763734817505,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6078429222106934,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        39,
+        52
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 4,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 60,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.999999996523114,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        31,
+        34,
+        36
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 5,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 60,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9991042248844003,
+      "log_ratio_max": 3.8743019104003906e-07,
+      "weight_min": 0.9462541937828064,
+      "weight_max": 1.0000003576278687,
+      "current_logprob_min": -0.398468017578125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.39846813678741455,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 6,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 51,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.00133233807915,
+      "log_ratio_max": 0.06227374076843262,
+      "weight_min": 1.0,
+      "weight_max": 1.0642536878585815,
+      "current_logprob_min": -2.5162620544433594,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.519946336746216,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 7,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 87,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.997430217928586,
+      "log_ratio_max": 2.6226043701171875e-06,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.0000026226043701,
+      "current_logprob_min": -0.693145751953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6078429222106934,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        38
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 8,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 44,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9984700655785057,
+      "log_ratio_max": 3.5762786865234375e-07,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.0000003576278687,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        27
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 9,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 83,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0013267035797864,
+      "log_ratio_max": 0.07740753889083862,
+      "weight_min": 0.9635790586471558,
+      "weight_max": 1.0804823637008667,
+      "current_logprob_min": -0.693145751953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6931471824645996,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17,
+        34,
+        47
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 10,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 73,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9980606678202635,
+      "log_ratio_max": 0.02376435697078705,
+      "weight_min": 0.9184454083442688,
+      "weight_max": 1.0240490436553955,
+      "current_logprob_min": -0.6905136108398438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6054407358169556,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        21,
+        39,
+        53
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 11,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 53,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000607293102,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 1.0,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -0.693145751953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6931471824645996,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 12,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 43,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0017204008760476,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -0.9964561462402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964587688446045,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 13,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 84,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.99879210087332,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.6391468048095703,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7019853591918945,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        51
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 14,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 185,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9995887198623489,
+      "log_ratio_max": 0.05524575710296631,
+      "weight_min": 0.9233769178390503,
+      "weight_max": 1.056800365447998,
+      "current_logprob_min": -0.9964561462402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964564442634583,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        14,
+        49,
+        63,
+        74,
+        100,
+        150,
+        172
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 15,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 190,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0019922520220141,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9999974966049194,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127523183822632,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        37,
+        41,
+        65,
+        70,
+        77,
+        101,
+        118,
+        141,
+        166,
+        167
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 16,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 126,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000070957926,
+      "log_ratio_max": 5.960464477539062e-07,
+      "weight_min": 1.0,
+      "weight_max": 1.0000005960464478,
+      "current_logprob_min": -0.9964561462402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964564442634583,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 17,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 84,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9997163396547322,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -1.5728263854980469,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5728285312652588,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        15,
+        40,
+        48
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 18,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 212,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0008232561642914,
+      "log_ratio_max": 0.07426142692565918,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0770883560180664,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        56,
+        62,
+        70,
+        71,
+        74
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 19,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 177,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000320925634567,
+      "log_ratio_max": 0.0552445650100708,
+      "weight_min": 0.9999996423721313,
+      "weight_max": 1.056799054145813,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 20,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 307,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0002629143422836,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9138835668563843,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -2.2490673065185547,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.2490665912628174,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        32,
+        43,
+        110,
+        118,
+        125,
+        127,
+        139,
+        155,
+        159,
+        203,
+        255
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 21,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 183,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0007548534751165,
+      "log_ratio_max": 0.07740652561187744,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.0804812908172607,
+      "current_logprob_min": -2.0294456481933594,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.029446601867676,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        28,
+        39,
+        44,
+        91,
+        94,
+        118,
+        123
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 22,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 200,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9997099697039644,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        150
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 23,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 168,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9992541984424584,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9106354117393494,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        30,
+        32,
+        45,
+        50,
+        61,
+        62,
+        102
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 24,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 229,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000558308851099,
+      "log_ratio_max": 0.069102942943573,
+      "weight_min": 0.9524893164634705,
+      "weight_max": 1.0715464353561401,
+      "current_logprob_min": -2.068775177001953,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1343207359313965,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        32,
+        43,
+        65,
+        90,
+        115,
+        151,
+        155,
+        158
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 25,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 474,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9995196249406658,
+      "log_ratio_max": 0.09466409683227539,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0992895364761353,
+      "current_logprob_min": -2.430807113647461,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.4308080673217773,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        11,
+        12,
+        24,
+        62,
+        81,
+        94,
+        113,
+        115,
+        123,
+        146,
+        166,
+        180,
+        201,
+        213,
+        222,
+        245
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 26,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 358,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9990786071323375,
+      "log_ratio_max": 0.08553886413574219,
+      "weight_min": 0.9078056216239929,
+      "weight_max": 1.0893038511276245,
+      "current_logprob_min": -1.14068603515625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.2262248992919922,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        57,
+        124,
+        126,
+        142,
+        152,
+        255,
+        296,
+        329
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 27,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 124,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9992064426192282,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9396257996559143,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -0.7864112854003906,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7864148020744324,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        22,
+        44,
+        60,
+        62,
+        81,
+        84
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 0,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 88,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003703440340854,
+      "log_ratio_max": 0.0622745156288147,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0642544031143188,
+      "current_logprob_min": -1.4441471099853516,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.4441475868225098,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        49
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 1,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 91,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9990806310368632,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -0.7864112854003906,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7864127159118652,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        26,
+        29,
+        36,
+        40,
+        54,
+        67,
+        74,
+        77
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 2,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 59,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000484920035,
+      "log_ratio_max": 2.6226043701171875e-06,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0000026226043701,
+      "current_logprob_min": -0.9964561462402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964587688446045,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        11
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 3,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 67,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9995260983768436,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 0.9682497382164001,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 4,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 51,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0005457844146914,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.9635797739028931,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -0.398468017578125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.460743248462677,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        26
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 5,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 52,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999885376275,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9999979734420776,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -0.693145751953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6931471824645996,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        25
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 6,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 79,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9985289736309845,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -0.9964561462402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964564442634583,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        28
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 7,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 57,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9992679354520526,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -0.9831771850585938,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9831733703613281,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 8,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 46,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000414641357,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 1.0,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -0.8875770568847656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8875788450241089,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        15
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 9,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 34,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.002122872140353,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9999992251396179,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -0.5282669067382812,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.5304354429244995,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 10,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 69,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999424300591442,
+      "log_ratio_max": 0.04261741042137146,
+      "weight_min": 0.9524897933006287,
+      "weight_max": 1.0435385704040527,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127523183822632,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 11,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 58,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0026048170840889,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.9726912975311279,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6078411936759949,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        27,
+        53
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 12,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 86,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0010079866456452,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659759759902954,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16,
+        57
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 13,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 47,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9984152283366483,
+      "log_ratio_max": 1.7583370208740234e-06,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.5304354429244995,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 14,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 44,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999600378231,
+      "log_ratio_max": 3.8743019104003906e-07,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0000003576278687,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 15,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 287,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000346861640312,
+      "log_ratio_max": 0.09129372239112854,
+      "weight_min": 0.9109511971473694,
+      "weight_max": 1.0955907106399536,
+      "current_logprob_min": -1.4911270141601562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.491126298904419,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        61,
+        62,
+        70,
+        91,
+        112,
+        122,
+        124,
+        128,
+        166,
+        168,
+        170,
+        171,
+        206,
+        238
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 16,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 328,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9996647902829224,
+      "log_ratio_max": 0.07426142692565918,
+      "weight_min": 0.9126311540603638,
+      "weight_max": 1.0770883560180664,
+      "current_logprob_min": -1.8768768310546875,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7854533195495605,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        15,
+        31,
+        33,
+        80,
+        147,
+        151
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 17,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 307,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999354228582052,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9271860122680664,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.84222412109375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8422250747680664,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        55,
+        64,
+        91,
+        105,
+        109,
+        118,
+        133,
+        164,
+        192,
+        214,
+        219,
+        224,
+        227,
+        270
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 18,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 471,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003086377771229,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9067732691764832,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.5833702087402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6391459703445435,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        112,
+        135,
+        136,
+        173,
+        185,
+        214,
+        370,
+        392,
+        409
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 19,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 61,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0040494848187027,
+      "log_ratio_max": 0.09647440910339355,
+      "weight_min": 0.9331158995628357,
+      "weight_max": 1.1012814044952393,
+      "current_logprob_min": -1.2857074737548828,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3299248218536377,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        16,
+        17,
+        23,
+        32,
+        37
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 20,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 553,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9991483840581904,
+      "log_ratio_max": 0.07740926742553711,
+      "weight_min": 0.9100943803787231,
+      "weight_max": 1.08048415184021,
+      "current_logprob_min": -2.128753662109375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1944618225097656,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18,
+        43,
+        79,
+        98,
+        99,
+        109,
+        120,
+        251,
+        276,
+        292,
+        298,
+        306,
+        316,
+        327,
+        335,
+        346
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 21,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 362,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.999284861355413,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -2.186960220336914,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1869583129882812,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        20,
+        49,
+        64,
+        103,
+        129,
+        187,
+        192,
+        206,
+        207,
+        246,
+        262,
+        264,
+        291,
+        328,
+        352
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 22,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 377,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9993955475996187,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.6391448974609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6391453742980957,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16,
+        37,
+        41,
+        62,
+        85,
+        126,
+        129,
+        172,
+        177,
+        184,
+        211,
+        212,
+        215,
+        218,
+        267,
+        285
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 23,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 63,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0012668983555548,
+      "log_ratio_max": 0.0552445650100708,
+      "weight_min": 0.9635797739028931,
+      "weight_max": 1.056799054145813,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        25,
+        48
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 24,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 50,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.99718468654715,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 0.9182333946228027,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 25,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 232,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000732540988051,
+      "log_ratio_max": 0.07740652561187744,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0804812908172607,
+      "current_logprob_min": -1.7379817962646484,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7379809617996216,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        14,
+        17,
+        28,
+        35,
+        129
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 26,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 166,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9997737070424537,
+      "log_ratio_max": 0.08209943771362305,
+      "weight_min": 0.9127488732337952,
+      "weight_max": 1.0855637788772583,
+      "current_logprob_min": -1.1834754943847656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.2655749320983887,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        21,
+        33,
+        38,
+        50
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 27,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 54,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0001607061765843,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -0.7864131927490234,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7864137887954712,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        36,
+        38
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 28,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 84,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0006664772976182,
+      "log_ratio_max": 0.0801551342010498,
+      "weight_min": 0.9372220039367676,
+      "weight_max": 1.0834550857543945,
+      "current_logprob_min": -1.5268936157226562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.4834985733032227,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        28,
+        29,
+        36,
+        40,
+        62
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 29,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 151,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0009176426006436,
+      "log_ratio_max": 0.09497970342636108,
+      "weight_min": 0.9166185259819031,
+      "weight_max": 1.0996365547180176,
+      "current_logprob_min": -1.442962646484375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.36597740650177,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        25,
+        38,
+        39,
+        54,
+        88,
+        137
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 30,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 50,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9975093220774847,
+      "log_ratio_max": 7.152557373046875e-07,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0000007152557373,
+      "current_logprob_min": -1.688924789428711,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6703178882598877,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        17,
+        18,
+        23,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 31,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 98,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000993061574206,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.921559751033783,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.7828712463378906,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.701183557510376,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 32,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 132,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9985807411647828,
+      "log_ratio_max": 0.07740545272827148,
+      "weight_min": 0.9088979959487915,
+      "weight_max": 1.0804800987243652,
+      "current_logprob_min": -1.7029914855957031,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7029906511306763,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 32,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        13,
+        132
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 33,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 234,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0002001176025301,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.9499233961105347,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -0.8263320922851562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7749581336975098,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 33,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        16,
+        20,
+        31,
+        42
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 34,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 301,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000109782255112,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -0.8875789642333984,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8875788450241089,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 34,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        66,
+        75,
+        264
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 35,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 46,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000343374935,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 0.9999997615814209,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -0.8875770568847656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8875788450241089,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 35,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        40
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 36,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 43,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001282513245002,
+      "log_ratio_max": 0.05368006229400635,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0551470518112183,
+      "current_logprob_min": -0.7298622131347656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.783542275428772,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 36,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        14
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 37,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 348,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9998125280145655,
+      "log_ratio_max": 0.04261794686317444,
+      "weight_min": 0.923376202583313,
+      "weight_max": 1.0435391664505005,
+      "current_logprob_min": -2.290567398071289,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.2905666828155518,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 37,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        17,
+        72,
+        93,
+        101
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 38,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 302,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9998618424949576,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.29454803466796875,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.25192904472351074,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 38,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        115
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 39,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 631,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000394893138595,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.3659744262695312,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659745454788208,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 39,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        84,
+        92,
+        105,
+        121,
+        135,
+        186,
+        419,
+        615,
+        634
+      ]
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 40,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 52,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9991976053808709,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 40,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        30,
+        31
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        44
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17,
+        32,
+        33
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        27
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        21,
+        38,
+        64,
+        77
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        28
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        49,
+        81,
+        129,
+        161,
+        168,
+        175,
+        179,
+        210,
+        212,
+        225,
+        228,
+        236,
+        253
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        64,
+        74,
+        79,
+        82,
+        97,
+        103,
+        148,
+        160,
+        177,
+        213
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        14,
+        42,
+        45,
+        60,
+        65,
+        79
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        38,
+        59,
+        60,
+        87
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        20,
+        32,
+        65
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        20
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        21,
+        23,
+        49
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        21,
+        52,
+        58
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        40,
+        41,
+        51
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        31,
+        44,
+        83,
+        93,
+        94,
+        255,
+        293,
+        321,
+        326,
+        339,
+        377,
+        405,
+        437,
+        461
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        205
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        15,
+        16,
+        25
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        24
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        18,
+        19,
+        27
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        28,
+        49,
+        99,
+        104,
+        109,
+        110,
+        119,
+        182,
+        205,
+        217
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        14
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        33,
+        49,
+        51,
+        62
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        14,
+        31
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        26,
+        31,
+        47
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        55,
+        70
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        69,
+        93,
+        126,
+        134,
+        157,
+        182
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        20,
+        49,
+        55,
+        60,
+        79,
+        89,
+        107,
+        123,
+        142,
+        148,
+        191,
+        225,
+        241,
+        245
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        20
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        24,
+        39,
+        41,
+        58,
+        79,
+        80,
+        111,
+        160,
+        174
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        67
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        25,
+        40
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        107
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        104
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        14,
+        22,
+        49,
+        53,
+        60,
+        73,
+        125
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        55,
+        59,
+        67,
+        74,
+        107,
+        110,
+        124,
+        130,
+        160
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        73,
+        96,
+        123
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        12,
+        22,
+        30,
+        32,
+        62,
+        65,
+        74
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        14,
+        34,
+        56
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        22
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16,
+        39
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        60,
+        82,
+        97,
+        111,
+        115,
+        123,
+        124,
+        127,
+        136,
+        150,
+        192,
+        205,
+        216,
+        271
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        73,
+        76,
+        78,
+        94
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        95,
+        120,
+        178,
+        185
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        35,
+        38,
+        48,
+        49,
+        53,
+        57
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        42,
+        57
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        56,
+        139
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        76
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        8,
+        26,
+        49,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        24
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        88,
+        133,
+        134,
+        140,
+        166
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        17
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        15,
+        21
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        20,
+        29
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        32
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        32
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        24,
+        26,
+        43,
+        60,
+        131,
+        134,
+        140,
+        141,
+        142,
+        156,
+        164,
+        172,
+        173,
+        176,
+        182,
+        193,
+        210,
+        238,
+        255,
+        258,
+        280,
+        285
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        41,
+        74,
+        79,
+        115,
+        150,
+        176,
+        184,
+        185,
+        208
+      ]
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        41,
+        68,
+        125,
+        151,
+        160,
+        175
+      ]
+    }
+  ],
+  "concentration_review": true,
+  "per_decision": [
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 0,
+      "total_tokens": 83,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 1,
+      "total_tokens": 53,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 2,
+      "total_tokens": 28,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 3,
+      "total_tokens": 32,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 4,
+      "total_tokens": 31,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 5,
+      "total_tokens": 25,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 6,
+      "total_tokens": 30,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 7,
+      "total_tokens": 126,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 8,
+      "total_tokens": 40,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 9,
+      "total_tokens": 466,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 10,
+      "total_tokens": 416,
+      "excluded_tokens": 17
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 11,
+      "total_tokens": 107,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 12,
+      "total_tokens": 36,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 13,
+      "total_tokens": 83,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 14,
+      "total_tokens": 130,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 15,
+      "total_tokens": 50,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 16,
+      "total_tokens": 109,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 17,
+      "total_tokens": 45,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 18,
+      "total_tokens": 30,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 19,
+      "total_tokens": 38,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 20,
+      "total_tokens": 109,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 21,
+      "total_tokens": 32,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 22,
+      "total_tokens": 58,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 23,
+      "total_tokens": 30,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 24,
+      "total_tokens": 54,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 25,
+      "total_tokens": 48,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 26,
+      "total_tokens": 87,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 27,
+      "total_tokens": 37,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 28,
+      "total_tokens": 139,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 29,
+      "total_tokens": 33,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 30,
+      "total_tokens": 59,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 31,
+      "total_tokens": 80,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 32,
+      "total_tokens": 30,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 33,
+      "total_tokens": 41,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 34,
+      "total_tokens": 66,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 35,
+      "total_tokens": 35,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 36,
+      "total_tokens": 70,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 37,
+      "total_tokens": 31,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 38,
+      "total_tokens": 74,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 39,
+      "total_tokens": 110,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 40,
+      "total_tokens": 32,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 41,
+      "total_tokens": 59,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 42,
+      "total_tokens": 83,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 43,
+      "total_tokens": 120,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 44,
+      "total_tokens": 32,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 45,
+      "total_tokens": 78,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 46,
+      "total_tokens": 62,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 47,
+      "total_tokens": 56,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 48,
+      "total_tokens": 98,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 49,
+      "total_tokens": 71,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 50,
+      "total_tokens": 30,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 51,
+      "total_tokens": 59,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 52,
+      "total_tokens": 126,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 53,
+      "total_tokens": 105,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 54,
+      "total_tokens": 26,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 55,
+      "total_tokens": 66,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 56,
+      "total_tokens": 72,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 57,
+      "total_tokens": 103,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 58,
+      "total_tokens": 205,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s0",
+      "step_id": 59,
+      "total_tokens": 11,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 0,
+      "total_tokens": 84,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 1,
+      "total_tokens": 93,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 2,
+      "total_tokens": 71,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 3,
+      "total_tokens": 195,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 4,
+      "total_tokens": 121,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 5,
+      "total_tokens": 144,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 6,
+      "total_tokens": 69,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 7,
+      "total_tokens": 128,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 8,
+      "total_tokens": 157,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 9,
+      "total_tokens": 236,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 10,
+      "total_tokens": 43,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 11,
+      "total_tokens": 316,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 12,
+      "total_tokens": 29,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 13,
+      "total_tokens": 314,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 14,
+      "total_tokens": 28,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 15,
+      "total_tokens": 133,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 16,
+      "total_tokens": 108,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 17,
+      "total_tokens": 291,
+      "excluded_tokens": 16
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 18,
+      "total_tokens": 119,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 19,
+      "total_tokens": 233,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 20,
+      "total_tokens": 19,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 21,
+      "total_tokens": 13,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 22,
+      "total_tokens": 336,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 23,
+      "total_tokens": 13,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s1",
+      "step_id": 24,
+      "total_tokens": 327,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 0,
+      "total_tokens": 116,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 1,
+      "total_tokens": 73,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 2,
+      "total_tokens": 65,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 3,
+      "total_tokens": 82,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 4,
+      "total_tokens": 64,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 5,
+      "total_tokens": 60,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 6,
+      "total_tokens": 51,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 7,
+      "total_tokens": 88,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 8,
+      "total_tokens": 46,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 9,
+      "total_tokens": 86,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 10,
+      "total_tokens": 77,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 11,
+      "total_tokens": 53,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 12,
+      "total_tokens": 44,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 13,
+      "total_tokens": 85,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 14,
+      "total_tokens": 193,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 15,
+      "total_tokens": 200,
+      "excluded_tokens": 10
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 16,
+      "total_tokens": 126,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 17,
+      "total_tokens": 88,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 18,
+      "total_tokens": 218,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 19,
+      "total_tokens": 177,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 20,
+      "total_tokens": 318,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 21,
+      "total_tokens": 191,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 22,
+      "total_tokens": 201,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 23,
+      "total_tokens": 175,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 24,
+      "total_tokens": 238,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 25,
+      "total_tokens": 491,
+      "excluded_tokens": 17
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 26,
+      "total_tokens": 366,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s2",
+      "step_id": 27,
+      "total_tokens": 131,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 0,
+      "total_tokens": 89,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 1,
+      "total_tokens": 99,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 2,
+      "total_tokens": 61,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 3,
+      "total_tokens": 67,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 4,
+      "total_tokens": 53,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 5,
+      "total_tokens": 53,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 6,
+      "total_tokens": 80,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 7,
+      "total_tokens": 58,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 8,
+      "total_tokens": 48,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 9,
+      "total_tokens": 34,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 10,
+      "total_tokens": 70,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 11,
+      "total_tokens": 60,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 12,
+      "total_tokens": 88,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 13,
+      "total_tokens": 48,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 14,
+      "total_tokens": 45,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 15,
+      "total_tokens": 301,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 16,
+      "total_tokens": 335,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 17,
+      "total_tokens": 321,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 18,
+      "total_tokens": 480,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 19,
+      "total_tokens": 67,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 20,
+      "total_tokens": 569,
+      "excluded_tokens": 16
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 21,
+      "total_tokens": 377,
+      "excluded_tokens": 15
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 22,
+      "total_tokens": 393,
+      "excluded_tokens": 16
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 23,
+      "total_tokens": 66,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 24,
+      "total_tokens": 51,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 25,
+      "total_tokens": 238,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 26,
+      "total_tokens": 170,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 27,
+      "total_tokens": 57,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 28,
+      "total_tokens": 90,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 29,
+      "total_tokens": 157,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 30,
+      "total_tokens": 57,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 31,
+      "total_tokens": 98,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 32,
+      "total_tokens": 135,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 33,
+      "total_tokens": 239,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 34,
+      "total_tokens": 304,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 35,
+      "total_tokens": 48,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 36,
+      "total_tokens": 45,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 37,
+      "total_tokens": 353,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 38,
+      "total_tokens": 304,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 39,
+      "total_tokens": 640,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "B-2-psf__requests-1142-s3",
+      "step_id": 40,
+      "total_tokens": 54,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 0,
+      "total_tokens": 76,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 1,
+      "total_tokens": 68,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 2,
+      "total_tokens": 65,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 3,
+      "total_tokens": 53,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 4,
+      "total_tokens": 52,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 5,
+      "total_tokens": 48,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 6,
+      "total_tokens": 43,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 7,
+      "total_tokens": 84,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 8,
+      "total_tokens": 48,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 9,
+      "total_tokens": 280,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 10,
+      "total_tokens": 243,
+      "excluded_tokens": 10
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 11,
+      "total_tokens": 163,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 12,
+      "total_tokens": 103,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 13,
+      "total_tokens": 68,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 14,
+      "total_tokens": 72,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 15,
+      "total_tokens": 78,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 16,
+      "total_tokens": 52,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 17,
+      "total_tokens": 83,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 18,
+      "total_tokens": 56,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 19,
+      "total_tokens": 76,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 20,
+      "total_tokens": 55,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 21,
+      "total_tokens": 132,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 22,
+      "total_tokens": 83,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 23,
+      "total_tokens": 58,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 24,
+      "total_tokens": 510,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 25,
+      "total_tokens": 28,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 26,
+      "total_tokens": 487,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 27,
+      "total_tokens": 173,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 28,
+      "total_tokens": 148,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 29,
+      "total_tokens": 38,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 30,
+      "total_tokens": 249,
+      "excluded_tokens": 10
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s0",
+      "step_id": 31,
+      "total_tokens": 18,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 0,
+      "total_tokens": 112,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 1,
+      "total_tokens": 62,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 2,
+      "total_tokens": 65,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 3,
+      "total_tokens": 102,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 4,
+      "total_tokens": 38,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 5,
+      "total_tokens": 208,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 6,
+      "total_tokens": 285,
+      "excluded_tokens": 15
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 7,
+      "total_tokens": 46,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 8,
+      "total_tokens": 185,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 9,
+      "total_tokens": 92,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 10,
+      "total_tokens": 41,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 11,
+      "total_tokens": 75,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 12,
+      "total_tokens": 189,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 13,
+      "total_tokens": 43,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 14,
+      "total_tokens": 118,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 15,
+      "total_tokens": 304,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 16,
+      "total_tokens": 38,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s1",
+      "step_id": 17,
+      "total_tokens": 202,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 0,
+      "total_tokens": 175,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 1,
+      "total_tokens": 103,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 2,
+      "total_tokens": 92,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 3,
+      "total_tokens": 87,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 4,
+      "total_tokens": 49,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 5,
+      "total_tokens": 57,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 6,
+      "total_tokens": 315,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 7,
+      "total_tokens": 122,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 8,
+      "total_tokens": 189,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 9,
+      "total_tokens": 90,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 10,
+      "total_tokens": 100,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 11,
+      "total_tokens": 158,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 12,
+      "total_tokens": 164,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 13,
+      "total_tokens": 99,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 14,
+      "total_tokens": 77,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 15,
+      "total_tokens": 60,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 16,
+      "total_tokens": 74,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 17,
+      "total_tokens": 62,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 18,
+      "total_tokens": 52,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 19,
+      "total_tokens": 46,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 20,
+      "total_tokens": 119,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 21,
+      "total_tokens": 52,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 22,
+      "total_tokens": 38,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 23,
+      "total_tokens": 50,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s2",
+      "step_id": 24,
+      "total_tokens": 204,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 0,
+      "total_tokens": 74,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 1,
+      "total_tokens": 69,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 2,
+      "total_tokens": 33,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 3,
+      "total_tokens": 67,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 4,
+      "total_tokens": 44,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 5,
+      "total_tokens": 92,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 6,
+      "total_tokens": 39,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 7,
+      "total_tokens": 52,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 8,
+      "total_tokens": 42,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 9,
+      "total_tokens": 318,
+      "excluded_tokens": 23
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 10,
+      "total_tokens": 245,
+      "excluded_tokens": 10
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 11,
+      "total_tokens": 49,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 12,
+      "total_tokens": 46,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "B-2-django__django-14011-s3",
+      "step_id": 13,
+      "total_tokens": 181,
+      "excluded_tokens": 6
+    }
+  ],
+  "optimizer_step": true,
+  "loss": -0.005982112037397082,
+  "gradient_l2_before_clip": 0.022544242441654205,
+  "rule": {
+    "mode": "isolate_v2.1",
+    "max_absolute_logprob_error": 0.1,
+    "review_fraction": 0.02,
+    "pause_fraction": 0.2
+  },
+  "actor_version_before": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+  "valid_tokens": 28396,
+  "normalization": "sum_loss_over_final_valid_training_tokens",
+  "gradients_finite": true,
+  "status": "updated",
+  "parameter_delta_l2": 0.0407496206954358,
+  "actor_version_after": "f1d50c419250ee34b60ef6e2b833952bb83a19cd46ffb0e2c329e19e598fcbfc",
+  "behavior_version": "35a0ba8cdbbb24e929396ba2a6223bb8f29dd52f735a146fe2b813f5b3b7db4b",
+  "gpu_seconds": 930.9816469280049,
+  "elapsed_seconds": 944.4337651729584,
+  "gpu_peak_allocated_bytes": 20202373120,
+  "gpu_peak_reserved_bytes": 50069504000,
+  "generated_tokens": 29280,
+  "maximum_full_prefix_tokens": 23987,
+  "maximum_full_sequence_tokens": 23998,
+  "history_truncated": false,
+  "training_sequence_limit": 65536,
+  "train_token_coverage": 0.9698087431693989,
+  "cuda_runtime": "12.8",
+  "torch_version": "2.8.0+cu128",
+  "optimizer_state_sha256": "351a736787d90473448ec67303e2550043080449f360150d9d72357e393f74bb",
+  "checkpoint_restored": true,
+  "reload_logprob_max_error": 0.0,
+  "restored_optimizer_sha_equal": true,
+  "checkpoint_manifest_sha256": "0213d78b65a6b6d30cd79dd232802ff3f93b04d1780cbb0d98f3a9c502a31901"
+}

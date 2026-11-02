@@ -1,0 +1,20 @@
+{
+  "scope": "pretrained 1.5B CPU/FP32 cache vs full-prefix numerical calibration; no sampling/update",
+  "source_run": "training/artifacts/actor-cispo-001-cpu-reward-recovery",
+  "source_steps_sha256": "b2a61cf82c3c3e2340340c029d1fdd9cebdecbe505bccd270ca48fef81c5bb45",
+  "behavior_version": "2259b5f7c971ce99ba4627656659bc0648a71d4e949aa7ab6f6d9c9df5c439f7",
+  "token_count": 574,
+  "chunk_results": {
+    "16": {
+      "max_abs_logprob_error": 0.0002460479736328125,
+      "mean_abs_logprob_error": 2.3035406134739018e-05,
+      "max_absolute_ratio_deviation_from_one": 0.0002459883689880371
+    },
+    "1": {
+      "max_abs_logprob_error": 0.00023728609085083008,
+      "mean_abs_logprob_error": 2.313197265370137e-05,
+      "max_absolute_ratio_deviation_from_one": 0.00023728609085083008
+    }
+  },
+  "original_fp32_atol": 0.0001
+}

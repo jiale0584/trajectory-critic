@@ -1,0 +1,62 @@
+{
+  "epoch": 1793200119.684942,
+  "existing_ready_only": true,
+  "templates": [
+    {
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "alias": "are-7d3af21e-7e59a669-v7",
+      "template_id": "beubjr8l2i4g1m60nkjx",
+      "build": {
+        "buildID": "e588665c-7b18-4982-a658-e2d20eb043e3",
+        "cpuCount": 1,
+        "memoryMB": 4096,
+        "diskSizeMB": 15360,
+        "status": "ready",
+        "createdAt": "2026-10-21T03:52:58.09929Z",
+        "updatedAt": "2026-10-21T03:55:13.425447Z"
+      }
+    },
+    {
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "alias": "are-c5af1c18-98ec9636-v7",
+      "template_id": "xnj437x695131qfsqo49",
+      "build": {
+        "buildID": "76fc934f-7e18-43e2-a8f5-5ce5a42c4b68",
+        "cpuCount": 1,
+        "memoryMB": 4096,
+        "diskSizeMB": 15360,
+        "status": "ready",
+        "createdAt": "2026-10-27T13:36:43.683139Z",
+        "updatedAt": "2026-10-27T13:40:00.810154Z"
+      }
+    },
+    {
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "alias": "are-6721b04c-4fb12e3e-v7",
+      "template_id": "6cokgdo0zxwwb2fhafwu",
+      "build": {
+        "buildID": "18c77f80-be89-434f-9de2-a33046d58ea1",
+        "cpuCount": 1,
+        "memoryMB": 4096,
+        "diskSizeMB": 15360,
+        "status": "ready",
+        "createdAt": "2026-10-27T13:39:44.233298Z",
+        "updatedAt": "2026-10-27T13:44:58.948467Z"
+      }
+    },
+    {
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "alias": "are-8067cf88-9d8a3679-v7",
+      "template_id": "rok0bwo9wgv6pyhh4drk",
+      "build": {
+        "buildID": "0ffbc48e-a013-4d63-b3a5-b3e99d2d7a23",
+        "cpuCount": 1,
+        "memoryMB": 4096,
+        "diskSizeMB": 15360,
+        "status": "ready",
+        "createdAt": "2026-10-27T15:53:59.102943Z",
+        "updatedAt": "2026-10-27T15:56:14.482728Z"
+      }
+    }
+  ]
+}

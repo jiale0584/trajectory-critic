@@ -1,0 +1,295 @@
+{
+  "info": {
+    "model_stats": {
+      "instance_cost": 0.0,
+      "api_calls": 4
+    },
+    "config": {
+      "agent": {
+        "system_template": "You are a helpful assistant that can interact with a computer.\n",
+        "instance_template": "Please solve this issue: {{task}}\n\nYou can execute bash commands and edit files to implement the necessary changes.\n\n## Recommended Workflow\n\nThis workflow should be done step-by-step so that you can iterate on your changes and any possible problems.\n\n1. Analyze the codebase by finding and reading relevant files\n2. Create a script to reproduce the issue\n3. Edit the source code to resolve the issue\n4. Verify your fix works by running your script again\n5. Test edge cases to ensure your fix is robust\n6. Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.\n   Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>\n\n## Command Execution Rules\n\nYou are operating in an environment where\n\n1. You issue at least one command\n2. The system executes the command(s) in a subshell\n3. You see the result(s)\n4. You write your next command(s)\n\nEach response should include:\n\n1. **Reasoning text** where you explain your analysis and plan\n2. At least one tool call with your command\n\n**CRITICAL REQUIREMENTS:**\n\n- Your response SHOULD include reasoning text explaining what you're doing\n- Your response MUST include AT LEAST ONE bash tool call\n- Directory or environment variable changes are not persistent. Every action is executed in a new subshell.\n- However, you can prefix any action with `MY_ENV_VAR=MY_VALUE cd /path/to/working/dir && ...` or write/load environment variables from files\n- Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.\n  Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>\n\nExample of a CORRECT response:\n<example_response>\nI need to understand the structure of the repository first. Let me check what files are in the current directory to get a better understanding of the codebase.\n\n[Makes bash tool call with {\"command\": \"ls -la\"} as arguments]\n</example_response>\n\n<system_information>\n{{system}} {{release}} {{version}} {{machine}}\n</system_information>\n\n## Useful command examples\n\n### Create a new file:\n\n```bash\ncat <<'EOF' > newfile.py\nimport numpy as np\nhello = \"world\"\nprint(hello)\nEOF\n```\n\n### Edit files with sed:\n\n{%- if system == \"Darwin\" -%}\n<important>\nYou are on MacOS. For all the below examples, you need to use `sed -i ''` instead of `sed -i`.\n</important>\n{%- endif -%}\n\n```bash\n# Replace all occurrences\nsed -i 's/old_string/new_string/g' filename.py\n\n# Replace only first occurrence\nsed -i 's/old_string/new_string/' filename.py\n\n# Replace first occurrence on line 1\nsed -i '1s/old_string/new_string/' filename.py\n\n# Replace all occurrences in lines 1-10\nsed -i '1,10s/old_string/new_string/g' filename.py\n```\n\n### View file content:\n\n```bash\n# View specific lines with numbers\nnl -ba filename.py | sed -n '10,20p'\n```\n\n### Any other command you want to run\n\n```bash\nanything\n```\n",
+        "step_limit": 20,
+        "cost_limit": 3.0,
+        "wall_time_limit_seconds": 1500,
+        "max_consecutive_format_errors": 3,
+        "output_path": "/logs/agent/mini-swe-agent.trajectory.json",
+        "mode": "yolo",
+        "whitelist_actions": [],
+        "confirm_exit": false,
+        "checkpoint_every": 1,
+        "checkpoint_dir": "/logs/agent/checkpoints",
+        "checkpoint_repo_root": "",
+        "checkpoint_task_id": "",
+        "checkpoint_run_id": "",
+        "stop_after_checkpoint_step": 0
+      },
+      "agent_type": "adaptive_rollout.checkpoint_agent.CheckpointAgent",
+      "model": {
+        "model_name": "openai/A",
+        "model_kwargs": {
+          "drop_params": true,
+          "reasoning_effort": "high",
+          "timeout": 3600,
+          "temperature": 0.0,
+          "max_tokens": 2048,
+          "api_base": "https://model-service-99b460b2.example.invalid/v1",
+          "user": "tc-failure-aware-sft-v2-002:t01-a"
+        },
+        "litellm_model_registry": null,
+        "set_cache_control": null,
+        "cost_tracking": "ignore_errors",
+        "format_error_template": "Tool call error:\n\n<error>\n{{error}}\n</error>\n\nHere is general guidance on how to submit correct toolcalls:\n\nEvery response needs to use the 'bash' tool at least once to execute commands.\n\nCall the bash tool with your command as the argument:\n- Tool: bash\n- Arguments: {\"command\": \"your_command_here\"}\n\nIf you want to end the task, please issue the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\nwithout any other command.\n",
+        "observation_template": "{%- if output.output | length < 10000 -%}\n{\n  \"returncode\": {{ output.returncode }},\n  \"output\": {{ output.output | tojson }}\n  {%- if output.exception_info %}, \"exception_info\": {{ output.exception_info | tojson }}{% endif %}\n}\n{%- else -%}\n{\n  \"returncode\": {{ output.returncode }},\n  \"output_head\": {{ output.output[:5000] | tojson }},\n  \"output_tail\": {{ output.output[-5000:] | tojson }},\n  \"elided_chars\": {{ output.output | length - 10000 }},\n  \"warning\": \"Output too long.\"\n  {%- if output.exception_info %}, \"exception_info\": {{ output.exception_info | tojson }}{% endif %}\n}\n{%- endif -%}\n",
+        "multimodal_regex": ""
+      },
+      "model_type": "minisweagent.models.litellm_model.LitellmModel",
+      "environment": {
+        "cwd": "/app",
+        "env": {
+          "PAGER": "cat",
+          "MANPAGER": "cat",
+          "LESS": "-R",
+          "PIP_PROGRESS_BAR": "off",
+          "TQDM_DISABLE": "1"
+        },
+        "timeout": 30
+      },
+      "environment_type": "minisweagent.environments.local.LocalEnvironment"
+    },
+    "mini_version": "2.4.6",
+    "exit_status": "RepeatedFormatError",
+    "submission": ""
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant that can interact with a computer."
+    },
+    {
+      "role": "user",
+      "content": "Please solve this issue: A code repository is available in the `/app` directory. Your task is to implement the changes necessary to satisfy the following Pull Request (PR) description:\n\n<pr_description>\n# Title: Support dual-format segment targeting in feature flag rules\n\n\n## Description\nThe `segment` field in feature flag rule definitions currently only supports a single string key for segment targeting. This limits rule expressiveness when users need to target multiple segments with logical operators (e.g., AND/OR) within a single rule.\nRules that require multi-segment targeting have no unified way to represent both a simple single-segment reference and a compound multi-segment grouping within the same configuration field. This inconsistency affects import, export, and persistence of rule configurations across environments.\n\n## Requirements\n- The rule configuration must support a unified `segment` field that accepts two formats: a plain string for a single segment key, or an object containing a list of keys and a logical operator.\n\n- The system must correctly serialize the `segment` field to YAML in both formats: a string value when a single segment key is used, and a nested object with `keys` (list) and `operator` (string) when multiple segments are used.\n\n- The system must correctly deserialize the `segment` field from YAML, distinguishing between a plain string and an object with `keys` and `operator`.\n\n- When creating or updating a rule with a single segment, the segment operator must default to `OR_SEGMENT_OPERATOR`.\n\n- When creating or updating a rollout with a single segment, the segment operator must default to `OR_SEGMENT_OPERATOR`.\n\n- Exporting a rule with a single segment must produce the string format for the `segment` field. Exporting a rule with multiple segments must produce the object format with `keys` and `operator`.\n\n- Importing a configuration that uses the object format for the `segment` field must correctly map the keys and operator to the internal rule representation, including support for operators such as `AND_SEGMENT_OPERATOR` and `OR_SEGMENT_OPERATOR`.\n\n- Configuration snapshot logic must correctly read and persist both segment representations, extracting keys and operator when the object format is used.\n\n- When exactly one segment key is supplied, the stored/returned operator must be OR_SEGMENT_OPERATOR regardless of any operator in the request.\n\n- The dual string/object `segment` format applies to rule definitions only. Rollout YAML keeps its existing `segment: {key: <segmentKey>, value: <bool>}` shape unchanged on import and export.\n\n## New Interfaces\nNo new interfaces are introduced.\n</pr_description>\n\nConstraints:\n* Do not reference, look up, or copy existing solutions, external PRs, or online workarounds. The implementation must be entirely your own independent work.\n\n\nYou can execute bash commands and edit files to implement the necessary changes.\n\n## Recommended Workflow\n\nThis workflow should be done step-by-step so that you can iterate on your changes and any possible problems.\n\n1. Analyze the codebase by finding and reading relevant files\n2. Create a script to reproduce the issue\n3. Edit the source code to resolve the issue\n4. Verify your fix works by running your script again\n5. Test edge cases to ensure your fix is robust\n6. Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.\n   Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>\n\n## Command Execution Rules\n\nYou are operating in an environment where\n\n1. You issue at least one command\n2. The system executes the command(s) in a subshell\n3. You see the result(s)\n4. You write your next command(s)\n\nEach response should include:\n\n1. **Reasoning text** where you explain your analysis and plan\n2. At least one tool call with your command\n\n**CRITICAL REQUIREMENTS:**\n\n- Your response SHOULD include reasoning text explaining what you're doing\n- Your response MUST include AT LEAST ONE bash tool call\n- Directory or environment variable changes are not persistent. Every action is executed in a new subshell.\n- However, you can prefix any action with `MY_ENV_VAR=MY_VALUE cd /path/to/working/dir && ...` or write/load environment variables from files\n- Submit your changes and finish your work by issuing the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.\n  Do not combine it with any other command. <important>After this command, you cannot continue working on this task.</important>\n\nExample of a CORRECT response:\n<example_response>\nI need to understand the structure of the repository first. Let me check what files are in the current directory to get a better understanding of the codebase.\n\n[Makes bash tool call with {\"command\": \"ls -la\"} as arguments]\n</example_response>\n\n<system_information>\nLinux 5.10.134-013.15.kangaroo.al8.x86_64 #1 SMP Thu Jul 30 12:54:59 UTC 2026 x86_64\n</system_information>\n\n## Useful command examples\n\n### Create a new file:\n\n```bash\ncat <<'EOF' > newfile.py\nimport numpy as np\nhello = \"world\"\nprint(hello)\nEOF\n```\n\n### Edit files with sed:```bash\n# Replace all occurrences\nsed -i 's/old_string/new_string/g' filename.py\n\n# Replace only first occurrence\nsed -i 's/old_string/new_string/' filename.py\n\n# Replace first occurrence on line 1\nsed -i '1s/old_string/new_string/' filename.py\n\n# Replace all occurrences in lines 1-10\nsed -i '1,10s/old_string/new_string/g' filename.py\n```\n\n### View file content:\n\n```bash\n# View specific lines with numbers\nnl -ba filename.py | sed -n '10,20p'\n```\n\n### Any other command you want to run\n\n```bash\nanything\n```"
+    },
+    {
+      "content": "",
+      "role": "assistant",
+      "tool_calls": [
+        {
+          "function": {
+            "arguments": "{\"command\": \"ls -la /app\"}",
+            "name": "bash"
+          },
+          "id": "call_1793123275840840207_0",
+          "type": "function"
+        }
+      ],
+      "function_call": null,
+      "provider_specific_fields": {
+        "refusal": null
+      },
+      "extra": {
+        "actions": [
+          {
+            "command": "ls -la /app",
+            "tool_call_id": "call_1793123275840840207_0"
+          }
+        ],
+        "response": {
+          "id": "chatcmpl-1793123275841457469",
+          "created": 1793123275,
+          "model": "A",
+          "object": "chat.completion",
+          "system_fingerprint": null,
+          "choices": [
+            {
+              "finish_reason": "tool_calls",
+              "index": 0,
+              "message": {
+                "content": "",
+                "role": "assistant",
+                "tool_calls": [
+                  {
+                    "function": {
+                      "arguments": "{\"command\": \"ls -la /app\"}",
+                      "name": "bash"
+                    },
+                    "id": "call_1793123275840840207_0",
+                    "type": "function"
+                  }
+                ],
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "provider_specific_fields": {}
+            }
+          ],
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 1427,
+            "total_tokens": 1439,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "moderation": null,
+          "service_tier": null
+        },
+        "cost": 0.0,
+        "timestamp": 1793123276.184608
+      }
+    },
+    {
+      "content": "{\n  \"returncode\": 0,\n  \"output\": \"total 484\\n-rw-r--r--  1 root 1001   8309 Jun 16 22:45 .all-contributorsrc\\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 .devcontainer\\n-rw-r--r--  1 root 1001    186 Jun 16 22:45 .dockerignore\\ndrwxr-sr-x  8 root 1001   4096 Jun 16 22:45 .git\\ndrwxr-sr-x  5 root 1001   4096 Jun 16 22:45 .github\\n-rw-r--r--  1 root 1001    503 Jun 16 22:45 .gitignore\\n-rw-r--r--  1 root 1001   2049 Jun 16 22:45 .golangci.yml\\n-rw-r--r--  1 root 1001    764 Jun 16 22:45 .goreleaser.nightly.yml\\n-rw-r--r--  1 root 1001   4102 Jun 16 22:45 .goreleaser.yml\\n-rw-r--r--  1 root 1001     32 Jun 16 22:45 .imgbotconfig\\n-rw-r--r--  1 root 1001    364 Jun 16 22:45 .markdownlint.yaml\\n-rw-r--r--  1 root 1001    143 Jun 16 22:45 .nancy-ignore\\n-rw-r--r--  1 root 1001    309 Jun 16 22:45 .pre-commit-config.yaml\\n-rw-r--r--  1 root 1001     12 Jun 16 22:45 .prettierignore\\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 .vscode\\n-rw-r--r--  1 root 1001  39633 Jun 16 22:45 CHANGELOG.md\\n-rw-r--r--  1 root 1001    494 Jun 16 22:45 CHANGELOG.template.md\\n-rw-r--r--  1 root 1001   3467 Jun 16 22:45 CODE_OF_CONDUCT.md\\n-rw-r--r--  1 root 1001   2806 Jun 16 22:45 DEPRECATIONS.md\\n-rw-r--r--  1 root 1001   5672 Jun 16 22:45 DEVELOPMENT.md\\n-rw-r--r--  1 root 1001    407 Jun 16 22:45 Dockerfile\\n-rw-r--r--  1 root 1001  35149 Jun 16 22:45 LICENSE\\n-rw-r--r--  1 root 1001  25190 Jun 16 22:45 README.md\\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 _tools\\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 bin\\n-rw-r--r--  1 root 1001    517 Jun 16 22:45 buf.gen.yaml\\n-rw-r--r--  1 root 1001    357 Jun 16 22:45 buf.public.gen.yaml\\n-rw-r--r--  1 root 1001     39 Jun 16 22:45 buf.work.yaml\\ndrwxr-sr-x  7 root 1001   4096 Jun 16 22:45 build\\ndrwxr-sr-x  3 root 1001   4096 Jun  1  2025 cmd\\n-rw-r--r--  1 root 1001    197 Jun 16 22:45 codecov.yml\\ndrwxr-sr-x  3 root 1001   4096 Jun 16 22:45 config\\n-rw-r--r--  1 root 1001    178 Jun 16 22:45 cosign.pub\\n-rw-r--r--  1 root 1001    391 Jun 16 22:45 docker-compose.yml\\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 errors\\ndrwxr-sr-x 12 root 1001   4096 Aug  6  2025 examples\\n-rw-r--r--  1 root 1001   9543 Jun 16 22:45 go.mod\\n-rw-r--r--  1 root 1001 111846 Jun 16 22:45 go.sum\\n-rw-r--r--  1 root 1001    112 Jun 16 22:45 go.work\\n-rw-r--r--  1 root 1001  61682 Jun 16 22:45 go.work.sum\\ndrwxr-sr-x 18 root 1001   4096 Aug  6  2025 internal\\n-rw-r--r--  1 root 1001   6540 Jun 16 22:45 logo.svg\\ndrwxr-sr-x  3 root 1001   4096 Jun 16 22:45 logos\\n-rw-r--r--  1 root 1001   8167 Jun 16 22:45 magefile.go\\ndrwxr-sr-x  3 root 1001   4096 Jun  1  2025 rpc\\ndrwxr-sr-x  3 root 1001   4096 Jun  1  2025 sdk\\n-rw-r--r--  1 root 1001    736 Jun 16 22:45 stackhawk.yml\\ndrwxr-sr-x  6 root 1001   4096 Jun 16 22:45 ui\\n\"\n}",
+      "extra": {
+        "raw_output": "total 484\n-rw-r--r--  1 root 1001   8309 Jun 16 22:45 .all-contributorsrc\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 .devcontainer\n-rw-r--r--  1 root 1001    186 Jun 16 22:45 .dockerignore\ndrwxr-sr-x  8 root 1001   4096 Jun 16 22:45 .git\ndrwxr-sr-x  5 root 1001   4096 Jun 16 22:45 .github\n-rw-r--r--  1 root 1001    503 Jun 16 22:45 .gitignore\n-rw-r--r--  1 root 1001   2049 Jun 16 22:45 .golangci.yml\n-rw-r--r--  1 root 1001    764 Jun 16 22:45 .goreleaser.nightly.yml\n-rw-r--r--  1 root 1001   4102 Jun 16 22:45 .goreleaser.yml\n-rw-r--r--  1 root 1001     32 Jun 16 22:45 .imgbotconfig\n-rw-r--r--  1 root 1001    364 Jun 16 22:45 .markdownlint.yaml\n-rw-r--r--  1 root 1001    143 Jun 16 22:45 .nancy-ignore\n-rw-r--r--  1 root 1001    309 Jun 16 22:45 .pre-commit-config.yaml\n-rw-r--r--  1 root 1001     12 Jun 16 22:45 .prettierignore\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 .vscode\n-rw-r--r--  1 root 1001  39633 Jun 16 22:45 CHANGELOG.md\n-rw-r--r--  1 root 1001    494 Jun 16 22:45 CHANGELOG.template.md\n-rw-r--r--  1 root 1001   3467 Jun 16 22:45 CODE_OF_CONDUCT.md\n-rw-r--r--  1 root 1001   2806 Jun 16 22:45 DEPRECATIONS.md\n-rw-r--r--  1 root 1001   5672 Jun 16 22:45 DEVELOPMENT.md\n-rw-r--r--  1 root 1001    407 Jun 16 22:45 Dockerfile\n-rw-r--r--  1 root 1001  35149 Jun 16 22:45 LICENSE\n-rw-r--r--  1 root 1001  25190 Jun 16 22:45 README.md\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 _tools\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 bin\n-rw-r--r--  1 root 1001    517 Jun 16 22:45 buf.gen.yaml\n-rw-r--r--  1 root 1001    357 Jun 16 22:45 buf.public.gen.yaml\n-rw-r--r--  1 root 1001     39 Jun 16 22:45 buf.work.yaml\ndrwxr-sr-x  7 root 1001   4096 Jun 16 22:45 build\ndrwxr-sr-x  3 root 1001   4096 Jun  1  2025 cmd\n-rw-r--r--  1 root 1001    197 Jun 16 22:45 codecov.yml\ndrwxr-sr-x  3 root 1001   4096 Jun 16 22:45 config\n-rw-r--r--  1 root 1001    178 Jun 16 22:45 cosign.pub\n-rw-r--r--  1 root 1001    391 Jun 16 22:45 docker-compose.yml\ndrwxr-sr-x  2 root 1001   4096 Jun 16 22:45 errors\ndrwxr-sr-x 12 root 1001   4096 Aug  6  2025 examples\n-rw-r--r--  1 root 1001   9543 Jun 16 22:45 go.mod\n-rw-r--r--  1 root 1001 111846 Jun 16 22:45 go.sum\n-rw-r--r--  1 root 1001    112 Jun 16 22:45 go.work\n-rw-r--r--  1 root 1001  61682 Jun 16 22:45 go.work.sum\ndrwxr-sr-x 18 root 1001   4096 Aug  6  2025 internal\n-rw-r--r--  1 root 1001   6540 Jun 16 22:45 logo.svg\ndrwxr-sr-x  3 root 1001   4096 Jun 16 22:45 logos\n-rw-r--r--  1 root 1001   8167 Jun 16 22:45 magefile.go\ndrwxr-sr-x  3 root 1001   4096 Jun  1  2025 rpc\ndrwxr-sr-x  3 root 1001   4096 Jun  1  2025 sdk\n-rw-r--r--  1 root 1001    736 Jun 16 22:45 stackhawk.yml\ndrwxr-sr-x  6 root 1001   4096 Jun 16 22:45 ui\n",
+        "returncode": 0,
+        "timestamp": 1793123276.1974955,
+        "exception_info": ""
+      },
+      "tool_call_id": "call_1793123275840840207_0",
+      "role": "tool"
+    },
+    {
+      "role": "user",
+      "content": "Tool call error:\n\n<error>\nNo tool calls found in the response. Every response MUST include at least one tool call.\n</error>\n\nHere is general guidance on how to submit correct toolcalls:\n\nEvery response needs to use the 'bash' tool at least once to execute commands.\n\nCall the bash tool with your command as the argument:\n- Tool: bash\n- Arguments: {\"command\": \"your_command_here\"}\n\nIf you want to end the task, please issue the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\nwithout any other command.",
+      "extra": {
+        "interrupt_type": "FormatError",
+        "cost": 0.0,
+        "response": {
+          "id": "chatcmpl-1793123278668795101",
+          "created": 1793123278,
+          "model": "A",
+          "object": "chat.completion",
+          "system_fingerprint": null,
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"cd /app && ls -la src/rules && cat src/rules/config.yaml\"}}\n</tool_response>",
+                "role": "assistant",
+                "tool_calls": null,
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "provider_specific_fields": {}
+            }
+          ],
+          "usage": {
+            "completion_tokens": 25,
+            "prompt_tokens": 1630,
+            "total_tokens": 1655,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "moderation": null,
+          "service_tier": null
+        }
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tool call error:\n\n<error>\nNo tool calls found in the response. Every response MUST include at least one tool call.\n</error>\n\nHere is general guidance on how to submit correct toolcalls:\n\nEvery response needs to use the 'bash' tool at least once to execute commands.\n\nCall the bash tool with your command as the argument:\n- Tool: bash\n- Arguments: {\"command\": \"your_command_here\"}\n\nIf you want to end the task, please issue the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\nwithout any other command.",
+      "extra": {
+        "interrupt_type": "FormatError",
+        "cost": 0.0,
+        "response": {
+          "id": "chatcmpl-1793123280906668819",
+          "created": 1793123280,
+          "model": "A",
+          "object": "chat.completion",
+          "system_fingerprint": null,
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>",
+                "role": "assistant",
+                "tool_calls": null,
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "provider_specific_fields": {}
+            }
+          ],
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 1748,
+            "total_tokens": 1762,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "moderation": null,
+          "service_tier": null
+        }
+      }
+    },
+    {
+      "role": "user",
+      "content": "Tool call error:\n\n<error>\nNo tool calls found in the response. Every response MUST include at least one tool call.\n</error>\n\nHere is general guidance on how to submit correct toolcalls:\n\nEvery response needs to use the 'bash' tool at least once to execute commands.\n\nCall the bash tool with your command as the argument:\n- Tool: bash\n- Arguments: {\"command\": \"your_command_here\"}\n\nIf you want to end the task, please issue the following command: `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`\nwithout any other command.",
+      "extra": {
+        "interrupt_type": "FormatError",
+        "cost": 0.0,
+        "response": {
+          "id": "chatcmpl-1793123283242873736",
+          "created": 1793123283,
+          "model": "A",
+          "object": "chat.completion",
+          "system_fingerprint": null,
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "<tool_call>\n{\"name\": \"bash\", \"arguments\":  {\"command\": \"ls -la /app\"}}\n</response>",
+                "role": "assistant",
+                "tool_calls": null,
+                "function_call": null,
+                "provider_specific_fields": {
+                  "refusal": null
+                }
+              },
+              "provider_specific_fields": {}
+            }
+          ],
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 1866,
+            "total_tokens": 1880,
+            "completion_tokens_details": null,
+            "prompt_tokens_details": null
+          },
+          "moderation": null,
+          "service_tier": null
+        }
+      }
+    },
+    {
+      "role": "exit",
+      "content": "RepeatedFormatError",
+      "extra": {
+        "exit_status": "RepeatedFormatError",
+        "submission": ""
+      }
+    }
+  ],
+  "trajectory_format": "mini-swe-agent-1.1",
+  "runtime_state": {
+    "n_calls": 4,
+    "cost": 0.0,
+    "extra_template_vars": {
+      "task": "A code repository is available in the `/app` directory. Your task is to implement the changes necessary to satisfy the following Pull Request (PR) description:\n\n<pr_description>\n# Title: Support dual-format segment targeting in feature flag rules\n\n\n## Description\nThe `segment` field in feature flag rule definitions currently only supports a single string key for segment targeting. This limits rule expressiveness when users need to target multiple segments with logical operators (e.g., AND/OR) within a single rule.\nRules that require multi-segment targeting have no unified way to represent both a simple single-segment reference and a compound multi-segment grouping within the same configuration field. This inconsistency affects import, export, and persistence of rule configurations across environments.\n\n## Requirements\n- The rule configuration must support a unified `segment` field that accepts two formats: a plain string for a single segment key, or an object containing a list of keys and a logical operator.\n\n- The system must correctly serialize the `segment` field to YAML in both formats: a string value when a single segment key is used, and a nested object with `keys` (list) and `operator` (string) when multiple segments are used.\n\n- The system must correctly deserialize the `segment` field from YAML, distinguishing between a plain string and an object with `keys` and `operator`.\n\n- When creating or updating a rule with a single segment, the segment operator must default to `OR_SEGMENT_OPERATOR`.\n\n- When creating or updating a rollout with a single segment, the segment operator must default to `OR_SEGMENT_OPERATOR`.\n\n- Exporting a rule with a single segment must produce the string format for the `segment` field. Exporting a rule with multiple segments must produce the object format with `keys` and `operator`.\n\n- Importing a configuration that uses the object format for the `segment` field must correctly map the keys and operator to the internal rule representation, including support for operators such as `AND_SEGMENT_OPERATOR` and `OR_SEGMENT_OPERATOR`.\n\n- Configuration snapshot logic must correctly read and persist both segment representations, extracting keys and operator when the object format is used.\n\n- When exactly one segment key is supplied, the stored/returned operator must be OR_SEGMENT_OPERATOR regardless of any operator in the request.\n\n- The dual string/object `segment` format applies to rule definitions only. Rollout YAML keeps its existing `segment: {key: <segmentKey>, value: <bool>}` shape unchanged on import and export.\n\n## New Interfaces\nNo new interfaces are introduced.\n</pr_description>\n\nConstraints:\n* Do not reference, look up, or copy existing solutions, external PRs, or online workarounds. The implementation must be entirely your own independent work.\n"
+    },
+    "n_consecutive_format_errors": 3,
+    "cost_last_confirmed": 0.0,
+    "elapsed_seconds": 11.546088457107544,
+    "model_seconds": 11.503554369,
+    "tool_seconds": 0.013846889999999945,
+    "checkpoint_seconds": 0.0
+  }
+}

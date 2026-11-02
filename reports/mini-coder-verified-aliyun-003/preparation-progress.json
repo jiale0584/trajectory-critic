@@ -1,0 +1,93 @@
+{
+  "epoch": 1793255223.174229,
+  "phase": "all_ten_preparation_admitted",
+  "gpu_started": false,
+  "mirrors_verified": 10,
+  "templates_ready": 10,
+  "official_admissions_passed": 10,
+  "actor_generation_files": 0,
+  "observation_is_not_a_new_completion": false,
+  "completion_evidence": "file-gate-preparation-result.json",
+  "tasks": [
+    {
+      "task": "matplotlib__matplotlib-25122",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793255202.9430323,
+      "last_artifact": "admission/matplotlib__matplotlib-25122/result.json"
+    },
+    {
+      "task": "matplotlib__matplotlib-14623",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793248175.1210556,
+      "last_artifact": "admission/matplotlib__matplotlib-14623/result.json"
+    },
+    {
+      "task": "scikit-learn__scikit-learn-26194",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793248188.9269454,
+      "last_artifact": "admission/scikit-learn__scikit-learn-26194/result.json"
+    },
+    {
+      "task": "scikit-learn__scikit-learn-14894",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793249578.298038,
+      "last_artifact": "admission/scikit-learn__scikit-learn-14894/result.json"
+    },
+    {
+      "task": "psf__requests-1724",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793254780.643519,
+      "last_artifact": "admission/psf__requests-1724/result.json"
+    },
+    {
+      "task": "psf__requests-6028",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793254819.2696664,
+      "last_artifact": "admission/psf__requests-6028/result.json"
+    },
+    {
+      "task": "pytest-dev__pytest-7324",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793249852.3474119,
+      "last_artifact": "admission/pytest-dev__pytest-7324/result.json"
+    },
+    {
+      "task": "pytest-dev__pytest-6202",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793254337.7377095,
+      "last_artifact": "admission/pytest-dev__pytest-6202/result.json"
+    },
+    {
+      "task": "sympy__sympy-12481",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793245993.6138372,
+      "last_artifact": "admission/sympy__sympy-12481/result.json"
+    },
+    {
+      "task": "sympy__sympy-23950",
+      "mirror_verified": true,
+      "template_ready": true,
+      "admitted": true,
+      "last_artifact_epoch": 1793252401.2079873,
+      "last_artifact": "admission/sympy__sympy-23950/result.json"
+    }
+  ]
+}

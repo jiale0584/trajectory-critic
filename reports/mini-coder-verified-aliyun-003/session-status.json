@@ -1,0 +1,11 @@
+{
+  "epoch": 1793261296.071721,
+  "phase": "collection_finished_with_one_infrastructure_unscored",
+  "recorded_rollout_attempts": 24,
+  "valid_scored_rollouts": 23,
+  "infrastructure_unscored_rollouts": 1,
+  "all_twenty_four_validly_scored": false,
+  "gpu_stopped_confirmed": true,
+  "gpu_adopted": true,
+  "training_steps": 0
+}

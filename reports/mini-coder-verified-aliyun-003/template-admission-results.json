@@ -1,0 +1,19 @@
+{
+  "epoch": 1793255223.1739168,
+  "tasks": [
+    "matplotlib__matplotlib-25122",
+    "matplotlib__matplotlib-14623",
+    "scikit-learn__scikit-learn-26194",
+    "scikit-learn__scikit-learn-14894",
+    "psf__requests-1724",
+    "psf__requests-6028",
+    "pytest-dev__pytest-7324",
+    "pytest-dev__pytest-6202",
+    "sympy__sympy-12481",
+    "sympy__sympy-23950"
+  ],
+  "all_ten_required": true,
+  "gpu_started": false,
+  "successful_admissions_preserved": 7,
+  "state_source": "durable admission files"
+}

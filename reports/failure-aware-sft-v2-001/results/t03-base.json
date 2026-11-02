@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+  "repository": "qutebrowser__qutebrowser",
+  "arm": "base",
+  "reward": 0.0,
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base/instance_qutebrowser__qutebrowse__uMvqr75/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t03-base-exported-timeout-regrade",
+  "tool_calls": 0,
+  "infrastructure_interrupted": true,
+  "original_blocked_result": {
+    "status": "blocked",
+    "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "arm": "base",
+    "reward": null,
+    "error_type": "ContinuationFailure",
+    "error": "Continuation phase result is missing budget state",
+    "seconds": 1665.7194397449493
+  },
+  "summary": {
+    "termination_reason": "InfrastructureTimeoutExportedPatch",
+    "incremental_calls": 0,
+    "call_count_kind": "completed responses observed in preserved transcript; transport attempts in GPU ledger",
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": true
+    },
+    "timing": {
+      "rollout_wall_seconds": 1665.7194397449493,
+      "regrade_wall_seconds": 17.463008165359497
+    }
+  },
+  "seconds": 1683.1824488639832
+}

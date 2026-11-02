@@ -1,0 +1,522 @@
+{
+  "comparisons": [
+    {
+      "left": "A-1",
+      "right": "B-1",
+      "common_valid": 9,
+      "common_valid_tasks": [
+        "astropy__astropy-14369",
+        "astropy__astropy-14365",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [
+        "pydata__xarray-4094"
+      ],
+      "right_only_success": [],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14369",
+        "astropy__astropy-14365",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095"
+      ],
+      "left_scored_only": [
+        "astropy__astropy-13977"
+      ],
+      "right_scored_only": [],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": -0.1111111111111111,
+      "exact_mcnemar_p": 1
+    },
+    {
+      "left": "Base",
+      "right": "A-1",
+      "common_valid": 9,
+      "common_valid_tasks": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [
+        "pydata__xarray-4094"
+      ],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [
+        "astropy__astropy-14369"
+      ],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.1111111111111111,
+      "exact_mcnemar_p": 1
+    },
+    {
+      "left": "Base",
+      "right": "B-1",
+      "common_valid": 8,
+      "common_valid_tasks": [
+        "astropy__astropy-14365",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14365",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_scored_only": [
+        "astropy__astropy-13977"
+      ],
+      "right_scored_only": [
+        "astropy__astropy-14369"
+      ],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.0,
+      "exact_mcnemar_p": 1
+    },
+    {
+      "left": "A-2",
+      "right": "B-2",
+      "common_valid": 10,
+      "common_valid_tasks": [
+        "astropy__astropy-14369",
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "right_only_success": [],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14369",
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": -0.2,
+      "exact_mcnemar_p": 0.5
+    },
+    {
+      "left": "Base",
+      "right": "A-2",
+      "common_valid": 9,
+      "common_valid_tasks": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [
+        "astropy__astropy-14369"
+      ],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.2222222222222222,
+      "exact_mcnemar_p": 0.5
+    },
+    {
+      "left": "Base",
+      "right": "B-2",
+      "common_valid": 9,
+      "common_valid_tasks": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [
+        "astropy__astropy-14369"
+      ],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.0,
+      "exact_mcnemar_p": 1
+    },
+    {
+      "left": "A-3",
+      "right": "B-3",
+      "common_valid": 10,
+      "common_valid_tasks": [
+        "astropy__astropy-14369",
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14369",
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.0,
+      "exact_mcnemar_p": 1
+    },
+    {
+      "left": "Base",
+      "right": "A-3",
+      "common_valid": 9,
+      "common_valid_tasks": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [
+        "astropy__astropy-14369"
+      ],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.0,
+      "exact_mcnemar_p": 1
+    },
+    {
+      "left": "Base",
+      "right": "B-3",
+      "common_valid": 9,
+      "common_valid_tasks": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [
+        "astropy__astropy-14369"
+      ],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.0,
+      "exact_mcnemar_p": 1
+    },
+    {
+      "left": "A-4",
+      "right": "B-4",
+      "common_valid": 10,
+      "common_valid_tasks": [
+        "astropy__astropy-14369",
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [
+        "pydata__xarray-3095"
+      ],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14369",
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-4094"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.1,
+      "exact_mcnemar_p": 1
+    },
+    {
+      "left": "Base",
+      "right": "A-4",
+      "common_valid": 9,
+      "common_valid_tasks": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [
+        "astropy__astropy-14369"
+      ],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.0,
+      "exact_mcnemar_p": 1
+    },
+    {
+      "left": "Base",
+      "right": "B-4",
+      "common_valid": 9,
+      "common_valid_tasks": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "sphinx-doc__sphinx-9698",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-3095",
+        "pydata__xarray-4094"
+      ],
+      "left_only_success": [],
+      "right_only_success": [
+        "pydata__xarray-3095"
+      ],
+      "both_success": [
+        "sphinx-doc__sphinx-9698"
+      ],
+      "both_failure": [
+        "astropy__astropy-14365",
+        "astropy__astropy-13977",
+        "pylint-dev__pylint-8898",
+        "pylint-dev__pylint-4970",
+        "pylint-dev__pylint-4604",
+        "pydata__xarray-6938",
+        "pydata__xarray-4094"
+      ],
+      "left_scored_only": [],
+      "right_scored_only": [
+        "astropy__astropy-14369"
+      ],
+      "both_unscored": [
+        "sphinx-doc__sphinx-8459",
+        "sphinx-doc__sphinx-9673"
+      ],
+      "success_difference_right_minus_left": 0.1111111111111111,
+      "exact_mcnemar_p": 1
+    }
+  ],
+  "final_three_way_common_tasks": [
+    "astropy__astropy-14365",
+    "astropy__astropy-13977",
+    "sphinx-doc__sphinx-9698",
+    "pylint-dev__pylint-8898",
+    "pylint-dev__pylint-4970",
+    "pylint-dev__pylint-4604",
+    "pydata__xarray-6938",
+    "pydata__xarray-3095",
+    "pydata__xarray-4094"
+  ],
+  "final_three_way_successes": {
+    "Base": 1,
+    "A-4": 1,
+    "B-4": 2
+  },
+  "final_frozen_difference_bounds_B_minus_A": [
+    -0.08333333333333333,
+    0.25
+  ]
+}

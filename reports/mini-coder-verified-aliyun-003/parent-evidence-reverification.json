@@ -1,0 +1,33 @@
+{
+  "epoch": 1793242678.407613,
+  "archive_sha256": "4c21168d8b7b76a0240ca193ce96f26530db42223f8e1c70b9cf9e2d5b5afdc9",
+  "verified_payload_members": 922,
+  "gzip_crc_verified": true,
+  "valid_original_results": [
+    {
+      "task_id": "django__django-14559",
+      "reward": 0,
+      "patch_sha256": "e154b58b56aac20460ae2b912b1ae0ff74162c8a8adbbbda95377272ede047c4",
+      "verifier_report_sha256": "af2894f6322b004ba4e6cd311e0d673319cb8ca9ab4a04ec6e7607bbe2395fae"
+    },
+    {
+      "task_id": "django__django-16642",
+      "reward": 0,
+      "patch_sha256": "19b8225bd4edb07ddae3f43cddfb11a69ca4b822e69b930f59ef55465e21f284",
+      "verifier_report_sha256": "2c962b5eaba19180e7fa2ea1c748de01638cfc4bf6724f5096c8c0c4a4905253"
+    },
+    {
+      "task_id": "sympy__sympy-12481",
+      "reward": 1,
+      "patch_sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+      "verifier_report_sha256": "12ff186294db3f6a1f0e3a92309895599cb630e8c50af6381b858015790e1ce0"
+    },
+    {
+      "task_id": "sympy__sympy-23950",
+      "reward": 1,
+      "patch_sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+      "verifier_report_sha256": "a217ce4da5ebd517c873645f62539c1ca6ae66aea88785cf62ccbe44f5745281"
+    }
+  ],
+  "old_unscored_not_counted_as_failures": true
+}

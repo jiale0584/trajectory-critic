@@ -1,0 +1,7 @@
+{
+  "status": "failed_before_result_serialization",
+  "error": "TypeError: Object of type int64 is not JSON serializable",
+  "research_result": false,
+  "note": "The attempted output was empty; this failure record documents that analysis failure. No rollout or GPU rerun was performed.",
+  "final_result": "controlled-action-probe-003.json"
+}

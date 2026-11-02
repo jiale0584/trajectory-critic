@@ -1,0 +1,25 @@
+{
+  "export_error": {
+    "type": "FileNotFoundError",
+    "error": "[Errno 2] No such file or directory: '/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/manifest.json'"
+  },
+  "paid_usage": {
+    "calls": 17,
+    "model_usd": 0.01313025,
+    "tokens": {
+      "input_tokens": 608871,
+      "cached_tokens": 576000,
+      "output_tokens": 10786
+    },
+    "tool_calls": 24,
+    "end_to_end_model_usd": 0.024880572,
+    "evidence": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0019/agent_state.json",
+    "evidence_sha256": "f5dffb0e63d99601b6f732f9cef54717ae208c82581a87844226edb1e1b1d1d6",
+    "scope": "observed model-response cost; repository snapshot incomplete; no terminal grade"
+  },
+  "last_complete_checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t02-b/instance_element-hq__element-web__6G2SeVP/agent/checkpoints/step-0018",
+  "why_not_grade_earlier_checkpoint": "step 19 executed an additional test-file write; step 18 is not the final file tree. No post-hoc rollback, file exclusion or replacement sample.",
+  "required": "original complete terminal snapshot manifest and untracked archive, or an intact canonical final patch; none exists locally for this failed export",
+  "new_model_calls": 0,
+  "new_grading_calls": 0
+}

@@ -1,0 +1,86 @@
+{
+  "epoch": 1792565020.301047,
+  "source_commit": "8a5b598",
+  "queue_digest": "771857ab3b033b80a515dce7db97adb29c20c1b5c72b9b475dc17a0ca90d7b9a",
+  "config": {
+    "schema_version": "trajectory-critic-batch-v1",
+    "batch_id": "counterfactual-002",
+    "experiment_identity": "trajectory-critic-counterfactual-002",
+    "status": "prepared_not_started",
+    "policy_version": "evidence-gap-v2",
+    "source_snapshot": "/Users/Apple/Projects/trajectory-critic/data/de4763f37a03d7a0",
+    "source_samples_digest": "2c5ab96e971fd083f51b3cbd2a179a40cf9a953f38b71b7c55d7d89490a6f37e",
+    "queue_digest": "771857ab3b033b80a515dce7db97adb29c20c1b5c72b9b475dc17a0ca90d7b9a",
+    "queue_size": 126,
+    "concurrency": 60,
+    "sandbox_provider": "alibaba-e2b",
+    "model": "deepseek/deepseek-flash",
+    "sampling": {
+      "temperature": 0.7,
+      "max_tokens": 8192
+    },
+    "execution_entrypoint": "./run.sh night --batch counterfactual-002",
+    "reused_execution": "collect.py + ARE run_checkpoint_continuation, per-batch paths only",
+    "batch_time_limit": null,
+    "batch_spend_limit": null,
+    "per_checkpoint_sample_cap": null,
+    "review_policy": "Review after observed task/prefix coverage; re-rank from settled results before more collection. No inferred unobserved rewards.",
+    "prior_chain_acceptance_sha256": "62c377dc5a7c605cb4005f70ce3523bf69914181cea33cc9b13534b4bcdbf0ea",
+    "admission_review": {
+      "kind": "first_task_coverage",
+      "state_ids": [
+        "3fa6ff85541b41ddac397a14ecc5a5b2f2022a2e450a1d4ab897b2615bd23de0",
+        "19db7c8e91f843f8a174dba3e5bdcec80d4f6a73dc2f8829ea63beb27896b890",
+        "63542db894f2210ee1ef161177d88610f1916bf7b2a190b83cddae4373fa2c5e",
+        "928718025852ab8b3126ca25d57303023b948f22d49cac5356208c310a566f9a",
+        "29a072e4090f747166357c3b0ddf3eb8c0d84eda05d611b52c0aaef702d9abcb",
+        "25d1927fd71714dc1a7bd431e241b2f289da72a7b02b699bb01206e56e44ee09",
+        "22975dd9d3da5699e7e04ffc37fbdfc1dd1a9dd7bcf723b56b9b41323c1e2fdf",
+        "46dfd44d2fb3f0733d187fdd87ae6e261662f13aa51403bfd3387f53ccd55e74",
+        "c6918dbc621761429d1807e3eed4441d874050a57397770b72b6774d12d9eb3f"
+      ],
+      "basis": "Task coverage derived from eligible evidence; later candidates await settled-result analysis, not a fixed sample quota."
+    }
+  },
+  "acceptance": {
+    "status": "offline_validated",
+    "batch_id": "counterfactual-002",
+    "queue_digest": "771857ab3b033b80a515dce7db97adb29c20c1b5c72b9b475dc17a0ca90d7b9a",
+    "checkpoint_states_verified": 126,
+    "model_calls": 0,
+    "sandbox_creates": 0,
+    "reused_chain_acceptance": "/Users/Apple/Projects/trajectory-critic/runs/night-001/recovery-acceptance.json",
+    "prior_chain_acceptance_sha256": "62c377dc5a7c605cb4005f70ce3523bf69914181cea33cc9b13534b4bcdbf0ea",
+    "checks_digest": "f2aadef704601bf7830ffba2deec8a28339814104b41a535603a81942a2399c8",
+    "admission_review_digest": "56071806ca4e06c2dc312c438fb40d54a1be11e8c0c27b16543bc97b5c772026"
+  },
+  "ledger_before_execution": {
+    "experiment": "trajectory-critic-counterfactual-002",
+    "batch_id": "counterfactual-002",
+    "collection_policy_version": 3,
+    "concurrency": 60,
+    "sampling_policy_version": "evidence-gap-v2",
+    "queue_digest": "771857ab3b033b80a515dce7db97adb29c20c1b5c72b9b475dc17a0ca90d7b9a",
+    "attempts": []
+  },
+  "data_before_execution": {
+    "directory": "/Users/Apple/Projects/trajectory-critic/data/de4763f37a03d7a0",
+    "validated_continuations": 729,
+    "reward_counts": {
+      "0.0": 492,
+      "1.0": 237
+    },
+    "unique_checkpoints": 564,
+    "strict_decision_groups": 565,
+    "same_state_distinct_action_outcome_pairs": 12,
+    "pairs_are_independent_causal_labels": false,
+    "rejected_count": 0,
+    "candidate_states": 458,
+    "source_counts": {
+      "r3": 528,
+      "formal": 108,
+      "night": 93
+    },
+    "on_policy_rl_ready": 0
+  }
+}

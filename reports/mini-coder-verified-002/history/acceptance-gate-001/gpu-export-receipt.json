@@ -1,0 +1,67 @@
+{
+  "archive_sha256": "b177c58784637e1843e633933d6c41e86b00e538990b774fc6fa2d3cb42c9787",
+  "archive_bytes": 31358,
+  "files": {
+    "evidence/64k-generation.json": {
+      "sha256": "0c36d6abc99a59d909f82ea476a5690d01872dfb8e4884f1865605e2b7a3cc92",
+      "bytes": 803738
+    },
+    "evidence/compatibility-pin.log": {
+      "sha256": "89b9096fd3ec25e6e246da9311516aa689a3ba396e7100067e0469f19424744a",
+      "bytes": 4280
+    },
+    "evidence/final-gpu.txt": {
+      "sha256": "bf74cfd205109a105cf01ade0b9a911c31652e562635d13bd0ecacaf6aef3cdb",
+      "bytes": 1689
+    },
+    "evidence/final-pip-freeze.txt": {
+      "sha256": "5413815ea2987cd5b410b2a3e8648e6f1b14d7667ddc1aee9273d9772c784565",
+      "bytes": 3196
+    },
+    "evidence/gpu-memory.jsonl": {
+      "sha256": "10602f39f2f854c260642b084957860bfc124b66838f5400157dbe42a5aa3a72",
+      "bytes": 10218
+    },
+    "evidence/pip-freeze.txt": {
+      "sha256": "ee1360e325b8a177288d5a8cb2a40fa5704efceddf8cf91f661837e0db705971",
+      "bytes": 3195
+    },
+    "evidence/serve-controller.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "evidence/server-ready.json": {
+      "sha256": "902d8946d7c57e94ec8bc3b7556189fa430dd79a017cea57f2da19812277cfd2",
+      "bytes": 1182
+    },
+    "evidence/setup-complete.json": {
+      "sha256": "3836a6b34777f5918f01dbfe6cd9144d7a49898cae7b85ca98da2d62bf257bb2",
+      "bytes": 342
+    },
+    "evidence/setup.log": {
+      "sha256": "809ad9e2d9350f433fb81cfec0e511bfeeb170e2850b2d72e5b5245c20acda80",
+      "bytes": 55904
+    },
+    "evidence/vllm-0-launch.json": {
+      "sha256": "b2e8419929a2fbec79d12276b5fdcce4f3dcecc4cb3ddccd414d00d6599ea32d",
+      "bytes": 538
+    },
+    "evidence/vllm-0.log": {
+      "sha256": "48364bc7b373facd54e5f90934685826270f89d99bc147457421157bd86f162a",
+      "bytes": 13886
+    },
+    "migration-verified.json": {
+      "sha256": "1ac45740e4d06179a02234e1a06fc01a7092c5af484b8fa7a57ebfafda8b06af",
+      "bytes": 1842
+    },
+    "serve.py": {
+      "sha256": "c62d32a128b919edce843f267534bf18cf892d9ba540d7c89837c7d7a40aa493",
+      "bytes": 5502
+    },
+    "setup.py": {
+      "sha256": "cd63bda6e86829a095f0449301f812ae81c1248154c5d21a129724f65c84a78c",
+      "bytes": 2065
+    }
+  },
+  "manifest_sha256": "8e9b221c25e0c37f5d13891a342de1dc7520c8f0c56376da76fe68ad078ae607"
+}

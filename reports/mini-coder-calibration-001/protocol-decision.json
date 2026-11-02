@@ -1,0 +1,16 @@
+{
+  "epoch": 1793203383.461249,
+  "selected_protocol": "text",
+  "native_model_calls": 3,
+  "native_executed_actions": 0,
+  "native_failure": "All three outputs were bash code blocks, including after original tool-format feedback; no function calls executed",
+  "text_model_calls": 3,
+  "text_executed_actions": 3,
+  "text_real_feedback": 3,
+  "text_model_type": "minisweagent.models.litellm_textbased_model.LitellmTextbasedModel",
+  "both_probes_independent_reward": 0,
+  "probe_patches_empty": true,
+  "repair_success_used_for_protocol_selection": false,
+  "probe_in_formal_denominator": false,
+  "nonempty_patch_acceptance": "Observe and audit naturally produced patches in frozen formal roots; do not force an edit or resample outcomes"
+}

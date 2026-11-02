@@ -1,0 +1,66 @@
+[
+  {
+    "Type": "container",
+    "Action": "create",
+    "Actor": {
+      "ID": "21b51937571f0a2f015c40be1b23d9494b6ad18d6a04fe9e7fa69aad9eefe3e2",
+      "Attributes": {
+        "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-12481@sha256:bb526b7d1c4a160d96d3ab925a6b382194a19bf77a72df71e220ce19fe924e7f",
+        "name": "minisweagent-8eac9dcb",
+        "org.opencontainers.image.version": "22.04",
+        "trajectory-critic": "verified-002"
+      }
+    },
+    "scope": "local",
+    "time": 1793210550,
+    "timeNano": 1793210550325919763
+  },
+  {
+    "Type": "container",
+    "Action": "create",
+    "Actor": {
+      "ID": "40c0cf0d59fed90a50badad45629dd9c55991904c1815fb070457d79007a3d43",
+      "Attributes": {
+        "image": "swebench/sweb.eval.x86_64.django_1776_django-14559@sha256:485b4a7804049c425b30cfb6d79a078d758eb21fa1585e856f8e1c5526fecd21",
+        "name": "minisweagent-7f7ca2d2",
+        "org.opencontainers.image.version": "22.04",
+        "trajectory-critic": "verified-002"
+      }
+    },
+    "scope": "local",
+    "time": 1793210550,
+    "timeNano": 1793210550326747498
+  },
+  {
+    "Type": "container",
+    "Action": "create",
+    "Actor": {
+      "ID": "cedec95fb37d4a4126f4dff0ad25aa8c85da91a4800705a648d9c38f468a4e43",
+      "Attributes": {
+        "image": "swebench/sweb.eval.x86_64.django_1776_django-16642@sha256:24ec74ea4c3b4752bf45ce156da22d08ad8114b417fe76634547d09df7ede1ce",
+        "name": "minisweagent-b2a83033",
+        "org.opencontainers.image.version": "22.04",
+        "trajectory-critic": "verified-002"
+      }
+    },
+    "scope": "local",
+    "time": 1793210550,
+    "timeNano": 1793210550330614675
+  },
+  {
+    "Type": "container",
+    "Action": "create",
+    "Actor": {
+      "ID": "8692892900a0e39d4c42543acd2e65f3a828ce741fa9d5346798409a5c359770",
+      "Attributes": {
+        "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-23950@sha256:3332a07cc5df8ca74a7b48b958155cb8f3ceed2e7ccebde20fcea6930a69562f",
+        "name": "minisweagent-48e22aa4",
+        "org.opencontainers.image.version": "22.04",
+        "trajectory-critic": "verified-002"
+      }
+    },
+    "scope": "local",
+    "time": 1793210550,
+    "timeNano": 1793210550332714260
+  }
+]

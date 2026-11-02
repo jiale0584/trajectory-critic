@@ -1,0 +1,78 @@
+{
+  "stage": "numerical",
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "base_weight_sha256": "c1b9b30e907950516ba3c646bdf570d8084c25a6410a0cdca80cf04b11bc13a8",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "max_context_tokens": 8192,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "max_new_tokens": 128
+    },
+    "learning_rate": 1e-05,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "adam_eps": 1e-08,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "epsilon_low": 1.0,
+    "epsilon_high": 0.2,
+    "logit_chunk_tokens": 16,
+    "bf16_logprob_parity_atol": 0.1,
+    "fp32_logprob_parity_atol": 0.001,
+    "seed": 20261022,
+    "reward_pilot": {
+      "tasks": [
+        "first_index",
+        "second_largest"
+      ],
+      "samples_per_task_per_round": 4,
+      "max_rounds": 2
+    }
+  },
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "scope": "artificial-advantage parameter-update acceptance",
+  "code_sha256": {
+    "actor/gpu_acceptance.py": "96a22c8e0571fa52a73adf0af8050ff6de09f02214ca06dff8b434c1c1befd54",
+    "actor/checkpoint.py": "92b6d9781efaa81482b7c822641e10365a8f521d75591e576b8adb02cbaec76b",
+    "actor/transport.py": "02afa87e380b58bd31369789eb716a24723f4413af89f7dfa095752b69154326",
+    "actor/__init__.py": "4c9a02280a44e2ffcdf0cd7db9f80e4fc5a12660f77e1f00490cbd3fc073ab09",
+    "actor/stress.py": "2353f088fe9eba68579ca9a460ca0feed14c6591cc7ed68025907e838d63b603",
+    "actor/audit_numerics.py": "91c33baf214713b83270980ffc16ddb35555b666529f93e83b2b5bd0eaec8c54",
+    "actor/cispo.py": "cf39c11cd5a9a41cb799e3ba748ca702883fa96fb012f45b6cd89b1a4acba1ff",
+    "actor/train_step.py": "dd20aec844d735f4b440d4366275990d324875199b524574cf2ea157bb94e64d",
+    "actor/rewards.py": "b1b4946db5c95fb0894099d743a484dcdf047e8671cb6d4dd36a44fcebc299b8",
+    "actor/tests.py": "b9ec9b62fb5e926b4b3a8cbe7af062138e4411323cf89a67bd571d3bc78462f8",
+    "actor/report.py": "641daad5c34471a83bc1269605e1b7988ef97a2a9a85e4b69081e1138380d957",
+    "actor/schema.py": "aea4ea09d7c18d718dae718d0d54b4834d9c4dadca03e7d88d44c4f73e98cc89",
+    "actor/smoke.py": "0cb14b8f693fd0ee97d3248950c66b16156638a9e63d992e0e60d907acddaa03",
+    "actor/config.json": "11eed0fb313396d91d89109fedeee6e3820765951f1e79df99a1fe70aec158bf",
+    "actor/tasks.json": "88f5e86ed80aa6d84ad89e91ccd19e9fbeaf32ea3326f4def587adc1eefba83d"
+  },
+  "python": "3.11.17",
+  "platform": "Linux-6.12.101-compshare-x86_64-with-glibc2.35",
+  "torch": "2.6.0+cu124",
+  "transformers": "4.48.3",
+  "peft": "0.14.0",
+  "cuda_version": "12.4",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "started_epoch": 1792685558.82103,
+  "num_cuda_devices_used": 1
+}

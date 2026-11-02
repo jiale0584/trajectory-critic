@@ -1,0 +1,14 @@
+{
+  "instance_id": "gpu-instance-f7cfb46e",
+  "observed_state_before_request": "Stopped",
+  "autostart_launchd_loaded": false,
+  "autostart_process_running": false,
+  "start_requests": 1,
+  "response": {
+    "code": "226604",
+    "message": "This GPU type is currently out of resources. Please refresh or try again later.",
+    "retry_after": 0
+  },
+  "retry_requests": 0,
+  "real_model_validation": "not run; stop after single resource error"
+}

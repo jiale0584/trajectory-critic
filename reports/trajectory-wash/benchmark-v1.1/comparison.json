@@ -1,0 +1,441 @@
+{
+  "history": {
+    "A_all": {
+      "n": 855,
+      "retention": 1.0,
+      "success": 308,
+      "failure": 547,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 1.0,
+      "failure_label_retention": 1.0,
+      "success_rate_scored_subset": 0.36023391812865496,
+      "pairs": 82,
+      "pair_retention": 1.0,
+      "dangling_pairs": 0,
+      "tasks": 25,
+      "repositories": 10,
+      "mean_quality": 96.62799518245615,
+      "observed_flags": {
+        "tool_nonzero": 484,
+        "test_or_probe_nonzero": 130,
+        "command_or_path_unavailable": 29,
+        "unresolved_test_feedback": 130,
+        "tool_exception": 181,
+        "tool_timeout": 105,
+        "invalid_model_action": 30
+      },
+      "inferred_flags": {
+        "possible_test_feedback_ignored": 6,
+        "edit_without_prior_read_evidence": 11
+      }
+    },
+    "B_patch": {
+      "n": 352,
+      "retention": 0.41169590643274856,
+      "success": 308,
+      "failure": 44,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 1.0,
+      "failure_label_retention": 0.08043875685557587,
+      "success_rate_scored_subset": 0.875,
+      "pairs": 5,
+      "pair_retention": 0.06097560975609756,
+      "dangling_pairs": 77,
+      "tasks": 15,
+      "repositories": 9,
+      "mean_quality": 93.90188984090909,
+      "observed_flags": {
+        "tool_nonzero": 334,
+        "test_or_probe_nonzero": 102,
+        "command_or_path_unavailable": 15,
+        "unresolved_test_feedback": 102,
+        "tool_exception": 149,
+        "tool_timeout": 73,
+        "invalid_model_action": 8
+      },
+      "inferred_flags": {
+        "possible_test_feedback_ignored": 5,
+        "edit_without_prior_read_evidence": 11
+      }
+    },
+    "B_zero": {
+      "n": 115,
+      "retention": 0.13450292397660818,
+      "success": 85,
+      "failure": 30,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 0.275974025974026,
+      "failure_label_retention": 0.054844606946983544,
+      "success_rate_scored_subset": 0.7391304347826086,
+      "pairs": 1,
+      "pair_retention": 0.012195121951219513,
+      "dangling_pairs": 28,
+      "tasks": 14,
+      "repositories": 9,
+      "mean_quality": 99.22946859130435,
+      "observed_flags": {
+        "invalid_model_action": 5
+      },
+      "inferred_flags": {
+        "edit_without_prior_read_evidence": 3
+      }
+    },
+    "C_quality_no_pair_closure": {
+      "n": 854,
+      "retention": 0.9988304093567252,
+      "success": 307,
+      "failure": 547,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 0.9967532467532467,
+      "failure_label_retention": 1.0,
+      "success_rate_scored_subset": 0.3594847775175644,
+      "pairs": 81,
+      "pair_retention": 0.9878048780487805,
+      "dangling_pairs": 1,
+      "tasks": 25,
+      "repositories": 10,
+      "mean_quality": 96.67736720725995,
+      "observed_flags": {
+        "tool_nonzero": 480,
+        "tool_exception": 179,
+        "tool_timeout": 103,
+        "command_or_path_unavailable": 29,
+        "invalid_model_action": 30,
+        "test_or_probe_nonzero": 128,
+        "unresolved_test_feedback": 128
+      },
+      "inferred_flags": {
+        "edit_without_prior_read_evidence": 10,
+        "possible_test_feedback_ignored": 6
+      }
+    },
+    "C_quality_atomic": {
+      "n": 855,
+      "retention": 1.0,
+      "success": 308,
+      "failure": 547,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 1.0,
+      "failure_label_retention": 1.0,
+      "success_rate_scored_subset": 0.36023391812865496,
+      "pairs": 82,
+      "pair_retention": 1.0,
+      "dangling_pairs": 0,
+      "tasks": 25,
+      "repositories": 10,
+      "mean_quality": 96.62799518245615,
+      "observed_flags": {
+        "tool_nonzero": 484,
+        "tool_exception": 181,
+        "tool_timeout": 105,
+        "command_or_path_unavailable": 29,
+        "invalid_model_action": 30,
+        "test_or_probe_nonzero": 130,
+        "unresolved_test_feedback": 130
+      },
+      "inferred_flags": {
+        "edit_without_prior_read_evidence": 11,
+        "possible_test_feedback_ignored": 6
+      }
+    },
+    "C_quality_patch_budget": {
+      "n": 352,
+      "retention": 0.41169590643274856,
+      "success": 114,
+      "failure": 238,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 0.37012987012987014,
+      "failure_label_retention": 0.4351005484460695,
+      "success_rate_scored_subset": 0.32386363636363635,
+      "pairs": 26,
+      "pair_retention": 0.3170731707317073,
+      "dangling_pairs": 0,
+      "tasks": 25,
+      "repositories": 10,
+      "mean_quality": 100.0,
+      "observed_flags": {
+        "tool_nonzero": 111,
+        "tool_exception": 37
+      },
+      "inferred_flags": {}
+    },
+    "B_patch_pair_expanded": {
+      "n": 429,
+      "retention": 0.5017543859649123,
+      "success": 308,
+      "failure": 121,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 1.0,
+      "failure_label_retention": 0.22120658135283364,
+      "success_rate_scored_subset": 0.717948717948718,
+      "pairs": 82,
+      "pair_retention": 1.0,
+      "dangling_pairs": 0,
+      "tasks": 15,
+      "repositories": 9,
+      "mean_quality": 94.34291335897436,
+      "observed_flags": {
+        "tool_nonzero": 366,
+        "test_or_probe_nonzero": 114,
+        "command_or_path_unavailable": 15,
+        "unresolved_test_feedback": 114,
+        "tool_exception": 157,
+        "tool_timeout": 81,
+        "invalid_model_action": 14
+      },
+      "inferred_flags": {
+        "possible_test_feedback_ignored": 6,
+        "edit_without_prior_read_evidence": 11
+      }
+    },
+    "B_zero_pair_expanded": {
+      "n": 143,
+      "retention": 0.1672514619883041,
+      "success": 87,
+      "failure": 56,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 0.2824675324675325,
+      "failure_label_retention": 0.10237659963436929,
+      "success_rate_scored_subset": 0.6083916083916084,
+      "pairs": 29,
+      "pair_retention": 0.35365853658536583,
+      "dangling_pairs": 0,
+      "tasks": 14,
+      "repositories": 9,
+      "mean_quality": 99.12975912587413,
+      "observed_flags": {
+        "tool_nonzero": 9,
+        "tool_exception": 1,
+        "tool_timeout": 1,
+        "invalid_model_action": 5,
+        "test_or_probe_nonzero": 1,
+        "unresolved_test_feedback": 1
+      },
+      "inferred_flags": {
+        "edit_without_prior_read_evidence": 3,
+        "possible_test_feedback_ignored": 1
+      }
+    }
+  },
+  "formal_ab": {
+    "A_all": {
+      "n": 256,
+      "retention": 1.0,
+      "success": 48,
+      "failure": 93,
+      "unscored": 115,
+      "label_coverage": 0.55078125,
+      "success_label_retention": 1.0,
+      "failure_label_retention": 1.0,
+      "success_rate_scored_subset": 0.3404255319148936,
+      "pairs": 0,
+      "pair_retention": null,
+      "dangling_pairs": 0,
+      "tasks": 32,
+      "repositories": 6,
+      "mean_quality": 59.200314766666665,
+      "observed_flags": {
+        "tool_nonzero": 626,
+        "test_or_probe_nonzero": 166,
+        "unresolved_test_feedback": 124,
+        "command_or_path_unavailable": 84,
+        "repeat_after_nonzero": 4
+      },
+      "inferred_flags": {
+        "edit_without_prior_read_evidence": 10,
+        "possible_test_feedback_ignored": 10,
+        "possible_feedback_ignored": 1
+      }
+    },
+    "B_patch": {
+      "n": 131,
+      "retention": 0.51171875,
+      "success": 48,
+      "failure": 83,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 1.0,
+      "failure_label_retention": 0.8924731182795699,
+      "success_rate_scored_subset": 0.366412213740458,
+      "pairs": 0,
+      "pair_retention": null,
+      "dangling_pairs": 0,
+      "tasks": 24,
+      "repositories": 6,
+      "mean_quality": 91.91866264885496,
+      "observed_flags": {
+        "tool_nonzero": 552,
+        "test_or_probe_nonzero": 155,
+        "unresolved_test_feedback": 116,
+        "command_or_path_unavailable": 78,
+        "repeat_after_nonzero": 4
+      },
+      "inferred_flags": {
+        "edit_without_prior_read_evidence": 9,
+        "possible_test_feedback_ignored": 10,
+        "possible_feedback_ignored": 1
+      }
+    },
+    "B_zero": {
+      "n": 12,
+      "retention": 0.046875,
+      "success": 3,
+      "failure": 9,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 0.0625,
+      "failure_label_retention": 0.0967741935483871,
+      "success_rate_scored_subset": 0.25,
+      "pairs": 0,
+      "pair_retention": null,
+      "dangling_pairs": 0,
+      "tasks": 6,
+      "repositories": 4,
+      "mean_quality": 99.35213266666666,
+      "observed_flags": {},
+      "inferred_flags": {}
+    },
+    "C_quality_no_pair_closure": {
+      "n": 156,
+      "retention": 0.609375,
+      "success": 48,
+      "failure": 93,
+      "unscored": 15,
+      "label_coverage": 0.9038461538461539,
+      "success_label_retention": 1.0,
+      "failure_label_retention": 1.0,
+      "success_rate_scored_subset": 0.3404255319148936,
+      "pairs": 0,
+      "pair_retention": null,
+      "dangling_pairs": 0,
+      "tasks": 25,
+      "repositories": 6,
+      "mean_quality": 90.76305821794871,
+      "observed_flags": {
+        "tool_nonzero": 621,
+        "test_or_probe_nonzero": 165,
+        "repeat_after_nonzero": 4,
+        "command_or_path_unavailable": 83,
+        "unresolved_test_feedback": 123
+      },
+      "inferred_flags": {
+        "possible_feedback_ignored": 1,
+        "edit_without_prior_read_evidence": 9,
+        "possible_test_feedback_ignored": 10
+      }
+    },
+    "C_quality_atomic": {
+      "n": 156,
+      "retention": 0.609375,
+      "success": 48,
+      "failure": 93,
+      "unscored": 15,
+      "label_coverage": 0.9038461538461539,
+      "success_label_retention": 1.0,
+      "failure_label_retention": 1.0,
+      "success_rate_scored_subset": 0.3404255319148936,
+      "pairs": 0,
+      "pair_retention": null,
+      "dangling_pairs": 0,
+      "tasks": 25,
+      "repositories": 6,
+      "mean_quality": 90.76305821794871,
+      "observed_flags": {
+        "tool_nonzero": 621,
+        "test_or_probe_nonzero": 165,
+        "repeat_after_nonzero": 4,
+        "command_or_path_unavailable": 83,
+        "unresolved_test_feedback": 123
+      },
+      "inferred_flags": {
+        "possible_feedback_ignored": 1,
+        "edit_without_prior_read_evidence": 9,
+        "possible_test_feedback_ignored": 10
+      }
+    },
+    "C_quality_patch_budget": {
+      "n": 131,
+      "retention": 0.51171875,
+      "success": 42,
+      "failure": 84,
+      "unscored": 5,
+      "label_coverage": 0.9618320610687023,
+      "success_label_retention": 0.875,
+      "failure_label_retention": 0.9032258064516129,
+      "success_rate_scored_subset": 0.3333333333333333,
+      "pairs": 0,
+      "pair_retention": null,
+      "dangling_pairs": 0,
+      "tasks": 25,
+      "repositories": 6,
+      "mean_quality": 93.96823216030535,
+      "observed_flags": {
+        "tool_nonzero": 521,
+        "test_or_probe_nonzero": 138,
+        "repeat_after_nonzero": 4,
+        "command_or_path_unavailable": 71,
+        "unresolved_test_feedback": 96
+      },
+      "inferred_flags": {
+        "possible_feedback_ignored": 1,
+        "edit_without_prior_read_evidence": 1
+      }
+    },
+    "B_patch_pair_expanded": {
+      "n": 131,
+      "retention": 0.51171875,
+      "success": 48,
+      "failure": 83,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 1.0,
+      "failure_label_retention": 0.8924731182795699,
+      "success_rate_scored_subset": 0.366412213740458,
+      "pairs": 0,
+      "pair_retention": null,
+      "dangling_pairs": 0,
+      "tasks": 24,
+      "repositories": 6,
+      "mean_quality": 91.91866264885496,
+      "observed_flags": {
+        "tool_nonzero": 552,
+        "test_or_probe_nonzero": 155,
+        "unresolved_test_feedback": 116,
+        "command_or_path_unavailable": 78,
+        "repeat_after_nonzero": 4
+      },
+      "inferred_flags": {
+        "edit_without_prior_read_evidence": 9,
+        "possible_test_feedback_ignored": 10,
+        "possible_feedback_ignored": 1
+      }
+    },
+    "B_zero_pair_expanded": {
+      "n": 12,
+      "retention": 0.046875,
+      "success": 3,
+      "failure": 9,
+      "unscored": 0,
+      "label_coverage": 1.0,
+      "success_label_retention": 0.0625,
+      "failure_label_retention": 0.0967741935483871,
+      "success_rate_scored_subset": 0.25,
+      "pairs": 0,
+      "pair_retention": null,
+      "dangling_pairs": 0,
+      "tasks": 6,
+      "repositories": 4,
+      "mean_quality": 99.35213266666666,
+      "observed_flags": {},
+      "inferred_flags": {}
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "epoch": 1793261237.812237,
+  "error": null,
+  "gpu_start_count": 0,
+  "gpu_adopted_from_user": true,
+  "training_steps": 0,
+  "sandbox_cleanup": {
+    "status": "ok",
+    "found": 0,
+    "terminated": 0,
+    "remaining": 0,
+    "errors": []
+  }
+}

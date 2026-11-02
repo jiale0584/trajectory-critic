@@ -1,0 +1,6 @@
+# Isolated GPU runtime; no weight download is performed by setup.
+vllm==0.11.0
+torch==2.8.0
+transformers==4.56.1
+tokenizers==0.22.0
+huggingface-hub==0.34.4

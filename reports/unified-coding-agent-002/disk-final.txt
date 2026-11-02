@@ -1,0 +1,32 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+overlay                             50G   35G   16G  69% /
+tmpfs                               64M     0   64M   0% /dev
+UPFS:cfs-models                     50T   27T   24T  54% /model
+/dev/mapper/ubuntu--vg-ubuntu--lv   98G   43G   50G  47% /entrypoint.sh
+/dev/loop72                         50G   35G   16G  69% /run/write
+tmpfs                               32G     0   32G   0% /dev/shm
+tmpfs                              4.0K  4.0K     0 100% /run/nvidia-ctk-hook6dfd3dc5-1f1b-4edc-92b1-c569ba61df22
+tmpfs                              4.0K     0  4.0K   0% /proc/acpi
+Filesystem       1B-blocks        Used   Available Use% Mounted on
+overlay        53619982336 36896628736 16723353600  69% /
+8.9G	/workspace/trajectory-critic
+142M	/workspace/p2-v2-jail
+804K	/workspace/p2-v2-ops
+5.6G	/workspace/p2-v2-venv
+15G	/workspace/models
+4.2M	/workspace/p2-ac-001-ops
+4.3M	/workspace/p2-v3-001-ops
+62M	/workspace/trajectory-critic-credit-001
+58M	/workspace/trajectory-critic-unrepaired-002
+960M	/workspace/trajectory-critic-sft-v2-001
+160K	/workspace/trajectory-critic-sft-v2-002
+188K	/workspace/trajectory-critic-sft-v2-003
+958M	/workspace/trajectory-critic-sft-v2-004
+958M	/workspace/trajectory-critic-sft-v2-005
+1.2M	/workspace/trajectory-critic-unified-002
+34G	/workspace
+8.0K	/root/.cache/conda-anaconda-tos
+12K	/root/.cache/pip
+4.0K	/root/.cache/huggingface
+0	/root/.cache/conda
+24K	/root/.cache

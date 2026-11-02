@@ -1,0 +1,22 @@
+{
+  "epoch": 1793259370.7308109,
+  "files": {
+    "training/aliyun_verified.py": "938bd732bd0da14d47f40ffb1fb3c52f3e3059153945e7f8786226642f10dd3d",
+    "training/aliyun_mirror.py": "140adc13fbbfc156995aca96c83bb538f5135891de5af54938b8d4b1d200f672",
+    "training/aliyun_verified_backend.py": "465d9d16a4e41aaf849d10d050157b29fcd0b2f3369ca0eaa7b8d2e39e0d50c0",
+    "training/aliyun_rollouts.py": "c6a76684ea482ae10c6ec585e72c9bbedc6dad5cfee2c5d1cda25997e0c959d4",
+    "training/aliyun_canary.py": "e15fc3a964fc2acb65704c16051b06b1f2696be6b82a1fac61330f5830559dc6",
+    "training/aliyun_adopt.py": "0f06b745c2463e9ffa3f1ba67907f0bf8fa683deec02d9854669f4d52062471a",
+    "training/aliyun_publish.py": "1fa706617a688a102e877115cac8706f2206d5a84b25b86342073ce0c19d9692",
+    "training/aliyun_admission.py": "4e8a8f0c65c8ead078653f7df17a96bdc4e561f611d5b41f48c7d8f66ac14814",
+    "training/aliyun_recovery_publish.py": "c61f276a086c2b63b4ef61fac16bbd427b7b95517b2b2955091bcd1581e38ece",
+    "training/aliyun_resume_preparation.py": "95805da4e1144a582b545b6ddc5fab04f4ebf2de5ef13e2f5a7ad4478078c1dc",
+    "training/aliyun_credit_diagnostics.py": "65fc4c7738a5adcd03962aae459875c3ac56f53bc40fb6874286bdf37a893e6c",
+    "training/aliyun_preparation_support.py": "6ea22d5da0626082049bcbb8572ad32d4bbac2d8ee92d90ecedfb4efe1761730",
+    "training/aliyun_report.py": "c83a4dc246a5549dab6b1e47027a431db908df778af7d07aa41e8a7e5f8dbf7e",
+    "training/aliyun_session.py": "42ba2320b722cf85f4dae23ab8fb3c49e9894744d5636c14d07a96cf0ea388af",
+    "training/verified_session.py": "947b5e4942369b94bd2a43568ae882de86cc5252c6d53688c204409b0b736fa7"
+  },
+  "parent_native_model_source_sha256": "639d8fb26cdef713430e20006ee2b5065d2756d991aea476183f17663d0ad01a",
+  "source_commit": "e0b5fbb59bdcdc0ddf04c84b2addd206b0bc46ab"
+}

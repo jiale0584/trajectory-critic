@@ -1,0 +1,54 @@
+{
+  "scope": "Mac targeted checks only; no pretrained model load, GPU, isolation/checkpoint/basic-training acceptance rerun",
+  "unittest_names": [
+    "actor.ab_v2_tests",
+    "actor.ab_tests.ABTests.test_explicit_read_wrapper_only_and_no_body_inference",
+    "actor.ab_tests.ABTests.test_repository_and_family_split_leakage",
+    "actor.ab_tests.ABTests.test_frozen_payload_cannot_diverge_from_hashed_definitions",
+    "actor.ab_tests.ABTests.test_cross_arm_seed_origin_and_consumed_resume_rejected",
+    "actor.ab_tests.ABTests.test_staged_resume_does_not_repeat_completed_dev_budget"
+  ],
+  "tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "log": "test_calibration_fixed_counts_real_operations_and_no_fork_gate (actor.ab_v2_tests.V2Tests.test_calibration_fixed_counts_real_operations_and_no_fork_gate) ... ok\ntest_continuation_requires_updates_cost_not_noninitial_or_B_win (actor.ab_v2_tests.V2Tests.test_continuation_requires_updates_cost_not_noninitial_or_B_win) ... ok\ntest_numerical_gate_checks_train_mode_and_preserves_failure_evidence (actor.ab_v2_tests.V2Tests.test_numerical_gate_checks_train_mode_and_preserves_failure_evidence) ... ok\ntest_one_session_all_stages_and_completed_resume_without_resampling (actor.ab_v2_tests.V2Tests.test_one_session_all_stages_and_completed_resume_without_resampling) ... ok\ntest_task_version_split_and_disjoint_seed_streams (actor.ab_v2_tests.V2Tests.test_task_version_split_and_disjoint_seed_streams) ... ok\ntest_explicit_read_wrapper_only_and_no_body_inference (actor.ab_tests.ABTests.test_explicit_read_wrapper_only_and_no_body_inference) ... ok\ntest_repository_and_family_split_leakage (actor.ab_tests.ABTests.test_repository_and_family_split_leakage) ... ok\ntest_frozen_payload_cannot_diverge_from_hashed_definitions (actor.ab_tests.ABTests.test_frozen_payload_cannot_diverge_from_hashed_definitions) ... ok\ntest_cross_arm_seed_origin_and_consumed_resume_rejected (actor.ab_tests.ABTests.test_cross_arm_seed_origin_and_consumed_resume_rejected) ... ok\ntest_staged_resume_does_not_repeat_completed_dev_budget (actor.ab_tests.ABTests.test_staged_resume_does_not_repeat_completed_dev_budget) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.121s\n\nOK\n",
+  "cli_help_exit_codes": {
+    "actor.ab_v2_run": 0,
+    "actor.ab_v2_numerics": 0,
+    "actor.ab_prepare": 0,
+    "actor.ab_train": 0,
+    "actor.ab_report": 0
+  },
+  "execution_plan_sha256": "5cba91514b385512d61a023e3bb4923190585bd9ccbeb091ad35b74e5595b39f",
+  "planned_stages": 24,
+  "local_scoring_calls": {
+    "final_contract_and_mutant_checks": 33,
+    "pre_alias_fix_preflight": 16,
+    "pre_alias_fix_interrupted_tool_checks": 13,
+    "saved_alias_failure_reproduction": 1,
+    "total": 63
+  },
+  "numeric_bundle": {
+    "path": "training/artifacts/ab-v2-numeric-inputs.tar.gz",
+    "bytes": 70844116,
+    "sha256": "2e5c835c74de04d821d06a3de14bb5f4291615a5ce5feeb02d0476670d5f8f70",
+    "inputs": {
+      "archive_sha256": "dcb443784646d8dcb4b145573e399a9490109f90c1307419120398c4b29e27c1",
+      "steps_sha256": "ff450095e4f662b066837fe87c2dead6ee886e19ce6ddbb02cbfeb1c26341f52",
+      "checkpoint_manifest_sha256": "1af3c94dcc32cec17ae6275fc289018335781a010e14d1e2c2b2ba83664f114a",
+      "targets": [
+        {
+          "episode_id": "e021",
+          "step_id": 3,
+          "generated_token_index": 187
+        },
+        {
+          "episode_id": "e008",
+          "step_id": 1,
+          "generated_token_index": 753
+        }
+      ],
+      "scope": "two original decisions and true common checkpoint; historical batch remains rejected"
+    }
+  }
+}

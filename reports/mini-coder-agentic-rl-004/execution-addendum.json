@@ -1,0 +1,43 @@
+{
+  "epoch": 1793270674.408602,
+  "before_any_new_policy_rollout": true,
+  "behavior_logprob_source": "vLLM 0.11.0 --logprobs-mode processed_logprobs; actual temperature/top-k/top-p distribution",
+  "sampler": "PyTorch native (VLLM_USE_FLASHINFER_SAMPLER=0)",
+  "environment_admission": {
+    "target": 44,
+    "minimum_train_tasks": 30,
+    "minimum_evaluation_tasks": 8,
+    "minimum_evaluation_repositories": 4,
+    "failed_frozen_tasks_remain_unscored": true,
+    "replacement_tasks_allowed": false,
+    "all_cpu_preparation_attempts_before_gpu": true
+  },
+  "conditional_extension": {
+    "maximum_formal_rollouts": 384,
+    "maximum_stages": 6,
+    "trigger": "either formal arm has fewer than two effective updates after stage4 or5",
+    "extra_tasks": "repeat frozen task batches 1 then 2, fresh stage-specific seeds and each arm current policy",
+    "arms_extend_together": true
+  },
+  "planned_incremental_cost_estimate": {
+    "gpu_hours_range": [
+      12,
+      36
+    ],
+    "gpu_hourly_cny": 3.8,
+    "gpu_cny_range": [
+      45.6,
+      136.8
+    ],
+    "sandbox_cny_range": [
+      15,
+      45
+    ],
+    "total_cny_range": [
+      60.6,
+      181.8
+    ],
+    "kind": "planning estimate; measured throughput updates required"
+  },
+  "training_tokens": "all generated action tokens with valid numerical alignment; equal allocated per-rollout and per-batch budgets; actual token counts and coverage reported"
+}

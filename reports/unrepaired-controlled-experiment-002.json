@@ -1,0 +1,10 @@
+{
+  "controls_sha256": "969d6e5dfd4f9b7d4d99a82e535c67f2f7e7186d2f10b8ae8db304056746894a",
+  "freeze_sha256": "c02f721bbc41b841e05872f04b9fb4fe09c366b2e519ee43ef0fb9acaf2bf9a4",
+  "checkpoint_manifest_sha256": "51cc6f0ee8de6614a6ae73bc0b6729535c23b8e0e405e171291c91f6a6e1b3b0",
+  "actor_version": "c98d0aa90931f39d73961893863aef21a42c98e5e08c0e994d9dad608c3f0ecb",
+  "code_sha256": "50c498e8e83129445d79aa353c2b82e5cfb1336351bbd972c069c9a2e87e04cc",
+  "optimizer_steps": 0,
+  "budget_rule": "restore exact predecision budget including wall remaining; injected action consumes one decision and its recorded token count; actual elapsed execution and suffix generation consume remaining wall budget",
+  "started_epoch": 1793096050.8328853
+}

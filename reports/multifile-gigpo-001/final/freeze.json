@@ -1,0 +1,78 @@
+{
+  "schema": "tc-multifile-tasks-v1",
+  "tasks": [
+    {
+      "task_id": "boltons-addlist-iterators",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "d45cc414e33aa4e08a73e0993574df4397e2e9db",
+      "upstream_fix": "a1ea1030ed85137e999c0bd9b11d16368d3ab241",
+      "source_cache": "training/artifacts/multifile-source-boltons",
+      "package": "boltons",
+      "editable_paths": [
+        "boltons/dictutils.py",
+        "boltons/urlutils.py"
+      ],
+      "description": "Fix OrderedMultiDict.addlist accepting one-shot iterators/generators. Nonempty and empty iterators must behave like lists, preserving existing values and keeping getlist/get/keys/iteritems internally consistent. There are TWO separate implementations: boltons/dictutils.py and the vendored OrderedMultiDict in boltons/urlutils.py; fix both. Inspect their addlist methods and their helper methods if needed. Keep normal list/tuple inputs working. Do not modify tests."
+    },
+    {
+      "task_id": "more-itertools-ichunked-boundaries",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": [
+        "more_itertools/more.py",
+        "more_itertools/recipes.py"
+      ],
+      "description": "Fix ichunked(iterable, n) in more_itertools/more.py to agree with chunked for n=0 and negative n: zero must yield no chunks and must not consume the source, even for a nonempty source; negative n must raise ValueError with 'n must be at least 0'. Preserve positive-size lazy chunks and out-of-order chunk reading. Understand the existing chunked contract and its take helper in more_itertools/recipes.py, and package exports in more_itertools/__init__.py. Do not modify tests."
+    }
+  ],
+  "budget": {
+    "samples_per_task": 4,
+    "max_steps": 6,
+    "max_new_tokens": 256,
+    "tool_timeout_seconds": 8,
+    "max_tool_output_chars": 6000,
+    "max_file_bytes": 1048576
+  },
+  "reward": "binary: all private regression methods pass in pristine independent checkout; infrastructure error null; no partial rewards",
+  "state_equivalence": "all archived files including untracked files, bytes SHA256/mode/symlink target, fixed repository revision, executor/harness/Python/sandbox identity, logical cwd; no git index because archive has no .git; no pending processes; no mtime (tools only read content; tests always fresh copy, bytecode/cache disabled)",
+  "source_manifest_sha256": "8f743eaa0e752e6c7229e1f82e8c59d6aae15d17df6ed001d2c2281860f90de4",
+  "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+  "public_harness_sha256": "db798127c0492d092432dccbb8576168123396bbb0e1b39008cd533ba92cb11c",
+  "executor_sha256": "cec58a71de61426ab065bc9cbc243014a1c6f0aae3f7c422f7e4ae39172c46ff",
+  "frozen_tasks": {
+    "boltons-addlist-iterators": {
+      "initial_snapshot_sha256": "3306059b53b838c3cda6d46704053107500eead78cb257d55633425cfa134be4",
+      "archive_sha256": "7d9aaa76dc1cb546810d5a01ca562ca3a3e041ca5318ca858c39e0b24c0857f7",
+      "license_sha256": "c301912653a8d8c99eab6212aa3aea8d164ea249d8ad53c941e0558a0a5ac1e3",
+      "source_file_count": 112,
+      "upstream_regression_test_path": "tests/test_dictutils.py",
+      "upstream_regression_test_sha256": "25fc6f2a8cdb0dbe33047f44f315d6f4a8a18e90dfe246efc66c282d9901993b"
+    },
+    "more-itertools-ichunked-boundaries": {
+      "initial_snapshot_sha256": "0ddb45bf65f16450bdd449e9065ad3cc6f35d672d6ea27f4540f1608cffa99df",
+      "archive_sha256": "c48acd2e2389896ec13432ebe6040ef93607ac6534e2a297b7f30795c1d25477",
+      "license_sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+      "source_file_count": 39,
+      "upstream_regression_test_path": "tests/test_more.py",
+      "upstream_regression_test_sha256": "0cd2fcebc8b1d801bebeb8bea4a77ef105f5afc4c6cc16ac29fcad24ce0136cf"
+    }
+  },
+  "policy_checkpoint": "training/artifacts/gigpo-anchor-baseline-001/checkpoint",
+  "policy_checkpoint_manifest_sha256": "435e4ffa62b4759e9ab78bf2f00e97e9a7f379fcd462727e0f9d196ea655cefc",
+  "rollout_seed": 20261024,
+  "gigpo": {
+    "version": "tc-gigpo-environment-terminal-v2",
+    "paper": "https://arxiv.org/html/2505.10978v3#S4.E7",
+    "normalization": "mean_centered_F_norm_1_paper_v3_wo_std",
+    "gamma": 1.0,
+    "omega": 1.0,
+    "grouping": "exact_environment_all_occurrences",
+    "initial_exclusion": "none",
+    "local_group_requirements": "same_batch_behavior_task_initial_repository_environment; all_occurrences_including_same_episode; no_action_diversity_gate",
+    "noninitial_diagnostic": "exclude_step_zero_and_environment_equal_to_task_initial",
+    "strict_diagnostic": "full_prompt_environment_budget_policy; never_gate_paper_advantage"
+  }
+}

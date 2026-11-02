@@ -1,0 +1,1626 @@
+[
+  {
+    "sample_id": "bc2aa234edab0263b1b3ca530d0e23bbb19671028d6149b36fa6b1b0d9fda9cf",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "1fadd1112eb4d2a2fadd98a402d563cad08f0137442e80140ceb5aeb2ec2de5e",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "99592f65fc02ac9d960496135f13032a6b7fe4e586b6794b2aee74a51bcafa46",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "5678bb4e51ae8287761d95c51eeea3a1e097f7e6e9c89502fd3f7bac2632a081",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "6e31b31a3ff0cc79396df53d7066a7f078e7f0bfc67d2f5fd06dde9c6efb0a15",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "5ad1ccb91c161d284112c9fa200c03dd022a34ea2727212138f97739d1c7ace4",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "f03569a81da5c0ee0b4d09d067975ed9fc197aef1bdf59275fc921436d81ecf6",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "91064d86a392c26c430b805f3524092e5f4f5019f0196840d84795e3633e07e3",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "685acdea584a23d8f21c2252cf51a3369d950352b478fc3c04a7e40498b56846",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "7249a7a7591f35a324c0e3fd645b9379fd0ed5d8ab9d38aa2c1284b0223fc869",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0742feec29599485f4d369516ae45cab80fd1ca075cce29c7a4046257f107541",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "b3be1ab6e3dffca620d5d11c46f0fa1c8b49436b6548fe563bd821ffa1e48c59",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "f40226d510d1f62db60754607983cb48cb0a8244abdfe3fc4e881c125dbce09c",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0d337cbef584bfc7044a0a9032de0bbc8825bfb3f1dde3078b5b44e69f55c427",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "e598de5a8c33e19d10652a334f1b266fa5fed34eb9c6870f2e94032e067d39cd",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "205a45ef0efc79cfeaf772d2a83c519602903f90404c834678b6204acab33e08",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "3244adba84275e60795b864f49d2c3f0bc5c51661046361b53a64f21d8094c56",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "ca2e5861cb22ed12911829bd1715666bc1e4d17cd30f40d7bfdc7c64400f9fdd",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "97b00c16b8e1fb02699d93f24ae126d7e501ab64b9b4964e66d69aef1e97e2c9",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "5b807c782fa8ffc88ac8652fa7baca72bd1acdba698838d619e5b12547554288",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "80469ab99a8ec665206b6b8811f524683856f4cf429c8472969beb646562c866",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "a7827b20b692ff609b478117e382971550186739eb805e0b6bf75e88f8abcca8",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "f6f39fc26b84d8efff8f431ca12b1f1c81a02406bd85975b9a9d7f5e65b96086",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "735a60769df03deed97660946d66141c0e87e5f166a5e4d4e5f8f5a663a5a31f",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "2ed47d7d99a07266583afb7477ac557d89d20323c9f99b747d204e93b1bb23dc",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "c7883513a01eee6b7aa26b45813f29788645cc4f07d8b339534c8485afc4560e",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "bd55b51ca2285a2ad612836dcb847e93004abd40f5f8dfdba50cc51d5c658a77",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "d587a577e363eb439b6f51d5948d4eb2ac66954081431edc15e6e27b68e05530",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "10fa85c12627fb129157cf5fab1a73832558e1a3835f371e4e682eba30c76b52",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "27143d5d5ba901661a2d2dc7e09d9427f8b26c020d6037c37b049209f201e8c7",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "9cceebb536c58620b1cb5eb82b0461b861b664a56ced61100390f183482bdd25",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "3e50742f8d7472664e5ca7d0698939b7e4aa43815c3155bad0c84ac679e6eaae",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "d04e9835e79cc99b391b236f1055271f8eb17d9a95a0a4701d91ccf4e6075fa3",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "47c359eea13bdb8e37ebbc2a8e8588977c278a0e17535b183a5e01ca33e50ec8",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "f576b328979f602c9e22af18f2455c15e9b9168f9f73b227a8dc64e9ed6c6769",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "afba9d62a705d6ad8563b95002dd810fb01263e9399d525c41f3897f3bcc28fd",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "4c6099eaccbd2d37f780c0206392d72df849266fc1b7d6a7d7ad1ba7551507ff",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "ad069bcfd69b8905a8b6ce50634945422f69fa671873142099e8d142d2583b15",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "41305aa931d889be53e97d9e5da73d06450d32f91787c8d5e945363c4beb5d1c",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "b8a3bbc8df460a63f7e40020b02d7b9b5fcc1e2ebe412d9c70412125d6614234",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "65da5811c15af5eceaf4a0753b2bd9c9b00f18a7140ae072eb525354be97cdad",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "8a08236c0dec1e26ae38252532654a26fcb93a958a97ad8705fee1da5c7915a7",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "ad5fea63a85b8507f35000d29e73e46e4284ef4deb7fd530a01e4ad4d42b6745",
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "repository": "future-architect__vuls",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "517a5fc8609872d6a5faf44da7ce51483a5664b979bf1e4c079e66fe065dfd1c",
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "repository": "future-architect__vuls",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "3294da95f3432708390533155dcd37f8bbc686cdf5758ac5fc3a290530f4ddd3",
+    "task_id": "instance_gravitational__teleport-fb0ab2b9b771377a689fd0d0374777c251e58bbf",
+    "repository": "gravitational__teleport",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "92f2cf6c69fa1bf78d5dfd9e293c89a90875f2d861e1db15b71691cb9aca971d",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "c38725603e2b904f2c2fd59941bddecb5638a4d92e313a4ac75aaa72422d8f84",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "1ff5b8e85b55b42006b417d7e6e944cfa4fbb66fd5c8cea8410eb2941fa3ee0c",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "accf8192bea9e7a2858a9e262724de0a89fd58a5fb66e6c10de9a38c15b88651",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "0a67ec11974bb40e8b534d4a131217c11a7908270115078d61ff960f47960aaf",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "ec3b01a8edeb3be1f81662dd8e3fb40c1dcb27a937962ff0f7207e148cd38985",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "6088a58485f290a4cb7675391ed2d0f68d797bbf2e9a51c28228a0d05db46460",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "a486ad56fef3b34159dcf00fa00b16fb78d9e02ab96b32f7aedd94aa2482e730",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "17e13060f82a5098fe27792f9f5b386ccb2eb4cc27cdd9392b56662d8357e668",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "287ea06463fd6228cc2cddbfc38a0ae1db9fd700042eea28f45c1723072dd4dc",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "ea054739afe660b1a10336487a3c23a606c8d7e3030654e8790723f76a1477ce",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "e9f916beb4e64331dac8ece85f603afc7ae92da5052db0506376f73d1a9b3a79",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "755482b0bf0296391002c2637641a98e1bc52143861902e701f136cf3c89d4c8",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "5309ac64176067e784bbe386c005c9c3ba205cc9890f247f99e690e15cd059fa",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "c3bf77c3a0a54f53aa69647e86ba864163f581da4a35dfa0f6ee56d417deed1c",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "7deb1b11b7054cd8368e442ed1dfa15f542aa8273fdda7b2e06d6884f8e4f23b",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "f8206ad93f0c92f9d11ac587718192d048c1154a5f0e8ab606ef8358a37b736b",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "e3d79d0f1fc63736302a74ebc8c778798c148bb9b5f02214f78cdb82e3aa4725",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "3121b2535fa2be744101d808c4067f4ffea0fee12ea4f1ba33c1f692e37817f6",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "4f537c2131bc6bed437c540d915c496f260315f1e9c571314575490ad2bc6d84",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "8afa3e6bd86c848f0538d7f42bb33d20ef4da72c7ba123fe2986303aebd9e517",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "a4672d646308824931a242aeaea355cdd6b64d87a95687ae4dab9f0869b4f317",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "6015b13731333a05a78a1217702fbc9f15b0f61593f1128bae262683cc7d8534",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "a01e18c8a2776eb0f81517d48a5f5b875f9081f6b4ac09bc85d50d7a8f82509a",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "b173bf515278d95138eaef09f49bc5d13bc5850083efcb345c31aa2577dc75c9",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "59a6cb06bffb3effae45ced563ffa56f8a4c60031d527837a26a7e22c53fef3d",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "01e1b35105692c3234e0bfa560dd9c2b98e6cecaef7f8ddfa24f58e8e80520ed",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "e5d78e55abafa32c30d995613cd3c4b597d16dcd63193fb4e7324f14f4bf519c",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "7da92518b11b5c28be3fa950c55b5caec72ec371ae380b003a01cc4b52ed1407",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "6c4257e3b648d3e685bc9a05360423ee756ad24c69368aa3ba712bf926428809",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "867d35b1257715ec6d6141292c9766a0dcdb86e704d5d2556e3677f5e0355197",
+    "task_id": "instance_gravitational__teleport-b8fbb2d1e90ffcde88ed5fe9920015c1be075788-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "repository": "gravitational__teleport",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "eb84fa74e943999c101ecd7e2df403cf930ae084846442f28d7a5770b77aa9be",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "1ceb6862fad1196596bb8120372683c9bc59f4597fe3d45c716183e91cb3fdbd",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "bdacd4b75b830200a0b75e352b3c5f64735e5a72260eb1fd23771e5002f95694",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0e91fcc3afac90a176c66b4cfe576e31b3658852bee423d817b0d2b0deb3cafe",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "ba60058c66332fcca918c1cf98f61b974ceca3e1eba1822936cc41892335515c",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "e6a32f0dfdb04af92e83edad7b995a44585cff740e9a1b09abff49e5869d1f1f",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "9e0b4d4c65c5a5a03896fd995c986c88d5b671b05f5504dade03db4400be8505",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "e8307356a2d10aff87728153152142f2f19fc5bb9d47e8f0d2daaaaedecb1a43",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "60fd439a021a0c31c879ec2c9fd3c17853e4e3872fce564605ff573eb7f4de6a",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "8649a57e00d69794d81ce0cf0be29dcb1c632c3ceeb15127f3a7a6d133dc4431",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "21c1081f2a6d1fe3d143cccbfc203a2a707d2a062b14bc7dbccfa11c5108ae9c",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "2b0083ac00641ef0b5a3ff961663aab4baae1991e48b99d39ec7b36a939b0d38",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "2ab8c461a94d4d6a0468334c570e3dad8f80f2529da3eee0a409f1ab42e4bdca",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "18728af89976c115498982cf88122740a2a4267de2f06a244206f40c51b46c54",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "8445cfc19e958067a130ef6324575c51252798f16536760f1a2ed793781d1aed",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "793ecda690cf1392f955f06523c862c54a8e84304cd0a13b46f0d456b3fcda20",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "631fc4e9e8a79c849d51a34ace360f5041afd5b84e201fd3efe92b19162ec9d2",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "eb85a184801a581b90105e8d68aab62f6aadfe7219f94c1443f5d4fcc1e68b3a",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "e719d648bf0cedb89460ff53538907fe94c769f499c840d9756b698a933411e7",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "8a7ec471748bfe7a5689952113accd41cff874c049ef3ed032001561e6327622",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "293569145f19e1b6f2b766a0f46a77bdb259fb8fe6b08413c764b0f810102198",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "d9c800ccfc8568b108c3ffa478bcb91fc5e5dbc2cc999861cd6a634aade500cc",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "136ecddebe7a338fc4e819c5700d8eddde6ff28322844b2b2245f8efc04e9bbc",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "415df087b6d846a63396aaf33ee6d05fc411bee486081bd25085ea4631d67be8",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "7891828ed9ba98b7368b6cc68815d59854f4c50a8a2f90b8fbe19e4699fde17f",
+    "task_id": "instance_gravitational__teleport-b8fbb2d1e90ffcde88ed5fe9920015c1be075788-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "repository": "gravitational__teleport",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "15634b6dba223b7e9aec303b868cb05f63c4a5ebf161eb492e709f63f088e634",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "b3e8dbad7414eed40cea8467d0d25f77d629274d940c466e7ab059e8a7bf600c",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "a3683da155ab9e55368bc7bd3df911bc22f90a12e39dd6ea1652f5c670dcf2da",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "5455829d562a5ea1e04323daf36959c59ced66154e8dcb4be1597f876015633d",
+    "task_id": "instance_gravitational__teleport-b8fbb2d1e90ffcde88ed5fe9920015c1be075788-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "repository": "gravitational__teleport",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "8adf05a365c76efaba854531717dda00f57024e35f115457171c317dbc2e30f2",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0d4a60a6c4c71a0f0d2159233b36c771d98617d6e983ad92280bf66d6b11a2d0",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "9baf99b11ca64b457d536ecfa2c8e22cc43bcd141b1e746b16b70114f9f7cda9",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "6982afb7fa8f542dee18425441ccdde88921d7a93b9b82d9705424544b3ffb7b",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "cb88a3d5c6fa6273ef567a7681bc833ff0e9b4755ad4540c1b7d226c868fc4dc",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "37752a7a35e901375481d5ae63cdaf7926abffeca2cbfadaae79242d96c4aafb",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "e1b38613974ebaeb35be65fe5be6d51f872b9f78f59e299be5fc4e2f0102b725",
+    "task_id": "instance_gravitational__teleport-b8fbb2d1e90ffcde88ed5fe9920015c1be075788-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "repository": "gravitational__teleport",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "24cad38971f5b54def01ae9b7ced5b96e0cd4bf7b409534298b07694f06baa55",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "21c01c5432b58512b58fb99eedad58b268b1838a3afa8b4c5841e57e1eba691f",
+    "task_id": "instance_gravitational__teleport-b8fbb2d1e90ffcde88ed5fe9920015c1be075788-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "repository": "gravitational__teleport",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "7c14b9b44a5fdb965df7bc74855440551dfcb15b063483ab6bc58f6f13d09ed6",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "6dfc40acc92b624404852b571a91dce587605eae48649de35243248bfe9dd8d3",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "c66f45946e99df36b431f6af3f0c42cb1ed56e417f345ac5c6896bcb9faa59a0",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "da4af00ddf3f4fa1ced18da803b01a1f858f7653271d939f3da518bb1d71e06b",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "c3e8a3cb3b1ef81118475392e4778cb4cb65fcab6c36f3e4f137a21bb62cdc8f",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "9929b2b59c5799fc223aca6f58d1e8f641f28fba8c5fb770a2300abbb6e79174",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "661a53bf2f024b64e743949181e4d411314bdc2158a5ae42938ea4c178ce7671",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "2ceac20e6db67440b34ea114f25721679d92b7c68c80e5e024517df20bd6b216",
+    "task_id": "instance_ansible__ansible-5260527c4a71bfed99d803e687dd19619423b134-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "bce9baaa91e437a246425c952043359aff3364e452b469719081b5693529995e",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0c3d5d0b3f4dca4307ece653507282cb9535512a51fa9320b27187a8ae5be055",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "2b94dc2c9c8bf9aef894b3e4eca1104ecbf5b7096dfba68dac166bc02be96011",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "cb99181754c32d4280af66af82e94bb4b78bd084cac3360fb28121c09f0a1966",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "9fab99e8d92ffb485813f5ce5b59b1badaa3e31cfda2d54bfbd208e9876d85eb",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "de18c5d0c48ca49754c1c4ac8b692b8be3c94ff292e4cdb914aac87621608411",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "7182573123966a6d90fbb56c738ba9b870373ac5d0accd8ba409806c52f85717",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "4dbb0da91eccd677c626a4cd41d972c4fe47ac567835876630dbd83c28a2d9b5",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "6e918f6dcfc3b26613dac05ff8c135b8d57573ac7397fc67ae179191b4ecbd95",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "d6e9fa033781930c8cc1944658500285824622a880a39c8790314c8c32561936",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "2a76f56780f838d4d9b23c418a09306a53000692f45fddfa9bc2bf5e42f038d9",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "6ea2451ff98d8f9a27088605a9902920a99a6e21724b5b18ebf08a4897f591b4",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "a403a88b05155be595ed024a0f9ccb1b395cceebba6a982c5e787c1339ed70f3",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "604ec83dd03b4c63498c48165a3f91a7420252c9a7a85b19cbf4afccc807e5d5",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "3be5e6347cbfe99487393fc4b5892ad8937ba63adc9c835bf372e55f6cfb4f76",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0cbf207121d94f5c737ad3afcac029061d962599392160bae8a6002b3dc2f6de",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "6adaefa532b11a0876985c3adbde6d9c76016c5d8d947f88156278fdeba546ef",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "d02f74b605770c925a35adbe01cf4086fb0a756d4ffd2c35139322a536a633f8",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "27283443dad353fa73b758eea5ce810b956b54a1b8e649210f1c747f1c17225b",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "c73d073d661a98e6192a0112dd0b7c93a555ff136d9209e1d267315f72ce8622",
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "repository": "future-architect__vuls",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "25508b3b53820b8e4419bad7577f3e622174f017e41a3487a8da258198a50565",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "aa66f2272b62143cb62a9c29051fd72644d3b92e00178c2f656b1f2b354ed397",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "6321e4ea3da4dd7bd8c68230b136bff84cf7360d806dd9bf94b156351e78e95a",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "a36793c9c8928bfb4a26e1ce85cde171af554848bf0629431d7f97a3a0be918e",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "1d53cfedb1044f794cfe8ff03e29eb7e569ac941ff861e6390d33e5610aa49ce",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0cd64b494b040be3369a6a61713006a21d6e2e9338e103bb9e9d418248daf24c",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "9a7c705b74aa67efbcc3f44d4f3342834714873958633e69b1a6ec9481f4ce04",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "178faacad622b8d340e1bbc477319c90134d89d747f4277a747ae7822dd7d6bc",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "61efd8cb91460627299b076c189307d75c43f3c3715130c5089d70ecb7737bcf",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "d2637d204c6b258517f108f39f81273189b315546c60b5f17bb99ee87eb694ab",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "017d7d9a67a354fc634ce6d156edc65838548337909e4a690938edf84614d32d",
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "repository": "future-architect__vuls",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "d347cd058b462b08dba247426e705949e98ca93d14fed3cca475ac036e1e7df9",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "7f685b6f80a70107a026db747bc0ff36ab45061253dc35b0a26411c49f3a164c",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "98c3da75a1a7c85dce2b040e65a6c0b4b6065e01a71e3dd682559c929e2601c2",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "e09a1b31d0a664af464d101f6dff75c14a4e1f8b64ee83f2a61ff11d4ca5077f",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "9c86b977a2562e5e05c606c08e46ae0d3555d5b3cff88ae7eed9354421929b95",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "94bc51e84aa61576b4391f805dc15a6edfd221604f49a0530db06f5337e7c3e8",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "2a3c65df7bbffc6d7246813c6c706b5b9cba21219b55297b786df19742d78e0f",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "8842ed3fd0ab7c788b520f6081c665fb7337877c2d5e08779b4c19c336c91788",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "0216e2144f9c256d60bb1530fd43fd0a42ec953b4ff9c509ac9efcd7e1278a62",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "9a2c5812f3a17118325e5a981fbe670e5ed0b1a77d8d40112ff715f1b3c5ef11",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "5ca41ae78b707c5252bdd0da503bad6456746f18e0bc43c2da32afb073436c50",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "43f3725f8f7279d5c62ab8db35f262ba496fd6fc33bfe4a551d5271e9ed74037",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "84a0780ea86080b852663e28005cc82944cad8f4a2afad15a24227c7c2932ba1",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "7c65a089184e2e806abd9f8fcc0e18d2d6f9acf9170f1ee71aa4cbfcdc0dd5e7",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "7619a1da3ec259e2d586e55ae19c644bfe90d2c93042c7ff151008afd9c75f23",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "d58b552e488f71067ae127be46d7a7dae10bb43a8915796dec34e79b045a7ef3",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "b0cf1bb5d6407c14cc65f7fde300a4a47b99569b07f66807b9e6382cee9e7530",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "6cd966dd4e7784297f991df26b1551c0ed0f99ba95233cef6d991ecd9bd35865",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "509cd7036c0b9e163a1e957eff6a11711cfdbd77485e0a585e7b4c5abc2e6168",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "75e10b60170372d8e892539d81c8eefedf0cc9ce09c6b90fccbd76db0ec7e3c8",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "eb4fdbc90c5073ad472bd0d2c7e3dff89087259d12267b9f243d2e6198f28710",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "404eab939334bf5fb4f90710c06c99f628331965360a69a3473b344d47eace6b",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "2d147eb1388b9866ec7116ff8d077491c7a00ff4d41c5eb7bba835567111dc53",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "8e279104d37e61f4f7ca45fb8e0a9ecc1a653aaf4add13362b7fe4849484602b",
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "repository": "future-architect__vuls",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "11c971f7d81d57f5f12d508ca83eda3716f3473c7443ccfcafee40b9054c1b0a",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "970b72181c030d4e0066be36d474121981c53247b0bdcd65ec8d9d94a41d684b",
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "repository": "future-architect__vuls",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0ae62aa95113219556276ae9976ed3f3ac7a328dda29ae0b29e70380782eb32f",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "c4fbcddec1774511e28fe797a23fa3445b2a64ac64fee15648f61a88bafbd747",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "7f46640673faa72f745524f9c804d3e70a3720444544c989457555994064aac9",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "e51881dcc33a6eddfb13e87b9201b04abe8b51b34c6e931ceec80e108905d483",
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "repository": "future-architect__vuls",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "b1c5b9fb9b3b6e8fa7fd56e6e3811ad5b93b220aeef02fa82a166ffcaa78a964",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "e6a94b578c6e48fd2860de48157ef4980797484c15444cc430dd8f57ea63dfca",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "8fcb5e006df4c435bda938e990df0ae6c9ea0fb32881e14776e4a87536559b5b",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "3353d13e68aca4455141392427d061dd0d0715b8ecd4359a6d11cf0d6b21db3c",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "51ff54a29d7f97a1ede63bcc63dde9150e30bb60f996f673956a40a67eaa69e1",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "4e5b5d8cd897bf613077883c4bbedc4760da7af06aac63d3163b0e80b6465bd1",
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "repository": "future-architect__vuls",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "2d02132a16af5c6e3b76f96084c92c3a0ca8a1415676890ca06b05dfa0938ce2",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "94c8e1e020424e86c76d64ae488fc0b43afcaa765ac2bef4e0ba55116e96891e",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "444b27143948ff6eb60a8dc86a4afe4e32264dfb8d8f8922cf66e211f11e486c",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "c15f842f7e6efc68ff211b011187bb4669ba67fb10c0eb8aa59c8aa0a7c44881",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "e298da8a92756d84f4f82ac9e2eb31a4c064f03e7a283aba52d5a19fcb076021",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "9eee94e76da8c1a1531da9e7f456357ed332ab07f240b13bb73fb513d265f5ab",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "f8eae640c8f0692aee2e7f282fcdcd6340becabdbfe8222e28f4d1e1b7d97c94",
+    "task_id": "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "20b9e4941866bcbc871f6eca4f514eca42f8b3ba4a97349f471da8b8349a977a",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "a452e071c5b3c0668c7f733f037fe4c1e8e829a704652365d1334bd00a513dc8",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "fb6ce708fc18818c4657a669e1c6fbb27c26c835e70e2b759bbd50041080e434",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "f0d7a426f55bcaf13c070863fb10f0534f9d5bb669c031d95a814d9ff8f8a5c7",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "9ae5814a70276fd72e3ac5d9e41e32b9bdd4f8e18b4ef19fd5772a7ea6d1c8cb",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "76b55271d3da06e09a504f230d0ce85d985a040aa315a7e44916a2364dc7b758",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0f5184aca44785ff348f649a1552a481b0f878567f474cc662694dd720337f95",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "c496fa884c0f8f063f24d5ff6a86f21fcdfeb3890fc0f37796e36d1b5e5f2af5",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "cf3c5162a1a76da98a3d9bfa19b7d9f9b4d8edd280d7d3914ae8798258f2f785",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "204f6139ff0665ecd2a4d3a75d181ac22a70ab852c866aa42110a999ceb082cf",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "62d543f6db3d67ec6218818241c2b52397ac4c96416a6e877155122b28a3e36b",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "948a7ee8ddc06f33d7fc407b2d494702ad77a29e9294de36e5f1ee26a607c710",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "d9aa6287b61e0bacda3f9c5cab46e9ee0c97ce23f8e40758c536d041b43af5a4",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "d1eb56f6652a2331a2e27489c92b33ddfdcd9fa9da05dfc16bb1fa98ba929eed",
+    "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+    "repository": "future-architect__vuls",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "e410981a28d3f8c929aec243ebbef96f8ff6726d078debfc67f50201e3de3e8c",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "ce0097e26d7df3a8759b5b53b125a20597806a710cb5526250b99f077b2ceedc",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "ed3e2b6dd7fd10cb485bcd36c4e91d51adf29d3ec6a40e33e54634e35cf61403",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "80386eb387e16ec48e62f005a5cdbdd9156e6ade527c5a81c1b4cbc1b65052e4",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "37221012016e8e03b3fba10440544d3cd568710b2e735d165a5f1dc0dd0c818c",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "495e6febdfffa5900f8e9836ceb33f8e4574a7702534033284a615b4a80745fc",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "aecfa09f299e7d139f366f8773b1f64bbd244902a14bc7b35d8f2be347663024",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "1bdce5c4d23d4fb016193131026ed4efcb99ae6139d5fc87cd1059d96bea2641",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "ba5cfac4054b9d15441eaee0703c06ed3406da21327ff89784bed819bdcabfbf",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "d093a633779069dbafd8bf5f19fb223fd1b8f9be79e7dd6694ed50ead47544a0",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0fc28f43b6b1919c2a6edc43d6906b69fb0e1854a1ea31062034fdb479c351d1",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "77f6c5c7ea14c14f2c37a4903c39dbea8565d60ba6c3580f22b29239252d49d5",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "824cbcbb6d0910ee85db7e781ec7c3984ebfd82171fdd7f938946882a0f274a1",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "5610316468c7aea567054addae200a3b09f3bf6a87e12bf3675ed46199a72fbe",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "0e0fb0e3c0bc0b805e135aff807bfb4b5684c73254344da20f93db07714b2ba1",
+    "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "repository": "element-hq__element-web",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "24cd32eed73d61a8124516744a5c328f7c3bf3982217c6d7008555fd327af901",
+    "task_id": "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013",
+    "repository": "navidrome__navidrome",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "b9b4bff358201e18c0cb73574d961b6b1cd993f8f64cc10eb10c4585cf004529",
+    "task_id": "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "6e7156b1604a0dea03abf6ea672c8880590ae2ed7f963f841b39a6e28e2acc7d",
+    "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "repository": "qutebrowser__qutebrowser",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "1cf113fba03487dc580e40f8221778e0c913b043f7697abce94bfe9721aff375",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "243d026069a563bcd5735572f05d74b94674c31762091db24d061714b4f0d670",
+    "task_id": "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f",
+    "repository": "flipt-io__flipt",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  },
+  {
+    "sample_id": "2fa8f8830568a62053a2ba07eae9cc607ee645b23ad5ef406d1d3749b338e599",
+    "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "repository": "ansible__ansible",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": false
+  },
+  {
+    "sample_id": "9d73abb71435cdf2fc7ad8e1b17ffcc0519dbdf34f11f4792787e213e1b008fe",
+    "task_id": "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "repository": "internetarchive__openlibrary",
+    "source": "budget_terminated_patch_success",
+    "excluded_by_repository": true
+  }
+]

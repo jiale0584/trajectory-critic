@@ -1,0 +1,234 @@
+{
+  "epoch": 1793261545.1783319,
+  "frozen_rollouts_verified": 24,
+  "effective_model_requests": 964,
+  "completion_tokens": 139356,
+  "tool_records": 964,
+  "sampling_parameters_and_turn_seeds_verified": true,
+  "context_limit_verified": 65536,
+  "per_rollout_generation_and_bash_caps_verified": 60,
+  "token_logprob_counts_verified": true,
+  "valid_scored": 23,
+  "infrastructure_unscored": 1,
+  "rows": [
+    {
+      "run_id": "resume-matplotlib__matplotlib-25122",
+      "root_seed": 1585027319,
+      "status": "scored",
+      "reward": 1,
+      "generations": 22,
+      "tool_records": 22,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "resume-matplotlib__matplotlib-14623",
+      "root_seed": 2132970806,
+      "status": "scored",
+      "reward": 0,
+      "generations": 60,
+      "tool_records": 60,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "resume-scikit-learn__scikit-learn-26194",
+      "root_seed": 2703032665,
+      "status": "scored",
+      "reward": 0,
+      "generations": 60,
+      "tool_records": 60,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "resume-scikit-learn__scikit-learn-14894",
+      "root_seed": 1261581923,
+      "status": "scored",
+      "reward": 0,
+      "generations": 60,
+      "tool_records": 60,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "resume-psf__requests-1724",
+      "root_seed": 3236471522,
+      "status": "scored",
+      "reward": 1,
+      "generations": 15,
+      "tool_records": 15,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "resume-psf__requests-6028",
+      "root_seed": 3820576259,
+      "status": "scored",
+      "reward": 0,
+      "generations": 52,
+      "tool_records": 52,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "resume-pytest-dev__pytest-7324",
+      "root_seed": 3416584140,
+      "status": "scored",
+      "reward": 0,
+      "generations": 47,
+      "tool_records": 47,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "resume-pytest-dev__pytest-6202",
+      "root_seed": 2412647570,
+      "status": "scored",
+      "reward": 1,
+      "generations": 25,
+      "tool_records": 25,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-1-seed-01",
+      "root_seed": 2026103001,
+      "status": "scored",
+      "reward": 1,
+      "generations": 35,
+      "tool_records": 35,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-1-seed-02",
+      "root_seed": 2026103002,
+      "status": "scored",
+      "reward": 1,
+      "generations": 22,
+      "tool_records": 22,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-1-seed-03",
+      "root_seed": 2026103003,
+      "status": "scored",
+      "reward": 1,
+      "generations": 52,
+      "tool_records": 52,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-1-seed-04",
+      "root_seed": 2026103004,
+      "status": "scored",
+      "reward": 1,
+      "generations": 26,
+      "tool_records": 26,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-1-seed-05",
+      "root_seed": 2026103005,
+      "status": "scored",
+      "reward": 0,
+      "generations": 60,
+      "tool_records": 60,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-1-seed-06",
+      "root_seed": 2026103006,
+      "status": "scored",
+      "reward": 0,
+      "generations": 60,
+      "tool_records": 60,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-1-seed-07",
+      "root_seed": 2026103007,
+      "status": "scored",
+      "reward": 0,
+      "generations": 60,
+      "tool_records": 60,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-1-seed-08",
+      "root_seed": 2026103008,
+      "status": "infrastructure_failure",
+      "reward": null,
+      "generations": 13,
+      "tool_records": 13,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-2-seed-01",
+      "root_seed": 2026103009,
+      "status": "scored",
+      "reward": 0,
+      "generations": 58,
+      "tool_records": 58,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-2-seed-02",
+      "root_seed": 2026103010,
+      "status": "scored",
+      "reward": 1,
+      "generations": 33,
+      "tool_records": 33,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-2-seed-03",
+      "root_seed": 2026103011,
+      "status": "scored",
+      "reward": 1,
+      "generations": 20,
+      "tool_records": 20,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-2-seed-04",
+      "root_seed": 2026103012,
+      "status": "scored",
+      "reward": 1,
+      "generations": 31,
+      "tool_records": 31,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-2-seed-05",
+      "root_seed": 2026103013,
+      "status": "scored",
+      "reward": 0,
+      "generations": 60,
+      "tool_records": 60,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-2-seed-06",
+      "root_seed": 2026103014,
+      "status": "scored",
+      "reward": 1,
+      "generations": 31,
+      "tool_records": 31,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-2-seed-07",
+      "root_seed": 2026103015,
+      "status": "scored",
+      "reward": 1,
+      "generations": 35,
+      "tool_records": 35,
+      "terminal_checkpoint": true
+    },
+    {
+      "run_id": "sympy-2-seed-08",
+      "root_seed": 2026103016,
+      "status": "scored",
+      "reward": 1,
+      "generations": 27,
+      "tool_records": 27,
+      "terminal_checkpoint": true
+    }
+  ],
+  "gpu_stopped_confirmed": true,
+  "instance_start_api_calls": 0,
+  "training_steps": 0
+}

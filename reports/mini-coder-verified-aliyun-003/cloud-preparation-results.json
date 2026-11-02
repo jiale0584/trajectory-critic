@@ -1,0 +1,37 @@
+{
+  "epoch": 1793243441.549033,
+  "tasks": {
+    "matplotlib__matplotlib-25122": {
+      "status": "mirror_blocked"
+    },
+    "matplotlib__matplotlib-14623": {
+      "status": "mirror_blocked"
+    },
+    "scikit-learn__scikit-learn-26194": {
+      "status": "mirror_blocked"
+    },
+    "scikit-learn__scikit-learn-14894": {
+      "status": "mirror_blocked"
+    },
+    "psf__requests-1724": {
+      "status": "mirror_blocked"
+    },
+    "psf__requests-6028": {
+      "status": "mirror_blocked"
+    },
+    "pytest-dev__pytest-7324": {
+      "status": "mirror_blocked"
+    },
+    "pytest-dev__pytest-6202": {
+      "status": "mirror_blocked"
+    },
+    "sympy__sympy-12481": {
+      "status": "mirror_blocked"
+    },
+    "sympy__sympy-23950": {
+      "status": "mirror_blocked"
+    }
+  },
+  "gpu_started": false,
+  "transport_errors": []
+}

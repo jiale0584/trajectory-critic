@@ -1,0 +1,25 @@
+{
+  "epoch": 1793248061.467598,
+  "files": {
+    "training/aliyun_verified.py": "938bd732bd0da14d47f40ffb1fb3c52f3e3059153945e7f8786226642f10dd3d",
+    "training/aliyun_mirror.py": "140adc13fbbfc156995aca96c83bb538f5135891de5af54938b8d4b1d200f672",
+    "training/aliyun_verified_backend.py": "465d9d16a4e41aaf849d10d050157b29fcd0b2f3369ca0eaa7b8d2e39e0d50c0",
+    "training/aliyun_rollouts.py": "c6a76684ea482ae10c6ec585e72c9bbedc6dad5cfee2c5d1cda25997e0c959d4",
+    "training/aliyun_canary.py": "e15fc3a964fc2acb65704c16051b06b1f2696be6b82a1fac61330f5830559dc6",
+    "training/aliyun_publish.py": "1fa706617a688a102e877115cac8706f2206d5a84b25b86342073ce0c19d9692",
+    "training/aliyun_admission.py": "4e8a8f0c65c8ead078653f7df17a96bdc4e561f611d5b41f48c7d8f66ac14814",
+    "training/aliyun_credit_diagnostics.py": "65fc4c7738a5adcd03962aae459875c3ac56f53bc40fb6874286bdf37a893e6c",
+    "training/aliyun_report.py": "f0617558dbfa5ebfbd409c889cdf03815a0c6f01d6172acb5490475b92fba3c2",
+    "training/aliyun_session.py": "44c2a383e8f52a05293ced6d8698a776a0df0d0240a0449c2443eeeea7120cf5",
+    "training/aliyun_preparation_support.py": "6ea22d5da0626082049bcbb8572ad32d4bbac2d8ee92d90ecedfb4efe1761730"
+  },
+  "parent_native_model_source_sha256": "639d8fb26cdef713430e20006ee2b5065d2756d991aea476183f17663d0ad01a",
+  "source_commit": "3a14068083a7684a27396fb07dabf8cdd34b862b",
+  "amendment": {
+    "epoch": 1793255025.338642,
+    "prior_manifest_sha256": "355df5cdf1504064df990ebe6787d577d43eeff6b2dddb76682a15422fb2644b",
+    "reason": "real official loopback dependency for offline legacy Requests and finite RPC deadline",
+    "original_snapshots_preserved": true,
+    "new_actor_rollouts_before_amendment": 0
+  }
+}

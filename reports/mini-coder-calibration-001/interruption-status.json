@@ -1,0 +1,124 @@
+{
+  "epoch": 1793207875.17946,
+  "reason": "user_requested_immediate_stop",
+  "scheduler_stopped": true,
+  "training": false,
+  "completed": 13,
+  "successes": 0,
+  "interrupted": 1,
+  "not_started": 2,
+  "rows": [
+    {
+      "run_id": "t01-s1",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t01-s2",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t01-s3",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t01-s4",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t02-s1",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t02-s2",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t02-s3",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t02-s4",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t03-s1",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t03-s2",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t03-s3",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t03-s4",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t04-s1",
+      "status": "completed",
+      "reward": 0.0,
+      "count_as_model_failure": true
+    },
+    {
+      "run_id": "t04-s2",
+      "status": "interrupted",
+      "reward": null,
+      "count_as_model_failure": false
+    },
+    {
+      "run_id": "t04-s3",
+      "status": "not_started",
+      "reward": null,
+      "count_as_model_failure": false
+    },
+    {
+      "run_id": "t04-s4",
+      "status": "not_started",
+      "reward": null,
+      "count_as_model_failure": false
+    }
+  ],
+  "completed_record_sha256": {
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t01-s1.json": "cd3aa14509b62b72a506f9d09088978932af72f6b8482629ab68c9c06e691128",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t01-s2.json": "18aa902164838239e284a7ccde97ab5f80ac235f18411c89a715d97c4dd5c184",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t01-s3.json": "1f8a87e3264da9af1a29689030e8fafd2e3f3cbabbb2b2638a579e64f37c77fa",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t01-s4.json": "7f0a1c03367c3f8b670b893bc6adad36b0579d9dc8d61b533ff7a93a4b258de8",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t02-s1.json": "4bfc9f149d202813d30bc3471a680809d191c2bbc95ff9fb1c6cde75777068dd",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t02-s2.json": "8ce42e1b57bc908ce92d8bfc0a0f4eb7713d9893a8427446997a26e4f1713a97",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t02-s3.json": "3d858dc844a4832f762b477cc58322216ab3e59f0dd3d220b52bc9233fc6b66b",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t02-s4.json": "7ea3836c40fbd04f71889060bacf90e4d7143f6e2a967b1edb09b0c8522980a1",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t03-s1.json": "c19adbaa0def5fb0d2e96d4229581a47540c395458214641a7ce6f7b2c419471",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t03-s2.json": "f6b746ebd99e7e810aaeb65abe280d76a724cca9efb9fa79886c0e09b9210d4c",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t03-s3.json": "9fe0ad95e449edf9c6439599f7137c44f03b30c55b17712c921ee8c7689eda03",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t03-s4.json": "d4056a5ccb6a3f3fd4de9d3287f01f63d8bad886a6c1b2619372dc6bc119645d",
+    "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-calibration-001/records/t04-s1.json": "5f61a77e3c49cdbab9ccb6d54d418381d8b50126e77e8438045afaeeb6fd74d9"
+  },
+  "freeze_sha256_unchanged": "e047dea710a3aabf60e135c2d83fcc21c7275794067fbf1a1fc0bcf117bd4483"
+}

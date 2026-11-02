@@ -1,0 +1,8 @@
+{
+  "actual_failure_source": "runs/failure-aware-sft-v2-002/results/t01-a.json",
+  "actual_closed_tag": "</tool_response>",
+  "complete_native_json_preserved": true,
+  "repair": "Complete required-position JSON is authoritative; accept a single terminal closing XML tag or fence, never prose/incomplete JSON.",
+  "final_evaluation_id": "failure-aware-sft-v2-003",
+  "probe_rounds_per_arm": 2
+}

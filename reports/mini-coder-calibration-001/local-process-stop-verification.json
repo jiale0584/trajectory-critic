@@ -1,0 +1,7 @@
+{
+  "epoch": 1793208284.61419,
+  "active_local_experiment_processes": [],
+  "gpu_inference_processes": [],
+  "gpu_process_evidence": "GPU cancellation-integrity.json verified before instance shutdown; subsequent official state Stopped",
+  "sandbox_process_evidence": "user-stop-sandbox.json confirms no remaining experiment sandboxes"
+}

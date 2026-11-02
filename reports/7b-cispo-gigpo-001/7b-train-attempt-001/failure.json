@@ -1,0 +1,10 @@
+{
+  "type": "RuntimeError",
+  "error": "cached-generation vs old teacher-force parity failed: 0.1020500659942627 > 0.1",
+  "elapsed_seconds": 245.81268283515237,
+  "no_automatic_replay": true,
+  "phase": "context_and_probability_audit",
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/trajectory-critic/actor/pilot_7b.py\", line 143, in main\n    write_new(output / 'audit.json', {'context': audit_context(actor, steps), 'probability': parity(actor, steps)})\n                                                                                             ^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/trajectory-critic/actor/smoke.py\", line 37, in parity\n    raise RuntimeError(f'cached-generation vs old teacher-force parity failed: {max(errors)} > {tolerance}')\nRuntimeError: cached-generation vs old teacher-force parity failed: 0.1020500659942627 > 0.1\n",
+  "peak_allocated_bytes": 18822532096,
+  "peak_reserved_bytes": 19021168640
+}

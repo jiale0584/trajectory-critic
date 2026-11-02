@@ -1,0 +1,153 @@
+{
+  "status": "completed",
+  "arm": "B",
+  "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+  "repository": "future-architect__vuls",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t04-b",
+    "harbor_job": "tc-failure-recovery-v2-001-t04-b",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_future-architect__vuls__qtV4yDP",
+    "first_resumed_api_call": 2,
+    "final_api_calls": 16,
+    "incremental_calls": 15,
+    "final_cost": 0.010098138,
+    "incremental_cost": 0.010018548,
+    "first_effective_modification": {
+      "absolute_api_call": 10,
+      "suffix_api_call": 9,
+      "git_status": [
+        "M config/os.go"
+      ]
+    },
+    "rollout_reward": 1.0,
+    "regrade_reward": 1.0,
+    "resolved": true,
+    "patch_sha256": "5fa194886959d8b961406a14d45a2363ce6349a7908bb8a9508443b183adbab1",
+    "termination_reason": "Submitted",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 2216,
+      "sha256": "5fa194886959d8b961406a14d45a2363ce6349a7908bb8a9508443b183adbab1",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 0.047564007000000075,
+    "timing": {
+      "rollout_wall_seconds": 121.80662770778872,
+      "restore_seconds": 0.047564007000000075,
+      "agent_seconds": 100.12395533899999,
+      "model_seconds": 49.023398979999996,
+      "tool_seconds": 50.730621155,
+      "patch_export_seconds": 0.08161820890381932,
+      "sandbox_and_harbor_overhead_seconds": 21.553490152884905,
+      "regrade_wall_seconds": 42.169177500065416,
+      "checkpoint_seconds": 0.33093202400000443,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 121.80542174982838,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 118.923397,
+            "sandbox_create_ready_seconds": 2.383554,
+            "agent_setup_seconds": 0.732019,
+            "agent_execution_seconds": 109.783676,
+            "verifier_seconds": 1.436013,
+            "harbor_unattributed_seconds": 4.588134999999994,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 42.16764624998905,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 40.419252,
+            "sandbox_create_ready_seconds": 1.722699,
+            "agent_setup_seconds": 8.4e-05,
+            "agent_execution_seconds": 0.543363,
+            "verifier_seconds": 37.768785,
+            "harbor_unattributed_seconds": 0.3843209999999999,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t04-b/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t04-b/instance_future-architect__vuls__qtV4yDP/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t04-b-regrade",
+  "prefix_matches": true,
+  "tool_calls": 20,
+  "appended_cost": {
+    "model_usd": 0.010018548,
+    "model_calls": 15,
+    "usage": {}
+  },
+  "end_to_end_model_usd": null,
+  "sandbox_reference_cny": 0.01065842733851052,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108381.658802,
+  "finished_at_epoch": 1793108545.6398988,
+  "new_process_events": [
+    {
+      "message": 17,
+      "kind": "edit_command"
+    },
+    {
+      "message": 21,
+      "kind": "edit_command"
+    },
+    {
+      "message": 23,
+      "kind": "test_command"
+    },
+    {
+      "message": 23,
+      "kind": "edit_command"
+    },
+    {
+      "message": 24,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"PASS release=20.04 now=2025-06-01\\nPASS release=20.04 now=2029-12-31\\nPASS release=20.04 now=2030-04-02\\nPASS release=22.04 now=2026-01-01\\nPASS release=22.04 now=2027-06-01\\nPASS release=22.04 now=2032-04-02\\n20.04 standard=2025-04-01T23:59:59Z extended=2030-04-01T23:59:59Z\\n22.04 standard=2027-04-01T23:59:59Z extended=2032-04-01T23:59:59Z\\n=== config tests ===\\n\", \"exception_info\": \"An error occurred while executing the command: Command \\u0027cd /app \\u0026\\u0026 cat \\u003e /tmp/check_eol.go \\u003c\\u003c\\u0027EOF\\u0027\\npackage main\\n\\nimport (\\n    \\\"fmt\\\""
+    },
+    {
+      "message": 25,
+      "kind": "test_command"
+    },
+    {
+      "message": 29,
+      "kind": "edit_command"
+    },
+    {
+      "message": 31,
+      "kind": "test_command"
+    },
+    {
+      "message": 34,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": -1,\n  \"output\": \"\", \"exception_info\": \"action was not executed\"\n}"
+    }
+  ]
+}

@@ -1,0 +1,7677 @@
+{
+  "total_tokens": 35476,
+  "anomalous_tokens": 1247,
+  "anomaly_fraction": 0.035150524298117033,
+  "valid_tokens_before": 35476,
+  "valid_tokens_after": 34229,
+  "excluded_decisions": 0,
+  "affected_episodes": 8,
+  "episodes_with_excluded_decisions": 0,
+  "excluded_episodes": 0,
+  "paths": [
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 0,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 66,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0014811633179597,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9999996423721313,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -0.693145751953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7864148020744324,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 1,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 71,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003061737763814,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.932681143283844,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 2,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 45,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9968412449781141,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9182326197624207,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.693145751953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6078411936759949,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 3,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 49,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9972478057386837,
+      "log_ratio_max": 1.5497207641601562e-06,
+      "weight_min": 0.9255154132843018,
+      "weight_max": 1.0000015497207642,
+      "current_logprob_min": -1.3659744262695312,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659759759902954,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        23
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 4,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 40,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000335276393,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9999997615814209,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -0.851226806640625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8512265682220459,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 5,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 63,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.002913973061586,
+      "log_ratio_max": 0.0821608304977417,
+      "weight_min": 1.0,
+      "weight_max": 1.0856304168701172,
+      "current_logprob_min": -1.7379798889160156,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8201407194137573,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        1,
+        7
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 6,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 43,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9975838253877907,
+      "log_ratio_max": 5.960464477539062e-07,
+      "weight_min": 0.9462541937828064,
+      "weight_max": 1.0000005960464478,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 7,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 62,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0004881206340108,
+      "log_ratio_max": 0.06991696357727051,
+      "weight_min": 0.9578429460525513,
+      "weight_max": 1.0724191665649414,
+      "current_logprob_min": -1.643402099609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434030532836914,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        26
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 8,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 48,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0011529740598837,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -0.8875789642333984,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8875777125358582,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 9,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 60,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.003670176858445,
+      "log_ratio_max": 0.09647107124328613,
+      "weight_min": 1.0,
+      "weight_max": 1.1012777090072632,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 10,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 50,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9968725873360417,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -2.0299549102783203,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9600878953933716,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        10
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 11,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 65,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9980355602953372,
+      "log_ratio_max": 2.6226043701171875e-06,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.0000026226043701,
+      "current_logprob_min": -1.643402099609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434030532836914,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        12,
+        35,
+        39,
+        43
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 12,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 47,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9998224465025346,
+      "log_ratio_max": 0.02768683433532715,
+      "weight_min": 0.9635813236236572,
+      "weight_max": 1.0280736684799194,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        14,
+        15,
+        28,
+        31
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 13,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 88,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0026580554649378,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9999996423721313,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.109212875366211,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1617462635040283,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        3,
+        5
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 14,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 97,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0005750710412897,
+      "log_ratio_max": 0.09902572631835938,
+      "weight_min": 0.9182316064834595,
+      "weight_max": 1.1040947437286377,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        34,
+        48
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 15,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 46,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999740849991,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9999982714653015,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -2.4962234497070312,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.496222972869873,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        16,
+        19
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 16,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 46,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0057619473317643,
+      "log_ratio_max": 0.07468223571777344,
+      "weight_min": 0.9839228391647339,
+      "weight_max": 1.077541708946228,
+      "current_logprob_min": -2.5006370544433594,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.5006353855133057,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        15,
+        35
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 17,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 45,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9990728208914826,
+      "log_ratio_max": 3.8743019104003906e-07,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.0000003576278687,
+      "current_logprob_min": -0.398468017578125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.39846813678741455,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 18,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 392,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000335761866015,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9182326197624207,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -2.0955352783203125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.0955395698547363,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        80,
+        82,
+        90,
+        120,
+        171,
+        179,
+        268,
+        309
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 19,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 222,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003431616624838,
+      "log_ratio_max": 0.09042540192604065,
+      "weight_min": 0.9127488732337952,
+      "weight_max": 1.094639778137207,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        37,
+        79,
+        108,
+        117,
+        164,
+        180,
+        184,
+        191,
+        196,
+        200
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 20,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 244,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.999724072032103,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.94073486328125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9407298564910889,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17,
+        23,
+        38,
+        55,
+        91,
+        138,
+        163,
+        165,
+        169,
+        185,
+        198
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 21,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 169,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.998505016655635,
+      "log_ratio_max": 0.08446413278579712,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0881338119506836,
+      "current_logprob_min": -1.6648578643798828,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6108304262161255,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        1,
+        4,
+        15,
+        24,
+        47,
+        48,
+        66,
+        106,
+        116,
+        121,
+        140,
+        147,
+        158,
+        167
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 22,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 208,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0006127714399524,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -1.9205913543701172,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.92059326171875,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        39,
+        59,
+        102,
+        109,
+        129,
+        157,
+        165,
+        191,
+        198,
+        205,
+        209,
+        216
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 23,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 95,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003019703163656,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -1.8752288818359375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8752293586730957,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        25,
+        50
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 24,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 39,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001385440380221,
+      "log_ratio_max": 0.04262077808380127,
+      "weight_min": 0.972691535949707,
+      "weight_max": 1.0435421466827393,
+      "current_logprob_min": -0.9931297302246094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9931309223175049,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 25,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 140,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9966659622643151,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9054262042045593,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659745454788208,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        5,
+        12,
+        26,
+        60,
+        65,
+        70,
+        118,
+        134,
+        139,
+        142,
+        143
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 26,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 113,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9974597390042629,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -1.854034423828125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8540335893630981,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        13,
+        62,
+        66,
+        71,
+        113
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 27,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 131,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9973444860473365,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.8663520812988281,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7998026609420776,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        7,
+        23,
+        24,
+        43,
+        60,
+        106,
+        107,
+        109,
+        115,
+        122,
+        123
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 28,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 128,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0004347555573263,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.5724773406982422,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5724775791168213,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        14,
+        18,
+        20,
+        24,
+        41,
+        63,
+        70,
+        79,
+        85,
+        89
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 29,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 107,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000479070680983,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9635797739028931,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -1.727792739868164,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.727793574333191,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        53,
+        70
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 30,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 84,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999560061766,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9999963045120239,
+      "weight_max": 1.0,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659745454788208,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        31
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 31,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 70,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000760820833072,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.932681143283844,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -1.3659744262695312,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659745454788208,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 32,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 65,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0005922768022224,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.94073486328125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9407298564910889,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 32,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 33,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 83,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9968831490435134,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9109511971473694,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -1.9362125396728516,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9362115859985352,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 33,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        30,
+        35,
+        74,
+        82,
+        83
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 34,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 74,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9973188420485757,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -2.415040969848633,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.4150400161743164,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 34,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16,
+        21,
+        30,
+        42,
+        50,
+        65,
+        66
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 35,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 50,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9967770072046741,
+      "log_ratio_max": 0.03709864616394043,
+      "weight_min": 0.9172635078430176,
+      "weight_max": 1.0377954244613647,
+      "current_logprob_min": -1.2360820770263672,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 35,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        11
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 36,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 71,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001376902078825,
+      "log_ratio_max": 0.09326803684234619,
+      "weight_min": 0.9999997019767761,
+      "weight_max": 1.0977559089660645,
+      "current_logprob_min": -0.8875770568847656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8875788450241089,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 36,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        20
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 37,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 47,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9983854274351768,
+      "log_ratio_max": 0.07740652561187744,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0804812908172607,
+      "current_logprob_min": -1.643402099609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434016227722168,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 37,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        16
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 38,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 67,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0001144865179787,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.923376202583313,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.7787647247314453,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.772270917892456,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 38,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        18
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 39,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 64,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0029180986267403,
+      "log_ratio_max": 0.09326505661010742,
+      "weight_min": 0.9635797739028931,
+      "weight_max": 1.097752571105957,
+      "current_logprob_min": -1.236083984375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 39,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        17
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 40,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 59,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0015862691012976,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.923835039138794,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -2.3060436248779297,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.286367416381836,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 40,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        8,
+        14,
+        17,
+        37,
+        56
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 41,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 52,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0026086235523497,
+      "log_ratio_max": 0.06640677154064178,
+      "weight_min": 0.968386709690094,
+      "weight_max": 1.0686613321304321,
+      "current_logprob_min": -2.762361526489258,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.7623605728149414,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 41,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        24
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 42,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 99,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0002454040616535,
+      "log_ratio_max": 0.09326612949371338,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0977537631988525,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659745454788208,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 42,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        16,
+        59
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 43,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 43,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0010247209304368,
+      "log_ratio_max": 0.07740843296051025,
+      "weight_min": 0.9635790586471558,
+      "weight_max": 1.080483317375183,
+      "current_logprob_min": -1.0812339782714844,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.0812346935272217,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 43,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        23,
+        24,
+        27
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 44,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 52,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9981203668797239,
+      "log_ratio_max": 0.04554569721221924,
+      "weight_min": 0.9224302768707275,
+      "weight_max": 1.0465989112854004,
+      "current_logprob_min": -1.6879425048828125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6879420280456543,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 44,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        33,
+        40
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 45,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 43,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9974914105892873,
+      "log_ratio_max": 0.0855412483215332,
+      "weight_min": 0.9176631569862366,
+      "weight_max": 1.0893064737319946,
+      "current_logprob_min": -1.48553466796875,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.4441475868225098,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 45,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        18,
+        21,
+        33,
+        42
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 46,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 51,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9968433905847752,
+      "log_ratio_max": 0.04867783188819885,
+      "weight_min": 0.916461169719696,
+      "weight_max": 1.0498820543289185,
+      "current_logprob_min": -2.398714065551758,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.3987133502960205,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 46,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        31
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 47,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 53,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9985057071921402,
+      "log_ratio_max": 0.04261794686317444,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0435391664505005,
+      "current_logprob_min": -1.975494384765625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9754951000213623,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 47,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        18,
+        19,
+        20,
+        46
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 48,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 56,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001971144546287,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -2.542940139770508,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.504673957824707,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 48,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        21
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 49,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 77,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0010105868002246,
+      "log_ratio_max": 0.09303164482116699,
+      "weight_min": 0.9062751531600952,
+      "weight_max": 1.0974963903427124,
+      "current_logprob_min": -1.772268295288086,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8502864837646484,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 49,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        6,
+        40
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 50,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 48,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0035409365132875,
+      "log_ratio_max": 0.04261794686317444,
+      "weight_min": 0.9999995231628418,
+      "weight_max": 1.0435391664505005,
+      "current_logprob_min": -1.643402099609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434016227722168,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 50,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 51,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 47,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9988562842005008,
+      "log_ratio_max": 0.08058184385299683,
+      "weight_min": 0.9462536573410034,
+      "weight_max": 1.083917498588562,
+      "current_logprob_min": -0.8826560974121094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8826556205749512,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 51,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        45
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 52,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 62,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.003239813086449,
+      "log_ratio_max": 0.0981789231300354,
+      "weight_min": 0.9133812785148621,
+      "weight_max": 1.1031601428985596,
+      "current_logprob_min": -2.5786800384521484,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.4880781173706055,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 52,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        8
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 53,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 41,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0036407433078511,
+      "log_ratio_max": 0.09511339664459229,
+      "weight_min": 0.9284282922744751,
+      "weight_max": 1.0997835397720337,
+      "current_logprob_min": -1.6017112731933594,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6968246698379517,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 53,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        8,
+        15,
+        20,
+        26,
+        32,
+        36,
+        38
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 54,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 62,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0013238398869058,
+      "log_ratio_max": 0.09326803684234619,
+      "weight_min": 0.9107378721237183,
+      "weight_max": 1.0977559089660645,
+      "current_logprob_min": -2.177448272705078,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1774473190307617,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 54,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        44,
+        52,
+        54
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 55,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 45,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9955465582654028,
+      "log_ratio_max": 0.0552445650100708,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.056799054145813,
+      "current_logprob_min": -1.4539756774902344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.4313606023788452,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 55,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        13,
+        23,
+        36
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 56,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 48,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9974745354000327,
+      "log_ratio_max": 0.07414013147354126,
+      "weight_min": 0.9375606179237366,
+      "weight_max": 1.0769577026367188,
+      "current_logprob_min": -2.391399383544922,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.32692551612854,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 56,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        40,
+        43
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 57,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 42,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0028427782399425,
+      "log_ratio_max": 0.09647196531295776,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.1012786626815796,
+      "current_logprob_min": -1.7665176391601562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7665165662765503,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 57,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 58,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 94,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9993192388865931,
+      "log_ratio_max": 2.9802322387695312e-06,
+      "weight_min": 0.9360060095787048,
+      "weight_max": 1.0000029802322388,
+      "current_logprob_min": -1.9346885681152344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8685551881790161,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 58,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        13,
+        75
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 59,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 57,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.00311848153407,
+      "log_ratio_max": 0.07740652561187744,
+      "weight_min": 0.9326819181442261,
+      "weight_max": 1.0804812908172607,
+      "current_logprob_min": -0.9931297302246094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9931303262710571,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 59,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        23,
+        29,
+        30
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 0,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 66,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0014811633179597,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9999996423721313,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -0.693145751953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7864148020744324,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 1,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 78,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999948296243457,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -0.7864151000976562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7864127159118652,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        27,
+        32
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 2,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 46,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000064787666,
+      "log_ratio_max": 2.980232238769531e-07,
+      "weight_min": 1.0,
+      "weight_max": 1.0000003576278687,
+      "current_logprob_min": -0.4607429504394531,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.460743248462677,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 3,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 96,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0005571225699912,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9182316064834595,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.236083984375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        23,
+        31,
+        42
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 4,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 48,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0011832386682076,
+      "log_ratio_max": 0.05524575710296631,
+      "weight_min": 0.9999964833259583,
+      "weight_max": 1.056800365447998,
+      "current_logprob_min": -0.9964599609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964564442634583,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 5,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 79,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9994718928217908,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -1.643402099609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434016227722168,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        14
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 6,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 96,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9983820875639158,
+      "log_ratio_max": 0.03212454915046692,
+      "weight_min": 0.9066551327705383,
+      "weight_max": 1.0326460599899292,
+      "current_logprob_min": -1.6433982849121094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434030532836914,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        36,
+        68
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 7,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 123,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000725325884711,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.9336965680122375,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -0.9964599609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964587688446045,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        21,
+        25,
+        28,
+        39
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 8,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 418,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000504754889442,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.36597740650177,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        19,
+        83,
+        113,
+        135,
+        146,
+        150,
+        194,
+        196,
+        230,
+        238,
+        331,
+        336,
+        344,
+        359,
+        371,
+        377,
+        399
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 9,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 160,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9993153263036126,
+      "log_ratio_max": 0.09326803684234619,
+      "weight_min": 0.932681143283844,
+      "weight_max": 1.0977559089660645,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.2360832691192627,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        46,
+        73,
+        89,
+        97,
+        122,
+        150
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 10,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 237,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000986643534434,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9462524056434631,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -2.1303482055664062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.153306007385254,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        43,
+        58,
+        69,
+        109,
+        136,
+        193
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 11,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 98,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0027763269065655,
+      "log_ratio_max": 0.0900493860244751,
+      "weight_min": 0.9582768082618713,
+      "weight_max": 1.0942283868789673,
+      "current_logprob_min": -2.0318603515625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.067835569381714,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        52,
+        54,
+        59,
+        60
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 12,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 539,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000109378487026,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9094432592391968,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -2.2193965911865234,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.153681516647339,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        3,
+        4,
+        17,
+        62,
+        147,
+        248,
+        254,
+        259,
+        278,
+        318,
+        364,
+        365,
+        380,
+        395,
+        400,
+        407,
+        425,
+        448,
+        466,
+        467,
+        480,
+        482
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 13,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 162,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0004665661398537,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9182326197624207,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -2.0038795471191406,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.003880023956299,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        27,
+        48,
+        52,
+        59,
+        72,
+        86,
+        94,
+        117,
+        119
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 14,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 173,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0020169339808307,
+      "log_ratio_max": 0.09870004653930664,
+      "weight_min": 0.9367448091506958,
+      "weight_max": 1.1037352085113525,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        42,
+        49,
+        67,
+        79,
+        86,
+        89,
+        101,
+        108,
+        125,
+        126
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 15,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 90,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.999999998344322,
+      "log_ratio_max": 6.854534149169922e-07,
+      "weight_min": 0.9999991059303284,
+      "weight_max": 1.0000007152557373,
+      "current_logprob_min": -0.398468017578125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.3984687030315399,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        57,
+        58,
+        70
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 16,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 291,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000040094355627,
+      "log_ratio_max": 0.09129372239112854,
+      "weight_min": 0.9524902701377869,
+      "weight_max": 1.0955907106399536,
+      "current_logprob_min": -0.9120979309082031,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9120984077453613,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        71,
+        125
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 17,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 50,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9983646834735035,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.693145751953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6078429222106934,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 18,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 41,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0010619336657107,
+      "log_ratio_max": 0.04261794686317444,
+      "weight_min": 1.0,
+      "weight_max": 1.0435391664505005,
+      "current_logprob_min": -0.29454803466796875,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.2945481836795807,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 19,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 197,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0008236807248647,
+      "log_ratio_max": 0.07740753889083862,
+      "weight_min": 0.9484864473342896,
+      "weight_max": 1.0804823637008667,
+      "current_logprob_min": -1.7722702026367188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.772269368171692,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        69,
+        91
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 20,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 349,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9998944433921833,
+      "log_ratio_max": 0.09659981727600098,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.101419448852539,
+      "current_logprob_min": -1.7277908325195312,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8243906497955322,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        13,
+        54,
+        94,
+        179,
+        315
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 21,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 197,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000253193734891,
+      "log_ratio_max": 0.048674821853637695,
+      "weight_min": 1.0,
+      "weight_max": 1.0498788356781006,
+      "current_logprob_min": -0.398468017578125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.39846813678741455,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        13,
+        45,
+        89,
+        123,
+        129,
+        143,
+        194,
+        196
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 22,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 329,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.999770969590982,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.36597740650177,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        11,
+        15,
+        63,
+        105,
+        138,
+        191,
+        207,
+        254
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 23,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 20,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0032132259332582,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 1.0,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -1.6263809204101562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.62638521194458,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 24,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 369,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9995953900887914,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        112,
+        120,
+        197,
+        268,
+        281,
+        346,
+        355
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 25,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 18,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999337726564,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.25193023681640625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.25192904472351074,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 0,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 60,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9976365432805527,
+      "log_ratio_max": 1.1920928955078125e-07,
+      "weight_min": 0.9255146384239197,
+      "weight_max": 1.0000001192092896,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.5304362177848816,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 1,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 49,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9990711676561942,
+      "log_ratio_max": 0.042616963386535645,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0435380935668945,
+      "current_logprob_min": -0.7864151000976562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6931471824645996,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        7
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 2,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 59,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000000060109822,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 1.0,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -0.5304336547851562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.5304354429244995,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        37,
+        41
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 3,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 63,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000791718525426,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.36597740650177,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        9,
+        29,
+        36
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 4,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 45,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0,
+      "log_ratio_max": 0.0,
+      "weight_min": 1.0,
+      "weight_max": 1.0,
+      "current_logprob_min": 0.0,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": 0.0,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 5,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 63,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9961613257874354,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 0.9255129098892212,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -0.8875770568847656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8875788450241089,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        30,
+        47
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 6,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 68,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000262962574,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 0.9999983906745911,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 7,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 41,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000174452681,
+      "log_ratio_max": 7.152557373046875e-07,
+      "weight_min": 1.0,
+      "weight_max": 1.0000007152557373,
+      "current_logprob_min": -2.2537899017333984,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.2537906169891357,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 8,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 42,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000028383165,
+      "log_ratio_max": 1.1920928955078125e-07,
+      "weight_min": 1.0,
+      "weight_max": 1.0000001192092896,
+      "current_logprob_min": -0.398468017578125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.39846813678741455,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 9,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 51,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000000033892858,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 1.0,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -0.693145751953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6931471824645996,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 10,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 81,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000740994899842,
+      "log_ratio_max": 0.06969326734542847,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0721793174743652,
+      "current_logprob_min": -0.7864151000976562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7298611998558044,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        26,
+        37,
+        40,
+        73
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 11,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 54,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0025728339328877,
+      "log_ratio_max": 0.08530378341674805,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0890477895736694,
+      "current_logprob_min": -2.2537879943847656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.2537906169891357,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 12,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 60,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9997025203817946,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.9897136688232422,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.0272085666656494,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 13,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 67,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.002014395473365,
+      "log_ratio_max": 0.09129562973976135,
+      "weight_min": 0.9290522336959839,
+      "weight_max": 1.0955928564071655,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        2,
+        57
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 14,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 151,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9993223744016673,
+      "log_ratio_max": 0.08128082752227783,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0846755504608154,
+      "current_logprob_min": -2.0953102111816406,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.070960521697998,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17,
+        28,
+        118
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 15,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 80,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.003382399592247,
+      "log_ratio_max": 0.08530378341674805,
+      "weight_min": 0.9834542870521545,
+      "weight_max": 1.0890477895736694,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        23,
+        38
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 16,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 80,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000484475994284,
+      "log_ratio_max": 0.07740926742553711,
+      "weight_min": 0.9582760334014893,
+      "weight_max": 1.08048415184021,
+      "current_logprob_min": -1.2360820770263672,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236081838607788,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 17,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 99,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999059158536303,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9367422461509705,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -2.200693130493164,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.2006916999816895,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        17,
+        21,
+        29,
+        44,
+        52,
+        88
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 18,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 272,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9991548216851318,
+      "log_ratio_max": 0.07740753889083862,
+      "weight_min": 0.9107380509376526,
+      "weight_max": 1.0804823637008667,
+      "current_logprob_min": -1.9407310485839844,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9407298564910889,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        1,
+        36,
+        39,
+        46,
+        52,
+        61,
+        116,
+        135,
+        140,
+        143,
+        175,
+        182,
+        183,
+        226
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 19,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 63,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0010200367188535,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 1.0,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -1.643402099609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434030532836914,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        17
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 20,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 44,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000483034208497,
+      "log_ratio_max": 0.09142613410949707,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.095735788345337,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.162593126296997,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        9,
+        16
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 21,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 49,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.003593357494028,
+      "log_ratio_max": 0.0912926197052002,
+      "weight_min": 1.0,
+      "weight_max": 1.095589518547058,
+      "current_logprob_min": -0.5304336547851562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6078429222106934,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 22,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 394,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999655228841668,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.3620471954345703,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3106732368469238,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        30,
+        66,
+        71,
+        73,
+        80,
+        82,
+        95,
+        110,
+        188,
+        195,
+        229,
+        248,
+        253,
+        269,
+        270,
+        274,
+        276,
+        341,
+        358,
+        369,
+        393
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 23,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 472,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0002759473088476,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9182326197624207,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -1.7261924743652344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7261916399002075,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        26,
+        29,
+        61,
+        89,
+        98,
+        108,
+        125,
+        135,
+        150,
+        151,
+        166,
+        175,
+        198,
+        210,
+        223,
+        251,
+        262,
+        266,
+        368,
+        371,
+        447
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 24,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 369,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0001075674240123,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -2.1303462982177734,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1533050537109375,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        51,
+        54,
+        163,
+        165,
+        171,
+        184,
+        185,
+        207,
+        210,
+        224,
+        231,
+        233,
+        235,
+        242,
+        245,
+        300,
+        337,
+        349,
+        356,
+        357,
+        372,
+        383
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 25,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 328,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0001811155870493,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -1.9320011138916016,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.0133767127990723,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        22,
+        23,
+        47,
+        98,
+        129,
+        134,
+        192,
+        201,
+        204,
+        205,
+        217,
+        219,
+        246,
+        255,
+        257,
+        270,
+        273,
+        295,
+        297,
+        305,
+        322,
+        336,
+        338,
+        343
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 26,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 289,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0014502159225855,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9410915374755859,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -2.231403350830078,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.2521798610687256,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        22,
+        24,
+        27,
+        30,
+        135,
+        151,
+        179,
+        182,
+        210,
+        263,
+        283,
+        293
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 27,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 190,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9958410882601404,
+      "log_ratio_max": 0.05524575710296631,
+      "weight_min": 0.9109511971473694,
+      "weight_max": 1.056800365447998,
+      "current_logprob_min": -1.8201427459716797,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8201420307159424,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        77,
+        81,
+        106,
+        114,
+        120,
+        126,
+        144,
+        188
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 28,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 44,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9969984319091284,
+      "log_ratio_max": 2.980232238769531e-07,
+      "weight_min": 0.9102071523666382,
+      "weight_max": 1.0000003576278687,
+      "current_logprob_min": -1.5314216613769531,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.4882276058197021,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 29,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 213,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0006841929881334,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        37,
+        58,
+        91,
+        93,
+        94,
+        109,
+        165,
+        197
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 30,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 130,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0008942632004734,
+      "log_ratio_max": 0.07100510597229004,
+      "weight_min": 0.931485116481781,
+      "weight_max": 1.0735867023468018,
+      "current_logprob_min": -1.5849800109863281,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6559851169586182,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        8,
+        49,
+        52,
+        57,
+        62
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 31,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 210,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9976508794723159,
+      "log_ratio_max": 0.0900493860244751,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0942283868789673,
+      "current_logprob_min": -1.6433982849121094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434000730514526,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        73,
+        95,
+        105,
+        109,
+        116,
+        120,
+        144,
+        152,
+        157,
+        162,
+        189,
+        205
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 32,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 227,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9982513260114091,
+      "log_ratio_max": 0.08568990230560303,
+      "weight_min": 0.9127488732337952,
+      "weight_max": 1.0894683599472046,
+      "current_logprob_min": -1.7898483276367188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7898478507995605,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 32,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        3,
+        42,
+        44,
+        62,
+        100,
+        155,
+        161,
+        162,
+        177,
+        180,
+        185,
+        194,
+        229
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 33,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 130,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.998795721540943,
+      "log_ratio_max": 0.07740652561187744,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0804812908172607,
+      "current_logprob_min": -2.1550426483154297,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1550421714782715,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 33,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        19,
+        21,
+        27,
+        29,
+        45,
+        49,
+        71,
+        86,
+        94,
+        95,
+        105,
+        131
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 34,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 99,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003871533994135,
+      "log_ratio_max": 0.08197414875030518,
+      "weight_min": 0.9059830904006958,
+      "weight_max": 1.0854277610778809,
+      "current_logprob_min": -1.2539138793945312,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.265575885772705,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 34,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        45,
+        48,
+        64
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 35,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 56,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0017456623129994,
+      "log_ratio_max": 0.09326612949371338,
+      "weight_min": 1.0,
+      "weight_max": 1.0977537631988525,
+      "current_logprob_min": -0.6931476593017578,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7864137887954712,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 35,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        13
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 36,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 79,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0009410688819216,
+      "log_ratio_max": 0.06598371267318726,
+      "weight_min": 0.9282110929489136,
+      "weight_max": 1.0682092905044556,
+      "current_logprob_min": -1.899993896484375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.899993658065796,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 36,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        16,
+        56
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 37,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 52,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0014021834883458,
+      "log_ratio_max": 0.07740753889083862,
+      "weight_min": 0.9326807260513306,
+      "weight_max": 1.0804823637008667,
+      "current_logprob_min": -1.3659744262695312,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659745454788208,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 37,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        30
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 38,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 51,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999185948043713,
+      "log_ratio_max": 0.04261931777000427,
+      "weight_min": 0.9523105025291443,
+      "weight_max": 1.043540596961975,
+      "current_logprob_min": -1.6727523803710938,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6727519035339355,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 38,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        10
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 39,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 223,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0007759025677885,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -2.2305564880371094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.2358176708221436,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 39,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        15,
+        92,
+        98,
+        108,
+        143,
+        144,
+        150,
+        165,
+        173,
+        179,
+        195,
+        223,
+        226
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 40,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 79,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0003687764413072,
+      "log_ratio_max": 0.07740926742553711,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.08048415184021,
+      "current_logprob_min": -0.859771728515625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8794090151786804,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 40,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        38
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 41,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 85,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9985443211112044,
+      "log_ratio_max": 0.09737420082092285,
+      "weight_min": 0.9165430068969727,
+      "weight_max": 1.1022727489471436,
+      "current_logprob_min": -1.7505874633789062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7505877017974854,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 41,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        8,
+        9,
+        14,
+        17,
+        18,
+        24,
+        73,
+        74,
+        76
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 42,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 51,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.003702514577005,
+      "log_ratio_max": 0.08851903676986694,
+      "weight_min": 0.9999986886978149,
+      "weight_max": 1.092555046081543,
+      "current_logprob_min": -0.6413421630859375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7298611998558044,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 42,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 43,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 94,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9966667573128439,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9140008687973022,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -2.1265087127685547,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.126511335372925,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 43,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        3,
+        28,
+        56
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 44,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 58,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.002442056959701,
+      "log_ratio_max": 0.09240913391113281,
+      "weight_min": 0.9396251440048218,
+      "weight_max": 1.096813440322876,
+      "current_logprob_min": -2.2832794189453125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.2832798957824707,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 44,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        3,
+        11,
+        21,
+        23
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 45,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 85,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0016808465945781,
+      "log_ratio_max": 0.09659731388092041,
+      "weight_min": 0.9181467294692993,
+      "weight_max": 1.1014167070388794,
+      "current_logprob_min": -2.0007381439208984,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9739434719085693,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 45,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        12,
+        47,
+        50,
+        52,
+        54,
+        59,
+        84
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 46,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 66,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0027593615755979,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.293436050415039,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3512217998504639,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 46,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        47,
+        52,
+        58
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 47,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 111,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9997890007928091,
+      "log_ratio_max": 0.09756577014923096,
+      "weight_min": 0.913543701171875,
+      "weight_max": 1.1024839878082275,
+      "current_logprob_min": -1.6411075592041016,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6854020357131958,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 47,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        18,
+        27,
+        75,
+        106,
+        113
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 48,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 76,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001850566922998,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.9594756364822388,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -1.5584392547607422,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5584391355514526,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 48,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 49,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 85,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0011865030740859,
+      "log_ratio_max": 0.09326612949371338,
+      "weight_min": 0.9184468984603882,
+      "weight_max": 1.0977537631988525,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 49,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        26,
+        81
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 50,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 48,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0023860334180723,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9344140887260437,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.8012504577636719,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.733414888381958,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 50,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        19,
+        24
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 51,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 79,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9950398837799033,
+      "log_ratio_max": 0.05524575710296631,
+      "weight_min": 0.9076941609382629,
+      "weight_max": 1.056800365447998,
+      "current_logprob_min": -2.1869583129882812,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.186960220336914,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 51,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        8,
+        18,
+        63
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 52,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 92,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0010448119209348,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9255154132843018,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659759759902954,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 52,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        45
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 53,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 81,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000956619057,
+      "log_ratio_max": 3.933906555175781e-06,
+      "weight_min": 1.0,
+      "weight_max": 1.0000039339065552,
+      "current_logprob_min": -1.1127510070800781,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 53,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 54,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 63,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9974566430729178,
+      "log_ratio_max": 0.06969404220581055,
+      "weight_min": 0.9326825141906738,
+      "weight_max": 1.0721800327301025,
+      "current_logprob_min": -1.6431903839111328,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.59694242477417,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 54,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        1,
+        17
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 55,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 72,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9976718240249344,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.930188000202179,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -1.643402099609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434016227722168,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 55,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        14,
+        34,
+        59,
+        62,
+        70
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 56,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 71,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.002227725248266,
+      "log_ratio_max": 0.09793329238891602,
+      "weight_min": 0.932681143283844,
+      "weight_max": 1.1028891801834106,
+      "current_logprob_min": -2.7354354858398438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.7354350090026855,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 56,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        38
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 57,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 73,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9974273048472384,
+      "log_ratio_max": 0.05982255935668945,
+      "weight_min": 0.9134960770606995,
+      "weight_max": 1.0616481304168701,
+      "current_logprob_min": -2.0435333251953125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.0318589210510254,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 57,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        18,
+        19,
+        25,
+        27,
+        44
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 58,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 63,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9983365384291468,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9182342290878296,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -2.1175365447998047,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1506073474884033,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 58,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        42,
+        44,
+        50,
+        57
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 59,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 73,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0005000762143297,
+      "log_ratio_max": 0.07740545272827148,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0804800987243652,
+      "current_logprob_min": -1.8768768310546875,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8406931161880493,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 59,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        28,
+        34,
+        40,
+        48,
+        61,
+        70
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 0,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 47,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9984152030131229,
+      "log_ratio_max": 1.1920928955078125e-07,
+      "weight_min": 0.9255146384239197,
+      "weight_max": 1.0000001192092896,
+      "current_logprob_min": -0.6078414916992188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.5304362177848816,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        29
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 1,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 51,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0011137855384389,
+      "log_ratio_max": 0.0552445650100708,
+      "weight_min": 1.0,
+      "weight_max": 1.056799054145813,
+      "current_logprob_min": -0.5304336547851562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.5304369926452637,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 2,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 34,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0014670604482352,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 1.0,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -0.29454803466796875,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.3432239592075348,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 3,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 34,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0014670359051563,
+      "log_ratio_max": 0.04867592453956604,
+      "weight_min": 0.9999991059303284,
+      "weight_max": 1.049880027770996,
+      "current_logprob_min": -0.29454803466796875,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.3432239592075348,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 4,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 39,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9984520181581028,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9396251440048218,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -0.9964561462402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964564442634583,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 5,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 84,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000000004257489,
+      "log_ratio_max": 7.152557373046875e-07,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0000007152557373,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 6,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 329,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9996176045397835,
+      "log_ratio_max": 0.08992326259613037,
+      "weight_min": 0.9109494090080261,
+      "weight_max": 1.0940903425216675,
+      "current_logprob_min": -1.3659782409667969,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.36597740650177,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        16,
+        62,
+        64,
+        81,
+        171,
+        177,
+        258,
+        263,
+        290,
+        296,
+        298
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 7,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 54,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9982320674106786,
+      "log_ratio_max": 1.7881393432617188e-06,
+      "weight_min": 0.9462541937828064,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -1.1127548217773438,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1127549409866333,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 8,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 38,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000298023504,
+      "log_ratio_max": 1.430511474609375e-06,
+      "weight_min": 0.9999997019767761,
+      "weight_max": 1.0000014305114746,
+      "current_logprob_min": -0.7140235900878906,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.7140232920646667,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 9,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 47,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0004367782228665,
+      "log_ratio_max": 0.020321756601333618,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0205297470092773,
+      "current_logprob_min": -0.6905117034912109,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.6905118227005005,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        13
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 10,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 95,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001677475191012,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9667569398880005,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.770263671875,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7932898998260498,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        22
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 11,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 55,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000384721217,
+      "log_ratio_max": 1.7583370208740234e-06,
+      "weight_min": 0.9999997615814209,
+      "weight_max": 1.0000017881393433,
+      "current_logprob_min": -0.5304355621337891,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.5304354429244995,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 12,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 52,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999999243479966,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9999983906745911,
+      "weight_max": 1.0,
+      "current_logprob_min": -1.14068603515625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.1406856775283813,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 13,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 68,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.998578490257677,
+      "log_ratio_max": 0.062272608280181885,
+      "weight_min": 0.9255154132843018,
+      "weight_max": 1.064252495765686,
+      "current_logprob_min": -1.8991680145263672,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.8375223875045776,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18,
+        22,
+        57,
+        66
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 14,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 99,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9994694970471812,
+      "log_ratio_max": 0.046166181564331055,
+      "weight_min": 0.911714494228363,
+      "weight_max": 1.0472484827041626,
+      "current_logprob_min": -2.0300979614257812,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9376695156097412,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        24,
+        33,
+        41,
+        57,
+        58,
+        65
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 15,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 75,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9998308298127041,
+      "log_ratio_max": 0.09326696395874023,
+      "weight_min": 0.9435909390449524,
+      "weight_max": 1.097754716873169,
+      "current_logprob_min": -1.7786598205566406,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.720597267150879,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        21,
+        27,
+        39
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 16,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 74,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0033127567850924,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9460633993148804,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.6434001922607422,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6512001752853394,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3,
+        10,
+        12,
+        44,
+        47,
+        62,
+        67
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 17,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 47,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0005973082861268,
+      "log_ratio_max": 0.02768653631210327,
+      "weight_min": 0.9999988079071045,
+      "weight_max": 1.0280734300613403,
+      "current_logprob_min": -0.398468017578125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.39846932888031006,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        22
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 18,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 341,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9994335383657332,
+      "log_ratio_max": 0.04740285873413086,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0485444068908691,
+      "current_logprob_min": -1.5019302368164062,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.5019290447235107,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        156,
+        208
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 19,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 382,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999325384196684,
+      "log_ratio_max": 0.09326905012130737,
+      "weight_min": 0.9462541937828064,
+      "weight_max": 1.09775710105896,
+      "current_logprob_min": -1.9718608856201172,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9718616008758545,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        21,
+        28,
+        30,
+        58,
+        70,
+        126,
+        156,
+        188,
+        202,
+        221,
+        235,
+        280,
+        286,
+        296,
+        299,
+        302,
+        312,
+        324,
+        356
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 20,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 73,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.001683196043917,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 0.9582764506340027,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -1.6433982849121094,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6434030532836914,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18,
+        23,
+        34,
+        36,
+        42,
+        47
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 21,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 517,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0012673351463535,
+      "log_ratio_max": 0.09235978126525879,
+      "weight_min": 0.9156743884086609,
+      "weight_max": 1.09675931930542,
+      "current_logprob_min": -2.1534862518310547,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -2.1534857749938965,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        51,
+        67,
+        87,
+        88,
+        122,
+        123,
+        124,
+        179,
+        202,
+        236,
+        269,
+        270,
+        273,
+        288,
+        289,
+        305,
+        313,
+        338,
+        342,
+        356,
+        399,
+        409,
+        412,
+        415,
+        444,
+        461,
+        475,
+        524,
+        533,
+        537,
+        538
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 22,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 226,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9988077551318558,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9263970851898193,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.4911270141601562,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.491126298904419,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        51,
+        56,
+        60,
+        110,
+        141,
+        184,
+        192,
+        215
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 23,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 61,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9994354912122966,
+      "log_ratio_max": 0.049170494079589844,
+      "weight_min": 0.9151639342308044,
+      "weight_max": 1.0503994226455688,
+      "current_logprob_min": -1.7898483276367188,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7898478507995605,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        31,
+        32
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 24,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 277,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9998954722682314,
+      "log_ratio_max": 0.06324183940887451,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0652844905853271,
+      "current_logprob_min": -1.6325702667236328,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.6958121061325073,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        25,
+        52,
+        55,
+        56,
+        79,
+        141
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 25,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 227,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9998709215670346,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.9109529256820679,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.7535839080810547,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.7961634397506714,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        25,
+        73,
+        76,
+        78,
+        81,
+        83,
+        86,
+        93,
+        116,
+        133,
+        137,
+        146,
+        165,
+        176,
+        185,
+        200,
+        209,
+        218
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 26,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 218,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0013671674017666,
+      "log_ratio_max": 0.07145613431930542,
+      "weight_min": 0.9079248905181885,
+      "weight_max": 1.0740710496902466,
+      "current_logprob_min": -1.976226806640625,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.9288227558135986,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        68,
+        78,
+        129,
+        158,
+        173,
+        176,
+        201
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 27,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 97,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0000000012289618,
+      "log_ratio_max": 1.1920928955078125e-07,
+      "weight_min": 1.0,
+      "weight_max": 1.0000001192092896,
+      "current_logprob_min": -0.398468017578125,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.39846813678741455,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        34
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 28,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 208,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999190569101168,
+      "log_ratio_max": 0.042616963386535645,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0435380935668945,
+      "current_logprob_min": -1.9442710876464844,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.944270372390747,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        49,
+        178
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 29,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 240,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999150753264429,
+      "log_ratio_max": 0.07740753889083862,
+      "weight_min": 0.9255139827728271,
+      "weight_max": 1.0804823637008667,
+      "current_logprob_min": -1.2655773162841797,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3106732368469238,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        91,
+        161,
+        182,
+        201,
+        204
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 30,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 42,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9985624911816762,
+      "log_ratio_max": 0.0,
+      "weight_min": 0.9396246075630188,
+      "weight_max": 1.0,
+      "current_logprob_min": -0.4607429504394531,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.39846813678741455,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        19
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 31,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 38,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0034891540657502,
+      "log_ratio_max": 0.08530569076538086,
+      "weight_min": 0.999999463558197,
+      "weight_max": 1.0890499353408813,
+      "current_logprob_min": -1.2360801696777344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.236080527305603,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 32,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 106,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.000384633189954,
+      "log_ratio_max": 0.06227374076843262,
+      "weight_min": 0.9765154719352722,
+      "weight_max": 1.0642536878585815,
+      "current_logprob_min": -0.9964599609375,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964587688446045,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 32,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        70
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 33,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 265,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999552313284649,
+      "log_ratio_max": 0.03212493658065796,
+      "weight_min": 0.9233765006065369,
+      "weight_max": 1.0326465368270874,
+      "current_logprob_min": -0.9964561462402344,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.9964564442634583,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 33,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        60,
+        68,
+        142
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 34,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 143,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.00091710125335,
+      "log_ratio_max": 0.08058083057403564,
+      "weight_min": 0.9462531805038452,
+      "weight_max": 1.083916425704956,
+      "current_logprob_min": -1.1617469787597656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.2323381900787354,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 34,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        44,
+        60
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 35,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 199,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9996061761333596,
+      "log_ratio_max": 0.06969249248504639,
+      "weight_min": 0.9127488732337952,
+      "weight_max": 1.0721783638000488,
+      "current_logprob_min": -1.3659744262695312,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -1.3659745454788208,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 35,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        43,
+        45,
+        118,
+        122,
+        135
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 36,
+      "path": "cispo_diagnostics",
+      "valid_tokens": 38,
+      "clip_fraction": 0.0,
+      "ratio_mean": 1.0028367291974183,
+      "log_ratio_max": 0.062275230884552,
+      "weight_min": 1.0,
+      "weight_max": 1.0642552375793457,
+      "current_logprob_min": -0.8875770568847656,
+      "current_logprob_max": 0.0,
+      "old_logprob_min": -0.8875788450241089,
+      "old_logprob_max": 0.0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 36,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        23,
+        62,
+        77,
+        102,
+        114
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        20
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        75,
+        77,
+        94
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        76,
+        91,
+        94,
+        106,
+        124,
+        132,
+        137,
+        142,
+        151,
+        152,
+        153,
+        156,
+        157,
+        169
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        24,
+        101,
+        126,
+        152,
+        153,
+        154
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        27,
+        28
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        30,
+        57,
+        62,
+        64,
+        112,
+        164,
+        202,
+        206
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        19,
+        43,
+        88,
+        103,
+        108,
+        109,
+        156,
+        165,
+        189,
+        200,
+        217,
+        222
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        36,
+        38,
+        68,
+        94,
+        202,
+        211
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        51,
+        72,
+        83,
+        95,
+        158,
+        167,
+        179,
+        198,
+        217
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        23,
+        32,
+        81,
+        141,
+        148,
+        155,
+        162,
+        168,
+        195
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        44,
+        59,
+        111,
+        123,
+        129,
+        135,
+        184,
+        207
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        30,
+        39
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        31
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        46,
+        112
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        37,
+        60
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        18,
+        28,
+        41,
+        48,
+        59,
+        103,
+        122
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        11,
+        23,
+        43
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        47,
+        55,
+        58,
+        60,
+        91,
+        92,
+        97,
+        117,
+        145,
+        188,
+        268
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        21
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        20
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        58,
+        103,
+        106,
+        125,
+        149
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        37,
+        40
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        17,
+        22,
+        25,
+        27,
+        28,
+        71,
+        73,
+        136,
+        138,
+        146,
+        166
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10,
+        11,
+        20,
+        74,
+        108,
+        124,
+        146
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        28,
+        36,
+        136,
+        138,
+        145,
+        273,
+        291
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        28,
+        50,
+        129,
+        171
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        4,
+        67,
+        69,
+        84,
+        85,
+        117,
+        126
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        32,
+        49,
+        51,
+        61,
+        83
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        32,
+        49
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        11,
+        35,
+        61,
+        70,
+        101
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        46,
+        62,
+        105
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        23,
+        26,
+        31,
+        38,
+        45,
+        89,
+        98,
+        108,
+        110,
+        124,
+        136
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        32,
+        59,
+        61,
+        70,
+        153,
+        167,
+        179,
+        180,
+        257,
+        337,
+        347,
+        358,
+        400,
+        431,
+        442,
+        445,
+        452,
+        470,
+        477,
+        479,
+        493,
+        505,
+        580,
+        585
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        26,
+        42,
+        49,
+        60,
+        63,
+        69,
+        73,
+        74,
+        87,
+        100,
+        137,
+        149,
+        150,
+        199,
+        201,
+        305,
+        320,
+        329,
+        332,
+        383,
+        384
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        90
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12,
+        14,
+        38,
+        56,
+        86,
+        138,
+        139,
+        143
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        22,
+        85
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        57
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2,
+        37,
+        46,
+        52,
+        89,
+        97,
+        127,
+        138,
+        146
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        51,
+        59,
+        70,
+        79,
+        125,
+        144,
+        166,
+        172
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        6,
+        14,
+        42,
+        115
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        8
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        8,
+        9,
+        15,
+        18
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        24
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 24,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        32
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 25,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        6,
+        92,
+        105
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 26,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        35,
+        57,
+        94,
+        137,
+        153,
+        181,
+        334,
+        357
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 27,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        5,
+        33,
+        36,
+        95,
+        113,
+        118,
+        128
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 28,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        85
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 29,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        26,
+        37
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 30,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        2
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 31,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 32,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 33,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 34,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        130,
+        218,
+        247,
+        283
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 35,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 36,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        3
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 37,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 38,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        7,
+        68,
+        117,
+        136,
+        168,
+        201,
+        207
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 0,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        20,
+        75
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 1,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 2,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        39,
+        84,
+        87,
+        96,
+        99,
+        106,
+        107,
+        116,
+        128,
+        132,
+        133
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 3,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 4,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        20
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 5,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        30,
+        51,
+        62,
+        63
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 6,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        19,
+        34,
+        43
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 7,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 8,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 9,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        10
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 10,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        36
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 11,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 12,
+      "path": "optimizer_train",
+      "excluded_token_indices": []
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 13,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        9,
+        13,
+        20,
+        45,
+        96,
+        98,
+        104,
+        121,
+        161
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 14,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        35,
+        55,
+        76,
+        125,
+        144,
+        160,
+        199
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 15,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 16,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        15,
+        18,
+        26,
+        29,
+        58
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 17,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        13,
+        74
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 18,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        14,
+        145,
+        176
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 19,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        184,
+        228,
+        229
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 20,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        62,
+        75,
+        87,
+        105
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 21,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        0,
+        36,
+        77,
+        126,
+        133,
+        138,
+        160
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 22,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        12
+      ]
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 23,
+      "path": "optimizer_train",
+      "excluded_token_indices": [
+        41,
+        65,
+        83,
+        109,
+        156
+      ]
+    }
+  ],
+  "concentration_review": true,
+  "per_decision": [
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 0,
+      "total_tokens": 67,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 1,
+      "total_tokens": 72,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 2,
+      "total_tokens": 45,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 3,
+      "total_tokens": 51,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 4,
+      "total_tokens": 42,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 5,
+      "total_tokens": 65,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 6,
+      "total_tokens": 43,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 7,
+      "total_tokens": 63,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 8,
+      "total_tokens": 50,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 9,
+      "total_tokens": 60,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 10,
+      "total_tokens": 52,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 11,
+      "total_tokens": 70,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 12,
+      "total_tokens": 52,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 13,
+      "total_tokens": 91,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 14,
+      "total_tokens": 99,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 15,
+      "total_tokens": 49,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 16,
+      "total_tokens": 49,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 17,
+      "total_tokens": 46,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 18,
+      "total_tokens": 401,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 19,
+      "total_tokens": 232,
+      "excluded_tokens": 10
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 20,
+      "total_tokens": 255,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 21,
+      "total_tokens": 183,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 22,
+      "total_tokens": 220,
+      "excluded_tokens": 12
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 23,
+      "total_tokens": 98,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 24,
+      "total_tokens": 40,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 25,
+      "total_tokens": 152,
+      "excluded_tokens": 12
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 26,
+      "total_tokens": 119,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 27,
+      "total_tokens": 143,
+      "excluded_tokens": 12
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 28,
+      "total_tokens": 139,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 29,
+      "total_tokens": 109,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 30,
+      "total_tokens": 86,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 31,
+      "total_tokens": 70,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 32,
+      "total_tokens": 66,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 33,
+      "total_tokens": 89,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 34,
+      "total_tokens": 81,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 35,
+      "total_tokens": 52,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 36,
+      "total_tokens": 72,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 37,
+      "total_tokens": 49,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 38,
+      "total_tokens": 69,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 39,
+      "total_tokens": 66,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 40,
+      "total_tokens": 65,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 41,
+      "total_tokens": 54,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 42,
+      "total_tokens": 102,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 43,
+      "total_tokens": 47,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 44,
+      "total_tokens": 54,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 45,
+      "total_tokens": 48,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 46,
+      "total_tokens": 53,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 47,
+      "total_tokens": 58,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 48,
+      "total_tokens": 58,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 49,
+      "total_tokens": 80,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 50,
+      "total_tokens": 49,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 51,
+      "total_tokens": 48,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 52,
+      "total_tokens": 64,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 53,
+      "total_tokens": 49,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 54,
+      "total_tokens": 65,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 55,
+      "total_tokens": 49,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 56,
+      "total_tokens": 50,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 57,
+      "total_tokens": 42,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 58,
+      "total_tokens": 97,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s0",
+      "step_id": 59,
+      "total_tokens": 61,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 0,
+      "total_tokens": 67,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 1,
+      "total_tokens": 81,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 2,
+      "total_tokens": 46,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 3,
+      "total_tokens": 100,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 4,
+      "total_tokens": 48,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 5,
+      "total_tokens": 81,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 6,
+      "total_tokens": 98,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 7,
+      "total_tokens": 128,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 8,
+      "total_tokens": 436,
+      "excluded_tokens": 18
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 9,
+      "total_tokens": 166,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 10,
+      "total_tokens": 244,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 11,
+      "total_tokens": 103,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 12,
+      "total_tokens": 562,
+      "excluded_tokens": 23
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 13,
+      "total_tokens": 172,
+      "excluded_tokens": 10
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 14,
+      "total_tokens": 184,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 15,
+      "total_tokens": 93,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 16,
+      "total_tokens": 293,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 17,
+      "total_tokens": 52,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 18,
+      "total_tokens": 42,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 19,
+      "total_tokens": 199,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 20,
+      "total_tokens": 355,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 21,
+      "total_tokens": 206,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 22,
+      "total_tokens": 338,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 23,
+      "total_tokens": 21,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 24,
+      "total_tokens": 376,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s1",
+      "step_id": 25,
+      "total_tokens": 18,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 0,
+      "total_tokens": 60,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 1,
+      "total_tokens": 51,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 2,
+      "total_tokens": 62,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 3,
+      "total_tokens": 67,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 4,
+      "total_tokens": 45,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 5,
+      "total_tokens": 66,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 6,
+      "total_tokens": 69,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 7,
+      "total_tokens": 41,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 8,
+      "total_tokens": 43,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 9,
+      "total_tokens": 52,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 10,
+      "total_tokens": 86,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 11,
+      "total_tokens": 54,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 12,
+      "total_tokens": 60,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 13,
+      "total_tokens": 70,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 14,
+      "total_tokens": 154,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 15,
+      "total_tokens": 82,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 16,
+      "total_tokens": 81,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 17,
+      "total_tokens": 106,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 18,
+      "total_tokens": 286,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 19,
+      "total_tokens": 64,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 20,
+      "total_tokens": 47,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 21,
+      "total_tokens": 49,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 22,
+      "total_tokens": 415,
+      "excluded_tokens": 21
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 23,
+      "total_tokens": 494,
+      "excluded_tokens": 22
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 24,
+      "total_tokens": 391,
+      "excluded_tokens": 22
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 25,
+      "total_tokens": 353,
+      "excluded_tokens": 25
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 26,
+      "total_tokens": 302,
+      "excluded_tokens": 13
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 27,
+      "total_tokens": 198,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 28,
+      "total_tokens": 44,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 29,
+      "total_tokens": 222,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 30,
+      "total_tokens": 136,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 31,
+      "total_tokens": 222,
+      "excluded_tokens": 12
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 32,
+      "total_tokens": 241,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 33,
+      "total_tokens": 143,
+      "excluded_tokens": 13
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 34,
+      "total_tokens": 103,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 35,
+      "total_tokens": 58,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 36,
+      "total_tokens": 82,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 37,
+      "total_tokens": 53,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 38,
+      "total_tokens": 53,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 39,
+      "total_tokens": 237,
+      "excluded_tokens": 14
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 40,
+      "total_tokens": 80,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 41,
+      "total_tokens": 95,
+      "excluded_tokens": 10
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 42,
+      "total_tokens": 52,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 43,
+      "total_tokens": 98,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 44,
+      "total_tokens": 63,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 45,
+      "total_tokens": 93,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 46,
+      "total_tokens": 70,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 47,
+      "total_tokens": 117,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 48,
+      "total_tokens": 77,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 49,
+      "total_tokens": 87,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 50,
+      "total_tokens": 51,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 51,
+      "total_tokens": 83,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 52,
+      "total_tokens": 94,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 53,
+      "total_tokens": 81,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 54,
+      "total_tokens": 65,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 55,
+      "total_tokens": 78,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 56,
+      "total_tokens": 73,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 57,
+      "total_tokens": 79,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 58,
+      "total_tokens": 68,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s2",
+      "step_id": 59,
+      "total_tokens": 79,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 0,
+      "total_tokens": 48,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 1,
+      "total_tokens": 51,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 2,
+      "total_tokens": 34,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 3,
+      "total_tokens": 34,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 4,
+      "total_tokens": 39,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 5,
+      "total_tokens": 84,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 6,
+      "total_tokens": 340,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 7,
+      "total_tokens": 55,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 8,
+      "total_tokens": 39,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 9,
+      "total_tokens": 49,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 10,
+      "total_tokens": 97,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 11,
+      "total_tokens": 55,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 12,
+      "total_tokens": 53,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 13,
+      "total_tokens": 72,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 14,
+      "total_tokens": 105,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 15,
+      "total_tokens": 79,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 16,
+      "total_tokens": 81,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 17,
+      "total_tokens": 48,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 18,
+      "total_tokens": 343,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 19,
+      "total_tokens": 402,
+      "excluded_tokens": 20
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 20,
+      "total_tokens": 79,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 21,
+      "total_tokens": 549,
+      "excluded_tokens": 32
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 22,
+      "total_tokens": 234,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 23,
+      "total_tokens": 63,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 24,
+      "total_tokens": 284,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 25,
+      "total_tokens": 246,
+      "excluded_tokens": 19
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 26,
+      "total_tokens": 225,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 27,
+      "total_tokens": 99,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 28,
+      "total_tokens": 211,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 29,
+      "total_tokens": 246,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 30,
+      "total_tokens": 44,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 31,
+      "total_tokens": 38,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 32,
+      "total_tokens": 107,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 33,
+      "total_tokens": 269,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 34,
+      "total_tokens": 146,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 35,
+      "total_tokens": 204,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-12481-s3",
+      "step_id": 36,
+      "total_tokens": 38,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 0,
+      "total_tokens": 128,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 1,
+      "total_tokens": 50,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 2,
+      "total_tokens": 145,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 3,
+      "total_tokens": 48,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 4,
+      "total_tokens": 45,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 5,
+      "total_tokens": 49,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 6,
+      "total_tokens": 59,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 7,
+      "total_tokens": 264,
+      "excluded_tokens": 15
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 8,
+      "total_tokens": 196,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 9,
+      "total_tokens": 85,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 10,
+      "total_tokens": 114,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 11,
+      "total_tokens": 266,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 12,
+      "total_tokens": 293,
+      "excluded_tokens": 13
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 13,
+      "total_tokens": 235,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 14,
+      "total_tokens": 228,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 15,
+      "total_tokens": 274,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s0",
+      "step_id": 16,
+      "total_tokens": 213,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 0,
+      "total_tokens": 137,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 1,
+      "total_tokens": 64,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 2,
+      "total_tokens": 174,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 3,
+      "total_tokens": 81,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 4,
+      "total_tokens": 46,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 5,
+      "total_tokens": 36,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 6,
+      "total_tokens": 175,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 7,
+      "total_tokens": 51,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 8,
+      "total_tokens": 325,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 9,
+      "total_tokens": 45,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 10,
+      "total_tokens": 55,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 11,
+      "total_tokens": 37,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 12,
+      "total_tokens": 88,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 13,
+      "total_tokens": 183,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 14,
+      "total_tokens": 165,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 15,
+      "total_tokens": 220,
+      "excluded_tokens": 12
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 16,
+      "total_tokens": 313,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 17,
+      "total_tokens": 337,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 18,
+      "total_tokens": 180,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s1",
+      "step_id": 19,
+      "total_tokens": 206,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 0,
+      "total_tokens": 131,
+      "excluded_tokens": 6
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 1,
+      "total_tokens": 30,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 2,
+      "total_tokens": 28,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 3,
+      "total_tokens": 94,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 4,
+      "total_tokens": 50,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 5,
+      "total_tokens": 113,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 6,
+      "total_tokens": 189,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 7,
+      "total_tokens": 45,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 8,
+      "total_tokens": 224,
+      "excluded_tokens": 12
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 9,
+      "total_tokens": 608,
+      "excluded_tokens": 24
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 10,
+      "total_tokens": 411,
+      "excluded_tokens": 21
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 11,
+      "total_tokens": 124,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 12,
+      "total_tokens": 92,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 13,
+      "total_tokens": 188,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 14,
+      "total_tokens": 95,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 15,
+      "total_tokens": 77,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 16,
+      "total_tokens": 154,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 17,
+      "total_tokens": 316,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 18,
+      "total_tokens": 157,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 19,
+      "total_tokens": 64,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 20,
+      "total_tokens": 45,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 21,
+      "total_tokens": 64,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 22,
+      "total_tokens": 37,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 23,
+      "total_tokens": 55,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 24,
+      "total_tokens": 78,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 25,
+      "total_tokens": 140,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 26,
+      "total_tokens": 363,
+      "excluded_tokens": 8
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 27,
+      "total_tokens": 139,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 28,
+      "total_tokens": 189,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 29,
+      "total_tokens": 51,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 30,
+      "total_tokens": 33,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 31,
+      "total_tokens": 20,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 32,
+      "total_tokens": 47,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 33,
+      "total_tokens": 9,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 34,
+      "total_tokens": 454,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 35,
+      "total_tokens": 19,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 36,
+      "total_tokens": 45,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 37,
+      "total_tokens": 26,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s2",
+      "step_id": 38,
+      "total_tokens": 274,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 0,
+      "total_tokens": 114,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 1,
+      "total_tokens": 57,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 2,
+      "total_tokens": 165,
+      "excluded_tokens": 11
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 3,
+      "total_tokens": 57,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 4,
+      "total_tokens": 66,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 5,
+      "total_tokens": 163,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 6,
+      "total_tokens": 54,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 7,
+      "total_tokens": 37,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 8,
+      "total_tokens": 57,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 9,
+      "total_tokens": 42,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 10,
+      "total_tokens": 50,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 11,
+      "total_tokens": 50,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 12,
+      "total_tokens": 55,
+      "excluded_tokens": 0
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 13,
+      "total_tokens": 198,
+      "excluded_tokens": 9
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 14,
+      "total_tokens": 219,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 15,
+      "total_tokens": 83,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 16,
+      "total_tokens": 111,
+      "excluded_tokens": 5
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 17,
+      "total_tokens": 153,
+      "excluded_tokens": 2
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 18,
+      "total_tokens": 277,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 19,
+      "total_tokens": 265,
+      "excluded_tokens": 3
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 20,
+      "total_tokens": 128,
+      "excluded_tokens": 4
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 21,
+      "total_tokens": 207,
+      "excluded_tokens": 7
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 22,
+      "total_tokens": 36,
+      "excluded_tokens": 1
+    },
+    {
+      "episode_id": "M-2-sympy__sympy-23950-s3",
+      "step_id": 23,
+      "total_tokens": 170,
+      "excluded_tokens": 5
+    }
+  ],
+  "optimizer_step": true,
+  "loss": -0.012278218410345196,
+  "gradient_l2_before_clip": 0.01672830991446972,
+  "rule": {
+    "mode": "isolate_v2.1",
+    "max_absolute_logprob_error": 0.1,
+    "review_fraction": 0.02,
+    "pause_fraction": 0.2
+  },
+  "actor_version_before": "98dcccc3c92b07b2d7a095c901dac639cda9985c8e05057835bb3a4ba2a3bde8",
+  "valid_tokens": 34229,
+  "normalization": "sum_loss_over_final_valid_training_tokens",
+  "gradients_finite": true,
+  "status": "updated",
+  "parameter_delta_l2": 0.029677487144407405,
+  "actor_version_after": "0894003ceb189fce321e946ad51dca8d435b0a3cfe4d5ed0d7d7f51c874f27d0",
+  "behavior_version": "98dcccc3c92b07b2d7a095c901dac639cda9985c8e05057835bb3a4ba2a3bde8",
+  "gpu_seconds": 1670.2265403559431,
+  "elapsed_seconds": 1684.7538449764252,
+  "gpu_peak_allocated_bytes": 20539748864,
+  "gpu_peak_reserved_bytes": 50373591040,
+  "generated_tokens": 35476,
+  "maximum_full_prefix_tokens": 24113,
+  "maximum_full_sequence_tokens": 24151,
+  "history_truncated": false,
+  "training_sequence_limit": 65536,
+  "train_token_coverage": 0.964849475701883,
+  "cuda_runtime": "12.8",
+  "torch_version": "2.8.0+cu128",
+  "optimizer_state_sha256": "210ad0084d423f94f5324da074c1c039b05376bf3a625b5de02fe9c1c9a1f356",
+  "checkpoint_restored": true,
+  "reload_logprob_max_error": 0.0,
+  "restored_optimizer_sha_equal": true,
+  "checkpoint_manifest_sha256": "808dccdecd76baacc3ef760cefa32b66109028222faa396532b01d392ca79b00"
+}

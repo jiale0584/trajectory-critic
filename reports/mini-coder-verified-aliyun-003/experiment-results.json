@@ -1,0 +1,415 @@
+{
+  "epoch": 1793261239.064961,
+  "templates_ready": 10,
+  "tasks_equivalence_admitted": 10,
+  "model_requests": 964,
+  "prompt_tokens": 11296830,
+  "completion_tokens": 139356,
+  "generation_window_seconds": 1757.4519248008728,
+  "output_tokens_per_wall_second": 79.29434542898785,
+  "gpu_peak_sampled_mib": 44736.0,
+  "costs": {
+    "gpu_seconds_official_window": 2085,
+    "gpu_hourly_quote_cny": 3.8,
+    "new_gpu_estimated_cny": 2.2008333333333336,
+    "recorded_sandbox_seconds": 10127.90903878212,
+    "recorded_sandbox_reference_cny": 1.012790903878212,
+    "sandbox_kind": "Pro reference upper rate for 1 CPU / 4GiB; interrupted preparation without lifecycle receipt is covered by preparation reserve",
+    "sandbox_provider_invoice_cny": null,
+    "registry_actual_invoice_cny": null,
+    "relay_actual_invoice_cny": null,
+    "model_api_cny": 0,
+    "prior_accounted_with_reserves_cny": 112.64162830754121,
+    "project_limit_cny": 200,
+    "new_gpu_max_cny": 22.799999999999997,
+    "actor_and_verifier_ttl_reserve_cny": 21.6,
+    "preparation_reserve_cny": 7.2,
+    "registry_and_other_reserve_cny": 15,
+    "cumulative_admitted_upper_with_reserves_cny": 179.2416283075412
+  },
+  "gpu_stopped_confirmed": true,
+  "training_steps": 0,
+  "observed_parallel_sandboxes": 4,
+  "cohort_statistics": {
+    "epoch": 1793261237.777612,
+    "training_steps": 0,
+    "verified_frozen_tasks": 12,
+    "verified_valid_scored": 12,
+    "verified_successes": 5,
+    "verified_success_rate": 0.4166666666666667,
+    "targeted_sympy": {
+      "sympy__sympy-12481": {
+        "new_seeds_frozen": 8,
+        "new_valid": 7,
+        "new_successes": 4,
+        "new_failures": 3,
+        "new_unscored": 1,
+        "new_rewards": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "new_only_mixed_rewards": true,
+        "historical_reward": 1,
+        "with_historical_mixed_rewards": true,
+        "new_only_A_E": [
+          {
+            "run_id": "sympy-1-seed-01",
+            "advantage": 0.4285714285714286
+          },
+          {
+            "run_id": "sympy-1-seed-02",
+            "advantage": 0.4285714285714286
+          },
+          {
+            "run_id": "sympy-1-seed-03",
+            "advantage": 0.4285714285714286
+          },
+          {
+            "run_id": "sympy-1-seed-04",
+            "advantage": 0.4285714285714286
+          },
+          {
+            "run_id": "sympy-1-seed-05",
+            "advantage": -0.5714285714285714
+          },
+          {
+            "run_id": "sympy-1-seed-06",
+            "advantage": -0.5714285714285714
+          },
+          {
+            "run_id": "sympy-1-seed-07",
+            "advantage": -0.5714285714285714
+          }
+        ],
+        "new_only_nonzero_A_E": 7
+      },
+      "sympy__sympy-23950": {
+        "new_seeds_frozen": 8,
+        "new_valid": 8,
+        "new_successes": 6,
+        "new_failures": 2,
+        "new_unscored": 0,
+        "new_rewards": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "new_only_mixed_rewards": true,
+        "historical_reward": 1,
+        "with_historical_mixed_rewards": true,
+        "new_only_A_E": [
+          {
+            "run_id": "sympy-2-seed-01",
+            "advantage": -0.75
+          },
+          {
+            "run_id": "sympy-2-seed-02",
+            "advantage": 0.25
+          },
+          {
+            "run_id": "sympy-2-seed-03",
+            "advantage": 0.25
+          },
+          {
+            "run_id": "sympy-2-seed-04",
+            "advantage": 0.25
+          },
+          {
+            "run_id": "sympy-2-seed-05",
+            "advantage": -0.75
+          },
+          {
+            "run_id": "sympy-2-seed-06",
+            "advantage": 0.25
+          },
+          {
+            "run_id": "sympy-2-seed-07",
+            "advantage": 0.25
+          },
+          {
+            "run_id": "sympy-2-seed-08",
+            "advantage": 0.25
+          }
+        ],
+        "new_only_nonzero_A_E": 8
+      }
+    },
+    "same_task_mixed_groups_new_only": 2,
+    "same_task_mixed_groups_with_selected_history": 2,
+    "decisions_audited": 951,
+    "repository_projection_repeats": {
+      "groups": 124,
+      "repeat_groups": 107,
+      "repeat_decisions": 934,
+      "repeat_decision_fraction": 0.982124079915878,
+      "cross_rollout_groups": 5,
+      "different_action_groups": 5,
+      "different_action_and_return_groups": 3
+    },
+    "visible_decision_context_repeats": {
+      "groups": 938,
+      "repeat_groups": 2,
+      "repeat_decisions": 15,
+      "repeat_decision_fraction": 0.015772870662460567,
+      "cross_rollout_groups": 2,
+      "different_action_groups": 2,
+      "different_action_and_return_groups": 2
+    },
+    "complete_state_including_rng_repeats": {
+      "groups": 951,
+      "repeat_groups": 0,
+      "repeat_decisions": 0,
+      "repeat_decision_fraction": 0.0,
+      "cross_rollout_groups": 0,
+      "different_action_groups": 0,
+      "different_action_and_return_groups": 0
+    },
+    "repository_projection_groups_with_different_decision_contexts": 107,
+    "GiGPO_repository_projection_A_S": {
+      "decisions": 951,
+      "nonzero": 255,
+      "nonzero_fraction": 0.26813880126182965,
+      "scope": "observational projection diagnostic only; not certified full-state local action value or controlled supervision"
+    },
+    "GiGPO_noninitial_repository_projection_A_S": {
+      "decisions": 928,
+      "nonzero": 240,
+      "nonzero_fraction": 0.25862068965517243,
+      "scope": "observational projection diagnostic only; not certified full-state local action value or controlled supervision"
+    },
+    "GiGPO_decision_context_A_S": {
+      "decisions": 951,
+      "nonzero": 15,
+      "nonzero_fraction": 0.015772870662460567,
+      "scope": "observational projection diagnostic only; not certified full-state local action value or controlled supervision"
+    },
+    "strict_full_environment_equivalence_groups_certified": 0,
+    "GiGPO_strict_local_nonzero_ratio": null,
+    "GiGPO_reason": "Repository projections do not certify complete OS/process/environment equality; no controlled local-return labels collected.",
+    "RTMC_controlled_state_action_branches": 0,
+    "RTMC_observational_candidate_groups": 2,
+    "continuation_candidates": [],
+    "rows": [
+      {
+        "run_id": "resume-matplotlib__matplotlib-25122",
+        "task_id": "matplotlib__matplotlib-25122",
+        "seed": 1585027319,
+        "cohort": "verified_remaining_eight",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "resume-matplotlib__matplotlib-14623",
+        "task_id": "matplotlib__matplotlib-14623",
+        "seed": 2132970806,
+        "cohort": "verified_remaining_eight",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "resume-scikit-learn__scikit-learn-26194",
+        "task_id": "scikit-learn__scikit-learn-26194",
+        "seed": 2703032665,
+        "cohort": "verified_remaining_eight",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "resume-scikit-learn__scikit-learn-14894",
+        "task_id": "scikit-learn__scikit-learn-14894",
+        "seed": 1261581923,
+        "cohort": "verified_remaining_eight",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "resume-psf__requests-1724",
+        "task_id": "psf__requests-1724",
+        "seed": 3236471522,
+        "cohort": "verified_remaining_eight",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "resume-psf__requests-6028",
+        "task_id": "psf__requests-6028",
+        "seed": 3820576259,
+        "cohort": "verified_remaining_eight",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "resume-pytest-dev__pytest-7324",
+        "task_id": "pytest-dev__pytest-7324",
+        "seed": 3416584140,
+        "cohort": "verified_remaining_eight",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "resume-pytest-dev__pytest-6202",
+        "task_id": "pytest-dev__pytest-6202",
+        "seed": 2412647570,
+        "cohort": "verified_remaining_eight",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-1-seed-01",
+        "task_id": "sympy__sympy-12481",
+        "seed": 2026103001,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-1-seed-02",
+        "task_id": "sympy__sympy-12481",
+        "seed": 2026103002,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-1-seed-03",
+        "task_id": "sympy__sympy-12481",
+        "seed": 2026103003,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-1-seed-04",
+        "task_id": "sympy__sympy-12481",
+        "seed": 2026103004,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-1-seed-05",
+        "task_id": "sympy__sympy-12481",
+        "seed": 2026103005,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-1-seed-06",
+        "task_id": "sympy__sympy-12481",
+        "seed": 2026103006,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-1-seed-07",
+        "task_id": "sympy__sympy-12481",
+        "seed": 2026103007,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-1-seed-08",
+        "task_id": "sympy__sympy-12481",
+        "seed": 2026103008,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": null,
+        "status": "infrastructure_failure"
+      },
+      {
+        "run_id": "sympy-2-seed-01",
+        "task_id": "sympy__sympy-23950",
+        "seed": 2026103009,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-2-seed-02",
+        "task_id": "sympy__sympy-23950",
+        "seed": 2026103010,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-2-seed-03",
+        "task_id": "sympy__sympy-23950",
+        "seed": 2026103011,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-2-seed-04",
+        "task_id": "sympy__sympy-23950",
+        "seed": 2026103012,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-2-seed-05",
+        "task_id": "sympy__sympy-23950",
+        "seed": 2026103013,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 0,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-2-seed-06",
+        "task_id": "sympy__sympy-23950",
+        "seed": 2026103014,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-2-seed-07",
+        "task_id": "sympy__sympy-23950",
+        "seed": 2026103015,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      },
+      {
+        "run_id": "sympy-2-seed-08",
+        "task_id": "sympy__sympy-23950",
+        "seed": 2026103016,
+        "cohort": "targeted_sympy_multiseed",
+        "reward": 1,
+        "status": "scored"
+      }
+    ],
+    "advantage_formula": "R - within-task mean(R), new cohort only",
+    "advantage_reference_sha256": "562329eb37283a3c220bb8b6d5b9a8a5be68f13a531e76b76d269c0bd2bf0acd",
+    "next_step": "优先最小 LoRA/CISPO 概率重算、单步更新与恢复验收；新轨迹级优势非零，但 GiGPO/RTMC 局部对照仍需后续受控 Continuation",
+    "automatic_continuation_or_training_started": false
+  },
+  "session": {
+    "epoch": 1793261237.812237,
+    "error": null,
+    "gpu_start_count": 0,
+    "gpu_adopted_from_user": true,
+    "training_steps": 0,
+    "sandbox_cleanup": {
+      "status": "ok",
+      "found": 0,
+      "terminated": 0,
+      "remaining": 0,
+      "errors": []
+    }
+  }
+}

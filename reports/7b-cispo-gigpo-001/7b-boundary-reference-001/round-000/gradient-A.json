@@ -1,0 +1,252 @@
+{
+  "gradient_l2": 0.018407990515650167,
+  "parameter_layout_sha256": "2f2ccdaeda375524a06e9d24a6daa8e23e8d53f7bee03cc966142ae075bc219c",
+  "categories": {
+    "more-itertools-zero-dev:first_action": 0.011300257857705472,
+    "more-itertools-zero-dev:initial_environment_revisit": 0.014196153344683228,
+    "more-itertools-zero-dev:noninitial_environment": 0.0001885041195744198
+  },
+  "per_step": {
+    "0": {
+      "gradient_l2": 0.011272808339088431,
+      "category": "more-itertools-zero-dev:first_action",
+      "episode_id": "e000",
+      "step_id": 0
+    },
+    "1": {
+      "gradient_l2": 0.006819561276368681,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 1
+    },
+    "2": {
+      "gradient_l2": 0.003954503494284545,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 2
+    },
+    "3": {
+      "gradient_l2": 0.0006314016084073181,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 3
+    },
+    "4": {
+      "gradient_l2": 0.00022493005673927517,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 4
+    },
+    "5": {
+      "gradient_l2": 0.0001290587226510616,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 5
+    },
+    "6": {
+      "gradient_l2": 9.734433129271799e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 6
+    },
+    "7": {
+      "gradient_l2": 7.082669158460313e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 7
+    },
+    "8": {
+      "gradient_l2": 4.7000012036867966e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 8
+    },
+    "9": {
+      "gradient_l2": 4.615036521920384e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 9
+    },
+    "10": {
+      "gradient_l2": 4.311850987644278e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 10
+    },
+    "11": {
+      "gradient_l2": 4.123860772563196e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 11
+    },
+    "12": {
+      "gradient_l2": 4.918449382387757e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 12
+    },
+    "13": {
+      "gradient_l2": 5.7149002185608436e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 13
+    },
+    "14": {
+      "gradient_l2": 6.296403951670489e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 14
+    },
+    "15": {
+      "gradient_l2": 6.597638279045299e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e000",
+      "step_id": 15
+    },
+    "16": {
+      "gradient_l2": 0.00014690916996391355,
+      "category": "more-itertools-zero-dev:first_action",
+      "episode_id": "e001",
+      "step_id": 0
+    },
+    "17": {
+      "gradient_l2": 0.006864040432895781,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 1
+    },
+    "18": {
+      "gradient_l2": 0.0014074803878188732,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 2
+    },
+    "19": {
+      "gradient_l2": 0.0009536611687312354,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 3
+    },
+    "20": {
+      "gradient_l2": 0.0011300756011418467,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 4
+    },
+    "21": {
+      "gradient_l2": 0.00010183316552296414,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 5
+    },
+    "22": {
+      "gradient_l2": 0.00020498819842724517,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 6
+    },
+    "23": {
+      "gradient_l2": 8.29177860304841e-06,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 7
+    },
+    "24": {
+      "gradient_l2": 4.2992770916596034e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 8
+    },
+    "25": {
+      "gradient_l2": 5.646175611684019e-06,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 9
+    },
+    "26": {
+      "gradient_l2": 3.038140616737792e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 10
+    },
+    "27": {
+      "gradient_l2": 6.473283689868516e-06,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 11
+    },
+    "28": {
+      "gradient_l2": 1.775913818169689e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 12
+    },
+    "29": {
+      "gradient_l2": 8.798745400939846e-06,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 13
+    },
+    "30": {
+      "gradient_l2": 1.2441046558140745e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 14
+    },
+    "31": {
+      "gradient_l2": 1.0379667155923752e-05,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e001",
+      "step_id": 15
+    },
+    "32": {
+      "gradient_l2": 0.0001469109340728936,
+      "category": "more-itertools-zero-dev:first_action",
+      "episode_id": "e002",
+      "step_id": 0
+    },
+    "33": {
+      "gradient_l2": 0.005365919440561747,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e002",
+      "step_id": 1
+    },
+    "34": {
+      "gradient_l2": 9.135340330536333e-05,
+      "category": "more-itertools-zero-dev:noninitial_environment",
+      "episode_id": "e002",
+      "step_id": 2
+    },
+    "35": {
+      "gradient_l2": 1.981146160431124e-05,
+      "category": "more-itertools-zero-dev:noninitial_environment",
+      "episode_id": "e002",
+      "step_id": 3
+    },
+    "36": {
+      "gradient_l2": 0.00014692537980427514,
+      "category": "more-itertools-zero-dev:first_action",
+      "episode_id": "e003",
+      "step_id": 0
+    },
+    "37": {
+      "gradient_l2": 0.005211685835758265,
+      "category": "more-itertools-zero-dev:initial_environment_revisit",
+      "episode_id": "e003",
+      "step_id": 1
+    },
+    "38": {
+      "gradient_l2": 9.871264576499652e-05,
+      "category": "more-itertools-zero-dev:noninitial_environment",
+      "episode_id": "e003",
+      "step_id": 2
+    },
+    "39": {
+      "gradient_l2": 2.543156733573016e-05,
+      "category": "more-itertools-zero-dev:noninitial_environment",
+      "episode_id": "e003",
+      "step_id": 3
+    }
+  },
+  "stage": "unclipped_gradient_before_optimizer_step"
+}

@@ -1,0 +1,38 @@
+{
+  "epoch": 1793259370.767863,
+  "instance_id": "gpu-instance-38e4d58d",
+  "source": "user_manual_start_explicitly_authorized",
+  "official_start_epoch": 1793259136,
+  "observed": {
+    "UHostId": "gpu-instance-38e4d58d",
+    "State": "Running",
+    "Region": "cn-sh2",
+    "Zone": "cn-sh2-03",
+    "CPU": 20,
+    "Memory": 92160,
+    "GPU": 1,
+    "GpuType": "4090_48G",
+    "GPUTypeDesc": "48G RTX40系",
+    "GraphicsMemory": {
+      "Value": 48,
+      "Rate": 3
+    },
+    "DiskSet": [
+      {
+        "DiskId": "gpu-volume-70aae523",
+        "DiskType": "CVolume",
+        "Type": "Boot",
+        "Size": 50,
+        "IsBoot": "True",
+        "Drive": ""
+      }
+    ],
+    "StartTime": 1793259136,
+    "StopTime": null,
+    "UsageSeconds": 5034,
+    "WithoutGpuSpec": null
+  },
+  "start_api_calls": 0,
+  "stop_before_collection": false,
+  "automatic_restarts_allowed": false
+}

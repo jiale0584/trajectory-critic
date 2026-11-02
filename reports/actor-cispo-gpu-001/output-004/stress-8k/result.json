@@ -1,0 +1,91 @@
+{
+  "scope": "altered-context memory/compute stress only; not on-policy reward RL",
+  "requested_sequence_length": 8192,
+  "microbatch": 1,
+  "forward_completed": true,
+  "backward_completed": true,
+  "optimizer_step": true,
+  "oom": false,
+  "nonfinite": false,
+  "source_episode": "reward-1-e000",
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+    "base_weight_sha256": "c1b9b30e907950516ba3c646bdf570d8084c25a6410a0cdca80cf04b11bc13a8",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "max_context_tokens": 8192,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "max_new_tokens": 128
+    },
+    "learning_rate": 1e-05,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "adam_eps": 1e-08,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "epsilon_low": 1.0,
+    "epsilon_high": 0.2,
+    "logit_chunk_tokens": 16,
+    "cuda_numerical_recipe": "bf16_matmul_fp32_residual_head",
+    "bf16_logprob_parity_atol": 0.1,
+    "fp32_logprob_parity_atol": 0.001,
+    "seed": 20261022,
+    "reward_pilot": {
+      "tasks": [
+        "first_index",
+        "second_largest"
+      ],
+      "samples_per_task_per_round": 4,
+      "max_rounds": 2
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "total_vram_gib": 23.54461669921875,
+  "actual_sequence_length": 8192,
+  "prompt_tokens": 8079,
+  "action_tokens": 113,
+  "decoder_gradient_checkpointing": true,
+  "logit_chunk_tokens": 16,
+  "attention_implementation": "sdpa",
+  "trainable_parameters": 18464768,
+  "parameter_dtypes": [
+    "torch.bfloat16",
+    "torch.float32"
+  ],
+  "first_decoder_calls_after_forward": 1,
+  "first_decoder_calls_after_backward": 2,
+  "decoder_recomputation_observed": true,
+  "update_seconds": 2.5772951701655984,
+  "loss": 0.06580767780542374,
+  "gradient_l2_before_clip": 0.43414217233657837,
+  "diagnostics": {
+    "valid_tokens": 113,
+    "clip_fraction": 0.0,
+    "ratio_mean": 1.0,
+    "log_ratio_max": 0.0,
+    "weight_min": 1.0,
+    "weight_max": 1.0
+  },
+  "adapter_changed": true,
+  "frozen_old_unchanged": true,
+  "passed": true,
+  "elapsed_seconds": 8.437710424885154,
+  "peak_allocated_gib": 6.625217914581299,
+  "peak_reserved_gib": 7.33984375
+}

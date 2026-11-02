@@ -1,0 +1,9 @@
+{
+  "created_epoch": 1793115221.3719501,
+  "freeze_sha256": "d33879e97d593c60a9da8adad1aa45a5a609b65bf4a8860cce7b6c98292ed530",
+  "reason": "Full-history 8K admission left zero repair actions (17 recovery actions/1538 tokens).",
+  "rule": "Keep all task text and assistant actions; cap each tool content at 128 tokenizer tokens using first 48/last 80; preserve returncode separately; reject still-overlength examples. CPU-only 512-token cap kept too little repair supervision.",
+  "sampling": "seeded shuffle within task, then task round-robin before budget selection; identical ordinary-success pool/order for A and B",
+  "evaluation_uses_same_transform": true,
+  "no_models_trained_or_evaluated_before_amendment": true
+}

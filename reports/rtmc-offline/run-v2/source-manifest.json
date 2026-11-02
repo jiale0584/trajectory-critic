@@ -1,0 +1,1262 @@
+{
+  "/Users/Apple/Projects/trajectory-critic/analysis/rtmc.py": {
+    "sha256": "2debf51ae5cc5cd8797943b0843d82db684a043f495654d8cf7c530492c8d4f8",
+    "bytes": 17108
+  },
+  "/Users/Apple/Projects/trajectory-critic/analysis/rtmc_offline.py": {
+    "sha256": "c33054b46d1017ce0a45f26ed61342f05b183d7b4f8a72050311d6b61a5f7d53",
+    "bytes": 15637
+  },
+  "/Users/Apple/Projects/trajectory-critic/analysis/trajectory_wash.py": {
+    "sha256": "b96a21f2a9d2fe00ce35597b2ad8be9da325f72ba684129d9b77a774ef88f6c1",
+    "bytes": 19711
+  },
+  "/Users/Apple/Projects/trajectory-critic/actor/schema.py": {
+    "sha256": "73b169705d52f2a8944de31bfd0fd2bfecfcfbe6cef7a3b5832cdcfe045dae56",
+    "bytes": 5632
+  },
+  "/Users/Apple/Projects/trajectory-critic/actor/gigpo_scopes.py": {
+    "sha256": "54e3069b9bf0fa5c052264d8f0c348816ce2ed9084b25ea2023662c8cf019e46",
+    "bytes": 9162
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/offline-rollout-ledger.csv": {
+    "sha256": "3f9f61275fb3b96afbb94922e6cfc2fb994817632cce2bd289103835ba46aa2d",
+    "bytes": 120803
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/protocol.json": {
+    "sha256": "77e4965762c32585e4c0457b4b5a6344c65b9db4a2deae3705e73e3b0e4f80e5",
+    "bytes": 5935
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/A-1-checkpoint-advantages.json": {
+    "sha256": "15cfc94b498d2bdaa39d42b04fec771c2acdb672fef21d018ecda9520dcb3a64",
+    "bytes": 273635
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/A-1-checkpoint-update.json": {
+    "sha256": "6636b4ff665d001159d0e05a66b0e204aa720aa82dd08e7114373aec26ba8330",
+    "bytes": 57766
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/A-1-checkpoint-steps.jsonl": {
+    "sha256": "dc566c82e5c69be98f6d9df267084f23b4179f4f1c1b6fad86845be2f8cbbcec",
+    "bytes": 37599673
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-1-django__django-16032-s0/trajectory.json": {
+    "sha256": "366fe76cfe9a693ac4d2f72622f4cca21bdefe152b7aa71704bf8423c6b296fd",
+    "bytes": 2993624
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-1-django__django-16032-s0/result.json": {
+    "sha256": "a4fa3411dbf983e64adb72d5bdc6afa98c3db312cbd5f99ae7f4ffcbe24c59e0",
+    "bytes": 8914
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-1-django__django-16032-s1/trajectory.json": {
+    "sha256": "368e1f41646f728a3121e96dc14872a41fd3cc6b3dfeb5a6a142cd0ce1ddce4f",
+    "bytes": 3636894
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-1-django__django-16032-s1/result.json": {
+    "sha256": "3a28f72e799766f698b71505291b43d0dc87ef3c1369530a8db48c34ef0be971",
+    "bytes": 9481
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-1-django__django-16032-s2/trajectory.json": {
+    "sha256": "db3da9e80dc7c1855189be4691a9897527aa071e2f2b42ec711ae30b88d0850f",
+    "bytes": 2619105
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-1-django__django-16032-s2/result.json": {
+    "sha256": "01c147148dff2589dceb5e16682516d56a67087cda1f9a8269b5acdeea644801",
+    "bytes": 8899
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/A-2-checkpoint-advantages.json": {
+    "sha256": "9ed13860d1e4ce43099fad5002c7144f624acbe3a16a039328a963d75038f81e",
+    "bytes": 1746377
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/A-2-checkpoint-update.json": {
+    "sha256": "f7e72c45335288c5930dcf4e983be28b9490c4ddd02bd8300698bd217c6fae92",
+    "bytes": 409159
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/A-2-checkpoint-steps.jsonl": {
+    "sha256": "9de9f820bfc4d58820dcc7769fe0d83d41a2d93702f9334f829a04b64ef0d1f3",
+    "bytes": 228512460
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-psf__requests-1142-s0/trajectory.json": {
+    "sha256": "1ed85336d22b1d1ed506be6e0b95f67eddbb4b1256bd995554da714ef67aa701",
+    "bytes": 2300726
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-psf__requests-1142-s0/result.json": {
+    "sha256": "982e83e6a347ea64a580431442458b32592b0e632fd5204f075371b4956f332b",
+    "bytes": 7472
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-psf__requests-1142-s1/trajectory.json": {
+    "sha256": "fdc14412fba04361448dfaa50cd5aecd8dd5337e5faf6e87d8613e1c6d499213",
+    "bytes": 1066582
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-psf__requests-1142-s1/result.json": {
+    "sha256": "e1c90f4f421b2f4ed15cc54a51242832e6db37649a6acf9103c1e906e43b82e1",
+    "bytes": 2803
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-psf__requests-1142-s2/trajectory.json": {
+    "sha256": "46f237ceb12a7c1adc9cb8d104a6c23a6e1c5af5e96361ac91670b57d6aa0e62",
+    "bytes": 1433172
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-psf__requests-1142-s2/result.json": {
+    "sha256": "0a19b64d0fdca09b540e1463da375f1e2f829ecb65e5565b63c2ae1ef2c8d4f1",
+    "bytes": 2801
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-psf__requests-1142-s3/trajectory.json": {
+    "sha256": "53b1237629adffc98fd33b0a7fe159649881179ad00903378ac5f6524a8557ec",
+    "bytes": 1983735
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-psf__requests-1142-s3/result.json": {
+    "sha256": "91d73789043d47b0354ff2e7ff85000ca71b818636c93216badfa4336e8512e4",
+    "bytes": 3826
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-14011-s0/trajectory.json": {
+    "sha256": "de502fb46c5be17b80779aefc44ea71ff714fda3ecb039bff01f57cdec3090ee",
+    "bytes": 2311672
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-14011-s0/result.json": {
+    "sha256": "93bc011dafa8a96f76ca8ba3a9836c4c0d346127f5afa60ee76a45cf9b3a3baa",
+    "bytes": 4948
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-14011-s1/trajectory.json": {
+    "sha256": "9b8ffaf43c2e535bda94ecd9c0fe6f24bd76dafdbaf815291152403cfe57b931",
+    "bytes": 1140990
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-14011-s1/result.json": {
+    "sha256": "74eb833ef9e45158ca6933d86a66f3a3fed2b7403b663ee9306745ccc3b8e59d",
+    "bytes": 3371
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-14011-s2/trajectory.json": {
+    "sha256": "457a83c9b69e83397127741c39e3fc446072862ef68aef13e93be6881057f28f",
+    "bytes": 3158099
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-14011-s2/result.json": {
+    "sha256": "04feb2f6e3796b166d04577fb184b207b975024e497e807f27a1cf80af39eb86",
+    "bytes": 3612
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-14011-s3/trajectory.json": {
+    "sha256": "18c2f637f198bd64518b3e222549c7f53f33edcfb9c70668109fad938470fc4c",
+    "bytes": 1113674
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-14011-s3/result.json": {
+    "sha256": "a1990429da1182cc54bfc9b3eea972479c307bd4af1c3ead8a436c0883d35b57",
+    "bytes": 5913
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-matplotlib__matplotlib-25332-s0/trajectory.json": {
+    "sha256": "888b8cda4de2ad7882381bcba73aa3c6671e1cd9b2b0b0e6f149f6bd01cfbc59",
+    "bytes": 1368382
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-matplotlib__matplotlib-25332-s0/result.json": {
+    "sha256": "9f0b923dfc60c5db46e0d245d233d6676c528e9ded05ee0b222234d8222b8054",
+    "bytes": 15554
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-matplotlib__matplotlib-25332-s1/trajectory.json": {
+    "sha256": "f64da7064d871d371154690dcbabbb751afbbd155f9dd91b37ea3e5d0da3531c",
+    "bytes": 2899539
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-matplotlib__matplotlib-25332-s1/result.json": {
+    "sha256": "d41455b04bc981c677606651c22a964892699d8ad99311c7033dfc3809c5eb0c",
+    "bytes": 14506
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-matplotlib__matplotlib-25332-s2/trajectory.json": {
+    "sha256": "1aa796cf02e1599df8057a21a7416bf70dfdcbc6ba1df1eeb1c5695c39dbc09b",
+    "bytes": 3359570
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-matplotlib__matplotlib-25332-s2/result.json": {
+    "sha256": "fc16107c6c0d174daab4342122cea0e75a58dff221dd846f938c67ffc744afc3",
+    "bytes": 14506
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-11815-s0/trajectory.json": {
+    "sha256": "777494e12b61c50cb900a93af2821c0df1f3e50a8e776826d981ea2171bedcd4",
+    "bytes": 1592675
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-11815-s0/result.json": {
+    "sha256": "3d179c131dc93853b853facff5ca3891d66ca8e0ee83cba8ce8c9a3e6d9edf99",
+    "bytes": 6059
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-11815-s1/trajectory.json": {
+    "sha256": "afbf8292c873acdbfb06fe2c4a534361d13890fd083a73d1c3b5a87bd92a7f2a",
+    "bytes": 3800066
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-11815-s1/result.json": {
+    "sha256": "321691d1b780eb40615f65f4b5f205196de10018fa91a5c61f67a755a2bb9636",
+    "bytes": 5389
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-11815-s2/trajectory.json": {
+    "sha256": "84b97fa83db81022d7a1117039afca27658eadc6ce0da27c74e68512e2d6beba",
+    "bytes": 2311814
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-11815-s2/result.json": {
+    "sha256": "2d72a9a7ce0955eb2b6057c7013f3734fc177dbdde8ec3e9c217393bab8e441d",
+    "bytes": 6064
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-11815-s3/trajectory.json": {
+    "sha256": "c1f8c44272c65dfabb3fad91ed97cdc47e3a52b41c4d00b8c7574b7eec87f18e",
+    "bytes": 2412469
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-django__django-11815-s3/result.json": {
+    "sha256": "e229f3c0b10d64480f6f08d8111ac26f116dce203a91e2ca8b29c35ce4d8bc11",
+    "bytes": 5389
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-scikit-learn__scikit-learn-12585-s0/trajectory.json": {
+    "sha256": "2b36e0b3f9010c7c0839c93c3deada4ec5651ea8c0fe09868b46f2358fe98849",
+    "bytes": 2216492
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-scikit-learn__scikit-learn-12585-s0/result.json": {
+    "sha256": "2d21a557e3b0927ab06d541f552bf8bf82401b34f234a94a8a30db0e8b020fe0",
+    "bytes": 4081
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-scikit-learn__scikit-learn-12585-s1/trajectory.json": {
+    "sha256": "0bb77da3afaae8c8f31b40fa86c5337dc461c751c985fd9fbab3a1a0c6f2f41b",
+    "bytes": 923692
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-scikit-learn__scikit-learn-12585-s1/result.json": {
+    "sha256": "3db397e2a770dfd5b6c566dd073ea90d3bf5e46b72efefe3b4c99a56e400c677",
+    "bytes": 4081
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-scikit-learn__scikit-learn-12585-s2/trajectory.json": {
+    "sha256": "4eff3f1cbb656905d704c1d0500fe527a4d4e91877a7115cbf4658b9848aedfc",
+    "bytes": 805867
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-scikit-learn__scikit-learn-12585-s2/result.json": {
+    "sha256": "5ea82cc1204bc0b675361676d580e6eef879d388ab8f2c7a4d84dbc9b9301fa1",
+    "bytes": 4082
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-scikit-learn__scikit-learn-12585-s3/trajectory.json": {
+    "sha256": "dfe01a4ab6a3ed366487a10b3ecc85f2e837298c5c22cfe4db9a51ec63cbc91d",
+    "bytes": 1094197
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-scikit-learn__scikit-learn-12585-s3/result.json": {
+    "sha256": "b2f02cc89222e8bd1bf626bdc569a667906ee91ab1dd6f22071a1b3b2fc5c2ad",
+    "bytes": 4080
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-pytest-dev__pytest-7324-s0/trajectory.json": {
+    "sha256": "18b9651a568304174fd9b79095b9aab9f5e98ff9deb1a56294a52168c4c681d4",
+    "bytes": 3766581
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-pytest-dev__pytest-7324-s0/result.json": {
+    "sha256": "e81086eace7dba3424d8295a3f226fc2e6005ad3ca561b9f30e6f0b2bd3446f5",
+    "bytes": 6196
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-pytest-dev__pytest-7324-s1/trajectory.json": {
+    "sha256": "51e34f05e7bf7bd2cd24033e36e886d9cbff8ab85dbea6e80010bf0e3b3444ba",
+    "bytes": 3518974
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-pytest-dev__pytest-7324-s1/result.json": {
+    "sha256": "d03f0bc99e446353c3bc474ea381f82b058a434b5f6c8738f6fc3276cd83c7a4",
+    "bytes": 6196
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-pytest-dev__pytest-7324-s2/trajectory.json": {
+    "sha256": "fb2cced80dac4678a90bedc22b6ddacbe29453df7c0f2f2c2d7fb77b2e15bacd",
+    "bytes": 1159666
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-pytest-dev__pytest-7324-s2/result.json": {
+    "sha256": "3970263628bce610cc94ac8d5d1a329f0ad4bdc4759ce600665adaf3a8039f12",
+    "bytes": 8179
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-sympy__sympy-19346-s0/trajectory.json": {
+    "sha256": "2f4f758f431096871ba114e08790b690d0509ba3233a758307dfdb5b913950ce",
+    "bytes": 1025667
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-sympy__sympy-19346-s0/result.json": {
+    "sha256": "9171f76cb8d43c2312f0e7ba3a9b6a6dc1922646debcafacd0c648e0d86365d0",
+    "bytes": 3024
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-sympy__sympy-19346-s1/trajectory.json": {
+    "sha256": "f5c8b14ab9aaee4638f0ea00087770221747e1df58aa0611b1943005c3669055",
+    "bytes": 2051497
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-sympy__sympy-19346-s1/result.json": {
+    "sha256": "f4897d89d418c8f8a64caf30f066ae77fd5bbe5c029d8a826d8fabb2629966be",
+    "bytes": 3902
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-sympy__sympy-19346-s2/trajectory.json": {
+    "sha256": "c3da45debe07c2c996b5bb2df926bac8ff9e84b22af3abf768a5d22d63c7cce8",
+    "bytes": 2177365
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-sympy__sympy-19346-s2/result.json": {
+    "sha256": "1c0664930717eb519eca6994c6c2fd8920e00e8f6d5745989aa4ef6e0c139699",
+    "bytes": 3794
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-sympy__sympy-19346-s3/trajectory.json": {
+    "sha256": "9973454cebef6825aa5dd260845332df1688e1f3d5aadc58d0fb09bd224fd888",
+    "bytes": 741172
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-2-sympy__sympy-19346-s3/result.json": {
+    "sha256": "0761935ede9a3f8fdf6be2853aed515076e81b1c3dfca1b639ec9e55a84491ba",
+    "bytes": 3823
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/A-3-checkpoint-advantages.json": {
+    "sha256": "0bfe05850528977ed69e8b42d2e617ad856927372ba3768e5c16285a75772b2a",
+    "bytes": 1280787
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/A-3-checkpoint-update.json": {
+    "sha256": "a7cf72b5e0c6cd78732dc95c30c87484da27ff3442a388a8aca76cbf20dad53c",
+    "bytes": 487098
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/A-3-checkpoint-steps.jsonl": {
+    "sha256": "0db96d463329ef391f21e28a637e6056cd008a49d02c3701ecd6aa8117c2be12",
+    "bytes": 217140185
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-sympy__sympy-21596-s0/trajectory.json": {
+    "sha256": "6c12250ed9eadbdce5c00ad4a379a2d7f29c89c9691034c77ac4cb50926d14b2",
+    "bytes": 4813779
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-sympy__sympy-21596-s0/result.json": {
+    "sha256": "abf2a970166c3f82761a45c683999be8b6fa0812c7be8684dbff529e55fe573e",
+    "bytes": 3470
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-sympy__sympy-21596-s1/trajectory.json": {
+    "sha256": "fbf9cc887b3cd323f5bc7ca28abefb0e25e2629b5ed7bf3190a5f95540629171",
+    "bytes": 3245807
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-sympy__sympy-21596-s1/result.json": {
+    "sha256": "d042814ae5e8c79f6c4c30c553ce0a00f881b9334933e1de4e03cfa488356ac7",
+    "bytes": 3470
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-sympy__sympy-21596-s2/trajectory.json": {
+    "sha256": "23b67246aa57e48ea7f5c5b18db38e8a9f00b480f07954745f1399599b569b48",
+    "bytes": 2629185
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-sympy__sympy-21596-s2/result.json": {
+    "sha256": "a5a167e7bb637d85915723cebcf6759ad384b144873bd37e0e05c3a2960bd08a",
+    "bytes": 4596
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-sympy__sympy-21596-s3/trajectory.json": {
+    "sha256": "e79a11122d276ce609440d7b2113e06efe04d5a14c6b02810f36b75c9228f132",
+    "bytes": 2489664
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-sympy__sympy-21596-s3/result.json": {
+    "sha256": "1245ee7edf39b1b7757346eae775811f6b434c2f17098606facc2092404fde36",
+    "bytes": 3470
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-django__django-14539-s0/trajectory.json": {
+    "sha256": "26b7391add36fd97b513fc7d8794862f4b21f011f56e6dd74fca2b10b861d844",
+    "bytes": 6327295
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-django__django-14539-s0/result.json": {
+    "sha256": "d2af326c3256609d1bdcdba356ba6559e08fd90747ba8abafa8a64c01db37cbd",
+    "bytes": 2908
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-django__django-14539-s1/trajectory.json": {
+    "sha256": "c12392ae00481bb5024b6a220366367919a18e3efb6f908406cf8f9d86a2193c",
+    "bytes": 2298247
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-django__django-14539-s1/result.json": {
+    "sha256": "5fd7c241236b9d80085fe95cd17bd0e79a9beb1b97f9385abbf278041a3200f6",
+    "bytes": 3603
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-django__django-14539-s2/trajectory.json": {
+    "sha256": "cc066d7cf8a5c6e0493ed07e673ab6c35aa03ece1bcf8353068286f6c086b16c",
+    "bytes": 5751533
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-django__django-14539-s2/result.json": {
+    "sha256": "972dd2821fd3e5ed9f6c28a3870295e0c0768b21fd213bbbf04c475508501305",
+    "bytes": 2908
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-django__django-14539-s3/trajectory.json": {
+    "sha256": "92932a55a2a06b3aad8c256b9fa92eb83dd42aeb513f9e0382d475ce9e3eb8bd",
+    "bytes": 5394653
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-django__django-14539-s3/result.json": {
+    "sha256": "bf04fa8484b3994c815596bd1040ac97b9b28a04a92cb5a174ba9636e0d04c08",
+    "bytes": 3523
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-scikit-learn__scikit-learn-14894-s0/trajectory.json": {
+    "sha256": "e9f306e669e5c98a89c648734e9aeca9a710cd5f4451d31e0c76483ae332d182",
+    "bytes": 3431583
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-scikit-learn__scikit-learn-14894-s0/result.json": {
+    "sha256": "7aff26f613dbbfa1ad0453d5330fca8b32f5847cf7f2ceab0d18b1ba8e344f06",
+    "bytes": 9074
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-scikit-learn__scikit-learn-14894-s1/trajectory.json": {
+    "sha256": "0d1c9d332a5d33b0d6a8e2adfc59f3d4d212322a41193e9e4690af1cada4f7c8",
+    "bytes": 1563652
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-scikit-learn__scikit-learn-14894-s1/result.json": {
+    "sha256": "662e052d605f14b34d87bf298069c991b63a714b96de63c2f4e40b6578b325b9",
+    "bytes": 9979
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-scikit-learn__scikit-learn-14894-s2/trajectory.json": {
+    "sha256": "54b683b3b7ee88b36a7cb31d1969b5f0d828b23ac82ee67ff41b8979be7cf480",
+    "bytes": 2394453
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-scikit-learn__scikit-learn-14894-s2/result.json": {
+    "sha256": "3d839f55f78425a79c95e0c3c625b26b09d1a60334459fb14863a3c17a4af6c6",
+    "bytes": 9888
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-scikit-learn__scikit-learn-14894-s3/trajectory.json": {
+    "sha256": "bcca8ad3bc1698964bd8f376dac312a441a6de47ce88ff6e43c5f726b13be3c2",
+    "bytes": 2530209
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-scikit-learn__scikit-learn-14894-s3/result.json": {
+    "sha256": "1f6de95d5832010a220b966aa57edddceeb571c074c6aad772cd3f83f7c3b4a8",
+    "bytes": 9074
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-pytest-dev__pytest-10051-s0/trajectory.json": {
+    "sha256": "b4ea772de9cdd0b3692cae2f0c9795ab624deb48c6539ce8355011f6cb1485c5",
+    "bytes": 1472520
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-pytest-dev__pytest-10051-s0/result.json": {
+    "sha256": "da6918b4a7633036b15b36e6fd6942880b847f4f562670e8d1bc1d73460eba4c",
+    "bytes": 3489
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-pytest-dev__pytest-10051-s1/trajectory.json": {
+    "sha256": "11d30994e791329d88cdaf3324eeb310762f4e16e15aa34dcfae2b6711ee2e95",
+    "bytes": 1060427
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-3-pytest-dev__pytest-10051-s1/result.json": {
+    "sha256": "99104b897af8666c6f942c22ddc5035d8efb6672246de07f708642bbfbd877cc",
+    "bytes": 2928
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/A-4-checkpoint-advantages.json": {
+    "sha256": "e3b71584ad1c718521bac3323ac3fecf01a1681b2fe5eed122dd722362df0d18",
+    "bytes": 1944910
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/A-4-checkpoint-update.json": {
+    "sha256": "a9df9ee51310cd129f24c3b0800d76f172a26e51dfa802b8a8ca84f62b1b6388",
+    "bytes": 481804
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/A-4-checkpoint-steps.jsonl": {
+    "sha256": "9bb03c09f20d08d2d0fce50a88716d9b4d3a9c4abe54256a66f45cdb817a9515",
+    "bytes": 268000142
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-psf__requests-1724-s0/trajectory.json": {
+    "sha256": "f8f8186a3a09355ae89c268a153727c7d1d26d9d837472eb0da4f56424840623",
+    "bytes": 775961
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-psf__requests-1724-s0/result.json": {
+    "sha256": "c003dd5dcc3cea206bc006eec707039da302c62ea25e2a72c7a4d25d06d33359",
+    "bytes": 8847
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-psf__requests-1724-s1/trajectory.json": {
+    "sha256": "51346b7c33632ba276b239ea0c54c8657c8d187d702421a4c5bd2e26ed1d7a96",
+    "bytes": 830588
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-psf__requests-1724-s1/result.json": {
+    "sha256": "a554c71c342d192aa3c3ef5da328594df542dac17a97a3f5dbdae627c8d10456",
+    "bytes": 9154
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-24026-s0/trajectory.json": {
+    "sha256": "f0912e0a62a605635d18f341560ebac80a73e66697f660aeb44d1cc3525991ee",
+    "bytes": 2047164
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-24026-s0/result.json": {
+    "sha256": "152c28f6c1edde07faa55dd2901c0bace8109045cba5f0157adbd74f2de52ddc",
+    "bytes": 64065
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-24026-s1/trajectory.json": {
+    "sha256": "23b0a664e9bc97ac7fa080a86240b710ed4ccdc1190a800d914a70b0fcec5150",
+    "bytes": 1516100
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-24026-s1/result.json": {
+    "sha256": "62c3c74a2ea28d6da54c55bb4a9fc93e4c98c44e20e50649e6f1f68091c01594",
+    "bytes": 64062
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-24026-s2/trajectory.json": {
+    "sha256": "56710dadb8575a764288a661a41e120a0f3a80e1c7cfd04b93e82d6bd6a8efa1",
+    "bytes": 1886211
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-24026-s2/result.json": {
+    "sha256": "d06593ba93554f331caa07d2a7ac8ca2714c3756011ab07d786877b31c77004e",
+    "bytes": 63981
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-24026-s3/trajectory.json": {
+    "sha256": "7292b5764717981c97b03879d3ba5b0e0d926e61644eab25d19f1a9aec563cac",
+    "bytes": 698167
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-24026-s3/result.json": {
+    "sha256": "0a92044e46a4f802dec665843dcbcbe442db904e7e4928e370974aee54215c54",
+    "bytes": 63981
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-12481-s1/trajectory.json": {
+    "sha256": "8d1b2d279155e26473e93687b941d413f87b90e81ea320ba4c8c851473304c1f",
+    "bytes": 3231024
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-12481-s1/result.json": {
+    "sha256": "90998a53036586b07b960bf9c166b8a13b5566c0c42ee0c1f6ac7c368798d18c",
+    "bytes": 2558
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-12481-s2/trajectory.json": {
+    "sha256": "1524cf96eb5de58433b3b9224e9cfa881e7b8251f1ddf51dee807139a31eafcc",
+    "bytes": 2049251
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-12481-s2/result.json": {
+    "sha256": "ca02db7967e86fd0d8afe3d1f50e18d8b6cfd3cfb6524edad53417de1bef37da",
+    "bytes": 2606
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-12481-s3/trajectory.json": {
+    "sha256": "ba040b410092ae70982f786020014103efd3295d599b10d58248b1eccc600228",
+    "bytes": 2648741
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-12481-s3/result.json": {
+    "sha256": "31d8e7395c8c3db7818c0bb78306b6634e01993c9361dfa6ddc3501cc8f2baf3",
+    "bytes": 2545
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-django__django-15161-s0/trajectory.json": {
+    "sha256": "b885524db964bd6893cc9325d11e64a248a771656d3fdb62151f10178e0c3ba1",
+    "bytes": 1605707
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-django__django-15161-s0/result.json": {
+    "sha256": "acd025503d72f018c785c8198b2b4356657a48dec75e4837ff392f36ab69603e",
+    "bytes": 18678
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-django__django-15161-s1/trajectory.json": {
+    "sha256": "16bc6ca7c7f7737af18be1fab5bb663f0405de9b7b52be36814b112691e5ba72",
+    "bytes": 1248310
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-django__django-15161-s1/result.json": {
+    "sha256": "9caf1383ce5dd802bc223563fc3bd2c5330e6b00f8df31f5455ddf3145e66fb0",
+    "bytes": 19917
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-django__django-15161-s2/trajectory.json": {
+    "sha256": "e8901cb154306857d18d3a5acd2fd06dcbaecced85b4f2928655af18df8aea54",
+    "bytes": 1672189
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-django__django-15161-s2/result.json": {
+    "sha256": "c79ccf9bfa02e578950839bc81b58c01345581ff8279fe62dbf29cdb94d80f22",
+    "bytes": 20066
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-django__django-15161-s3/trajectory.json": {
+    "sha256": "2a3e52e5b7355a63f51651e1c691086ecd570305e61a6eb1aceff0fb1ea2e3c0",
+    "bytes": 1593491
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-django__django-15161-s3/result.json": {
+    "sha256": "ee2e9281d13e5884c4639afb440b81bcc17399e53f1e5a58065bd08db8c3ad92",
+    "bytes": 18679
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-21847-s0/trajectory.json": {
+    "sha256": "2762d3735cce82bd296b2186d746837730aed16821353312fa9ca008459460ad",
+    "bytes": 1745289
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-21847-s0/result.json": {
+    "sha256": "47c89ff09eda746763b76d0a40465f920c289552216691ac08adb636b59629c2",
+    "bytes": 2704
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-21847-s1/trajectory.json": {
+    "sha256": "5bf4cb9dd534f20a461204c430870d347df1e0a2eeda8d02c23eb4ec24fd1e61",
+    "bytes": 3427996
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-21847-s1/result.json": {
+    "sha256": "2134980fd311ee4cc6e40f6f694c408cb6e8d409a2dbc8113f5d56432ce8022e",
+    "bytes": 2052
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-21847-s2/trajectory.json": {
+    "sha256": "bbc38f2af65aa3d28dc93653f83544805f26e15788a74d239082dc11c360201a",
+    "bytes": 1592190
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-21847-s2/result.json": {
+    "sha256": "34d9368e02c31e14830372bd7215ddd717c2523a87e4ec623b91f06a2261682e",
+    "bytes": 2132
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-21847-s3/trajectory.json": {
+    "sha256": "944b53f3fe49952ba2909bcc2e60e6306b147bf391f7f81d7d01669ba5c550c9",
+    "bytes": 3253430
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-sympy__sympy-21847-s3/result.json": {
+    "sha256": "0181e53b23b919fe09ecb0cf099fa43ea5e488e707c4e4fa5aba9f553ee17328",
+    "bytes": 2053
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25311-s0/trajectory.json": {
+    "sha256": "20bea45ee7defd9704ced84bf7910f7bf7f0a57abbb6705335972e1263b44764",
+    "bytes": 2010042
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25311-s0/result.json": {
+    "sha256": "d9e8f903364754c8d9aadc08dbfa565b6318ad816f534dc8937fec1237c91123",
+    "bytes": 15723
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25311-s1/trajectory.json": {
+    "sha256": "a81e84000b1609d22567f140694ad2dbfe744dae64025ad66111bbb6e7510215",
+    "bytes": 3386616
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25311-s1/result.json": {
+    "sha256": "6a91445b074561b8fce215943b631c24a7f65e340b30bc7c8a7f6af7fa520335",
+    "bytes": 14506
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25311-s2/trajectory.json": {
+    "sha256": "552c0306d799309f09a3e3220c88fa009a56c32ecd83a003754f4e834014e1a6",
+    "bytes": 2089461
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25311-s2/result.json": {
+    "sha256": "2e576f77fb57e0e165a57a3948f7f62aa63f8d922dc5369879c36b225441de49",
+    "bytes": 14554
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25311-s3/trajectory.json": {
+    "sha256": "cf2539cc41480d2df791992536654abe4e757d7f70f7bb8aa3658182a7bf88e8",
+    "bytes": 3691951
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25311-s3/result.json": {
+    "sha256": "6743f5410b838f8f1651076282aaed4eae5979b4f84c1540b0559d63bfd9b52f",
+    "bytes": 14505
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-14623-s0/trajectory.json": {
+    "sha256": "6fedefd7795106b984be216b04eccb42b9f8a5623fd07901d5a5131bd7af0275",
+    "bytes": 3099413
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-14623-s0/result.json": {
+    "sha256": "8a9cc043efaea9f535b182f27387f3c202c66afecb3eddb0161aa9a9a90ef956",
+    "bytes": 34772
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-14623-s1/trajectory.json": {
+    "sha256": "31b550a3c1f580aaf2af3525455e5be2cd7fb7064b0b48e0f429a69995a59c98",
+    "bytes": 5123316
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-14623-s1/result.json": {
+    "sha256": "3debc6c4cbe7851261a37c61e24639e1e997951baa0d6ecb77d4420bc1083557",
+    "bytes": 34774
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-14623-s2/trajectory.json": {
+    "sha256": "a9404ee22f3dc78518644fd4f3f53e0f7ca2759756088bd4ece6f6582be33bbe",
+    "bytes": 4015463
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-14623-s2/result.json": {
+    "sha256": "4025d2b73c8216a364b6fd19aaa75adbc7b2dfa29810e64b56737e944e96b6a2",
+    "bytes": 34772
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-14623-s3/trajectory.json": {
+    "sha256": "f792b4c1ed50c7f2f46786adb7650a2864814decd73be8c983abab51650a4a26",
+    "bytes": 4948475
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-14623-s3/result.json": {
+    "sha256": "211b54c2df688073761c89196181eec629952b93ac5895e67412147f9b14b31a",
+    "bytes": 35376
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25122-s0/trajectory.json": {
+    "sha256": "b43b33a8c1c4be0bb3f594c3236bf3f01d31dfffc0ec9b6593907f1942f2caef",
+    "bytes": 664549
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25122-s0/result.json": {
+    "sha256": "891245193877759d74df67a8f2356dfb8dad2a320480bbda1def2aea999aedc3",
+    "bytes": 304877
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25122-s1/trajectory.json": {
+    "sha256": "398440a970991b44ed4e243c0abf07a30b591ce4c1a81fffe62a6ccf17a81021",
+    "bytes": 499157
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25122-s1/result.json": {
+    "sha256": "c9c102d1d0aec9f898829c210639759d27d35532f8104c11630fd81700744ac0",
+    "bytes": 304876
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25122-s2/trajectory.json": {
+    "sha256": "7ea5cba1096abcfe5303de51410083967071417b2b648d43ee7d816b86f6a48a",
+    "bytes": 814689
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25122-s2/result.json": {
+    "sha256": "c4fed4510bfd9135dbcdcc71bd348a713047f02a4a113764c63758a76cac0eca",
+    "bytes": 304877
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25122-s3/trajectory.json": {
+    "sha256": "6dcd91e8e64d89bcb2ed5711b29c8a86fe308dc56ccc964318029ba4d5f0a27f",
+    "bytes": 693207
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/A-4-matplotlib__matplotlib-25122-s3/result.json": {
+    "sha256": "c3af5fdbbca4d13e990c92c50bf5c6cb31c5e2430bfd56fc4719456faef1f4ed",
+    "bytes": 304877
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/B-1-checkpoint-advantages.json": {
+    "sha256": "e85022df59a3c0504c89f8a67dde6a0674249808071bc1dfee375149069fa7b6",
+    "bytes": 981787
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/B-1-checkpoint-update.json": {
+    "sha256": "3de05dba12bc600c2d1a79161d34a0ac29ab2165840fc3105acf3fc91584406d",
+    "bytes": 199448
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/B-1-checkpoint-steps.jsonl": {
+    "sha256": "2646e91bb65a22f996f307e22f99ee4b7c1004dcc5939da208efb6d4e7e4c309",
+    "bytes": 112231368
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-django__django-16032-s0/trajectory.json": {
+    "sha256": "c471a3182651e33ac258098369241433cf7b6b921999a865671b3452ad497cb0",
+    "bytes": 3527558
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-django__django-16032-s0/result.json": {
+    "sha256": "3fd3de3a85f9e6fd78b35a0a99822f5d58818cb1d91449be3b857b3425f2ec0e",
+    "bytes": 8904
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-django__django-16032-s1/trajectory.json": {
+    "sha256": "7ef07cca2347534a46fe8b1f75600f2a729ef51089a615bad14fadf1f9c9eb31",
+    "bytes": 1647802
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-django__django-16032-s1/result.json": {
+    "sha256": "7826a1c121bc8a6b9c6111b785229676db15bcd804209afaa0d0fc951a6cda21",
+    "bytes": 9620
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-23950-s0/trajectory.json": {
+    "sha256": "76a9022799425081102ab618f63fc2d8d8dd0e24a6916d0ae8fa3e17a7fd9ee7",
+    "bytes": 1255536
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-23950-s0/result.json": {
+    "sha256": "829a46d8cf83a12760925756c34029084e027e772f57c4484fefc297b966a8e5",
+    "bytes": 2609
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-23950-s1/trajectory.json": {
+    "sha256": "7d5aa632b0048f370479d367c521fcee70510df451aba10ca5f97ef920673638",
+    "bytes": 1795788
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-23950-s1/result.json": {
+    "sha256": "9f16930887edba584eca4a37d9fd915287721e56a72c984e9a05ed1dafafcbf5",
+    "bytes": 2778
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-23950-s2/trajectory.json": {
+    "sha256": "4049a97baa12156bfc914e72374b4ad3076efe37d55a6542da98aafabacbe51a",
+    "bytes": 1540112
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-23950-s2/result.json": {
+    "sha256": "8e0819241b65941ad50435ce4cfba930a90b04796e87ee01b37c1589435bcac2",
+    "bytes": 2206
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-23950-s3/trajectory.json": {
+    "sha256": "f155b792a20f54fc8230b6f45892e725ebe924e6867be05f81694f3cc751c4ae",
+    "bytes": 1266714
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-23950-s3/result.json": {
+    "sha256": "7ebc2a6965ebb6df4ac15dfc275526df8c749ed1bb683d49e8068e7149f3cea6",
+    "bytes": 2206
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-pytest-dev__pytest-6202-s0/trajectory.json": {
+    "sha256": "951c411ee51591e71a0dfb751197abc80334260f05002674c676d4cba512c005",
+    "bytes": 732072
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-pytest-dev__pytest-6202-s0/result.json": {
+    "sha256": "af5d29df1025f3d347a33554278fc2c69f6ee7f5072b72430f16eca1df01da89",
+    "bytes": 8282
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-pytest-dev__pytest-6202-s1/trajectory.json": {
+    "sha256": "7e4f23cbf36301552cebd8ed25093f2db9b12a896cb0d9bb51ea60f1bef336f0",
+    "bytes": 397134
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-pytest-dev__pytest-6202-s1/result.json": {
+    "sha256": "d93517cc1449ef3f2cd0a2a89da9db37dd9fc416f8c2d829858db8dc4af3bcac",
+    "bytes": 8616
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-pytest-dev__pytest-6202-s2/trajectory.json": {
+    "sha256": "089441a4a44b616ed5f9a2711e821db5c66d710dd6530f81b41feef9d75eaf8e",
+    "bytes": 503885
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-pytest-dev__pytest-6202-s2/result.json": {
+    "sha256": "e56585d031a5b6d124da121ca00d92f4bae538e2cf4f84d9e7ba619898dc508e",
+    "bytes": 8617
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-pytest-dev__pytest-6202-s3/trajectory.json": {
+    "sha256": "643039bac7eff34bfd14161d1c76d793c6aca6e4c746561db53ca95e143e2aa6",
+    "bytes": 618199
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-pytest-dev__pytest-6202-s3/result.json": {
+    "sha256": "b6c67d80ed72ffda4a63c75a2a1d303ff1cd8f6dcd7134aaa4b3eb9bfac955b2",
+    "bytes": 8616
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-psf__requests-6028-s0/trajectory.json": {
+    "sha256": "97fe42eaa0a5989bba92db5fccc852400ef4578e02690cbfceb8d38298fd1bac",
+    "bytes": 3057754
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-psf__requests-6028-s0/result.json": {
+    "sha256": "45443f35e4fa816fe3b696b64e7cc9baa6d4d1a81c4e2ca3aab35eee25e2c872",
+    "bytes": 19607
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-psf__requests-6028-s1/trajectory.json": {
+    "sha256": "fbf37bfeda0b4fdb7e6e3a484d719d2b1227c7a42cc0f6aea55d000a4953b145",
+    "bytes": 1834805
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-psf__requests-6028-s1/result.json": {
+    "sha256": "2a0dfc55af5b61eb6f143558f870c340b264685edc38757b07de079a3a96d8c5",
+    "bytes": 19603
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-psf__requests-6028-s2/trajectory.json": {
+    "sha256": "4219e59124c0bcf8d0db4eccb57332800e4356f51c816cdbc647091d765216f9",
+    "bytes": 2076931
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-psf__requests-6028-s2/result.json": {
+    "sha256": "a3155a492e7f97b9b5405d797bb2716506df79e5b7ee4178a3eaddcb2b9b7dc1",
+    "bytes": 19603
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-psf__requests-6028-s3/trajectory.json": {
+    "sha256": "4b9944efc0053b824b692049d4912624fc25b5a0d50eb336d6c3c543979b34c6",
+    "bytes": 1533327
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-psf__requests-6028-s3/result.json": {
+    "sha256": "7f1ff7256f362f903e39eee8dd20baeb5e21a2f101521eb7b1836d228e77ac88",
+    "bytes": 20133
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-13877-s0/trajectory.json": {
+    "sha256": "f9d350e8beef4dbbd27c524f52202c2f6371b187be9fa033ffbd5a48d6c5158d",
+    "bytes": 2068569
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-13877-s0/result.json": {
+    "sha256": "3129dc8ece93a300b0b412f9599d4f6d051689cfd10f3a9281cf9048d374bc96",
+    "bytes": 5495
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-13877-s1/trajectory.json": {
+    "sha256": "96ca7e33aac9f3c03c5df40c6e1fa5f2d93dfefe2d00a5a2690bbb17451b3f66",
+    "bytes": 1406263
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-13877-s1/result.json": {
+    "sha256": "77511929d64dd3a31526e58f1818209442fbb57404e8620a9854ec2137853928",
+    "bytes": 6176
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-13877-s2/trajectory.json": {
+    "sha256": "abfc938690c730d3f1a78ee0ab08372817f4b5e921d4286c902bd1dc9435dcf0",
+    "bytes": 995384
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-13877-s2/result.json": {
+    "sha256": "02d043e45f0102efa97512e1a84ad354389f28c92d9e8c256ca9558a95fd5176",
+    "bytes": 6103
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-13877-s3/trajectory.json": {
+    "sha256": "d41e7ceefea9ea0253e3a0de708b34fa3f8adfc8e3563e2c521c1d4821393d4c",
+    "bytes": 1833511
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-1-sympy__sympy-13877-s3/result.json": {
+    "sha256": "c129400f7790aafee77c78de9e5f502e1349c3c89e78cecbdfb3d84ec2a44f34",
+    "bytes": 6111
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/B-2-checkpoint-advantages.json": {
+    "sha256": "b9b0dae604f0c502cb42057cae40c76261da96ad5e0a32d8e7f927c2fe680edb",
+    "bytes": 440106
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/B-2-checkpoint-update.json": {
+    "sha256": "8bd7c805da4585761543431ea2b5c50e5019a6c4d6181a3cce77e4633882e67e",
+    "bytes": 159466
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/B-2-checkpoint-steps.jsonl": {
+    "sha256": "46fa0738332bb58a4a7583ca0c29ef2aacd72653ec133b2a57f5d710632c5c89",
+    "bytes": 49473360
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-psf__requests-1142-s0/trajectory.json": {
+    "sha256": "7bc538253dd1d8d9b231365f182c2142db802b5ac9994e92f8972ed585a2c46f",
+    "bytes": 1896499
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-psf__requests-1142-s0/result.json": {
+    "sha256": "54af8391f20f077e618c8dc531ea552d6158ab367fab48a831f6fdc5e253fdd5",
+    "bytes": 2174
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-psf__requests-1142-s1/trajectory.json": {
+    "sha256": "c4779c1518e10be7c92cc73cc15dc3b1a034c96b670cd271ca0cb848df8997af",
+    "bytes": 1385620
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-psf__requests-1142-s1/result.json": {
+    "sha256": "688d914a2cbeea16d63ff905c7628d6e255f4d1972d03bdfa6a44537f7f006ec",
+    "bytes": 2784
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-psf__requests-1142-s2/trajectory.json": {
+    "sha256": "af266d737bbc5ce3158a5e6dc31544e43c3f58f6cfa1e826df5bf2ce3e6d5ea6",
+    "bytes": 1511073
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-psf__requests-1142-s2/result.json": {
+    "sha256": "68d7a6b10668cbd58b30a283d4e48360814e529019f90da5a5b8f5f180379e68",
+    "bytes": 2691
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-psf__requests-1142-s3/trajectory.json": {
+    "sha256": "84c8aca3a7b2a4ea433956b78177287797b2dda3cd9d1481c5ee82d3046d1d15",
+    "bytes": 2471925
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-psf__requests-1142-s3/result.json": {
+    "sha256": "066faa6042fc9f71ea37e8dea8f36ca8c3a7d9e8a37df83c20c91fb4f29d10fd",
+    "bytes": 3222
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-django__django-14011-s0/trajectory.json": {
+    "sha256": "47ec038b6e0f94ab4f3496b85e535823daca4e01a03b63c31067b8bb3734a9c9",
+    "bytes": 1422863
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-django__django-14011-s0/result.json": {
+    "sha256": "3920f62e6610f09e844ba8ff14f79cc4101959b00d0aae8fd5f956a141130e97",
+    "bytes": 3679
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-django__django-14011-s1/trajectory.json": {
+    "sha256": "d8a18cb562bd0241ddfe8af4fb6b55a97de41f9ccb6e71f32677bb2ebb6ed6fb",
+    "bytes": 914766
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-django__django-14011-s1/result.json": {
+    "sha256": "ca620a99d2f96b952c4e958340e24671fea88af6dda73586b86b98e0870f3b8e",
+    "bytes": 3373
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-django__django-14011-s2/trajectory.json": {
+    "sha256": "6b153c30cbdf16744ecfa6651a3c3335bf59fe7cc51d6320d5fd418a97a34b6a",
+    "bytes": 1077388
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-django__django-14011-s2/result.json": {
+    "sha256": "233c9ce0fd7cd58c8a5c5516e75ab396d151a5159791ba44347a2a10fb497180",
+    "bytes": 4283
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-django__django-14011-s3/trajectory.json": {
+    "sha256": "b2c15526cb49815ce4009dafd01b417dd5e25cfdd7120dbdbbbdbcb8a0efc46a",
+    "bytes": 544427
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-2-django__django-14011-s3/result.json": {
+    "sha256": "77b485a3a4131fd0d3576dc17368ca23e871b4c1aaa40f8ab84758fc850f1b84",
+    "bytes": 3632
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/B-3-checkpoint-advantages.json": {
+    "sha256": "13a888eec13e5db2fed24a73f6a341203fd25f1337a0735e7808a00dfec0cd89",
+    "bytes": 1322570
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/B-3-checkpoint-update.json": {
+    "sha256": "b46c3c54ea228bfde04445686b44cd57ba2ce57f19994a426066afc2d0299d67",
+    "bytes": 377159
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/B-3-checkpoint-steps.jsonl": {
+    "sha256": "9f531ecf86d7df4f428db770242a5868a80ac6820b4a006463229f91675b3269",
+    "bytes": 205208050
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-sympy__sympy-21596-s1/trajectory.json": {
+    "sha256": "536c414543985c6c90fae530079b1002133bb8c305cf66bafd4cdbe11e1d22af",
+    "bytes": 2758044
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-sympy__sympy-21596-s1/result.json": {
+    "sha256": "decec82655635f49eb56709415e150bc488fc0fedbd23c230bf49c187c1f8006",
+    "bytes": 3971
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-sympy__sympy-21596-s2/trajectory.json": {
+    "sha256": "66b4d1d491659d402d913e1a84ade33faa952ac39954ac349c01158667f7c984",
+    "bytes": 3731046
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-sympy__sympy-21596-s2/result.json": {
+    "sha256": "5cfb959e13eeb9a9b854b8dbade11d770347ad5e4fe224476a43cdf5319c63b0",
+    "bytes": 3470
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-sympy__sympy-21596-s3/trajectory.json": {
+    "sha256": "389db8e090215bac5433c3dc39e73c7b5a7dec6604a6badd66f4c83b5b957c22",
+    "bytes": 3919926
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-sympy__sympy-21596-s3/result.json": {
+    "sha256": "3072248e7b757b7f4342d9635b5a700d25b3f61703a7264a86d87b85dbabc0af",
+    "bytes": 3470
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s0/trajectory.json": {
+    "sha256": "1651cd710731720fda1d1ea2dbc70f5f56c60aff4f3009b766d5e9394c0dbcae",
+    "bytes": 6055069
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s0/result.json": {
+    "sha256": "87ffb615d5da934b33079996f651bd50e4f31e94b1c7768afbca76ebfc5a47fb",
+    "bytes": 3887
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s1/trajectory.json": {
+    "sha256": "bac6705ee988f6b8951cad2f71a03396e38d6911239e48d11862835f849a0381",
+    "bytes": 4843218
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s1/result.json": {
+    "sha256": "2d323069071f2606e912f9b549a5e35ee42789d35422ba1b823ece8658d8cc99",
+    "bytes": 3645
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s2/trajectory.json": {
+    "sha256": "873a4843782678d07c9be395b44bc5cbb3ea2b62f97b9542e60746a769bf49fb",
+    "bytes": 3954499
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s2/result.json": {
+    "sha256": "750da133418282d7316c1c749508075a1007eda2854155ca80da80692bad9c00",
+    "bytes": 3604
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s3/trajectory.json": {
+    "sha256": "5de0b8538dbc65eea25f9abed3d8f38d46e2c54ae66473f3e4b75f7c6507d59e",
+    "bytes": 7253787
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-django__django-14539-s3/result.json": {
+    "sha256": "2eb022cddb9a78b1d29fbc1b831459683042516d7188ab16ae71e0603b2ea924",
+    "bytes": 3523
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-scikit-learn__scikit-learn-14894-s0/trajectory.json": {
+    "sha256": "f0109115683f7d14ebcf745756165e1e6361b36551de61d712177161d024b333",
+    "bytes": 3682974
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-scikit-learn__scikit-learn-14894-s0/result.json": {
+    "sha256": "270dd4234fca02fa76724c692d5e01379c66967c5bd3c5601e82f294fbb9a439",
+    "bytes": 9075
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-scikit-learn__scikit-learn-14894-s1/trajectory.json": {
+    "sha256": "37490d97c7cf3c763e944009383b8388928a5c3f2146728b034bbe4bd78a36dd",
+    "bytes": 2807475
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-scikit-learn__scikit-learn-14894-s1/result.json": {
+    "sha256": "05671b639a4e9e53cf0637e29e82f2409357aff968cc20c1dd1ac1f5278c510f",
+    "bytes": 9073
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-scikit-learn__scikit-learn-14894-s2/trajectory.json": {
+    "sha256": "fdd825c32299dc7cc6e5883d0409369df193ef39c549dbc381768809b97d0174",
+    "bytes": 2616265
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-scikit-learn__scikit-learn-14894-s2/result.json": {
+    "sha256": "d6e4e1a803becef0c4cbcf961f69fc51cffaf4c9247578eb2776e833922c52ef",
+    "bytes": 9736
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-scikit-learn__scikit-learn-14894-s3/trajectory.json": {
+    "sha256": "92c09f5bbe968ebb15827a6a6a558c5ab770b783356c79020294bed88a06eb9e",
+    "bytes": 3069358
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-scikit-learn__scikit-learn-14894-s3/result.json": {
+    "sha256": "8fd7d4f1c3cb1e2fbee2b2bb10f527ba2c67b4b78549d861f953dff11484089a",
+    "bytes": 9074
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-pytest-dev__pytest-10051-s0/trajectory.json": {
+    "sha256": "9d7830b2e7b9d00fd8d40f89225da234548900a14553377a033e9b284ed42bde",
+    "bytes": 1891263
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-pytest-dev__pytest-10051-s0/result.json": {
+    "sha256": "354b68eea706d99015e9cd2155fd201b2bc51ed33ec5bd95dc84efde87ec39d9",
+    "bytes": 3489
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-pytest-dev__pytest-10051-s1/trajectory.json": {
+    "sha256": "b44c4db76a7485c608f3d73b11e6143e754dbe1f1188d426667318252ee2ce2d",
+    "bytes": 1810158
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-pytest-dev__pytest-10051-s1/result.json": {
+    "sha256": "7eb8ac760500812feded09e9cdbaa732fc311ed06dfdf21e557d8aa330d9f0ab",
+    "bytes": 3549
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-pytest-dev__pytest-10051-s2/trajectory.json": {
+    "sha256": "af9a98c6d5bb3dfc191eb9c3bcd9df133efb20ae75256215f5c3b2766fe01a78",
+    "bytes": 2030240
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-3-pytest-dev__pytest-10051-s2/result.json": {
+    "sha256": "016b7e86eb55af844d9f81d25ddccf7d417149bda72d5007b9b93fbd11742ef3",
+    "bytes": 3489
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/B-4-checkpoint-advantages.json": {
+    "sha256": "8d9a43dbf095c72fb797c494ef790978b4fa3da8efb611773e98eab7dcc986fd",
+    "bytes": 2116809
+  },
+  "/Users/Apple/Projects/trajectory-critic/reports/mini-coder-agentic-rl-004/B-4-checkpoint-update.json": {
+    "sha256": "1349e9d2f7273a262e2e1c0e961a905abb4d2ce747f941f797a850298705c585",
+    "bytes": 515534
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/B-4-checkpoint-steps.jsonl": {
+    "sha256": "6cd158e03ef2ab47f79ea4f38eaab077fd53d6c89560a993b5b5b4a2442d148f",
+    "bytes": 303106601
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-psf__requests-1724-s0/trajectory.json": {
+    "sha256": "0ee0748bbc7c9c3f2193bc9a5323e73a38073b4f936965d073e20bbb8ba00ff0",
+    "bytes": 1238188
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-psf__requests-1724-s0/result.json": {
+    "sha256": "f71825a267376a90cffe83009dc03f15edd2fb29bdf1fdfdd568ad2c9f457a38",
+    "bytes": 8846
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-24026-s0/trajectory.json": {
+    "sha256": "8785842ce514c1ddec0833ffc5be71e2a3c6b4aa5ee582a3db9c0fc56dc31795",
+    "bytes": 1513083
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-24026-s0/result.json": {
+    "sha256": "3c0b66a6d125bd5f8040eabe0603b0c0cdb0e182ba8bbad4a122c31e3b8cf256",
+    "bytes": 64066
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-24026-s1/trajectory.json": {
+    "sha256": "0ded2f0930c6cdea2157b55f8ad0174af247d763514d7e2386d622108bbd55e9",
+    "bytes": 2782928
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-24026-s1/result.json": {
+    "sha256": "4cf6dec6e4ab8ffb8d32aacfb651f48b5bfe08324af90026b3299f7872b9fd91",
+    "bytes": 63488
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-24026-s2/trajectory.json": {
+    "sha256": "15362e81112099a641e3b8f863cc2e00630422ae553d0ad4ce1a7d379b7cfdec",
+    "bytes": 1788128
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-24026-s2/result.json": {
+    "sha256": "aa0b04d910f855240c3ced19867524650a747b0ff3591b3db159e950557b5ba6",
+    "bytes": 64060
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-24026-s3/trajectory.json": {
+    "sha256": "039f53f2c4784df448dc0e9bc2732b50ce3b3b356ad7c98c8a23e0e393dafa75",
+    "bytes": 2956393
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-24026-s3/result.json": {
+    "sha256": "c1ce450b413606c5ee730da8e36872578f96f6bf1940b4457bd5c69977d7706e",
+    "bytes": 63488
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-12481-s0/trajectory.json": {
+    "sha256": "fb0def3948f2edfb86d41179ff0248e41f4882203158a9749807c25dd5c91edf",
+    "bytes": 1587359
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-12481-s0/result.json": {
+    "sha256": "ca6c2774f1867fc5c1b637a70dba7f415239b99628106777278ad1e3b4d0aa6f",
+    "bytes": 2547
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-12481-s1/trajectory.json": {
+    "sha256": "8795b0d7ec67aeccea73b61df17de97e93eb174079bb012192713393b93b251b",
+    "bytes": 4403880
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-12481-s1/result.json": {
+    "sha256": "70a4e342a9d1a25c0396606ca55a4f1bd8c38a53d651b704bb6147c5f097aac7",
+    "bytes": 2099
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-12481-s2/trajectory.json": {
+    "sha256": "cf68066ff5eba383b4172167cf353d8cf1eeae8d8082cad2f1ebd1add0f3e185",
+    "bytes": 1936883
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-12481-s2/result.json": {
+    "sha256": "e620c8dc782c577c7b9c5258e966ba91c9480cfdfaf2ed1493032e2c6a78e644",
+    "bytes": 2547
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-12481-s3/trajectory.json": {
+    "sha256": "d0dbdecbf34ef555376cc2ab43bc599f56a82a41a9e94ba906acbce10cf72493",
+    "bytes": 1286256
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-12481-s3/result.json": {
+    "sha256": "65366b9129ae89fb1e4cebf7520c10b5c1ab19255b8e59286fbbc5fb4821ebfa",
+    "bytes": 2546
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-django__django-15161-s0/trajectory.json": {
+    "sha256": "4ff3fd509a1b163c0ffb2f392237b48a0544f5d56b2214b2150d1ef21231bb9c",
+    "bytes": 2959370
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-django__django-15161-s0/result.json": {
+    "sha256": "9a7f0f08951b1edb98a289f05707cfd86285903b2f278b420343488024e9c173",
+    "bytes": 18683
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-django__django-15161-s1/trajectory.json": {
+    "sha256": "dcb5d4c9a2f5654910eb131ddad62cd22b007cbf04a74a004915c4fccb362db4",
+    "bytes": 1097724
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-django__django-15161-s1/result.json": {
+    "sha256": "b88845595dcb04e358cf1f06bb2a28ce8382d2365f3c20030f73112f259b3e0a",
+    "bytes": 18756
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-django__django-15161-s2/trajectory.json": {
+    "sha256": "184054299da8b9332e99f9bf542ca5bb1dc0fdd0cdacb8e6cb3ed9cba2f03c49",
+    "bytes": 1114306
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-django__django-15161-s2/result.json": {
+    "sha256": "82209ebe45865a5e552a8c2fd1e1064e0c47f9613cff014e2008aa55490666d4",
+    "bytes": 19279
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-django__django-15161-s3/trajectory.json": {
+    "sha256": "468f2a761f273651429caece712ae765bf41c7c3c886421ad9214708d048a8c3",
+    "bytes": 2738395
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-django__django-15161-s3/result.json": {
+    "sha256": "2a3697376a41e6c68289b735456c1bec4a67dc62863c3470349dc47cba682537",
+    "bytes": 19260
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-21847-s0/trajectory.json": {
+    "sha256": "0ec30a5ea700c747e44c34f090aa4f7d7a5710ec4da265963bde1beac8590991",
+    "bytes": 2727929
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-21847-s0/result.json": {
+    "sha256": "8d794ba84075816256e2fc002d49123a35d4579fe5abbe53509c6aabb3801461",
+    "bytes": 3197
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-21847-s1/trajectory.json": {
+    "sha256": "40a1d6ecc04ac0045a4cee8e319a4cfb985413d2fb6e0874fe3e06ad3f0708eb",
+    "bytes": 1652857
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-21847-s1/result.json": {
+    "sha256": "fdc40631bcf56692b0abe0dbad5a10643d1212fac8ad22839807b7aff41b3f66",
+    "bytes": 3198
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-21847-s2/trajectory.json": {
+    "sha256": "84788c184fa1b0f43e6bc26f451b24a91531e44e891bc923397f7db6e2c68b74",
+    "bytes": 4472325
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-21847-s2/result.json": {
+    "sha256": "ebcbc4e7ca83501b6e88ae14127fc01d90adbcf4f058039db1bb32319e4de206",
+    "bytes": 2052
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-21847-s3/trajectory.json": {
+    "sha256": "9f622889bf9a9333d660b47db2355f5d06c39258d7f0f0971e54b3baf35a8d56",
+    "bytes": 4294009
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-sympy__sympy-21847-s3/result.json": {
+    "sha256": "c9a6f8b609bf8562cb3189ea3704e0eff2dc35b0c9a86638ecf691dc01b30be2",
+    "bytes": 2053
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25311-s0/trajectory.json": {
+    "sha256": "a9c03a1a6b8028779c081a30d3cab98159f9c0b852acc4c91838e44a7672c0ee",
+    "bytes": 2099603
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25311-s0/result.json": {
+    "sha256": "2b0a710b29390340a25517654dc4d05236c09205fff8bab1813d621ff4de6f0d",
+    "bytes": 15391
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25311-s1/trajectory.json": {
+    "sha256": "aeeadfa80f9c61b2339360a282c88f2e77390288e2788386611343e9ce143296",
+    "bytes": 1891985
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25311-s1/result.json": {
+    "sha256": "048690b26194d0942aef5a710c87f0f763286c0fb4437380fbd254b7deebbf1d",
+    "bytes": 15256
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25311-s2/trajectory.json": {
+    "sha256": "c9020624b2375b83844406e84e63bd445ae90aa438fd13b88df2a5473fba111b",
+    "bytes": 1846701
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25311-s2/result.json": {
+    "sha256": "f6ecf5635043b8e73e022597dbb12caef23b0f69c7c0e656579beb754800e725",
+    "bytes": 14617
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25311-s3/trajectory.json": {
+    "sha256": "a1338ff765bdac7389e34dac58ccdc25d27fc145d0317df6a851521f0dce9cb8",
+    "bytes": 2701681
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25311-s3/result.json": {
+    "sha256": "e5d46ba76a296491032b1fd2a142e7bd006c877ddaa9a24fd4d534e34eea5759",
+    "bytes": 14504
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-14623-s0/trajectory.json": {
+    "sha256": "ef40d4e23fbd6f50049dba0ab5206bdeccf7e0c313ed3357abaaaae01077bf6c",
+    "bytes": 3862101
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-14623-s0/result.json": {
+    "sha256": "d798a077a75071ddc5cf5e6f51debb17f72392c899b00cf098a5a2e73a2f7fba",
+    "bytes": 34772
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-14623-s1/trajectory.json": {
+    "sha256": "0774c2a2a06b5c8512d92f058d9beae7ed384b1fa697608e85be19a68bf0870b",
+    "bytes": 2770631
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-14623-s1/result.json": {
+    "sha256": "9bbbee56bf73cc413d45783b07e08f253f3c23a2322ddec8375500daca11e8ff",
+    "bytes": 35240
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-14623-s2/trajectory.json": {
+    "sha256": "2ad753c949aeddf6b7395132e424d2577baff19b154829202aa62ab95d07e690",
+    "bytes": 3684397
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-14623-s2/result.json": {
+    "sha256": "2d36312a625e189678aae8e33f3d1e91378aa73adbcc713d3189ce162c245bb8",
+    "bytes": 34773
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-14623-s3/trajectory.json": {
+    "sha256": "fd9f5d2af7371d1e75daef7b46f3a40b6e33231b8e611577298bb35d6fba4cdd",
+    "bytes": 4616952
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-14623-s3/result.json": {
+    "sha256": "e1c6820072018aa54dc2420f45b385b96d9c6593d3b1b5f9455fa31002a5f2c0",
+    "bytes": 35236
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25122-s0/trajectory.json": {
+    "sha256": "b8e5bf995c61562c61282186d5073a6ee9e72a16e2464b30ce54312621253e4a",
+    "bytes": 775654
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25122-s0/result.json": {
+    "sha256": "61883b84db685af5dae0101f121924b2049f41b8745760de2ce4e5e00f118296",
+    "bytes": 304877
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25122-s1/trajectory.json": {
+    "sha256": "e03a534e620e4b9afe0f9025f86893c83fc3d74b2cf49cc16b00198a4e6fef33",
+    "bytes": 489324
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25122-s1/result.json": {
+    "sha256": "762d112d7f96812755ece25b60bd5fc7b6c9f5f6fa05ca6e465848c1ed1b4d2c",
+    "bytes": 304875
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25122-s2/trajectory.json": {
+    "sha256": "1e3bf6bacc693a4d2ca0b2c7eccf8de2547f3c2432064f486ae292e4d5c4d7e6",
+    "bytes": 681659
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25122-s2/result.json": {
+    "sha256": "cb6f449f580fcdb1194ef5687492714da4abf5afc37197b9f3ba801521a93ece",
+    "bytes": 304191
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25122-s3/trajectory.json": {
+    "sha256": "fee1add4738eb2cf9afbad1dbd3f16fb1556d9dda6b22b4c449120aeaf3f145b",
+    "bytes": 742991
+  },
+  "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-agentic-rl-004/rollouts/B-4-matplotlib__matplotlib-25122-s3/result.json": {
+    "sha256": "ec046efaafd604395c95c39d2981520f4382c8710170a201e3b8cfe6c77ebc13",
+    "bytes": 304877
+  },
+  "/Users/Apple/Projects/trajectory-critic/data/0b543e15ef46e1a5/continuations.jsonl": {
+    "sha256": "25dd3c45a4befebcc497ff9574a33527846dc85259179647d27e004f3697f474",
+    "bytes": 222317571
+  },
+  "/Users/Apple/Projects/trajectory-critic/data/0b543e15ef46e1a5/preferences.jsonl": {
+    "sha256": "9c53fca135bdb9f08830f9f4e5e97902a0ae8150b314a1e8e75fea19ae9a8c11",
+    "bytes": 41064
+  }
+}

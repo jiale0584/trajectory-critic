@@ -1,0 +1,16 @@
+{
+  "epoch": 1793255505.222456,
+  "archive_path": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-aliyun-003/closeout-corrections.tar.gz",
+  "sha256": "7712d1468695064c265c320a96d2b3148b11265de7a87d16c721182f8c13560f",
+  "bytes": 15523,
+  "payload_files": 16,
+  "members_verified": 17,
+  "all_sha256_verified": true,
+  "gzip_crc_verified": true,
+  "manifest_sha256": "1a12cc6624886ff8e2d08d3cd1658c4c5a459e09cd8ea8b9748426673596492f",
+  "original_archive_unchanged": true,
+  "original_archive_sha256": "df524ae892026cb15f1ab79ca2a9816c0a24a9259aa52c28ba77924d252257a2",
+  "original_payload_files_verified": 585,
+  "actor_rollouts_started": false,
+  "gpu_start_rejection": 226604
+}

@@ -1,0 +1,201 @@
+{
+  "endpoint": "immediate_repair_not_terminal_Q",
+  "selected": "operator_bce_pair",
+  "selection_sha256": "7a88ad0e2464115a5ce50523062f13657b54c4e6bff1be7f434f56b783594574",
+  "test_validation_sha256": "7501df636604dd27c84edde09c4fde3ec1e38079af0cac2834e00118e82b98ed",
+  "test_models": {
+    "state_only": {
+      "pooled_auxiliary": {
+        "n": 3,
+        "positives": 1,
+        "brier": 0.22222866395386542,
+        "log_loss": 0.6365286257182013,
+        "accuracy_at_0.5": 0.6666666666666666,
+        "auroc": 0.5,
+        "average_precision": 0.3333333333333333,
+        "ece_10": 0.0025380566666667326
+      },
+      "ranking": {
+        "states": 1,
+        "available_non_tied_action_pairs": 2,
+        "empirical_tied_pairs": 1,
+        "accuracy": 0.5,
+        "rows": [
+          {
+            "state_id": "s02",
+            "task_id": "local3-split-zero",
+            "action_a": "328b4406f6f8414c2f2d40ee42e86599e159b44f7b361cb0283cc8866928467b",
+            "action_b": "b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3",
+            "empirical_return_difference": -1.0,
+            "signed_score_margin": -0.0,
+            "equal_code_length": false,
+            "credit": 0.5
+          },
+          {
+            "state_id": "s02",
+            "task_id": "local3-split-zero",
+            "action_a": "a0bea83d3c63591704cd91a57aa8ab0f1fab756702db5a2e35bb97820a84353d",
+            "action_b": "b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3",
+            "empirical_return_difference": -1.0,
+            "signed_score_margin": -0.0,
+            "equal_code_length": true,
+            "credit": 0.5
+          }
+        ],
+        "equal_length_accuracy": 0.5,
+        "independence_note": "action pairs share states; repeat seeds and pairs are not independent tasks"
+      },
+      "predictions": {
+        "s02:328b4406f6f8414c2f2d40ee42e86599e159b44f7b361cb0283cc8866928467b": 0.3358713929557788,
+        "s02:a0bea83d3c63591704cd91a57aa8ab0f1fab756702db5a2e35bb97820a84353d": 0.3358713929557788,
+        "s02:b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3": 0.3358713929557788
+      }
+    },
+    "length_only": {
+      "pooled_auxiliary": {
+        "n": 3,
+        "positives": 1,
+        "brier": 0.22379640380657126,
+        "log_loss": 0.6399331644126076,
+        "accuracy_at_0.5": 0.6666666666666666,
+        "auroc": 0.75,
+        "average_precision": 0.5,
+        "ece_10": 0.04102748666666667
+      },
+      "ranking": {
+        "states": 1,
+        "available_non_tied_action_pairs": 2,
+        "empirical_tied_pairs": 1,
+        "accuracy": 0.75,
+        "rows": [
+          {
+            "state_id": "s02",
+            "task_id": "local3-split-zero",
+            "action_a": "328b4406f6f8414c2f2d40ee42e86599e159b44f7b361cb0283cc8866928467b",
+            "action_b": "b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3",
+            "empirical_return_difference": -1.0,
+            "signed_score_margin": 0.0004910713726537508,
+            "equal_code_length": false,
+            "credit": 1.0
+          },
+          {
+            "state_id": "s02",
+            "task_id": "local3-split-zero",
+            "action_a": "a0bea83d3c63591704cd91a57aa8ab0f1fab756702db5a2e35bb97820a84353d",
+            "action_b": "b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3",
+            "empirical_return_difference": -1.0,
+            "signed_score_margin": -0.0,
+            "equal_code_length": true,
+            "credit": 0.5
+          }
+        ],
+        "equal_length_accuracy": 0.5,
+        "independence_note": "action pairs share states; repeat seeds and pairs are not independent tasks"
+      },
+      "predictions": {
+        "s02:328b4406f6f8414c2f2d40ee42e86599e159b44f7b361cb0283cc8866928467b": 0.37403344236354497,
+        "s02:a0bea83d3c63591704cd91a57aa8ab0f1fab756702db5a2e35bb97820a84353d": 0.3745245137361987,
+        "s02:b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3": 0.3745245137361987
+      }
+    },
+    "operator_bce": {
+      "pooled_auxiliary": {
+        "n": 3,
+        "positives": 1,
+        "brier": 0.30607657231679974,
+        "log_loss": 1.0712534462862286,
+        "accuracy_at_0.5": 0.6666666666666666,
+        "auroc": 0.5,
+        "average_precision": 0.5,
+        "ece_10": 0.29098469666666665
+      },
+      "ranking": {
+        "states": 1,
+        "available_non_tied_action_pairs": 2,
+        "empirical_tied_pairs": 1,
+        "accuracy": 0.5,
+        "rows": [
+          {
+            "state_id": "s02",
+            "task_id": "local3-split-zero",
+            "action_a": "328b4406f6f8414c2f2d40ee42e86599e159b44f7b361cb0283cc8866928467b",
+            "action_b": "b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3",
+            "empirical_return_difference": -1.0,
+            "signed_score_margin": 0.016542519732850442,
+            "equal_code_length": false,
+            "credit": 1.0
+          },
+          {
+            "state_id": "s02",
+            "task_id": "local3-split-zero",
+            "action_a": "a0bea83d3c63591704cd91a57aa8ab0f1fab756702db5a2e35bb97820a84353d",
+            "action_b": "b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3",
+            "empirical_return_difference": -1.0,
+            "signed_score_margin": -0.012236858669917569,
+            "equal_code_length": true,
+            "credit": 0.0
+          }
+        ],
+        "equal_length_accuracy": 0.0,
+        "independence_note": "action pairs share states; repeat seeds and pairs are not independent tasks"
+      },
+      "predictions": {
+        "s02:328b4406f6f8414c2f2d40ee42e86599e159b44f7b361cb0283cc8866928467b": 0.027241336460163804,
+        "s02:a0bea83d3c63591704cd91a57aa8ab0f1fab756702db5a2e35bb97820a84353d": 0.056020714862931816,
+        "s02:b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3": 0.043783856193014246
+      }
+    },
+    "operator_bce_pair": {
+      "pooled_auxiliary": {
+        "n": 3,
+        "positives": 1,
+        "brier": 0.3240768732816724,
+        "log_loss": 1.4271597163273773,
+        "accuracy_at_0.5": 0.6666666666666666,
+        "auroc": 0.5,
+        "average_precision": 0.5,
+        "ece_10": 0.31941860333333333
+      },
+      "ranking": {
+        "states": 1,
+        "available_non_tied_action_pairs": 2,
+        "empirical_tied_pairs": 1,
+        "accuracy": 0.5,
+        "rows": [
+          {
+            "state_id": "s02",
+            "task_id": "local3-split-zero",
+            "action_a": "328b4406f6f8414c2f2d40ee42e86599e159b44f7b361cb0283cc8866928467b",
+            "action_b": "b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3",
+            "empirical_return_difference": -1.0,
+            "signed_score_margin": 0.0064543834451486195,
+            "equal_code_length": false,
+            "credit": 1.0
+          },
+          {
+            "state_id": "s02",
+            "task_id": "local3-split-zero",
+            "action_a": "a0bea83d3c63591704cd91a57aa8ab0f1fab756702db5a2e35bb97820a84353d",
+            "action_b": "b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3",
+            "empirical_return_difference": -1.0,
+            "signed_score_margin": -0.005564663476174693,
+            "equal_code_length": true,
+            "credit": 0.0
+          }
+        ],
+        "equal_length_accuracy": 0.0,
+        "independence_note": "action pairs share states; repeat seeds and pairs are not independent tasks"
+      },
+      "predictions": {
+        "s02:328b4406f6f8414c2f2d40ee42e86599e159b44f7b361cb0283cc8866928467b": 0.007756919038213613,
+        "s02:a0bea83d3c63591704cd91a57aa8ab0f1fab756702db5a2e35bb97820a84353d": 0.019775965959536925,
+        "s02:b3bd9984260f80a5a22ecb3a88678242a9aa143ec5d10f04db6b1279ac5a5bf3": 0.014211302483362232
+      }
+    }
+  },
+  "test_unique_actions": 3,
+  "confidence_interval_for_new_task_transfer": null,
+  "uncertainty_note": "Only one held-out task/state; its two positive-negative pairs share one positive action. No valid independent-task transfer CI or causal terminal-Q inference.",
+  "not_eligible_for_BC": true,
+  "no_7B_calls": true
+}

@@ -1,0 +1,42 @@
+{
+  "observed_epoch": 1793252567.927041,
+  "templates_ready": 7,
+  "mirrors_verified": 7,
+  "official_controls_passed": 6,
+  "original_preparation_pid": 40686,
+  "original_session_pid": 44313,
+  "publication_pid": 44314,
+  "interrupted_control": {
+    "task": "pytest-dev__pytest-6202",
+    "phase": "baseline",
+    "sandbox_id": "sbx-881dd676-3aea-45b3-9f21-c292230012ea",
+    "sandbox_started_epoch": 1793249945.366552,
+    "configured_ttl_seconds": 1800,
+    "observed_sandbox_http_status": 404,
+    "durable_test_output_or_report": false
+  },
+  "unexpected_gpu_window": {
+    "instance_id": "gpu-instance-38e4d58d",
+    "start_epoch": 1793252450,
+    "stop_epoch": 1793252569,
+    "seconds": 119,
+    "state_after_stop": "Stopped",
+    "start_source": "user_manual_start; confirmed by user in follow-up",
+    "source_investigation_closed": true,
+    "compute_processes_observed": 0,
+    "experiment_directory_exists": false,
+    "stop_retcode": 0,
+    "hourly_reference_cny": 3.8,
+    "estimated_increment_cny": 0.12561111111111112,
+    "provider_invoice_cny": null
+  },
+  "autostart_launchd_loaded": false,
+  "autostart_monitor_running": false,
+  "recovery_scope": "Only missing admissions; never repeat the six successful controls or any model rollout",
+  "controller_sdk_failure": "Original system Python lacks ucloud; recovery uses .venv-verified with ucloud-sdk-python3 0.11.150",
+  "historical_accounted_plus_reserves_cny": 112.64162830754121,
+  "original_execution_reservation_at_reference_quote_cny": 179.2416283075412,
+  "reservation_including_unexpected_window_cny": 179.36723941865232,
+  "budget_limit_cny": 200,
+  "training_steps": 0
+}

@@ -1,0 +1,24 @@
+{
+  "unified_rollout_unittests": {
+    "command": ".venv-prep/bin/python -B -m unittest training.test_unified_rollout -v",
+    "passed": 10,
+    "failed": 0,
+    "includes": ["truncated sampler versus raw softmax", "native text action identity", "multi-step continuation checkpoint provenance"]
+  },
+  "qwen3_runtime_cpu_generation": {
+    "runtime": "Python 3.12.11 / torch 2.6.0+cu124 / transformers 4.56.1",
+    "device": "cpu",
+    "model": "synthetic one-layer random Qwen3, not the downloaded research model",
+    "generated_tokens": 4,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "raw_selected_logprobs": [-4.0548787117004395, -4.083047389984131, -3.895582675933838, -4.0101470947265625],
+    "behavior_selected_logprobs": [-2.8345088958740234, -2.884416103363037, -2.586303234100342, -2.730339765548706],
+    "passed": true,
+    "training": false
+  },
+  "entrypoint_imports": "passed",
+  "git_diff_check": "passed",
+  "gpu_acceptance_claimed": false
+}

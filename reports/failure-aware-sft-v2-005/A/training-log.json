@@ -1,0 +1,134 @@
+[
+  {
+    "step": 0,
+    "example": "6090bbd9f572d0c4fe2e890e6d7d588ced17b7467cbf4b545d4e720cb31e1cc1",
+    "loss_sum": 104.3976821899414,
+    "tokens": 64
+  },
+  {
+    "step": 0,
+    "example": "18dc626e9f330a20674fd3830c6c4b13e2b207064c13f251b3788ccffb54a272",
+    "loss_sum": 36.46794509887695,
+    "tokens": 50
+  },
+  {
+    "step": 0,
+    "example": "79e89414a247797a5d765fdefcfb790f9e8fc8822cf51ddea9b60d426e7baec5",
+    "loss_sum": 366.31158447265625,
+    "tokens": 569
+  },
+  {
+    "step": 0,
+    "example": "6e544f6360dbcb6e958a1fa2f1131923727f946524f18ec9034f3004410c42e2",
+    "loss_sum": 357.3974304199219,
+    "tokens": 626
+  },
+  {
+    "step": 0,
+    "example": "1c5c8659bd0a09c2498d0ed4e73a4831e5ecbc6c86f7c5d4d5dc5cdfcff57d65",
+    "loss_sum": 79.65829467773438,
+    "tokens": 85
+  },
+  {
+    "step": 0,
+    "example": "64c9ab2c789a600bcd4f88d2d4ed9edd599cb5ba6c9c81605efe094f878ee917",
+    "loss_sum": 118.96178436279297,
+    "tokens": 55
+  },
+  {
+    "step": 0,
+    "example": "cd56ea45f4c3cf8ba5eb9c47165c0176d01f54aaf042648e7bfd2703cbde3d65",
+    "loss_sum": 77.46647644042969,
+    "tokens": 41
+  },
+  {
+    "step": 0,
+    "example": "b0251e0b17f9b496d6ce5cfbb65d0ba39daf7939b32f263786fc1352d404b8ce",
+    "loss_sum": 281.32525634765625,
+    "tokens": 343
+  },
+  {
+    "step": 0,
+    "example": "60f80ab81ff8af130eab5b534c16215b31330e6b381faa5d7189cf51b162bfe0",
+    "loss_sum": 182.589599609375,
+    "tokens": 199
+  },
+  {
+    "step": 0,
+    "example": "8df764002ba64f5d32f4c9addcac0e110a876b7ddcb86fc6df74d9c2a3fb54da",
+    "loss_sum": 10.431280136108398,
+    "tokens": 13
+  },
+  {
+    "step": 0,
+    "example": "2c96aeec18adcc3d09ccd37f5b85a8ca2bb9e6788ae8a2a775684f3536e2db06",
+    "loss_sum": 6.735342979431152,
+    "tokens": 3
+  },
+  {
+    "step": 1,
+    "example": "2c96aeec18adcc3d09ccd37f5b85a8ca2bb9e6788ae8a2a775684f3536e2db06",
+    "loss_sum": 46.64317321777344,
+    "tokens": 26
+  },
+  {
+    "step": 1,
+    "example": "673468b79a1c4f29d7ab0a6938622e1e6a99621d0ca582b700055cfeb3ebac51",
+    "loss_sum": 45.49064254760742,
+    "tokens": 29
+  },
+  {
+    "step": 1,
+    "example": "245f8e8fd2280266281139589e71f84d85320113ef75efb95d52f15eb559463f",
+    "loss_sum": 34.057518005371094,
+    "tokens": 29
+  },
+  {
+    "step": 1,
+    "example": "c86ee16016fa15e195fb170db1b6f6968f251a80ca523922338492fa88b54546",
+    "loss_sum": 50.04777526855469,
+    "tokens": 39
+  },
+  {
+    "step": 1,
+    "example": "309cfc8f0f444256150d1eeff92c8a7a39a5f88691bc19b74ff2a56b886b9d3a",
+    "loss_sum": 24.597848892211914,
+    "tokens": 412
+  },
+  {
+    "step": 1,
+    "example": "9e2b183d0b1c64a1b750bfc64b131f93bd342ad1eb8f3ff2b1d523c4868a5875",
+    "loss_sum": 18.67526626586914,
+    "tokens": 13
+  },
+  {
+    "step": 1,
+    "example": "94baad5d1a9918a313c297d242dd22ca553f4537c1ee6bd4f22c7a1b84e16ef8",
+    "loss_sum": 34.89945602416992,
+    "tokens": 815
+  },
+  {
+    "step": 1,
+    "example": "142332ff6be33eca8e679fe75500c282a3fb3c608b86fb3f3d1dac88a2c23d4b",
+    "loss_sum": 176.4528350830078,
+    "tokens": 634
+  },
+  {
+    "step": 1,
+    "example": "de9b7b06f432eb3e1b157d7f74d0fd41acb88826557c5934e79d1c44dd6126b4",
+    "loss_sum": 50.599403381347656,
+    "tokens": 25
+  },
+  {
+    "step": 1,
+    "example": "41bdc8a0c8e8d903fa3d83b2dd9d6c32d839bfe47361456f06a61e11588bd40f",
+    "loss_sum": 26.403358459472656,
+    "tokens": 13
+  },
+  {
+    "step": 1,
+    "example": "3defb6a83a471d81abe26d84ce013a3efe58c895b1ec4680445adff5e1788b98",
+    "loss_sum": 9.123079299926758,
+    "tokens": 13
+  }
+]

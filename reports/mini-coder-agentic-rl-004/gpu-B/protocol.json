@@ -1,0 +1,219 @@
+{
+  "schema": "tc-agentic-rl-004",
+  "created_epoch": 1793268507.818646,
+  "model_id": "ricdomolm/mini-coder-4b",
+  "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+  "dataset": "princeton-nlp/SWE-bench_Verified",
+  "dataset_revision": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a",
+  "train_tasks": [
+    "django__django-16032",
+    "sympy__sympy-23950",
+    "pytest-dev__pytest-6202",
+    "psf__requests-6028",
+    "sympy__sympy-13877",
+    "scikit-learn__scikit-learn-26194",
+    "pytest-dev__pytest-5262",
+    "scikit-learn__scikit-learn-25232",
+    "psf__requests-1142",
+    "django__django-14011",
+    "matplotlib__matplotlib-25332",
+    "django__django-7530",
+    "django__django-11815",
+    "scikit-learn__scikit-learn-12585",
+    "pytest-dev__pytest-7324",
+    "sympy__sympy-19346",
+    "sympy__sympy-21596",
+    "django__django-14539",
+    "scikit-learn__scikit-learn-14894",
+    "pytest-dev__pytest-10051",
+    "psf__requests-2317",
+    "scikit-learn__scikit-learn-14087",
+    "pytest-dev__pytest-7982",
+    "psf__requests-1921",
+    "psf__requests-1724",
+    "matplotlib__matplotlib-24026",
+    "sympy__sympy-12481",
+    "django__django-15161",
+    "sympy__sympy-21847",
+    "matplotlib__matplotlib-25311",
+    "matplotlib__matplotlib-14623",
+    "matplotlib__matplotlib-25122"
+  ],
+  "evaluation_tasks": [
+    "astropy__astropy-14369",
+    "astropy__astropy-14365",
+    "astropy__astropy-13977",
+    "sphinx-doc__sphinx-9698",
+    "sphinx-doc__sphinx-8459",
+    "sphinx-doc__sphinx-9673",
+    "pylint-dev__pylint-8898",
+    "pylint-dev__pylint-4970",
+    "pylint-dev__pylint-4604",
+    "pydata__xarray-6938",
+    "pydata__xarray-3095",
+    "pydata__xarray-4094"
+  ],
+  "train_repositories": [
+    "sympy/sympy",
+    "django/django",
+    "scikit-learn/scikit-learn",
+    "matplotlib/matplotlib",
+    "pytest-dev/pytest",
+    "psf/requests"
+  ],
+  "test_repositories": [
+    "astropy/astropy",
+    "sphinx-doc/sphinx",
+    "pylint-dev/pylint",
+    "pydata/xarray"
+  ],
+  "historical_calibration_ids": [
+    "django__django-14559",
+    "django__django-16642",
+    "matplotlib__matplotlib-14623",
+    "matplotlib__matplotlib-25122",
+    "psf__requests-1724",
+    "psf__requests-6028",
+    "pytest-dev__pytest-6202",
+    "pytest-dev__pytest-7324",
+    "scikit-learn__scikit-learn-14894",
+    "scikit-learn__scikit-learn-26194",
+    "sympy__sympy-12481",
+    "sympy__sympy-23950"
+  ],
+  "historical_tasks_used_for_training": [
+    "matplotlib__matplotlib-14623",
+    "matplotlib__matplotlib-25122",
+    "psf__requests-1724",
+    "psf__requests-6028",
+    "pytest-dev__pytest-6202",
+    "pytest-dev__pytest-7324",
+    "scikit-learn__scikit-learn-14894",
+    "scikit-learn__scikit-learn-26194",
+    "sympy__sympy-12481",
+    "sympy__sympy-23950"
+  ],
+  "eval_selection": "3/repo smallest sha256(tc-rl004-test:instance_id), repository-disjoint from train/calibration",
+  "batches": [
+    [
+      "django__django-16032",
+      "sympy__sympy-23950",
+      "pytest-dev__pytest-6202",
+      "psf__requests-6028",
+      "sympy__sympy-13877",
+      "scikit-learn__scikit-learn-26194",
+      "pytest-dev__pytest-5262",
+      "scikit-learn__scikit-learn-25232"
+    ],
+    [
+      "psf__requests-1142",
+      "django__django-14011",
+      "matplotlib__matplotlib-25332",
+      "django__django-7530",
+      "django__django-11815",
+      "scikit-learn__scikit-learn-12585",
+      "pytest-dev__pytest-7324",
+      "sympy__sympy-19346"
+    ],
+    [
+      "sympy__sympy-21596",
+      "django__django-14539",
+      "scikit-learn__scikit-learn-14894",
+      "pytest-dev__pytest-10051",
+      "psf__requests-2317",
+      "scikit-learn__scikit-learn-14087",
+      "pytest-dev__pytest-7982",
+      "psf__requests-1921"
+    ],
+    [
+      "psf__requests-1724",
+      "matplotlib__matplotlib-24026",
+      "sympy__sympy-12481",
+      "django__django-15161",
+      "sympy__sympy-21847",
+      "matplotlib__matplotlib-25311",
+      "matplotlib__matplotlib-14623",
+      "matplotlib__matplotlib-25122"
+    ]
+  ],
+  "arms": [
+    "A",
+    "B"
+  ],
+  "rollouts_per_task": 4,
+  "formal_rollouts": 256,
+  "workers": 4,
+  "max_tool_calls": 60,
+  "max_model_len": 65536,
+  "max_new_tokens": 4096,
+  "dtype": "bfloat16",
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20
+  },
+  "optimizer": {
+    "learning_rate": 1e-05,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "adam_eps": 1e-08,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0
+  },
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "cispo": {
+    "epsilon_low": 1.0,
+    "epsilon_high": 0.2,
+    "normalization": "all_valid_action_tokens"
+  },
+  "gigpo": {
+    "gamma": 1.0,
+    "omega": 1.0,
+    "normalization": "F_norm=1",
+    "grouping": "exact_repository_projection_all_occurrences",
+    "complete_state_certification": false
+  },
+  "evaluation_stages": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "evaluation_sampling": "one fixed-seed fresh rollout/task/policy/stage; Base stage0 reused",
+  "acceptance": {
+    "minimum_effective_steps": 2,
+    "maximum_effective_steps": 5,
+    "finite_gradients": true,
+    "positive_lora_delta": true,
+    "reload_parity_atol": 1e-05,
+    "numerical_parity_atol": 0.1,
+    "maximum_numeric_exclusion_fraction": 0.2,
+    "reloaded_actor_official_score_required": true
+  },
+  "training_context": "full exact decision prefix; action chunks retain/recompute full prefix; never truncate history",
+  "budget": {
+    "existing_limit_cny": 200,
+    "gpu_hour_quote_cny": 3.8,
+    "historical_risk_reserve_gate": false,
+    "buy_instances": false,
+    "target": "gpu-instance-38e4d58d"
+  },
+  "actor_data_sha256": "57f0cf720c1a32919dcf600782348537702f97ac0d427b15b1ac3f23d0506795",
+  "verifier_data_sha256": "ebc18de7c28423c4d1f961547ddf5e8fbe5765d4df6c292749f2e98b9c97f091"
+}

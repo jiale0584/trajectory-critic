@@ -1,0 +1,102 @@
+diff --git a/qutebrowser/completion/models/__init__.py b/qutebrowser/completion/models/__init__.py
+index 673e24bd5..7670d7c4a 100644
+--- a/qutebrowser/completion/models/__init__.py
++++ b/qutebrowser/completion/models/__init__.py
+@@ -18,3 +18,5 @@
+ # along with qutebrowser.  If not, see <http://www.gnu.org/licenses/>.
+ 
+ """Models for the command completion."""
++from qutebrowser.completion.models.filepathcategory import FilePathCategory
++completion_model.register_category('Filesystem', FilePathCategory)
+diff --git a/qutebrowser/completion/models/filepathcategory.py b/qutebrowser/completion/models/filepathcategory.py
+new file mode 100644
+index 000000000..06313d975
+--- /dev/null
++++ b/qutebrowser/completion/models/filepathcategory.py
+@@ -0,0 +1,49 @@
++from PyQt5.QtCore import pyqtSignal, QObject
++from qutebrowser.completion.models.urlmodel import UrlCompletionModel
++from qutebrowser.config.configtypes import List
++from qutebrowser.utils.jinja import render_template
++from qutebrowser.utils.text import split_smartly
++from qutebrowser.utils.urlutils import parse_url
++
++import os
++import re
++import sys
++import time
++
++logger = logging.getLogger(__name__)
++class FilePathCategory(UrlCompletionModel):
++    def __init__(self, config: ConfigManager, parent=None) -> None:
++        super().__init__(config, parent)
++        self._pattern = ''
++        self._favorite_paths = []
++        self._update_timer = QTimer(self)
++        self._update_timer.timeout.connect(self.update_suggestions)
++        self._update_timer.start(200)
++
++    @pyqtSlot(str)
++    def set_pattern(self, val: str) -> None:
++        self._pattern = val
++        self.update_suggestions()
++
++    def update_suggestions(self) -> None:
++        if self._pattern == '':
++            self.beginResetModel()
++            self._suggestions = [(path, None, None) for path in self._favorite_paths]
++            self.endResetModel()
++        elif self._pattern.endswith(os.sep):
++            dir_path = self._pattern[:-len(os.sep)]
++            try:
++                entries = sorted(os.listdir(dir_path))
++                self.beginResetModel()
++                self._suggestions = [(os.path.join(dir_path, entry), None, None) for entry in entries]
++                self.endResetModel()
++            except FileNotFoundError:
++                pass
++
++    def rowCount(self, parent: QModelIndex = QModelIndex()) -> int:
++        return len(self._suggestions)
++
++    def data(self, index: QModelIndex, role: int = Qt.DisplayRole) -> Optional[str]:
++        if role == Qt.DisplayRole:
++            return self._suggestions[index.row()][0]
++        return None
+diff --git a/qutebrowser/config/configdata.yml b/qutebrowser/config/configdata.yml
+index 6d9a1186c..b229ba865 100644
+--- a/qutebrowser/config/configdata.yml
++++ b/qutebrowser/config/configdata.yml
+@@ -3607,3 +3607,12 @@ logging.level.console:
+   desc: >-
+     Level for console (stdout/stderr) logs.
+     Ignored if the `--loglevel` or `--debug` CLI flags are used.
++completion.open_categories: [
++  {
++    'name': 'filesystem',
++    'default': True,
++    'valid_values': ['filesystem', 'searchengines', 'quickmarks', 'bookmarks', 'history'],
++    'description': 'Categories to include in the :open completion model.'
++  }
++]
++completion.favorite_paths: []
+diff --git a/tests/test_completion.py b/tests/test_completion.py
+new file mode 100644
+index 000000000..7e486b84d
+--- /dev/null
++++ b/tests/test_completion.py
+@@ -0,0 +1,14 @@
++def test_filepathcategory(qtbot, completion_model):
++    filepathcategory = completion_model.get_category('Filesystem')
++    assert isinstance(filepathcategory, FilePathCategory)
++    assert filepathcategory.rowCount() == 0
++
++    filepathcategory.set_pattern('')
++    assert filepathcategory.rowCount() == 0
++
++    filepathcategory.set_pattern('/nonexistent/')
++    assert filepathcategory.rowCount() == 0
++
++    filepathcategory.set_pattern('/tmp/')
++    assert filepathcategory.rowCount() > 0
++

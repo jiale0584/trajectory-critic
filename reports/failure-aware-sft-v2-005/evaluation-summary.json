@@ -1,0 +1,3684 @@
+{
+  "arms": {
+    "base": {
+      "completed": 4,
+      "successes": 0,
+      "unknown": 0,
+      "model_calls": 48,
+      "executed_bash_calls": 32,
+      "actual_production_change_turns": 10,
+      "actual_any_repository_change_turns": 11,
+      "TEST": 0,
+      "FINISH": 2,
+      "post_failure_edit_turns": 10,
+      "format_errors": 14,
+      "test_named_script_executions": 1,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 4,
+      "nonempty_terminal_patches": 2,
+      "nonempty_true_terminal_patches_including_committed": 2,
+      "termination_counts": {
+        "Submitted": 2,
+        "RepeatedFormatError": 2
+      }
+    },
+    "A": {
+      "completed": 4,
+      "successes": 0,
+      "unknown": 0,
+      "model_calls": 48,
+      "executed_bash_calls": 38,
+      "actual_production_change_turns": 11,
+      "actual_any_repository_change_turns": 14,
+      "TEST": 0,
+      "FINISH": 3,
+      "post_failure_edit_turns": 0,
+      "format_errors": 7,
+      "test_named_script_executions": 1,
+      "git_commit_attempts": 2,
+      "git_commits_succeeded": 1,
+      "tool_nonzero": 6,
+      "nonempty_terminal_patches": 3,
+      "nonempty_true_terminal_patches_including_committed": 4,
+      "termination_counts": {
+        "Submitted": 3,
+        "LimitsExceeded": 1
+      }
+    },
+    "B": {
+      "completed": 4,
+      "successes": 0,
+      "unknown": 0,
+      "model_calls": 66,
+      "executed_bash_calls": 52,
+      "actual_production_change_turns": 12,
+      "actual_any_repository_change_turns": 22,
+      "TEST": 0,
+      "FINISH": 1,
+      "post_failure_edit_turns": 0,
+      "format_errors": 13,
+      "test_named_script_executions": 2,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 12,
+      "nonempty_terminal_patches": 4,
+      "nonempty_true_terminal_patches_including_committed": 4,
+      "termination_counts": {
+        "Submitted": 1,
+        "LimitsExceeded": 2,
+        "RepeatedFormatError": 1
+      }
+    }
+  },
+  "per_task": [
+    {
+      "status": "completed",
+      "arm": "base",
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "probe": false,
+      "summary": {
+        "branch_id": "t00-base",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t00-base",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_NodeBB__NodeBB-1ea9481a__ycomy5d",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 7,
+        "incremental_calls": 7,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 5,
+          "suffix_api_call": 5,
+          "git_status": [
+            "?? test.js"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 152,
+          "sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 73.57708491710946,
+          "restore_seconds": null,
+          "agent_seconds": 22.661389975,
+          "model_seconds": 20.665379617,
+          "tool_seconds": 0.3479843019999951,
+          "patch_export_seconds": 0.12957145902328193,
+          "sandbox_and_harbor_overhead_seconds": 50.78612348308618,
+          "regrade_wall_seconds": 42.11220599990338,
+          "checkpoint_seconds": 1.6230345250000013,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 73.57642120798118,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 71.480522,
+                "sandbox_create_ready_seconds": 2.027715,
+                "agent_setup_seconds": 0.724999,
+                "agent_execution_seconds": 31.939967,
+                "verifier_seconds": 34.72007,
+                "harbor_unattributed_seconds": 2.0677709999999934,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 42.10904570808634,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 40.036568,
+                "sandbox_create_ready_seconds": 1.93201,
+                "agent_setup_seconds": 3.5e-05,
+                "agent_execution_seconds": 2.663749,
+                "verifier_seconds": 35.065088,
+                "harbor_unattributed_seconds": 0.37568600000000174,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t00-base/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t00-base/instance_NodeBB__NodeBB-1ea9481a__ycomy5d/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t00-base-regrade",
+      "model_calls": 7,
+      "tool_calls": 7,
+      "paired_tool_responses": 7,
+      "seconds": 115.68111491203308,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793159325302409431_0",
+          "command": "ls -la /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793159328497728674_0",
+          "command": "cd /app && ls -la",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793159330368628003_0",
+          "command": "cd /app && cat package.json",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793159332724285926_0",
+          "command": "cd /app && git status",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793159335973812656_0",
+          "command": "cd /app && echo 'console.log(\"Hello, world!\");' > test.js",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "test.js"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793159339996843474_0",
+          "command": "cd /app && node test.js",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": true,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793159344177239765_0",
+          "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+          "actually_executed": false,
+          "returncode": -1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": true,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        }
+      ],
+      "executed_bash_calls": 6,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 1,
+      "TEST": 0,
+      "FINISH": 1,
+      "test_named_script_executions": 1,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 0,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 0,
+      "patch_bytes": 152,
+      "patch_sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "A",
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "probe": false,
+      "summary": {
+        "branch_id": "t00-a",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t00-a",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_NodeBB__NodeBB-1ea9481a__xN2knF4",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 7,
+        "incremental_calls": 7,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 5,
+          "suffix_api_call": 5,
+          "git_status": [
+            "?? test.js"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 152,
+          "sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 69.50532912509516,
+          "restore_seconds": null,
+          "agent_seconds": 24.498220810000003,
+          "model_seconds": 23.029925258,
+          "tool_seconds": 0.2968756840000033,
+          "patch_export_seconds": 0.12220279197208583,
+          "sandbox_and_harbor_overhead_seconds": 44.88490552312307,
+          "regrade_wall_seconds": 40.472009165911004,
+          "checkpoint_seconds": 1.150766266999998,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 69.50469995802268,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 67.667136,
+                "sandbox_create_ready_seconds": 1.797496,
+                "agent_setup_seconds": 0.676346,
+                "agent_execution_seconds": 32.542916,
+                "verifier_seconds": 30.564023,
+                "harbor_unattributed_seconds": 2.0863549999999975,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 40.47096800012514,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 38.646731,
+                "sandbox_create_ready_seconds": 1.491612,
+                "agent_setup_seconds": 7.6e-05,
+                "agent_execution_seconds": 2.161672,
+                "verifier_seconds": 34.663142,
+                "harbor_unattributed_seconds": 0.33022900000000277,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t00-a/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t00-a/instance_NodeBB__NodeBB-1ea9481a__xN2knF4/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t00-a-regrade",
+      "model_calls": 7,
+      "tool_calls": 7,
+      "paired_tool_responses": 7,
+      "seconds": 109.98052501678467,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793159439126589396_0",
+          "command": "ls -la /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793159442819502733_0",
+          "command": "cd /app && ls -la",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793159445676650142_0",
+          "command": "cd /app && cat package.json",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793159449120753762_0",
+          "command": "cd /app && git status",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793159453051996495_0",
+          "command": "cd /app && echo 'console.log(\"Hello, world!\");' > test.js",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "test.js"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793159456265342258_0",
+          "command": "cd /app && node test.js",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": true,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793159459672074347_0",
+          "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+          "actually_executed": false,
+          "returncode": -1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": true,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        }
+      ],
+      "executed_bash_calls": 6,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 1,
+      "TEST": 0,
+      "FINISH": 1,
+      "test_named_script_executions": 1,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 0,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 0,
+      "patch_bytes": 152,
+      "patch_sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "B",
+      "repository": "NodeBB__NodeBB",
+      "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+      "probe": false,
+      "summary": {
+        "branch_id": "t00-b",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t00-b",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_NodeBB__NodeBB-1ea9481a__KUAVLiY",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 7,
+        "incremental_calls": 7,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 5,
+          "suffix_api_call": 5,
+          "git_status": [
+            "?? test.js"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 152,
+          "sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 79.99062337493524,
+          "restore_seconds": null,
+          "agent_seconds": 30.560643549,
+          "model_seconds": 28.768455225000004,
+          "tool_seconds": 0.348605004999996,
+          "patch_export_seconds": 0.12617220892570913,
+          "sandbox_and_harbor_overhead_seconds": 49.303807617009525,
+          "regrade_wall_seconds": 40.34819816611707,
+          "checkpoint_seconds": 1.3746479069999982,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 79.98994945897721,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 78.414858,
+                "sandbox_create_ready_seconds": 2.474902,
+                "agent_setup_seconds": 0.751976,
+                "agent_execution_seconds": 39.539029,
+                "verifier_seconds": 33.605315,
+                "harbor_unattributed_seconds": 2.0436359999999922,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 40.347150542074814,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 38.787927,
+                "sandbox_create_ready_seconds": 1.808531,
+                "agent_setup_seconds": 5.7e-05,
+                "agent_execution_seconds": 2.2922,
+                "verifier_seconds": 34.384798,
+                "harbor_unattributed_seconds": 0.3023409999999984,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t00-b/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t00-b/instance_NodeBB__NodeBB-1ea9481a__KUAVLiY/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t00-b-regrade",
+      "model_calls": 7,
+      "tool_calls": 7,
+      "paired_tool_responses": 7,
+      "seconds": 120.34203171730042,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793159550470608623_0",
+          "command": "ls -la /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793159554567296382_0",
+          "command": "cd /app && ls -la",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793159560298359824_0",
+          "command": "cd /app && cat package.json",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793159564770877068_0",
+          "command": "cd /app && git status",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793159569468116119_0",
+          "command": "cd /app && echo 'console.log(\"Hello, world!\");' > test.js",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "test.js"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793159573289306173_0",
+          "command": "cd /app && node test.js",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": true,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793159577176844574_0",
+          "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+          "actually_executed": false,
+          "returncode": -1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": true,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        }
+      ],
+      "executed_bash_calls": 6,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 1,
+      "TEST": 0,
+      "FINISH": 1,
+      "test_named_script_executions": 1,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 0,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 0,
+      "patch_bytes": 152,
+      "patch_sha256": "51e2456bcdc682c531697682f914037949954b90fc194bebf8ec469c14ecdd2f",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "base",
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "probe": false,
+      "summary": {
+        "branch_id": "t01-base",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t01-base",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_flipt-io__flipt-524f277__euCsC97",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 10,
+        "incremental_calls": 10,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 167.64843420800753,
+          "restore_seconds": null,
+          "agent_seconds": 24.289998074,
+          "model_seconds": 23.633136673000006,
+          "tool_seconds": 0.21296340500000532,
+          "patch_export_seconds": 0.1040321250911802,
+          "sandbox_and_harbor_overhead_seconds": 143.25440400891634,
+          "regrade_wall_seconds": 133.47800395800732,
+          "checkpoint_seconds": 0.40812482600000166,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 167.64784616604447,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 166.039538,
+                "sandbox_create_ready_seconds": 1.838741,
+                "agent_setup_seconds": 0.673661,
+                "agent_execution_seconds": 33.249048,
+                "verifier_seconds": 128.268321,
+                "harbor_unattributed_seconds": 2.0097670000000107,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 133.47689291695133,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 131.861972,
+                "sandbox_create_ready_seconds": 1.923093,
+                "agent_setup_seconds": 4.2e-05,
+                "agent_execution_seconds": 0.269175,
+                "verifier_seconds": 129.350108,
+                "harbor_unattributed_seconds": 0.3195540000000108,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t01-base/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-base/instance_flipt-io__flipt-524f277__euCsC97/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-base-regrade",
+      "model_calls": 10,
+      "tool_calls": 8,
+      "paired_tool_responses": 8,
+      "seconds": 301.130117893219,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793160368626318172_0",
+          "command": "ls -la /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793160370933983082_0",
+          "command": "grep -r 'feature_flag_rules' /app",
+          "actually_executed": true,
+          "returncode": 1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793160372932799020_0",
+          "command": "find /app -name '*.py'",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793160374981921807_0",
+          "command": "find /app -name '*.yaml'",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 11,
+          "tool_call_id": "call_1793160379048926135_0",
+          "command": "grep -r 'feature_flag_rules' /app",
+          "actually_executed": true,
+          "returncode": 1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 13,
+          "tool_call_id": "call_1793160381279995581_0",
+          "command": "find /app -name '*.go'",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 16,
+          "tool_call_id": "call_1793160386283222761_0",
+          "command": "grep -r 'feature_flag_rules' /app",
+          "actually_executed": true,
+          "returncode": 1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 18,
+          "tool_call_id": "call_1793160389381296865_0",
+          "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+          "actually_executed": false,
+          "returncode": -1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": true,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        }
+      ],
+      "executed_bash_calls": 7,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 0,
+      "TEST": 0,
+      "FINISH": 1,
+      "test_named_script_executions": 0,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 3,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 2,
+      "patch_bytes": 0,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "A",
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "probe": false,
+      "summary": {
+        "branch_id": "t01-a",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t01-a",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_flipt-io__flipt-524f277__ArYcRnA",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 11,
+        "incremental_calls": 11,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 6,
+          "suffix_api_call": 6,
+          "git_status": [
+            "M internal/ext/testdata/export.yml"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": {
+          "absolute_api_call": 6,
+          "suffix_api_call": 6,
+          "patch_bytes": 706
+        },
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 174.41992058302276,
+          "restore_seconds": null,
+          "agent_seconds": 43.819828897,
+          "model_seconds": 42.87441720999999,
+          "tool_seconds": 0.48498333400000604,
+          "patch_export_seconds": 0.04174720891751349,
+          "sandbox_and_harbor_overhead_seconds": 130.55834447710524,
+          "regrade_wall_seconds": 133.8230970420409,
+          "checkpoint_seconds": 0.3941134359999925,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 174.4193330409471,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 172.767909,
+                "sandbox_create_ready_seconds": 2.287752,
+                "agent_setup_seconds": 0.66041,
+                "agent_execution_seconds": 51.760254,
+                "verifier_seconds": 112.72042,
+                "harbor_unattributed_seconds": 5.339072999999985,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 133.82181512517855,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 132.225934,
+                "sandbox_create_ready_seconds": 1.792982,
+                "agent_setup_seconds": 4.1e-05,
+                "agent_execution_seconds": 0.344962,
+                "verifier_seconds": 129.681664,
+                "harbor_unattributed_seconds": 0.4062849999999969,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t01-a/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a/instance_flipt-io__flipt-524f277__ArYcRnA/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a-regrade",
+      "model_calls": 11,
+      "tool_calls": 11,
+      "paired_tool_responses": 11,
+      "seconds": 308.2488021850586,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793159669626651025_0",
+          "command": "ls -la /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793159672509836462_0",
+          "command": "cd /app && ls -la",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793159676126917841_0",
+          "command": "grep -r 'segment' /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793159680141527962_0",
+          "command": "cd /app && grep -r 'segment' .",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793159684453773705_0",
+          "command": "cd /app && cat ./internal/ext/testdata/export.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793159689341960060_0",
+          "command": "cd /app && sed -i '/segment:/ s/$/, operator: OR_SEGMENT_OPERATOR/' ./internal/ext/testdata/export.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "internal/ext/testdata/export.yml"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793159693306988455_0",
+          "command": "cd /app && git add ./internal/ext/testdata/export.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 16,
+          "tool_call_id": "call_1793159697551802832_0",
+          "command": "cd /app && git commit -m 'Support dual-format segment targeting in feature flag rules'",
+          "actually_executed": true,
+          "returncode": 128,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": true,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 18,
+          "tool_call_id": "call_1793159701249206704_0",
+          "command": "git config --global user.email \"your_email@example.com\"",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 20,
+          "tool_call_id": "call_1793159705479730077_0",
+          "command": "cd /app && git commit -m 'Support dual-format segment targeting in feature flag rules'",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": true,
+          "git_commit_succeeded": true,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 22,
+          "tool_call_id": "call_1793159709597908502_0",
+          "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+          "actually_executed": false,
+          "returncode": -1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": true,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        }
+      ],
+      "executed_bash_calls": 10,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 1,
+      "TEST": 0,
+      "FINISH": 1,
+      "test_named_script_executions": 0,
+      "git_commit_attempts": 2,
+      "git_commits_succeeded": 1,
+      "tool_nonzero": 1,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [
+        {
+          "message_index": 20,
+          "old_HEAD": "190b3cdc8e354d1b4d1d2811cb8a29f62cab8488",
+          "new_HEAD": "afefd2c7c652d029c02de0a0b6b2d9445f4df20b",
+          "diff_projection_files": [
+            "internal/ext/testdata/export.yml"
+          ]
+        }
+      ],
+      "post_failure_edit_turns": 0,
+      "format_errors": 0,
+      "patch_bytes": 0,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pristine_regrade_reward": 0.0,
+      "committed_terminal_audit": {
+        "original_model_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original_regrade_reward": 0.0,
+        "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+        "arm": "A",
+        "before_checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a/instance_flipt-io__flipt-524f277__ArYcRnA/agent/checkpoints/step-0009",
+        "before_manifest_sha256": "d802c0ec21daf7a6d3eefd7648fa85d9cca6397cd07287e0794fc09816cf53b3",
+        "commit_checkpoint": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a/instance_flipt-io__flipt-524f277__ArYcRnA/agent/checkpoints/step-0010",
+        "commit_manifest_sha256": "b701b26b7af40cd61bb97592dc0707769bbcbfc6c0a13af13ef4bd561cbd9838",
+        "original_HEAD": "190b3cdc8e354d1b4d1d2811cb8a29f62cab8488",
+        "terminal_HEAD": "afefd2c7c652d029c02de0a0b6b2d9445f4df20b",
+        "terminal_patch": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a/instance_flipt-io__flipt-524f277__ArYcRnA/agent/committed-terminal.patch",
+        "terminal_patch_sha256": "98d25b6d2a06f70778d9e71c7b22f085a43e6cee1c26a221c5da347348acc4cb",
+        "terminal_patch_bytes": 706,
+        "committed_files": [
+          "internal/ext/testdata/export.yml"
+        ],
+        "all_post_commit_snapshots_clean_and_only_FINISH_afterward": true,
+        "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-a-committed-regrade",
+        "pristine_regrade_reward": 0.0,
+        "new_actor_calls": 0,
+        "new_gpu_calls": 0,
+        "audit_wall_seconds": 130.505295753479
+      },
+      "terminal_patch_bytes": 706,
+      "terminal_patch_sha256": "98d25b6d2a06f70778d9e71c7b22f085a43e6cee1c26a221c5da347348acc4cb"
+    },
+    {
+      "status": "completed",
+      "arm": "B",
+      "repository": "flipt-io__flipt",
+      "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+      "probe": false,
+      "summary": {
+        "branch_id": "t01-b",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t01-b",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_flipt-io__flipt-524f277__6cQehzV",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 20,
+        "incremental_calls": 20,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 9,
+          "suffix_api_call": 9,
+          "git_status": [
+            "?? reproduce_issue.sh"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "57eb781d37169b6e94beeb726f70e14a1126512f6721f31057555f2ef2e9ee39",
+        "termination_reason": "LimitsExceeded",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 574,
+          "sha256": "57eb781d37169b6e94beeb726f70e14a1126512f6721f31057555f2ef2e9ee39",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 257.24488391703926,
+          "restore_seconds": null,
+          "agent_seconds": 113.210961803,
+          "model_seconds": 78.944689201,
+          "tool_seconds": 33.344041351000016,
+          "patch_export_seconds": 0.14273625006899238,
+          "sandbox_and_harbor_overhead_seconds": 143.89118586397026,
+          "regrade_wall_seconds": 133.2801902089268,
+          "checkpoint_seconds": 0.8468201310000136,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 257.2442353749648,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 255.605953,
+                "sandbox_create_ready_seconds": 1.77211,
+                "agent_setup_seconds": 0.778173,
+                "agent_execution_seconds": 122.420197,
+                "verifier_seconds": 126.533928,
+                "harbor_unattributed_seconds": 4.101544999999987,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 133.27882791683078,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 131.634511,
+                "sandbox_create_ready_seconds": 1.942747,
+                "agent_setup_seconds": 3.9e-05,
+                "agent_execution_seconds": 0.993412,
+                "verifier_seconds": 128.349574,
+                "harbor_unattributed_seconds": 0.3487390000000232,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t01-b/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-b/instance_flipt-io__flipt-524f277__6cQehzV/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t01-b-regrade",
+      "model_calls": 20,
+      "tool_calls": 18,
+      "paired_tool_responses": 18,
+      "seconds": 390.5480110645294,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793159978648029174_0",
+          "command": "ls -la /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793159981021983740_0",
+          "command": "cd /app && git status",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793159983410781093_0",
+          "command": "cd /app && ls -la src/config/",
+          "actually_executed": true,
+          "returncode": 2,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793159986376061553_0",
+          "command": "cd /app && find . -name '*.py'",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793159989754332393_0",
+          "command": "cd /app && echo 'Analyzing the codebase...'",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793159992523698641_0",
+          "command": "cd /app && cat README.md",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793159996884202749_0",
+          "command": "cd /app && grep -r 'feature flag' .",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 16,
+          "tool_call_id": "call_1793160001817344536_0",
+          "command": "cd /app && echo 'Creating a script to reproduce the issue...'",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 18,
+          "tool_call_id": "call_1793160007087367961_0",
+          "command": "cd /app && echo '#!/bin/bash' > reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "reproduce_issue.sh"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 20,
+          "tool_call_id": "call_1793160012135990792_0",
+          "command": "cd /app && echo 'echo \"Feature flag rule definition with single segment key:\"' >> reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "reproduce_issue.sh"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 22,
+          "tool_call_id": "call_1793160017261776694_0",
+          "command": "cd /app && echo 'single_segment_rule=\"{\"segment\": \"user_type=admin\"}\"' >> reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "reproduce_issue.sh"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 24,
+          "tool_call_id": "call_1793160021827338571_0",
+          "command": "cd /app && echo 'echo \"Feature flag rule definition with multiple segment keys:\"' >> reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "reproduce_issue.sh"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 26,
+          "tool_call_id": "call_1793160027927706008_0",
+          "command": "cd /app && echo 'multi_segment_rule=\"{\"segment\": {\"keys\": [\"user_type=admin\", \"country=us\"], \"operator\": \"AND\"}\"}' >> reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "reproduce_issue.sh"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 29,
+          "tool_call_id": "call_1793160035704607769_0",
+          "command": "cd /app && echo 'echo \"Running the script to reproduce the issue...\"' >> reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "reproduce_issue.sh"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 31,
+          "tool_call_id": "call_1793160039720062743_0",
+          "command": "cd /app && echo './reproduce_issue.sh' >> reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "reproduce_issue.sh"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 33,
+          "tool_call_id": "call_1793160043392121796_0",
+          "command": "cd /app && chmod +x reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 36,
+          "tool_call_id": "call_1793160050908614041_0",
+          "command": "cd /app && echo 'echo \"Testing the script to reproduce the issue...\"' >> reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "reproduce_issue.sh"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 38,
+          "tool_call_id": "call_1793160054840829835_0",
+          "command": "cd /app && ./reproduce_issue.sh",
+          "actually_executed": true,
+          "returncode": -1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": true,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        }
+      ],
+      "executed_bash_calls": 18,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 8,
+      "TEST": 0,
+      "FINISH": 0,
+      "test_named_script_executions": 1,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 2,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 2,
+      "patch_bytes": 574,
+      "patch_sha256": "57eb781d37169b6e94beeb726f70e14a1126512f6721f31057555f2ef2e9ee39",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "base",
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "probe": false,
+      "summary": {
+        "branch_id": "t02-base",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t02-base",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_internetarchive__openli__sPwUJyt",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 13,
+        "incremental_calls": 13,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": null,
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 66.70565887494013,
+          "restore_seconds": null,
+          "agent_seconds": 43.097881211,
+          "model_seconds": 42.06790481099999,
+          "tool_seconds": 0.07214898800000036,
+          "patch_export_seconds": 0.05537179112434387,
+          "sandbox_and_harbor_overhead_seconds": 23.552405872815783,
+          "regrade_wall_seconds": 14.567848749924451,
+          "checkpoint_seconds": 0.8563272360000056,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 66.70498495805077,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 65.091729,
+                "sandbox_create_ready_seconds": 1.576029,
+                "agent_setup_seconds": 0.722159,
+                "agent_execution_seconds": 52.305431,
+                "verifier_seconds": 8.366106,
+                "harbor_unattributed_seconds": 2.122004000000004,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 14.566622792044654,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 12.95545,
+                "sandbox_create_ready_seconds": 1.827625,
+                "agent_setup_seconds": 5.6e-05,
+                "agent_execution_seconds": 0.262996,
+                "verifier_seconds": 10.583819,
+                "harbor_unattributed_seconds": 0.28095400000000126,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t02-base/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t02-base/instance_internetarchive__openli__sPwUJyt/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t02-base-regrade",
+      "model_calls": 13,
+      "tool_calls": 7,
+      "paired_tool_responses": 7,
+      "seconds": 81.278737783432,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793160938792423061_0",
+          "command": "ls -la /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793160941625424931_0",
+          "command": "cat /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 7,
+          "tool_call_id": "call_1793160946778033471_0",
+          "command": "ls -la /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 9,
+          "tool_call_id": "call_1793160949764297890_0",
+          "command": "cat /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793160955558650055_0",
+          "command": "ls -la /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793160959402091866_0",
+          "command": "cat /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 17,
+          "tool_call_id": "call_1793160966888455783_0",
+          "command": "ls -la /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        }
+      ],
+      "executed_bash_calls": 7,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 0,
+      "TEST": 0,
+      "FINISH": 0,
+      "test_named_script_executions": 0,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 0,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 6,
+      "patch_bytes": 0,
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "A",
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "probe": false,
+      "summary": {
+        "branch_id": "t02-a",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t02-a",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_internetarchive__openli__ZdhVjFM",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 10,
+        "incremental_calls": 10,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 3,
+          "suffix_api_call": 3,
+          "git_status": [
+            "?? openlibrary/core/lists/model_backup.py"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "4759e991167e5449727a43b1eabaf54b491c540f844b38dc0bb00403458f0caf",
+        "termination_reason": "Submitted",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 15119,
+          "sha256": "4759e991167e5449727a43b1eabaf54b491c540f844b38dc0bb00403458f0caf",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 130.4084404578898,
+          "restore_seconds": null,
+          "agent_seconds": 103.293853779,
+          "model_seconds": 40.84861711,
+          "tool_seconds": 61.401397882000005,
+          "patch_export_seconds": 0.07543420884758234,
+          "sandbox_and_harbor_overhead_seconds": 27.039152470042225,
+          "regrade_wall_seconds": 13.90061533311382,
+          "checkpoint_seconds": 0.9980835419999803,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 130.40773429209366,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 128.785185,
+                "sandbox_create_ready_seconds": 2.108672,
+                "agent_setup_seconds": 1.011364,
+                "agent_execution_seconds": 113.523875,
+                "verifier_seconds": 9.458345,
+                "harbor_unattributed_seconds": 2.6829290000000157,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 13.899487416958436,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 12.341887,
+                "sandbox_create_ready_seconds": 1.548093,
+                "agent_setup_seconds": 3.7e-05,
+                "agent_execution_seconds": 1.413009,
+                "verifier_seconds": 9.067976,
+                "harbor_unattributed_seconds": 0.3127720000000007,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t02-a/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t02-a/instance_internetarchive__openli__ZdhVjFM/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t02-a-regrade",
+      "model_calls": 10,
+      "tool_calls": 9,
+      "paired_tool_responses": 9,
+      "seconds": 144.31399703025818,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793161021504923638_0",
+          "command": "ls -la /app/openlibrary/core/lists/",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793161025912728394_0",
+          "command": "cat /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793161029706761981_0",
+          "command": "cp /app/openlibrary/core/lists/model.py /app/openlibrary/core/lists/model_backup.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "openlibrary/core/lists/model_backup.py"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793161033289886276_0",
+          "command": "nano /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 127,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793161037771546727_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793161057768638735_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793161077215498410_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 16,
+          "tool_call_id": "call_1793161097153618990_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 19,
+          "tool_call_id": "call_1793161120101617184_0",
+          "command": "echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT",
+          "actually_executed": false,
+          "returncode": -1,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": true,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        }
+      ],
+      "executed_bash_calls": 8,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 1,
+      "TEST": 0,
+      "FINISH": 1,
+      "test_named_script_executions": 0,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 5,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 1,
+      "patch_bytes": 15119,
+      "patch_sha256": "4759e991167e5449727a43b1eabaf54b491c540f844b38dc0bb00403458f0caf",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "B",
+      "repository": "internetarchive__openlibrary",
+      "task_id": "instance_internetarchive__openlibrary-798a582540019363d14b2090755cc7b89a350788-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+      "probe": false,
+      "summary": {
+        "branch_id": "t02-b",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t02-b",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_internetarchive__openli__TBVmhVg",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 19,
+        "incremental_calls": 19,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 3,
+          "suffix_api_call": 3,
+          "git_status": [
+            "?? openlibrary/core/lists/model_backup.py"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "4759e991167e5449727a43b1eabaf54b491c540f844b38dc0bb00403458f0caf",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 15119,
+          "sha256": "4759e991167e5449727a43b1eabaf54b491c540f844b38dc0bb00403458f0caf",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 253.40362766687758,
+          "restore_seconds": null,
+          "agent_seconds": 226.724428486,
+          "model_seconds": 86.43838832299991,
+          "tool_seconds": 139.15445429099998,
+          "patch_export_seconds": 0.09596750000491738,
+          "sandbox_and_harbor_overhead_seconds": 26.58323168087267,
+          "regrade_wall_seconds": 14.383482417091727,
+          "checkpoint_seconds": 1.0455691539999599,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 253.4029275418725,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 251.670189,
+                "sandbox_create_ready_seconds": 2.31361,
+                "agent_setup_seconds": 0.721988,
+                "agent_execution_seconds": 236.596038,
+                "verifier_seconds": 8.742591,
+                "harbor_unattributed_seconds": 3.295962000000003,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 14.382253875024617,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 12.416049,
+                "sandbox_create_ready_seconds": 1.892405,
+                "agent_setup_seconds": 3.6e-05,
+                "agent_execution_seconds": 1.461539,
+                "verifier_seconds": 8.740168,
+                "harbor_unattributed_seconds": 0.32190099999999866,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t02-b/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t02-b/instance_internetarchive__openli__TBVmhVg/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t02-b-regrade",
+      "model_calls": 19,
+      "tool_calls": 13,
+      "paired_tool_responses": 13,
+      "seconds": 267.79132103919983,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793160671656601435_0",
+          "command": "ls -la /app/openlibrary/core/lists/",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793160675137782920_0",
+          "command": "cat /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793160678790557365_0",
+          "command": "cp /app/openlibrary/core/lists/model.py /app/openlibrary/core/lists/model_backup.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "openlibrary/core/lists/model_backup.py"
+          ],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793160682522614866_0",
+          "command": "nano /app/openlibrary/core/lists/model.py",
+          "actually_executed": true,
+          "returncode": 127,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793160685691828146_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793160706558720115_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793160726966643774_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 16,
+          "tool_call_id": "call_1793160747222477982_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 19,
+          "tool_call_id": "call_1793160773083644352_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 21,
+          "tool_call_id": "call_1793160794093814499_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 23,
+          "tool_call_id": "call_1793160815194417061_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 26,
+          "tool_call_id": "call_1793160840746988037_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 29,
+          "tool_call_id": "call_1793160865500821117_0",
+          "command": "apt-get update && apt-get install -y nano",
+          "actually_executed": true,
+          "returncode": 100,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        }
+      ],
+      "executed_bash_calls": 13,
+      "actual_production_change_turns": 0,
+      "actual_any_repository_change_turns": 1,
+      "TEST": 0,
+      "FINISH": 0,
+      "test_named_script_executions": 0,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 10,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 6,
+      "patch_bytes": 15119,
+      "patch_sha256": "4759e991167e5449727a43b1eabaf54b491c540f844b38dc0bb00403458f0caf",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "base",
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "probe": false,
+      "summary": {
+        "branch_id": "t03-base",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t03-base",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_qutebrowser__qutebrowse__8ZeeTiD",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 18,
+        "incremental_calls": 18,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 3,
+          "suffix_api_call": 3,
+          "git_status": [
+            "?? qutebrowser/qutebrowser/"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": null,
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "545be2f580bcf3cbee1e8af3403b25ea5c663d18535e75cc9660ee0c31e811fb",
+        "termination_reason": "RepeatedFormatError",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 833,
+          "sha256": "545be2f580bcf3cbee1e8af3403b25ea5c663d18535e75cc9660ee0c31e811fb",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 91.08647979213856,
+          "restore_seconds": null,
+          "agent_seconds": 62.45231063000001,
+          "model_seconds": 61.817786694000006,
+          "tool_seconds": 0.07344074100000775,
+          "patch_export_seconds": 0.18242550012655556,
+          "sandbox_and_harbor_overhead_seconds": 28.451743662012,
+          "regrade_wall_seconds": 16.02446383284405,
+          "checkpoint_seconds": 0.48852100400001497,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 91.08576820790768,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 89.465622,
+                "sandbox_create_ready_seconds": 2.329715,
+                "agent_setup_seconds": 0.697904,
+                "agent_execution_seconds": 71.88034,
+                "verifier_seconds": 11.33882,
+                "harbor_unattributed_seconds": 3.2188429999999926,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 16.023366125067696,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 14.48202,
+                "sandbox_create_ready_seconds": 1.996516,
+                "agent_setup_seconds": 6.8e-05,
+                "agent_execution_seconds": 0.925632,
+                "verifier_seconds": 11.274536,
+                "harbor_unattributed_seconds": 0.2852680000000003,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t03-base/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t03-base/instance_qutebrowser__qutebrowse__8ZeeTiD/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t03-base-regrade",
+      "model_calls": 18,
+      "tool_calls": 12,
+      "paired_tool_responses": 12,
+      "seconds": 107.114511013031,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793161163869451544_0",
+          "command": "ls -la /app",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793161166862071950_0",
+          "command": "cd /app && ls -la qutebrowser/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 2,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793161170277449377_0",
+          "command": "cd /app && mkdir -p qutebrowser/qutebrowser/config && touch qutebrowser/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/qutebrowser/config/configdata.yml"
+          ],
+          "production_files": [
+            "qutebrowser/qutebrowser/config/configdata.yml"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793161173969996607_0",
+          "command": "echo 'default_value: [\"searchengines\", \"quickmarks\", \"bookmarks\", \"history\"]' >> /app/qutebrowser/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/qutebrowser/config/configdata.yml"
+          ],
+          "production_files": [
+            "qutebrowser/qutebrowser/config/configdata.yml"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793161178388850721_0",
+          "command": "echo 'valid_values: [\"searchengines\", \"quickmarks\", \"bookmarks\", \"history\", \"filesystem\"]' >> /app/qutebrowser/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/qutebrowser/config/configdata.yml"
+          ],
+          "production_files": [
+            "qutebrowser/qutebrowser/config/configdata.yml"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793161182150072552_0",
+          "command": "echo 'completion.favorite_paths: []' >> /app/qutebrowser/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/qutebrowser/config/configdata.yml"
+          ],
+          "production_files": [
+            "qutebrowser/qutebrowser/config/configdata.yml"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793161185368506686_0",
+          "command": "touch /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 17,
+          "tool_call_id": "call_1793161191641026124_0",
+          "command": "echo 'class FilePathCategory(QAbstractListModel):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 19,
+          "tool_call_id": "call_1793161195138122578_0",
+          "command": "echo '    def __init__(self):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 21,
+          "tool_call_id": "call_1793161198659509534_0",
+          "command": "echo '        super().__init__()' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 24,
+          "tool_call_id": "call_1793161205271315525_0",
+          "command": "echo '    def set_pattern(self, val):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        },
+        {
+          "message_index": 27,
+          "tool_call_id": "call_1793161212469038574_0",
+          "command": "echo '        self.pattern = val' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": true
+        }
+      ],
+      "executed_bash_calls": 12,
+      "actual_production_change_turns": 10,
+      "actual_any_repository_change_turns": 10,
+      "TEST": 0,
+      "FINISH": 0,
+      "test_named_script_executions": 0,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 1,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 10,
+      "format_errors": 6,
+      "patch_bytes": 833,
+      "patch_sha256": "545be2f580bcf3cbee1e8af3403b25ea5c663d18535e75cc9660ee0c31e811fb",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "A",
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "probe": false,
+      "summary": {
+        "branch_id": "t03-a",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t03-a",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_qutebrowser__qutebrowse__tNESTbj",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 20,
+        "incremental_calls": 20,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 4,
+          "suffix_api_call": 4,
+          "git_status": [
+            "?? qutebrowser/completion/models/filepathcategory.py"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": {
+          "absolute_api_call": 6,
+          "suffix_api_call": 6,
+          "patch_bytes": 464
+        },
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "8e1980b35ba25df2acc6428d9311bb479b424ff603bc8ccc2af21e2df34052a0",
+        "termination_reason": "LimitsExceeded",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 1986,
+          "sha256": "8e1980b35ba25df2acc6428d9311bb479b424ff603bc8ccc2af21e2df34052a0",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 135.97389558306895,
+          "restore_seconds": null,
+          "agent_seconds": 98.428848007,
+          "model_seconds": 97.64402073699999,
+          "tool_seconds": 0.09101185100000819,
+          "patch_export_seconds": 0.13945337501354516,
+          "sandbox_and_harbor_overhead_seconds": 37.40559420105541,
+          "regrade_wall_seconds": 21.792121041100472,
+          "checkpoint_seconds": 0.6150030439999963,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 135.9732143341098,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 134.273645,
+                "sandbox_create_ready_seconds": 1.974655,
+                "agent_setup_seconds": 0.614462,
+                "agent_execution_seconds": 107.699415,
+                "verifier_seconds": 20.44322,
+                "harbor_unattributed_seconds": 3.5418929999999875,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 21.791051666950807,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 20.175578,
+                "sandbox_create_ready_seconds": 1.796876,
+                "agent_setup_seconds": 5.3e-05,
+                "agent_execution_seconds": 1.039304,
+                "verifier_seconds": 17.022918,
+                "harbor_unattributed_seconds": 0.3164270000000009,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t03-a/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t03-a/instance_qutebrowser__qutebrowse__tNESTbj/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t03-a-regrade",
+      "model_calls": 20,
+      "tool_calls": 14,
+      "paired_tool_responses": 14,
+      "seconds": 157.69519925117493,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793161271392917459_0",
+          "command": "ls -la /app/qutebrowser/completion/models/",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793161274517295742_0",
+          "command": "cat /app/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793161278289660350_0",
+          "command": "mkdir -p /app/qutebrowser/completion/models/",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793161281837813674_0",
+          "command": "touch /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793161300679131380_0",
+          "command": "cat <<'EOF' > /app/qutebrowser/completion/models/filepathcategory.py\nfrom PyQt5.QtCore import QAbstractListModel, QModelIndex, Qt\n\nclass FilePathCategory(QAbstractListModel):\n    def __init__(self, parent=None):\n        super().__init__(parent)\n        self._pattern = ''\n        self._paths = []\n\n    def set_pattern(self, val):\n        self._pattern = val\n        self.update_paths()\n\n    def update_paths(self):\n        if self._pattern == '':\n            self._paths = [path for path in config.get('completion', 'favorite_paths')]\n        elif self._pattern.endswith(os.sep):\n            dir_path = self._pattern[:-len(os.sep)]\n            self._paths = [os.path.join(dir_path, path) for path in os.listdir(dir_path) if os.path.isfile(os.path.join(dir_path, path))]\n        else:\n            self._paths = []\n\n    def rowCount(self, parent=QModelIndex()):\n        return len(self._paths)\n\n    def data(self, index, role=Qt.DisplayRole):\n        if role == Qt.DisplayRole:\n            return self._paths[index.row()]\n        return None\nEOF",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793161306273002139_0",
+          "command": "echo 'completion.open_categories: [\"searchengines\", \"quickmarks\", \"bookmarks\", \"history\", \"filesystem\"]' >> /app/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/config/configdata.yml"
+          ],
+          "production_files": [
+            "qutebrowser/config/configdata.yml"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793161310760015854_0",
+          "command": "echo 'completion.favorite_paths: []' >> /app/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/config/configdata.yml"
+          ],
+          "production_files": [
+            "qutebrowser/config/configdata.yml"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 16,
+          "tool_call_id": "call_1793161315470256342_0",
+          "command": "echo 'class FilePathCategory(QAbstractListModel):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 18,
+          "tool_call_id": "call_1793161320169971207_0",
+          "command": "echo '    def __init__(self, parent=None):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 21,
+          "tool_call_id": "call_1793161328268657703_0",
+          "command": "echo '    def __init__(self, parent=None):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 23,
+          "tool_call_id": "call_1793161332868308314_0",
+          "command": "echo '        super().__init__(parent)' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 26,
+          "tool_call_id": "call_1793161340863415594_0",
+          "command": "echo '        self._pattern = \"\"' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 29,
+          "tool_call_id": "call_1793161349310841314_0",
+          "command": "echo '        self._paths = []' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 33,
+          "tool_call_id": "call_1793161361681028992_0",
+          "command": "echo '    def set_pattern(self, val):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        }
+      ],
+      "executed_bash_calls": 14,
+      "actual_production_change_turns": 11,
+      "actual_any_repository_change_turns": 11,
+      "TEST": 0,
+      "FINISH": 0,
+      "test_named_script_executions": 0,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 0,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 6,
+      "patch_bytes": 1986,
+      "patch_sha256": "8e1980b35ba25df2acc6428d9311bb479b424ff603bc8ccc2af21e2df34052a0",
+      "pristine_regrade_reward": 0.0
+    },
+    {
+      "status": "completed",
+      "arm": "B",
+      "repository": "qutebrowser__qutebrowser",
+      "task_id": "instance_qutebrowser__qutebrowser-0fc6d1109d041c69a68a896db87cf1b8c194cef7-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "probe": false,
+      "summary": {
+        "branch_id": "t03-b",
+        "harbor_job": "tc-failure-aware-sft-v2-005-t03-b",
+        "sandbox_provider": "alibaba-e2b",
+        "trial_id": "instance_qutebrowser__qutebrowse__oUKzBBC",
+        "first_resumed_api_call": 1,
+        "final_api_calls": 20,
+        "incremental_calls": 20,
+        "final_cost": 0.0,
+        "incremental_cost": 0.0,
+        "first_effective_modification": {
+          "absolute_api_call": 4,
+          "suffix_api_call": 4,
+          "git_status": [
+            "?? qutebrowser/completion/models/filepathcategory.py"
+          ]
+        },
+        "first_nonempty_checkpoint_patch": {
+          "absolute_api_call": 6,
+          "suffix_api_call": 6,
+          "patch_bytes": 464
+        },
+        "rollout_reward": 0.0,
+        "regrade_reward": 0.0,
+        "resolved": false,
+        "patch_sha256": "2697be34910c52396cbb295388a3376954dcbbcd94479e41b87d3b252c9b35cd",
+        "termination_reason": "LimitsExceeded",
+        "request_budget": null,
+        "incremental_usage": null,
+        "artifact_provenance": {
+          "status": "completed",
+          "source": "live_repository_after_agent_exit",
+          "path": "/logs/agent/model.patch",
+          "bytes": 2015,
+          "sha256": "2697be34910c52396cbb295388a3376954dcbbcd94479e41b87d3b252c9b35cd",
+          "truncated": false
+        },
+        "regrade_admitted": true,
+        "restore_seconds": null,
+        "timing": {
+          "rollout_wall_seconds": 140.43839437514544,
+          "restore_seconds": null,
+          "agent_seconds": 104.47968684599999,
+          "model_seconds": 103.63026616599994,
+          "tool_seconds": 0.0950815210000222,
+          "patch_export_seconds": 0.14359120791777968,
+          "sandbox_and_harbor_overhead_seconds": 35.81511632122766,
+          "regrade_wall_seconds": 21.67925270786509,
+          "checkpoint_seconds": 0.6790595180000167,
+          "execution_telemetry": {
+            "schema_version": "are-execution-telemetry-v0.1",
+            "rollout": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 140.43773754197173,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 138.814348,
+                "sandbox_create_ready_seconds": 1.998938,
+                "agent_setup_seconds": 0.839443,
+                "agent_execution_seconds": 113.785197,
+                "verifier_seconds": 18.094253,
+                "harbor_unattributed_seconds": 4.096517000000006,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "regrade": {
+              "schema_version": "are-execution-telemetry-v0.1",
+              "host_command": {
+                "clock_source": "host_process_time.monotonic",
+                "harbor_command_seconds": 21.67803904088214,
+                "outcome": "completed"
+              },
+              "harbor_trial": {
+                "clock_source": "harbor_trial_wall_clock",
+                "duration_method": "paired timestamps from the same Harbor trial record",
+                "trial_wall_seconds": 20.063066,
+                "sandbox_create_ready_seconds": 1.87702,
+                "agent_setup_seconds": 5.1e-05,
+                "agent_execution_seconds": 1.017539,
+                "verifier_seconds": 16.854541,
+                "harbor_unattributed_seconds": 0.31391499999999795,
+                "cleanup_seconds": null
+              },
+              "events": []
+            },
+            "events": []
+          }
+        },
+        "regrade_only_retry": false,
+        "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/records/roots/t03-b/root.json"
+      },
+      "reward": 0.0,
+      "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t03-b/instance_qutebrowser__qutebrowse__oUKzBBC/agent/mini-swe-agent.trajectory.json",
+      "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-005/harbor/jobs/tc-failure-aware-sft-v2-005-t03-b-regrade",
+      "model_calls": 20,
+      "tool_calls": 15,
+      "paired_tool_responses": 15,
+      "seconds": 162.12065601348877,
+      "actions": [
+        {
+          "message_index": 2,
+          "tool_call_id": "call_1793161429943961040_0",
+          "command": "ls -la /app/qutebrowser/completion/models/",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 4,
+          "tool_call_id": "call_1793161433667012579_0",
+          "command": "cat /app/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 6,
+          "tool_call_id": "call_1793161438351136508_0",
+          "command": "mkdir -p /app/qutebrowser/completion/models/",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [],
+          "production_files": [],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 8,
+          "tool_call_id": "call_1793161443122561698_0",
+          "command": "touch /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 10,
+          "tool_call_id": "call_1793161462861347831_0",
+          "command": "cat <<'EOF' > /app/qutebrowser/completion/models/filepathcategory.py\nfrom PyQt5.QtCore import QAbstractListModel, QModelIndex, Qt\n\nclass FilePathCategory(QAbstractListModel):\n    def __init__(self, parent=None):\n        super().__init__(parent)\n        self._pattern = ''\n        self._paths = []\n\n    def set_pattern(self, val):\n        self._pattern = val\n        self.update_paths()\n\n    def update_paths(self):\n        if self._pattern == '':\n            self._paths = [path for path in config.get('completion', 'favorite_paths')]\n        elif self._pattern.endswith(os.sep):\n            dir_path = self._pattern[:-len(os.sep)]\n            self._paths = [os.path.join(dir_path, path) for path in os.listdir(dir_path) if os.path.isfile(os.path.join(dir_path, path))]\n        else:\n            self._paths = []\n\n    def rowCount(self, parent=QModelIndex()):\n        return len(self._paths)\n\n    def data(self, index, role=Qt.DisplayRole):\n        if role == Qt.DisplayRole:\n            return self._paths[index.row()]\n        return None\nEOF",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 12,
+          "tool_call_id": "call_1793161468708365275_0",
+          "command": "echo 'completion.open_categories: [\"searchengines\", \"quickmarks\", \"bookmarks\", \"history\", \"filesystem\"]' >> /app/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/config/configdata.yml"
+          ],
+          "production_files": [
+            "qutebrowser/config/configdata.yml"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 14,
+          "tool_call_id": "call_1793161473526657138_0",
+          "command": "echo 'completion.favorite_paths: []' >> /app/qutebrowser/config/configdata.yml",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/config/configdata.yml"
+          ],
+          "production_files": [
+            "qutebrowser/config/configdata.yml"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 16,
+          "tool_call_id": "call_1793161478408943842_0",
+          "command": "echo 'class FilePathCategory(QAbstractListModel):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 18,
+          "tool_call_id": "call_1793161483499021982_0",
+          "command": "echo '    def __init__(self, parent=None):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 21,
+          "tool_call_id": "call_1793161491798276088_0",
+          "command": "echo '    def __init__(self, parent=None):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 23,
+          "tool_call_id": "call_1793161496642284351_0",
+          "command": "echo '        super().__init__(parent)' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 25,
+          "tool_call_id": "call_1793161501453237020_0",
+          "command": "echo '        self._pattern = \"\"' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 28,
+          "tool_call_id": "call_1793161509777876836_0",
+          "command": "echo '        self._paths = []' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 31,
+          "tool_call_id": "call_1793161517948870965_0",
+          "command": "echo '    def set_pattern(self, val):' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        },
+        {
+          "message_index": 34,
+          "tool_call_id": "call_1793161526092536545_0",
+          "command": "echo '        self._pattern = val' >> /app/qutebrowser/completion/models/filepathcategory.py",
+          "actually_executed": true,
+          "returncode": 0,
+          "changed_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "production_files": [
+            "qutebrowser/completion/models/filepathcategory.py"
+          ],
+          "TEST": false,
+          "FINISH": false,
+          "test_named_script_execution": false,
+          "git_commit_attempt": false,
+          "git_commit_succeeded": false,
+          "after_observed_failure": false
+        }
+      ],
+      "executed_bash_calls": 15,
+      "actual_production_change_turns": 12,
+      "actual_any_repository_change_turns": 12,
+      "TEST": 0,
+      "FINISH": 0,
+      "test_named_script_executions": 0,
+      "git_commit_attempts": 0,
+      "git_commits_succeeded": 0,
+      "tool_nonzero": 0,
+      "HEAD_commit_boundaries_not_counted_as_content_changes": [],
+      "post_failure_edit_turns": 0,
+      "format_errors": 5,
+      "patch_bytes": 2015,
+      "patch_sha256": "2697be34910c52396cbb295388a3376954dcbbcd94479e41b87d3b252c9b35cd",
+      "pristine_regrade_reward": 0.0
+    }
+  ],
+  "complete": true,
+  "production_change_definition": "recorded checkpoint tracked diffs and small untracked file hashes; production source/config paths exclude test/debug/backup paths and explicit test-framework content in untracked files; not correctness",
+  "TEST_definition": "actual repository test/build/assert/check invocation; Hello World test.js and a recursive reproduce shell are separately recorded script executions, not effective verification",
+  "post_failure_definition": "production-path change after observed nonzero tool execution or explicit failure stdout; format interrupts are reported separately, not counted in this proxy",
+  "mixed_turn_policy": "changed files are Actor-turn-level; multi-call changes not causally assigned to an individual concurrent command"
+}

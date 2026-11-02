@@ -1,0 +1,220 @@
+{
+  "status": "proposals_only_no_actor_samples_or_scoring",
+  "contracts": [
+    {
+      "task": {
+        "task_id": "proposed-local-bytes-unit-boundary",
+        "repository": "https://github.com/mahmoud/boltons",
+        "revision": "8a2a93d8213e1fa4da30c8167ab1a18caad17a17",
+        "upstream_fix": "766b5547392fe8d54c1e000098499dc556bb5cb7",
+        "source_cache": "training/artifacts/ab-source-boltons",
+        "editable_paths": [
+          "boltons/strutils.py"
+        ],
+        "repair_family": "bytes-unit-boundary",
+        "proposed_split": "train",
+        "contract": "Within the B-through-T unit range, exact powers 1024**1 through 1024**4 select the next unit; preserve negative signs, sub-boundary values and ndigits formatting. The separate maximum-suffix/yottabyte defect is outside this contract.",
+        "priority": "P0",
+        "not_executed_or_frozen": true
+      },
+      "files": {
+        "boltons/strutils.py": {
+          "initial_sha256": "48adba7e3a92d7a79270238759f9a1ecc669d21b3ce789be2777f7e32d9b27ae",
+          "initial_lines": 1317,
+          "initial_chars": 44537,
+          "module_bindings": [],
+          "reference_diff": "--- before/boltons/strutils.py\n+++ after/boltons/strutils.py\n@@ -559,10 +559,12 @@\n     '95M'\n     >>> bytes2human(0, 2)\n     '0.00B'\n+    >>> bytes2human(1024)\n+    '1K'\n     \"\"\"\n     abs_bytes = abs(nbytes)\n     for (size, symbol), (next_size, next_symbol) in _SIZE_RANGES:\n-        if abs_bytes <= next_size:\n+        if abs_bytes < next_size:\n             break\n     hnbytes = float(nbytes) / size\n     return '{hnbytes:.{ndigits}f}{symbol}'.format(hnbytes=hnbytes,\n",
+          "reference_added_lines": 3,
+          "reference_removed_lines": 1,
+          "symbols": {
+            "bytes2human": {
+              "initial_lines": 20,
+              "initial_chars": 722,
+              "initial_body_ast_statements": 8,
+              "initial_source": "def bytes2human(nbytes, ndigits=0):\n    \"\"\"Turns an integer value of *nbytes* into a human readable format. Set\n    *ndigits* to control how many digits after the decimal point\n    should be shown (default ``0``).\n\n    >>> bytes2human(128991)\n    '126K'\n    >>> bytes2human(100001221)\n    '95M'\n    >>> bytes2human(0, 2)\n    '0.00B'\n    \"\"\"\n    abs_bytes = abs(nbytes)\n    for (size, symbol), (next_size, next_symbol) in _SIZE_RANGES:\n        if abs_bytes <= next_size:\n            break\n    hnbytes = float(nbytes) / size\n    return '{hnbytes:.{ndigits}f}{symbol}'.format(hnbytes=hnbytes,\n                                                  ndigits=ndigits,\n                                                  symbol=symbol)\n",
+              "reference_source": "def bytes2human(nbytes, ndigits=0):\n    \"\"\"Turns an integer value of *nbytes* into a human readable format. Set\n    *ndigits* to control how many digits after the decimal point\n    should be shown (default ``0``).\n\n    >>> bytes2human(128991)\n    '126K'\n    >>> bytes2human(100001221)\n    '95M'\n    >>> bytes2human(0, 2)\n    '0.00B'\n    >>> bytes2human(1024)\n    '1K'\n    \"\"\"\n    abs_bytes = abs(nbytes)\n    for (size, symbol), (next_size, next_symbol) in _SIZE_RANGES:\n        if abs_bytes < next_size:\n            break\n    hnbytes = float(nbytes) / size\n    return '{hnbytes:.{ndigits}f}{symbol}'.format(hnbytes=hnbytes,\n                                                  ndigits=ndigits,\n                                                  symbol=symbol)\n",
+              "full_reference_edit_tokens": 231,
+              "compact_reference_edit_tokens": 105,
+              "compact_reference_source": "def bytes2human(nbytes, ndigits=0):\n    abs_bytes = abs(nbytes)\n    for (size, symbol), (next_size, next_symbol) in _SIZE_RANGES:\n        if abs_bytes < next_size:\n            break\n    hnbytes = float(nbytes) / size\n    return '{hnbytes:.{ndigits}f}{symbol}'.format(hnbytes=hnbytes, ndigits=ndigits, symbol=symbol)\n",
+              "source_changed": true
+            }
+          }
+        }
+      },
+      "upstream_test_diff": "diff --git a/tests/test_strutils.py b/tests/test_strutils.py\nindex 1ffa916..b46081e 100644\n--- a/tests/test_strutils.py\n+++ b/tests/test_strutils.py\n@@ -252,3 +252,25 @@ def test_roundzip():\n     assert strutils.gunzip_bytes(strutils.gzip_bytes(aaa)) == aaa\n \n     assert strutils.gunzip_bytes(strutils.gzip_bytes(b'')) == b''\n+\n+\n+def test_bytes2human():\n+    b2h = strutils.bytes2human\n+    # Exact powers of 1024 must roll over to the next unit, not show the\n+    # previous unit times 1024.\n+    assert b2h(1024) == '1K'\n+    assert b2h(1024 ** 2) == '1M'\n+    assert b2h(1024 ** 3) == '1G'\n+    assert b2h(1024 ** 4) == '1T'\n+    # Just below a boundary stays in the smaller unit.\n+    assert b2h(1023) == '1023B'\n+    assert b2h(1024 ** 2 - 1, 1) == '1024.0K'\n+    # Ordinary mid-range values are unaffected.\n+    assert b2h(0) == '0B'\n+    assert b2h(2048) == '2K'\n+    assert b2h(128991) == '126K'\n+    # Sign is preserved and negative magnitudes scale like positives.\n+    assert b2h(-1024) == '-1K'\n+    assert b2h(-(1024 ** 2)) == '-1M'\n+    # ndigits controls the fractional part.\n+    assert b2h(1024, 2) == '1.00K'\n"
+    },
+    {
+      "task": {
+        "task_id": "proposed-local-singular-double-s",
+        "repository": "https://github.com/mahmoud/boltons",
+        "revision": "55dfe5077bcb5fa76611b5f2a557ea6c442ad87c",
+        "upstream_fix": "1e61524a798ea73632029a013a7686036d5c126f",
+        "source_cache": "training/artifacts/ab-source-boltons",
+        "editable_paths": [
+          "boltons/strutils.py"
+        ],
+        "repair_family": "singular-double-s",
+        "proposed_split": "train",
+        "contract": "Already-singular words ending in ss stay unchanged with case preserved; retain existing ies/es and ordinary plural behavior, including idempotency on these ss words.",
+        "priority": "P0",
+        "not_executed_or_frozen": true
+      },
+      "files": {
+        "boltons/strutils.py": {
+          "initial_sha256": "750672889e90fbf924d874092202f9b56fb3693f08a446391feaa0d1faa62c08",
+          "initial_lines": 1317,
+          "initial_chars": 44486,
+          "module_bindings": [],
+          "reference_diff": "--- before/boltons/strutils.py\n+++ after/boltons/strutils.py\n@@ -227,6 +227,13 @@\n         singular = word[:-3] + 'y'\n     elif word.endswith('es') and word[-3] == 's':\n         singular = word[:-2]\n+    elif word.endswith('ss'):\n+        # Words ending in a double 's' (glass, boss, kiss) are already\n+        # singular; their plurals end in 'sses' and are handled above. Do\n+        # not blindly strip the trailing 's', which would produce 'glas',\n+        # 'bos', 'kis' and break idempotency (singularize('Glasses') ==\n+        # 'Glass', but 'Glass' must stay 'Glass').\n+        return orig_word\n     else:\n         singular = word[:-1]\n     return _match_case(orig_word, singular)\n",
+          "reference_added_lines": 7,
+          "reference_removed_lines": 0,
+          "symbols": {
+            "singularize": {
+              "initial_lines": 32,
+              "initial_chars": 917,
+              "initial_body_ast_statements": 18,
+              "initial_source": "def singularize(word):\n    \"\"\"Semi-intelligently converts an English plural *word* to its\n    singular form, preserving case pattern.\n\n    >>> singularize('chances')\n    'chance'\n    >>> singularize('Activities')\n    'Activity'\n    >>> singularize('Glasses')\n    'Glass'\n    >>> singularize('FEET')\n    'FOOT'\n\n    \"\"\"\n    orig_word, word = word, word.strip().lower()\n    if not word or word in _IRR_S2P:\n        return orig_word\n\n    irr_singular = _IRR_P2S.get(word)\n    if irr_singular:\n        singular = irr_singular\n    elif not word.endswith('s'):\n        return orig_word\n    elif len(word) == 2:\n        singular = word[:-1]  # or just return word?\n    elif word.endswith('ies') and word[-4:-3] not in 'aeiou':\n        singular = word[:-3] + 'y'\n    elif word.endswith('es') and word[-3] == 's':\n        singular = word[:-2]\n    else:\n        singular = word[:-1]\n    return _match_case(orig_word, singular)\n",
+              "reference_source": "def singularize(word):\n    \"\"\"Semi-intelligently converts an English plural *word* to its\n    singular form, preserving case pattern.\n\n    >>> singularize('chances')\n    'chance'\n    >>> singularize('Activities')\n    'Activity'\n    >>> singularize('Glasses')\n    'Glass'\n    >>> singularize('FEET')\n    'FOOT'\n\n    \"\"\"\n    orig_word, word = word, word.strip().lower()\n    if not word or word in _IRR_S2P:\n        return orig_word\n\n    irr_singular = _IRR_P2S.get(word)\n    if irr_singular:\n        singular = irr_singular\n    elif not word.endswith('s'):\n        return orig_word\n    elif len(word) == 2:\n        singular = word[:-1]  # or just return word?\n    elif word.endswith('ies') and word[-4:-3] not in 'aeiou':\n        singular = word[:-3] + 'y'\n    elif word.endswith('es') and word[-3] == 's':\n        singular = word[:-2]\n    elif word.endswith('ss'):\n        # Words ending in a double 's' (glass, boss, kiss) are already\n        # singular; their plurals end in 'sses' and are handled above. Do\n        # not blindly strip the trailing 's', which would produce 'glas',\n        # 'bos', 'kis' and break idempotency (singularize('Glasses') ==\n        # 'Glass', but 'Glass' must stay 'Glass').\n        return orig_word\n    else:\n        singular = word[:-1]\n    return _match_case(orig_word, singular)\n",
+              "full_reference_edit_tokens": 360,
+              "compact_reference_edit_tokens": 185,
+              "compact_reference_source": "def singularize(word):\n    orig_word, word = (word, word.strip().lower())\n    if not word or word in _IRR_S2P:\n        return orig_word\n    irr_singular = _IRR_P2S.get(word)\n    if irr_singular:\n        singular = irr_singular\n    elif not word.endswith('s'):\n        return orig_word\n    elif len(word) == 2:\n        singular = word[:-1]\n    elif word.endswith('ies') and word[-4:-3] not in 'aeiou':\n        singular = word[:-3] + 'y'\n    elif word.endswith('es') and word[-3] == 's':\n        singular = word[:-2]\n    elif word.endswith('ss'):\n        return orig_word\n    else:\n        singular = word[:-1]\n    return _match_case(orig_word, singular)\n",
+              "source_changed": true
+            }
+          }
+        }
+      },
+      "upstream_test_diff": "diff --git a/tests/test_strutils.py b/tests/test_strutils.py\nindex b46081e..cbb7e74 100644\n--- a/tests/test_strutils.py\n+++ b/tests/test_strutils.py\n@@ -274,3 +274,28 @@ def test_bytes2human():\n     assert b2h(-(1024 ** 2)) == '-1M'\n     # ndigits controls the fractional part.\n     assert b2h(1024, 2) == '1.00K'\n+\n+\n+def test_singularize_double_s():\n+    singularize = strutils.singularize\n+    # Words ending in a double 's' are already singular (their plurals end\n+    # in 'sses'), so singularize must not strip the trailing 's' and produce\n+    # 'glas'/'bos'/'kis'. Regression for the branch that blindly did word[:-1].\n+    assert singularize('glass') == 'glass'\n+    assert singularize('boss') == 'boss'\n+    assert singularize('class') == 'class'\n+    assert singularize('kiss') == 'kiss'\n+    assert singularize('address') == 'address'\n+    assert singularize('business') == 'business'\n+    # Case pattern is preserved, like the rest of singularize().\n+    assert singularize('Glass') == 'Glass'\n+    assert singularize('BOSS') == 'BOSS'\n+    # The real plurals of these words still singularize correctly (the 'sses'\n+    # -> 'ss' branch runs before the new guard, so nothing regresses).\n+    assert singularize('glasses') == 'glass'\n+    assert singularize('bosses') == 'boss'\n+    assert singularize('classes') == 'class'\n+    assert singularize('addresses') == 'address'\n+    # singularize() is now idempotent for these words: feeding its own output\n+    # back in is a no-op (previously 'Glasses' -> 'Glass' -> 'Glas').\n+    assert singularize(singularize('Glasses')) == 'Glass'\n"
+    },
+    {
+      "task": {
+        "task_id": "proposed-local-split-zero-maxsplit",
+        "repository": "https://github.com/mahmoud/boltons",
+        "revision": "3970a80f63807392e512340c25dc2db473bcba70",
+        "upstream_fix": "4aa77cddb5d06def130df6f09aefab4018fa487c",
+        "source_cache": "training/artifacts/ab-source-boltons",
+        "editable_paths": [
+          "boltons/iterutils.py"
+        ],
+        "repair_family": "split-zero-maxsplit",
+        "proposed_split": "train",
+        "contract": "maxsplit=0 yields one list of the original elements rather than a nested source object, for list, tuple and one-shot sources; an empty source yields one empty group ([[]] after list()). Preserve the normal separator/maxsplit behavior.",
+        "priority": "P0",
+        "not_executed_or_frozen": true
+      },
+      "files": {
+        "boltons/iterutils.py": {
+          "initial_sha256": "35f92474d72992a10ee32553a3fb854c6a293c5f95215fbbc22f5482f2f7e4ea",
+          "initial_lines": 1652,
+          "initial_chars": 59029,
+          "module_bindings": [],
+          "reference_diff": "--- before/boltons/iterutils.py\n+++ after/boltons/iterutils.py\n@@ -158,7 +158,7 @@\n     if maxsplit is not None:\n         maxsplit = int(maxsplit)\n         if maxsplit == 0:\n-            yield [src]\n+            yield list(src)\n             return\n \n     if callable(sep):\n",
+          "reference_added_lines": 1,
+          "reference_removed_lines": 1,
+          "symbols": {
+            "split_iter": {
+              "initial_lines": 70,
+              "initial_chars": 2230,
+              "initial_body_ast_statements": 33,
+              "initial_source": "def split_iter(src, sep=None, maxsplit=None):\n    \"\"\"Splits an iterable based on a separator, *sep*, a max of\n    *maxsplit* times (no max by default). *sep* can be:\n\n      * a single value\n      * an iterable of separators\n      * a single-argument callable that returns True when a separator is\n        encountered\n\n    ``split_iter()`` yields lists of non-separator values. A separator will\n    never appear in the output.\n\n    >>> list(split_iter(['hi', 'hello', None, None, 'sup', None, 'soap', None]))\n    [['hi', 'hello'], ['sup'], ['soap']]\n\n    Note that ``split_iter`` is based on :func:`str.split`, so if\n    *sep* is ``None``, ``split()`` **groups** separators. If empty lists\n    are desired between two contiguous ``None`` values, simply use\n    ``sep=[None]``:\n\n    >>> list(split_iter(['hi', 'hello', None, None, 'sup', None]))\n    [['hi', 'hello'], ['sup']]\n    >>> list(split_iter(['hi', 'hello', None, None, 'sup', None], sep=[None]))\n    [['hi', 'hello'], [], ['sup'], []]\n\n    Using a callable separator:\n\n    >>> falsy_sep = lambda x: not x\n    >>> list(split_iter(['hi', 'hello', None, '', 'sup', False], falsy_sep))\n    [['hi', 'hello'], [], ['sup'], []]\n\n    See :func:`split` for a list-returning version.\n\n    \"\"\"\n    if not is_iterable(src):\n        raise TypeError('expected an iterable')\n\n    if maxsplit is not None:\n        maxsplit = int(maxsplit)\n        if maxsplit == 0:\n            yield [src]\n            return\n\n    if callable(sep):\n        sep_func = sep\n    elif not is_scalar(sep):\n        sep = frozenset(sep)\n        def sep_func(x): return x in sep\n    else:\n        def sep_func(x): return x == sep\n\n    cur_group = []\n    split_count = 0\n    for s in src:\n        if maxsplit is not None and split_count >= maxsplit:\n            def sep_func(x): return False\n        if sep_func(s):\n            if sep is None and not cur_group:\n                # If sep is none, str.split() \"groups\" separators\n                # check the str.split() docs for more info\n                continue\n            split_count += 1\n            yield cur_group\n            cur_group = []\n        else:\n            cur_group.append(s)\n\n    if cur_group or sep is not None:\n        yield cur_group\n    return\n",
+              "reference_source": "def split_iter(src, sep=None, maxsplit=None):\n    \"\"\"Splits an iterable based on a separator, *sep*, a max of\n    *maxsplit* times (no max by default). *sep* can be:\n\n      * a single value\n      * an iterable of separators\n      * a single-argument callable that returns True when a separator is\n        encountered\n\n    ``split_iter()`` yields lists of non-separator values. A separator will\n    never appear in the output.\n\n    >>> list(split_iter(['hi', 'hello', None, None, 'sup', None, 'soap', None]))\n    [['hi', 'hello'], ['sup'], ['soap']]\n\n    Note that ``split_iter`` is based on :func:`str.split`, so if\n    *sep* is ``None``, ``split()`` **groups** separators. If empty lists\n    are desired between two contiguous ``None`` values, simply use\n    ``sep=[None]``:\n\n    >>> list(split_iter(['hi', 'hello', None, None, 'sup', None]))\n    [['hi', 'hello'], ['sup']]\n    >>> list(split_iter(['hi', 'hello', None, None, 'sup', None], sep=[None]))\n    [['hi', 'hello'], [], ['sup'], []]\n\n    Using a callable separator:\n\n    >>> falsy_sep = lambda x: not x\n    >>> list(split_iter(['hi', 'hello', None, '', 'sup', False], falsy_sep))\n    [['hi', 'hello'], [], ['sup'], []]\n\n    See :func:`split` for a list-returning version.\n\n    \"\"\"\n    if not is_iterable(src):\n        raise TypeError('expected an iterable')\n\n    if maxsplit is not None:\n        maxsplit = int(maxsplit)\n        if maxsplit == 0:\n            yield list(src)\n            return\n\n    if callable(sep):\n        sep_func = sep\n    elif not is_scalar(sep):\n        sep = frozenset(sep)\n        def sep_func(x): return x in sep\n    else:\n        def sep_func(x): return x == sep\n\n    cur_group = []\n    split_count = 0\n    for s in src:\n        if maxsplit is not None and split_count >= maxsplit:\n            def sep_func(x): return False\n        if sep_func(s):\n            if sep is None and not cur_group:\n                # If sep is none, str.split() \"groups\" separators\n                # check the str.split() docs for more info\n                continue\n            split_count += 1\n            yield cur_group\n            cur_group = []\n        else:\n            cur_group.append(s)\n\n    if cur_group or sep is not None:\n        yield cur_group\n    return\n",
+              "full_reference_edit_tokens": 585,
+              "compact_reference_edit_tokens": 232,
+              "compact_reference_source": "def split_iter(src, sep=None, maxsplit=None):\n    if not is_iterable(src):\n        raise TypeError('expected an iterable')\n    if maxsplit is not None:\n        maxsplit = int(maxsplit)\n        if maxsplit == 0:\n            yield list(src)\n            return\n    if callable(sep):\n        sep_func = sep\n    elif not is_scalar(sep):\n        sep = frozenset(sep)\n\n        def sep_func(x):\n            return x in sep\n    else:\n\n        def sep_func(x):\n            return x == sep\n    cur_group = []\n    split_count = 0\n    for s in src:\n        if maxsplit is not None and split_count >= maxsplit:\n\n            def sep_func(x):\n                return False\n        if sep_func(s):\n            if sep is None and (not cur_group):\n                continue\n            split_count += 1\n            yield cur_group\n            cur_group = []\n        else:\n            cur_group.append(s)\n    if cur_group or sep is not None:\n        yield cur_group\n    return\n",
+              "source_changed": true
+            }
+          }
+        }
+      },
+      "upstream_test_diff": "diff --git a/tests/test_iterutils.py b/tests/test_iterutils.py\nindex f56468a..e62e36c 100644\n--- a/tests/test_iterutils.py\n+++ b/tests/test_iterutils.py\n@@ -4,6 +4,7 @@ import pytest\n \n from boltons.dictutils import OMD\n from boltons.iterutils import (first,\n+                               split,\n                                pairwise,\n                                pairwise_iter,\n                                windowed,\n@@ -24,6 +25,14 @@ even = lambda x: isint(x) and x % 2 == 0\n is_meaning_of_life = lambda x: x == 42\n \n \n+class TestSplit:\n+    def test_maxsplit_zero_returns_unsplit_values(self):\n+        values = [1, None, 2]\n+\n+        assert split(values, maxsplit=0) == [values]\n+        assert split(iter(values), maxsplit=0) == [values]\n+\n+\n class TestFirst:\n     def test_empty_iterables(self):\n         \"\"\"\n@@ -634,4 +643,3 @@ def test_partition_multiple():\n     assert positive == [2, 3]\n     assert negative == [-1, -2]\n     assert zero == [0]\n-\n"
+    },
+    {
+      "task": {
+        "task_id": "proposed-local-bits-negative-index",
+        "repository": "https://github.com/mahmoud/boltons",
+        "revision": "19bd337cad0760945dfe0245434d8253156ee390",
+        "upstream_fix": "5eb6cc045560abf320712f262346ae95fb66d448",
+        "source_cache": "training/artifacts/ab-source-boltons",
+        "editable_paths": [
+          "boltons/mathutils.py"
+        ],
+        "repair_family": "bits-negative-index",
+        "proposed_split": "train",
+        "contract": "Negative integer indices follow sequence normalization; valid indices return bool bits, out-of-range indices on either side raise IndexError. Preserve slicing and invalid-type behavior.",
+        "priority": "P0",
+        "not_executed_or_frozen": true
+      },
+      "files": {
+        "boltons/mathutils.py": {
+          "initial_sha256": "3d81dc8b44136299857373a8f53d50dbf0be7aabfa34e7bcfee7c6b41b3b3236",
+          "initial_lines": 249,
+          "initial_chars": 7942,
+          "module_bindings": [],
+          "reference_diff": "--- before/boltons/mathutils.py\n+++ after/boltons/mathutils.py\n@@ -170,7 +170,9 @@\n         if type(k) is slice:\n             return Bits(self.as_bin()[k])\n         if type(k) is int:\n-            if k >= self.len:\n+            if k < 0:\n+                k += self.len\n+            if k < 0 or k >= self.len:\n                 raise IndexError(k)\n             return bool((1 << (self.len - k - 1)) & self.val)\n         raise TypeError(type(k))\n",
+          "reference_added_lines": 3,
+          "reference_removed_lines": 1,
+          "symbols": {
+            "Bits.__getitem__": {
+              "initial_lines": 8,
+              "initial_chars": 289,
+              "initial_body_ast_statements": 8,
+              "initial_source": "    def __getitem__(self, k):\n        if type(k) is slice:\n            return Bits(self.as_bin()[k])\n        if type(k) is int:\n            if k >= self.len:\n                raise IndexError(k)\n            return bool((1 << (self.len - k - 1)) & self.val)\n        raise TypeError(type(k))\n",
+              "reference_source": "    def __getitem__(self, k):\n        if type(k) is slice:\n            return Bits(self.as_bin()[k])\n        if type(k) is int:\n            if k < 0:\n                k += self.len\n            if k < 0 or k >= self.len:\n                raise IndexError(k)\n            return bool((1 << (self.len - k - 1)) & self.val)\n        raise TypeError(type(k))\n",
+              "full_reference_edit_tokens": 99,
+              "compact_reference_edit_tokens": 96,
+              "compact_reference_source": "def __getitem__(self, k):\n    if type(k) is slice:\n        return Bits(self.as_bin()[k])\n    if type(k) is int:\n        if k < 0:\n            k += self.len\n        if k < 0 or k >= self.len:\n            raise IndexError(k)\n        return bool(1 << self.len - k - 1 & self.val)\n    raise TypeError(type(k))\n",
+              "source_changed": true
+            }
+          }
+        }
+      },
+      "upstream_test_diff": "diff --git a/tests/test_mathutils.py b/tests/test_mathutils.py\nindex 3cf7dbf..01fcaf2 100644\n--- a/tests/test_mathutils.py\n+++ b/tests/test_mathutils.py\n@@ -83,6 +83,11 @@ def test_bits():\n     chk(Bits('10')[0], True)\n     chk(Bits('10')[1], False)\n     chk(Bits('0000100')[4], True)\n+    chk(Bits('10')[-1], False)\n+    chk(Bits('10')[-2], True)\n+    chk(Bits('0000100')[-3], True)\n+    with raises(IndexError):\n+        Bits('10')[-3]\n     chk(Bits('10').as_list(), [True, False])\n     chk(Bits('10').as_int(), 2)\n     chk(Bits('10').as_bin(), '10')\n"
+    },
+    {
+      "task": {
+        "task_id": "proposed-local-url-empty-user-password",
+        "repository": "https://github.com/mahmoud/boltons",
+        "revision": "e4eb59ff791c58100c935e6a39400bead540137d",
+        "upstream_fix": "6c42ebb48f604f3fdce654cfddb0def2e3c0a2af",
+        "source_cache": "training/artifacts/ab-source-boltons",
+        "editable_paths": [
+          "boltons/urlutils.py"
+        ],
+        "repair_family": "url-empty-user-password",
+        "proposed_split": "train",
+        "contract": "Serialize a present password even with an empty username when userinfo is enabled; preserve quoting, ordinary credentials and with_userinfo=False redaction.",
+        "priority": "P1",
+        "not_executed_or_frozen": true
+      },
+      "files": {
+        "boltons/urlutils.py": {
+          "initial_sha256": "a887ad3d6b4edaf12724d52063f25ec176b202ade6bcfe114964a6ff7a5968c4",
+          "initial_lines": 1610,
+          "initial_chars": 57723,
+          "module_bindings": [],
+          "reference_diff": "--- before/boltons/urlutils.py\n+++ after/boltons/urlutils.py\n@@ -721,7 +721,7 @@\n         \"\"\"\n         parts = []\n         _add = parts.append\n-        if self.username and with_userinfo:\n+        if with_userinfo and (self.username or self.password):\n             _add(quote_userinfo_part(self.username))\n             if self.password:\n                 _add(':')\n",
+          "reference_added_lines": 1,
+          "reference_removed_lines": 1,
+          "symbols": {
+            "URL.get_authority": {
+              "initial_lines": 46,
+              "initial_chars": 1749,
+              "initial_body_ast_statements": 22,
+              "initial_source": "    def get_authority(self, full_quote=False, with_userinfo=False):\n        \"\"\"Used by URL schemes that have a network location,\n        :meth:`~URL.get_authority` combines :attr:`username`,\n        :attr:`password`, :attr:`host`, and :attr:`port` into one\n        string, the *authority*, that is used for\n        connecting to a network-accessible resource.\n\n        Used internally by :meth:`~URL.to_text()` and can be useful\n        for labeling connections.\n\n        >>> url = URL('ftp://user@ftp.debian.org:2121/debian/README')\n        >>> print(url.get_authority())\n        ftp.debian.org:2121\n        >>> print(url.get_authority(with_userinfo=True))\n        user@ftp.debian.org:2121\n\n        Args:\n           full_quote (bool): Whether or not to apply IDNA encoding.\n              Defaults to ``False``.\n           with_userinfo (bool): Whether or not to include username\n              and password, technically part of the\n              authority. Defaults to ``False``.\n\n        \"\"\"\n        parts = []\n        _add = parts.append\n        if self.username and with_userinfo:\n            _add(quote_userinfo_part(self.username))\n            if self.password:\n                _add(':')\n                _add(quote_userinfo_part(self.password))\n            _add('@')\n        if self.host:\n            if self.family == socket.AF_INET6:\n                _add('[')\n                _add(self.host)\n                _add(']')\n            elif full_quote:\n                _add(self.host.encode('idna').decode('ascii'))\n            else:\n                _add(self.host)\n            # TODO: 0 port?\n            if self.port and self.port != self.default_port:\n                _add(':')\n                _add(str(self.port))\n        return ''.join(parts)\n",
+              "reference_source": "    def get_authority(self, full_quote=False, with_userinfo=False):\n        \"\"\"Used by URL schemes that have a network location,\n        :meth:`~URL.get_authority` combines :attr:`username`,\n        :attr:`password`, :attr:`host`, and :attr:`port` into one\n        string, the *authority*, that is used for\n        connecting to a network-accessible resource.\n\n        Used internally by :meth:`~URL.to_text()` and can be useful\n        for labeling connections.\n\n        >>> url = URL('ftp://user@ftp.debian.org:2121/debian/README')\n        >>> print(url.get_authority())\n        ftp.debian.org:2121\n        >>> print(url.get_authority(with_userinfo=True))\n        user@ftp.debian.org:2121\n\n        Args:\n           full_quote (bool): Whether or not to apply IDNA encoding.\n              Defaults to ``False``.\n           with_userinfo (bool): Whether or not to include username\n              and password, technically part of the\n              authority. Defaults to ``False``.\n\n        \"\"\"\n        parts = []\n        _add = parts.append\n        if with_userinfo and (self.username or self.password):\n            _add(quote_userinfo_part(self.username))\n            if self.password:\n                _add(':')\n                _add(quote_userinfo_part(self.password))\n            _add('@')\n        if self.host:\n            if self.family == socket.AF_INET6:\n                _add('[')\n                _add(self.host)\n                _add(']')\n            elif full_quote:\n                _add(self.host.encode('idna').decode('ascii'))\n            else:\n                _add(self.host)\n            # TODO: 0 port?\n            if self.port and self.port != self.default_port:\n                _add(':')\n                _add(str(self.port))\n        return ''.join(parts)\n",
+              "full_reference_edit_tokens": 399,
+              "compact_reference_edit_tokens": 177,
+              "compact_reference_source": "def get_authority(self, full_quote=False, with_userinfo=False):\n    parts = []\n    _add = parts.append\n    if with_userinfo and (self.username or self.password):\n        _add(quote_userinfo_part(self.username))\n        if self.password:\n            _add(':')\n            _add(quote_userinfo_part(self.password))\n        _add('@')\n    if self.host:\n        if self.family == socket.AF_INET6:\n            _add('[')\n            _add(self.host)\n            _add(']')\n        elif full_quote:\n            _add(self.host.encode('idna').decode('ascii'))\n        else:\n            _add(self.host)\n        if self.port and self.port != self.default_port:\n            _add(':')\n            _add(str(self.port))\n    return ''.join(parts)\n",
+              "source_changed": true
+            }
+          }
+        }
+      },
+      "upstream_test_diff": "diff --git a/tests/test_urlutils.py b/tests/test_urlutils.py\nindex d4f17a6..e134b1b 100644\n--- a/tests/test_urlutils.py\n+++ b/tests/test_urlutils.py\n@@ -199,6 +199,15 @@ def test_userinfo():\n     assert url.to_text() == 'http://someuser:somepassword@example.com/some-segment@ignore'\n \n \n+def test_password_without_username():\n+    url = URL('http://:secret@example.com/path')\n+    assert url.to_text() == 'http://:secret@example.com/path'\n+    assert url.get_authority(with_userinfo=True) == ':secret@example.com'\n+    assert url.get_authority() == 'example.com'\n+    url.password = 'p@ss'\n+    assert url.to_text(full_quote=True) == 'http://:p%40ss@example.com/path'\n+\n+\n def test_quoted_userinfo():\n     url = URL('http://wikipedia.org')\n     url.username = 'user'\n"
+    }
+  ],
+  "split_policy": {
+    "train": "boltons only, whole families and vendored duplicates grouped",
+    "dev": "more-itertools entire repository; ichunked variants count as one family",
+    "test": "toolz entire repository; no candidate selection using its final Actor scores"
+  }
+}

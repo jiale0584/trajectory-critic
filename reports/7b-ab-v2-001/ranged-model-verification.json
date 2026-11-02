@@ -1,0 +1,33 @@
+{
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "files": {
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4877660776,
+      "sha256": "0b6f069918b07c064cbba8ae4f00f529aa9bbf84b7cdfcb7fc2694a40f6aa8ef",
+      "prefix_reused": 0,
+      "transport_url": "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/master/model-00001-of-00004.safetensors"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4932751008,
+      "sha256": "c3d46733e7aa054ea7b063fbccd0a5a08446e7bd1814bef26936c5aa1331da62",
+      "prefix_reused": 0,
+      "transport_url": "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/master/model-00002-of-00004.safetensors"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4330865200,
+      "sha256": "9fe45dacee087385b3d2d6dd27a7413a8a56d95f145772facc148fa86fc73446",
+      "prefix_reused": 0,
+      "transport_url": "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/master/model-00003-of-00004.safetensors"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 1089994880,
+      "sha256": "5aa6e5cbe642377fd441fb4e60e83cca96b2bcd9820e245b9ea06d94653f17f2",
+      "prefix_reused": 0,
+      "transport_url": "https://modelscope.cn/models/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/master/model-00004-of-00004.safetensors"
+    }
+  },
+  "elapsed_seconds": 844.9982280731201,
+  "all_whole_file_hashes_verified": true,
+  "training_data_or_probabilities_changed": false,
+  "model_identity": "unchanged pinned HuggingFace revision and all four SHA256; ModelScope is a byte transport mirror only"
+}

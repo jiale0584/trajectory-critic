@@ -1,0 +1,17 @@
+{
+  "version": "tc-rtmc-offline-v1",
+  "gamma": 1.0,
+  "prior_count": 2.0,
+  "normalize": false,
+  "modes": [
+    "observable_strict",
+    "repository_control",
+    "abstract_pre",
+    "guarded_pre",
+    "abstract_effect"
+  ],
+  "shaping": false,
+  "first_visit": "one state per episode",
+  "paper": "https://arxiv.org/html/2604.11037v1",
+  "training_integration": false
+}

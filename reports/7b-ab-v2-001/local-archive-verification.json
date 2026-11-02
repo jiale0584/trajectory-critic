@@ -1,0 +1,19 @@
+{
+  "instance_id": "gpu-instance-f7cfb46e",
+  "remote_archive": "/workspace/project2-7b-ab-v2-001.tar.gz",
+  "bytes": 233194899,
+  "sha256": "e666609dbbbc45856cda1b38b1a678a0b185d89ebf77d1bea119bdfc28de4710",
+  "payload_files": 1626,
+  "manifest_member": "p2-v2-ops/artifact-manifest.json",
+  "post_archive_disk_used_bytes": 23566168064,
+  "local_archive": "training/artifacts/project2-7b-ab-v2-001.tar.gz",
+  "local_sha256": "e666609dbbbc45856cda1b38b1a678a0b185d89ebf77d1bea119bdfc28de4710",
+  "gzip_crc_verified": true,
+  "all_payload_hashes_match": true,
+  "verified_payload_files": 1626,
+  "raw_common_checkpoint_included": true,
+  "all_32_calibration_trajectories_included": true,
+  "original_isolation_runtime_included": true,
+  "optimizer_steps": 0,
+  "before_platform_shutdown": true
+}

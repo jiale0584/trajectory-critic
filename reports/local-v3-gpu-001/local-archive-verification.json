@@ -1,0 +1,21 @@
+{
+  "remote_archive": "/workspace/project2-local-v3-gpu-001.tar.gz",
+  "bytes": 78772716,
+  "sha256": "45a2ed0ac2a7e87cee7b22a79e95fa4263ebd22b387272e01f2eb0ca93417c9c",
+  "payload_files": 1344,
+  "manifest_member": "p2-v3-001-ops/archive-manifest.json",
+  "post_archive_disk": {
+    "total": 53619982336,
+    "used": 23912321024,
+    "free": 29707661312
+  },
+  "archive_created_utc": "2026-10-26T14:41:46.011511+00:00",
+  "local_archive": "training/artifacts/project2-local-v3-gpu-001.tar.gz",
+  "local_sha256": "45a2ed0ac2a7e87cee7b22a79e95fa4263ebd22b387272e01f2eb0ca93417c9c",
+  "gzip_crc_verified": true,
+  "all_payload_hashes_match": true,
+  "all_payload_sizes_match": true,
+  "verified_utc": "2026-10-26T14:41:57.304376+00:00",
+  "before_platform_shutdown": true,
+  "export_directory": "training/artifacts/local-v3-gpu-001-export"
+}

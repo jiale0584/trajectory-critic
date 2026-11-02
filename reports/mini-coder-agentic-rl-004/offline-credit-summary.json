@@ -1,0 +1,354 @@
+[
+  {
+    "batch": "B-1",
+    "statistics": {
+      "A_E": {
+        "decisions": 568,
+        "tokens": 76197,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0,
+        "sum": 0.0,
+        "absolute_sum": 0.0
+      },
+      "A_S": {
+        "decisions": 568,
+        "tokens": 76197,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0,
+        "sum": 0.0,
+        "absolute_sum": 0.0
+      },
+      "combined": {
+        "decisions": 568,
+        "tokens": 76197,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0,
+        "sum": 0.0,
+        "absolute_sum": 0.0
+      }
+    },
+    "by_state": {
+      "step_zero": {
+        "decisions": 18,
+        "tokens": 2286,
+        "valid_tokens": 2218,
+        "AE_nonzero_decisions": 0,
+        "AE_nonzero_tokens": 0,
+        "AS_nonzero_decisions": 0,
+        "AS_nonzero_tokens": 0,
+        "AS_valid_nonzero_tokens": 0,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 0.0,
+        "AE_abs_coefficient_mass": 0.0
+      },
+      "initial_environment_revisit": {
+        "decisions": 285,
+        "tokens": 35780,
+        "valid_tokens": 34446,
+        "AE_nonzero_decisions": 0,
+        "AE_nonzero_tokens": 0,
+        "AS_nonzero_decisions": 0,
+        "AS_nonzero_tokens": 0,
+        "AS_valid_nonzero_tokens": 0,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 0.0,
+        "AE_abs_coefficient_mass": 0.0
+      },
+      "noninitial_environment": {
+        "decisions": 265,
+        "tokens": 38131,
+        "valid_tokens": 37018,
+        "AE_nonzero_decisions": 0,
+        "AE_nonzero_tokens": 0,
+        "AS_nonzero_decisions": 0,
+        "AS_nonzero_tokens": 0,
+        "AS_valid_nonzero_tokens": 0,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 0.0,
+        "AE_abs_coefficient_mass": 0.0
+      }
+    },
+    "environment_signal_groups": 0,
+    "visible_context_budget_signal_groups": 0,
+    "full_state_certified_groups": 0,
+    "total_gradient_l2": 0.0,
+    "parameter_delta_l2": 0,
+    "logged_backward_decisions": 0,
+    "final_logged_backward_count": 0,
+    "non_json_log_lines": 7,
+    "separate_AE_AS_gradient_vectors_saved": false
+  },
+  {
+    "batch": "B-2",
+    "statistics": {
+      "A_E": {
+        "decisions": 243,
+        "tokens": 29280,
+        "min": -0.25,
+        "max": 0.75,
+        "mean": -0.043209876543209874,
+        "nonzero_decisions": 154,
+        "nonzero_tokens": 19300,
+        "sum": -10.5,
+        "absolute_sum": 52.5
+      },
+      "A_S": {
+        "decisions": 243,
+        "tokens": 29280,
+        "min": -0.26666666666666666,
+        "max": 0.7333333333333334,
+        "mean": 4.568819031379245e-18,
+        "nonzero_decisions": 60,
+        "nonzero_tokens": 7457,
+        "sum": 1.1102230246251565e-15,
+        "absolute_sum": 23.46666666666667
+      },
+      "combined": {
+        "decisions": 243,
+        "tokens": 29280,
+        "min": -0.5166666666666666,
+        "max": 1.4833333333333334,
+        "mean": -0.04320987654320986,
+        "nonzero_decisions": 154,
+        "nonzero_tokens": 19300,
+        "sum": -10.499999999999996,
+        "absolute_sum": 75.96666666666667
+      }
+    },
+    "by_state": {
+      "step_zero": {
+        "decisions": 8,
+        "tokens": 809,
+        "valid_tokens": 785,
+        "AE_nonzero_decisions": 4,
+        "AE_nonzero_tokens": 372,
+        "AS_nonzero_decisions": 4,
+        "AS_nonzero_tokens": 372,
+        "AS_valid_nonzero_tokens": 356,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 145.8,
+        "AE_abs_coefficient_mass": 143.5
+      },
+      "initial_environment_revisit": {
+        "decisions": 97,
+        "tokens": 11591,
+        "valid_tokens": 11193,
+        "AE_nonzero_decisions": 56,
+        "AE_nonzero_tokens": 7085,
+        "AS_nonzero_decisions": 56,
+        "AS_nonzero_tokens": 7085,
+        "AS_valid_nonzero_tokens": 6855,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 2399.666666666666,
+        "AE_abs_coefficient_mass": 2326.25
+      },
+      "noninitial_environment": {
+        "decisions": 138,
+        "tokens": 16880,
+        "valid_tokens": 16418,
+        "AE_nonzero_decisions": 94,
+        "AE_nonzero_tokens": 11843,
+        "AS_nonzero_decisions": 0,
+        "AS_nonzero_tokens": 0,
+        "AS_valid_nonzero_tokens": 0,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 0.0,
+        "AE_abs_coefficient_mass": 4195.75
+      }
+    },
+    "environment_signal_groups": 1,
+    "visible_context_budget_signal_groups": 1,
+    "full_state_certified_groups": 0,
+    "total_gradient_l2": 0.022544242441654205,
+    "parameter_delta_l2": 0.0407496206954358,
+    "logged_backward_decisions": 19,
+    "final_logged_backward_count": 154,
+    "non_json_log_lines": 4,
+    "separate_AE_AS_gradient_vectors_saved": false
+  },
+  {
+    "batch": "B-3",
+    "statistics": {
+      "A_E": {
+        "decisions": 721,
+        "tokens": 145540,
+        "min": -0.25,
+        "max": 0.75,
+        "mean": -0.01872399445214979,
+        "nonzero_decisions": 190,
+        "nonzero_tokens": 65459,
+        "sum": -13.5,
+        "absolute_sum": 64.5
+      },
+      "A_S": {
+        "decisions": 721,
+        "tokens": 145540,
+        "min": -0.19801980198019803,
+        "max": 0.9333333333333333,
+        "mean": 3.4646349589550654e-19,
+        "nonzero_decisions": 146,
+        "nonzero_tokens": 55650,
+        "sum": 2.498001805406602e-16,
+        "absolute_sum": 37.67920792079208
+      },
+      "combined": {
+        "decisions": 721,
+        "tokens": 145540,
+        "min": -0.44801980198019803,
+        "max": 1.6833333333333333,
+        "mean": -0.01872399445214979,
+        "nonzero_decisions": 190,
+        "nonzero_tokens": 65459,
+        "sum": -13.5,
+        "absolute_sum": 102.17920792079208
+      }
+    },
+    "by_state": {
+      "step_zero": {
+        "decisions": 14,
+        "tokens": 1384,
+        "valid_tokens": 1359,
+        "AE_nonzero_decisions": 4,
+        "AE_nonzero_tokens": 216,
+        "AS_nonzero_decisions": 4,
+        "AS_nonzero_tokens": 216,
+        "AS_valid_nonzero_tokens": 212,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 76.40594059405942,
+        "AE_abs_coefficient_mass": 81.5
+      },
+      "initial_environment_revisit": {
+        "decisions": 222,
+        "tokens": 51831,
+        "valid_tokens": 50075,
+        "AE_nonzero_decisions": 97,
+        "AE_nonzero_tokens": 36253,
+        "AS_nonzero_decisions": 97,
+        "AS_nonzero_tokens": 36253,
+        "AS_valid_nonzero_tokens": 34977,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 12315.881188118812,
+        "AE_abs_coefficient_mass": 13206.25
+      },
+      "noninitial_environment": {
+        "decisions": 485,
+        "tokens": 92325,
+        "valid_tokens": 89143,
+        "AE_nonzero_decisions": 89,
+        "AE_nonzero_tokens": 28990,
+        "AS_nonzero_decisions": 45,
+        "AS_nonzero_tokens": 19181,
+        "AS_valid_nonzero_tokens": 18523,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 1910.866666666667,
+        "AE_abs_coefficient_mass": 8168.25
+      }
+    },
+    "environment_signal_groups": 2,
+    "visible_context_budget_signal_groups": 1,
+    "full_state_certified_groups": 0,
+    "total_gradient_l2": 0.010430158115923405,
+    "parameter_delta_l2": 0.02886269546201018,
+    "logged_backward_decisions": 19,
+    "final_logged_backward_count": 190,
+    "non_json_log_lines": 4,
+    "separate_AE_AS_gradient_vectors_saved": false
+  },
+  {
+    "batch": "B-4",
+    "statistics": {
+      "A_E": {
+        "decisions": 1172,
+        "tokens": 183837,
+        "min": -0.5,
+        "max": 0.5,
+        "mean": -0.028156996587030716,
+        "nonzero_decisions": 174,
+        "nonzero_tokens": 37345,
+        "sum": -33.0,
+        "absolute_sum": 87.0
+      },
+      "A_S": {
+        "decisions": 1172,
+        "tokens": 183837,
+        "min": -0.5,
+        "max": 0.5,
+        "mean": 0.0,
+        "nonzero_decisions": 12,
+        "nonzero_tokens": 2140,
+        "sum": 0.0,
+        "absolute_sum": 6.0
+      },
+      "combined": {
+        "decisions": 1172,
+        "tokens": 183837,
+        "min": -1.0,
+        "max": 1.0,
+        "mean": -0.028156996587030716,
+        "nonzero_decisions": 174,
+        "nonzero_tokens": 37345,
+        "sum": -33.0,
+        "absolute_sum": 93.0
+      }
+    },
+    "by_state": {
+      "step_zero": {
+        "decisions": 29,
+        "tokens": 3430,
+        "valid_tokens": 3359,
+        "AE_nonzero_decisions": 4,
+        "AE_nonzero_tokens": 444,
+        "AS_nonzero_decisions": 4,
+        "AS_nonzero_tokens": 444,
+        "AS_valid_nonzero_tokens": 435,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 217.5,
+        "AE_abs_coefficient_mass": 217.5
+      },
+      "initial_environment_revisit": {
+        "decisions": 324,
+        "tokens": 52473,
+        "valid_tokens": 50499,
+        "AE_nonzero_decisions": 8,
+        "AE_nonzero_tokens": 1696,
+        "AS_nonzero_decisions": 8,
+        "AS_nonzero_tokens": 1696,
+        "AS_valid_nonzero_tokens": 1674,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 837.0,
+        "AE_abs_coefficient_mass": 837.0
+      },
+      "noninitial_environment": {
+        "decisions": 819,
+        "tokens": 127934,
+        "valid_tokens": 124118,
+        "AE_nonzero_decisions": 162,
+        "AE_nonzero_tokens": 35205,
+        "AS_nonzero_decisions": 0,
+        "AS_nonzero_tokens": 0,
+        "AS_valid_nonzero_tokens": 0,
+        "AS_new_support_tokens": 0,
+        "AS_abs_coefficient_mass": 0.0,
+        "AE_abs_coefficient_mass": 17150.5
+      }
+    },
+    "environment_signal_groups": 1,
+    "visible_context_budget_signal_groups": 1,
+    "full_state_certified_groups": 0,
+    "total_gradient_l2": 0.004127795808017254,
+    "parameter_delta_l2": 0.022875516584479536,
+    "logged_backward_decisions": 19,
+    "final_logged_backward_count": 174,
+    "non_json_log_lines": 4,
+    "separate_AE_AS_gradient_vectors_saved": false
+  }
+]

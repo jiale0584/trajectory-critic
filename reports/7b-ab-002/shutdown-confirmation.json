@@ -1,0 +1,43 @@
+{
+  "instance_id": "gpu-instance-1ca20d11",
+  "observed_utc": "2026-10-25T20:06:05.979Z",
+  "state": "Stopped",
+  "created_epoch": 1792952493,
+  "start_epoch": 1792952495,
+  "usage_seconds": 6189,
+  "cpu": 14,
+  "memory_mib": 65536,
+  "gpu_count": 1,
+  "zone": "cn-bj2-03",
+  "region": "cn-bj2",
+  "disks": [
+    {
+      "id": "gpu-volume-373c8ec7",
+      "size": 100,
+      "is_boot": "True",
+      "type": "Boot"
+    }
+  ],
+  "charge": {
+    "UhostId": "gpu-instance-1ca20d11",
+    "InstancePrice": 2.15,
+    "DiskPriceInfo": [
+      {
+        "ChargeType": "Postpay",
+        "Price": 0.02,
+        "IsBoot": true
+      }
+    ],
+    "ChargeType": "Postpay"
+  },
+  "card_text": "host\n容器\n关机\nAI 助手\n帮我解决服务器登录不上\n帮我查看实例内进程状态\n帮我分析监控数据\nID: gpu-instance-1ca20d11\n|\n密码:\n*****\n启动无卡模式启动更多操作\n规格详情\nRTX40系 * 1\n华北一C\n使用率查询\n镜像\ncuda132_torch2130_py312\nCPU\n14 核0%\n内存\n64 GB2.14%\n系统盘\n100 GB22.34%\n定时关机时间\n设置定时关机\n收费项\n实例：0/小时 按量\n关机不收费\n|\n系统盘：0.02 元/小时 按量\n创建时间: 2026-10-26 02:21",
+  "stop_requested_utc": "2026-10-25T20:04:42.126Z",
+  "first_stopped_observed_utc": "2026-10-25T20:04:58.070Z",
+  "console_confirmation": "success=1 failure=0 remaining=0; unique new target",
+  "mac_archive_verified_before_stop": true,
+  "archive_sha256": "dcb443784646d8dcb4b145573e399a9490109f90c1307419120398c4b29e27c1",
+  "observed_after_full_page_reload": true,
+  "actual_displayed_compute_cny_hour": 0,
+  "retained_disk_cny_hour": 0.02,
+  "charge_info_is_running_product_quote": true
+}

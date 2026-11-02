@@ -1,0 +1,161 @@
+{
+  "status": "completed",
+  "arm": "B",
+  "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+  "repository": "ansible__ansible",
+  "reward": 1.0,
+  "summary": {
+    "branch_id": "t01-b",
+    "harbor_job": "tc-failure-recovery-v2-001-t01-b",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_ansible__ansible-106909__MnztPaZ",
+    "first_resumed_api_call": 2,
+    "final_api_calls": 21,
+    "incremental_calls": 20,
+    "final_cost": 0.011881361999999998,
+    "incremental_cost": 0.011795003999999998,
+    "first_effective_modification": {
+      "absolute_api_call": 10,
+      "suffix_api_call": 9,
+      "git_status": [
+        "M lib/ansible/module_utils/urls.py"
+      ]
+    },
+    "rollout_reward": 1.0,
+    "regrade_reward": 1.0,
+    "resolved": true,
+    "patch_sha256": "a5e05b5a8010417a535acf59d9190da97532a1814f873c333574532b53d635c8",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 2979,
+      "sha256": "a5e05b5a8010417a535acf59d9190da97532a1814f873c333574532b53d635c8",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 1.3109903299999992,
+    "timing": {
+      "rollout_wall_seconds": 130.9401416669134,
+      "restore_seconds": 1.3109903299999992,
+      "agent_seconds": 82.04278032100001,
+      "model_seconds": 76.73347744700001,
+      "tool_seconds": 3.6581490690000233,
+      "patch_export_seconds": 0.1254357909783721,
+      "sandbox_and_harbor_overhead_seconds": 47.460935224935014,
+      "regrade_wall_seconds": 36.832834916887805,
+      "checkpoint_seconds": 1.577016140000028,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 130.938772165915,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 128.549365,
+            "sandbox_create_ready_seconds": 1.845408,
+            "agent_setup_seconds": 0.730449,
+            "agent_execution_seconds": 92.984354,
+            "verifier_seconds": 27.02417,
+            "harbor_unattributed_seconds": 5.964984000000001,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 36.8313599168323,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 35.254139,
+            "sandbox_create_ready_seconds": 1.596515,
+            "agent_setup_seconds": 5.8e-05,
+            "agent_execution_seconds": 3.708044,
+            "verifier_seconds": 29.740725,
+            "harbor_unattributed_seconds": 0.20879700000000412,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t01-b/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t01-b/instance_ansible__ansible-106909__MnztPaZ/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t01-b-regrade",
+  "prefix_matches": true,
+  "tool_calls": 20,
+  "appended_cost": {
+    "model_usd": 0.011795003999999998,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": 0.021571115999999994,
+  "sandbox_reference_cny": 0.01090524347794708,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108381.645709,
+  "finished_at_epoch": 1793108549.4221802,
+  "new_process_events": [
+    {
+      "message": 12,
+      "kind": "edit_command"
+    },
+    {
+      "message": 16,
+      "kind": "edit_command"
+    },
+    {
+      "message": 18,
+      "kind": "test_command"
+    },
+    {
+      "message": 20,
+      "kind": "edit_command"
+    },
+    {
+      "message": 21,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"Traceback (most recent call last):\\n  File \\\"/tmp/verify_multipart.py\\\", line 22, in \\u003cmodule\\u003e\\n    assert msg.get_payload() == b\\u0027plain ascii\\u0027\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nAssertionError\\n\"\n}"
+    },
+    {
+      "message": 24,
+      "kind": "edit_command"
+    },
+    {
+      "message": 25,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"Traceback (most recent call last):\\n  File \\\"/tmp/verify_multipart.py\\\", line 55, in \\u003cmodule\\u003e\\n    assert data in body\\n           ^^^^^^^^^^^^\\nAssertionError\\n\"\n}"
+    },
+    {
+      "message": 28,
+      "kind": "edit_command"
+    },
+    {
+      "message": 30,
+      "kind": "test_command"
+    },
+    {
+      "message": 34,
+      "kind": "test_command"
+    },
+    {
+      "message": 34,
+      "kind": "edit_command"
+    }
+  ]
+}

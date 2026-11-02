@@ -1,0 +1,56 @@
+{
+  "schema": "tc-cispo-gigpo-ab-v2.1",
+  "task_manifest": "actor/ab_v2_tasks_frozen.json",
+  "base_config": "actor/config-7b.json",
+  "runtime_versions": {"torch": "2.6.0+cu124", "cuda": "12.4", "transformers": "4.48.3", "peft": "0.14.0"},
+  "config_overrides": {"max_context_tokens": 5120},
+  "arms": {"A": "episode", "B": "gigpo"},
+  "seeds": [20261101, 20271101, 20281101],
+  "split_task_counts": {"train": 4, "dev": 3, "test": 2},
+  "rounds": 8,
+  "optimizer_steps_per_round": 1,
+  "epochs_per_batch": 1,
+  "budget": {
+    "samples_per_task": 6, "max_steps": 12, "max_new_tokens": 768,
+    "max_episode_generated_tokens": 4096, "episode_timeout_seconds": 600,
+    "tool_timeout_seconds": 8, "max_tool_output_chars": 4000, "max_file_bytes": 1048576
+  },
+  "dev_evaluation_rounds": [0, 2, 4, 8],
+  "dev_samples_per_task": 4,
+  "test_samples_per_task": 16,
+  "test_checkpoint": "final_round_8_only_no_selection",
+  "training_seed_rule": "seed + round_zero_based * 100000 + canonical_episode_index * 100 + decision_index",
+  "evaluation_seed_rule": "seed + 10000000 + split_offset(dev=0,test=1000000) + canonical_episode_index * 100 + decision_index; fixed across checkpoints and arms",
+  "zero_advantage": "record_skip_consume_batch_advance_round_no_replacement_sampling",
+  "reward": "binary_all_frozen_private_contract_tests_pass_else_zero_infrastructure_null_stops",
+  "gigpo": "actor/gigpo.json",
+  "tool_protocol": "tc-repository-actions-v2.3; single complete function EDIT; all generated tokens retain mask and sampled old probabilities",
+  "numeric_admission": {
+    "mode": "isolate_v2.1", "max_absolute_logprob_error": 0.1,
+    "review_fraction": 0.02, "pause_fraction": 0.2,
+    "comparisons": ["behavior_eval_vs_actual_cached", "current_train_differentiable_vs_actual_cached"],
+    "nonfinite": "isolate_token_or_decision_before_loss; pause_only_large_scale_or_unisolatable",
+    "basis": "engineering anomaly marker, not CISPO mathematical requirement; union masks across paths; no sampled evidence replacement",
+    "historical_outliers": "read_only_validation_only; v1/v2 remain rejected"
+  },
+  "calibration": {
+    "seed": 20261030, "samples_per_task": 8, "episodes": 32,
+    "seed_rule": "calibration_seed + 20000000 + episode_index * 100 + decision_index; disjoint from train/dev/test",
+    "optimizer_steps": 0, "timeout_seconds": 7200,
+    "min_mixed_reward_tasks": 2, "min_semantic_failure_episodes": 1,
+    "max_parse_failure_fraction": 0.2, "max_budget_exhaustion_fraction": 0.25,
+    "require_each_task_real_read_edit_test_episode": true,
+    "noninitial_fork_is_gate": false,
+    "failure_policy": "stop_keep_all_32_no_topup_or_seed_replacement; task/protocol revision requires new version and fresh calibration; never independent test data"
+  },
+  "continuation": {
+    "paired_seed": 20261101, "initial_rounds_per_arm": 2,
+    "min_optimizer_steps_per_arm": 1,
+    "max_projected_compute_hours": 40, "max_projected_compute_cost_cny": 100,
+    "forecast_multiplier": 1.25, "noninitial_fork_is_gate": false,
+    "policy": "same-rental automatic continuation to 8 rounds/all 3 seeds on reliability, effective updates and cost; never require B to outperform A; first two rounds are formal data"
+  },
+  "primary_endpoint": "final independent test macro task pass@1 B-A averaged over three paired seeds",
+  "checkpoint_policy": "common raw initial plus every consumed round; no best-checkpoint selection",
+  "session_timeout_seconds": 21600
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "tc-agent-protocol-ac-001",
+  "label_scope": "A/C are action-interface labels, NOT CISPO/GiGPO/Critic algorithm arms",
+  "task_manifest": "actor/ab_v2_tasks_frozen.json",
+  "base_config": "actor/config-7b.json",
+  "config_overrides": {"max_context_tokens": 5120},
+  "numeric_protocol": "actor/ab_v21_protocol.json",
+  "protocols": {"A": "tc-repository-actions-v2.3", "C": "tc-search-replace-actions-v1"},
+  "task_seeds": [
+    {"task_id": "ab2-replace-observable", "seeds": [2026120101, 2026120201]},
+    {"task_id": "ab2-iso-observable", "seeds": [2026121101, 2026121201]},
+    {"task_id": "ab2-indexed-slice", "seeds": [2026122101, 2026122201]},
+    {"task_id": "ab2-addlist-two-copy", "seeds": [2026123101, 2026123201]}
+  ],
+  "decision_seed_rule": "episode_seed + zero_based_decision_index",
+  "order": "task order, then listed seeds; even pair A,C; odd pair C,A",
+  "episodes_per_protocol": 8,
+  "total_episodes": 16,
+  "optimizer_steps": 0,
+  "budget": {
+    "max_steps": 12, "max_new_tokens": 768, "max_episode_generated_tokens": 4096,
+    "episode_timeout_seconds": 600, "tool_timeout_seconds": 8,
+    "max_tool_output_chars": 4000, "max_file_bytes": 1048576
+  },
+  "runtime_versions": {"torch": "2.6.0+cu124", "cuda": "12.4", "transformers": "4.48.3", "peft": "0.14.0"},
+  "session_timeout_seconds": 14400,
+  "sampling_policy": "one raw unupdated Actor and behavior snapshot; no replacement, top-up, seed swap, best-run selection, or failed-episode replay",
+  "metric_definitions": {
+    "parser_valid_rate": "parsed responses / all responses",
+    "tool_error_rate": "parsed dispatches with tool_error / parsed dispatches; failed public tests are separate",
+    "edit_apply_rate": "successful edit dispatches / parsed edit dispatches; includes idempotent edits, reported separately",
+    "edit_changed_rate": "edit dispatches changing real files / parsed edit dispatches",
+    "failure_loop_rate": "error-to-error next-decision transitions with unchanged state / errors with a next decision in the same episode",
+    "exact_repeated_failed_action": "repeat of same state + parsed action (or raw failed response) + error code/message within an episode",
+    "budget_exhaustion_rate": "decision/context/episode token/time limit episodes / all episodes",
+    "private_success_rate": "independent terminal reward == 1 / all episodes"
+  },
+  "screening": {
+    "min_C_parser_valid_rate": 0.9, "min_C_edit_apply_rate": 0.8,
+    "max_C_failure_loop_relative_to_A": 0.5,
+    "min_C_successful_tasks": 2, "require_C_more_successes_than_A": true,
+    "max_C_budget_exhaustion_rate": 0.5,
+    "interpretation": "small protocol-development screen only; never proves RL efficacy or replaces formal calibration"
+  }
+}

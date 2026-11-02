@@ -1,0 +1,750 @@
+{
+  "arms": {
+    "A": {
+      "examples": 29,
+      "tasks": 2,
+      "loss_tokens": 6144,
+      "input_tokens": 179461,
+      "categories": {
+        "investigation": {
+          "actions": 12,
+          "actor_turns": 12,
+          "loss_tokens": 730,
+          "loss_share": 0.11881510416666667
+        },
+        "post_edit_validation": {
+          "actions": 6,
+          "actor_turns": 6,
+          "loss_tokens": 1061,
+          "loss_share": 0.17268880208333334
+        },
+        "pre_edit_validation": {
+          "actions": 2,
+          "actor_turns": 2,
+          "loss_tokens": 165,
+          "loss_share": 0.02685546875
+        },
+        "repo_edit": {
+          "actions": 3,
+          "actor_turns": 3,
+          "loss_tokens": 1180,
+          "loss_share": 0.19205729166666666
+        },
+        "repo_test_edit": {
+          "actions": 1,
+          "actor_turns": 1,
+          "loss_tokens": 815,
+          "loss_share": 0.13264973958333334
+        },
+        "submit": {
+          "actions": 2,
+          "actor_turns": 2,
+          "loss_tokens": 26,
+          "loss_share": 0.004231770833333333
+        },
+        "verification_script": {
+          "actions": 3,
+          "actor_turns": 3,
+          "loss_tokens": 2167,
+          "loss_share": 0.3527018229166667
+        }
+      },
+      "optimizer_steps": 3,
+      "forwards": 31,
+      "actual_forward_input_tokens": 194522,
+      "task_loss_tokens": {
+        "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59": 3070,
+        "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0": 3074
+      },
+      "source_loss_tokens": {
+        "natural_submitted": 6144
+      },
+      "trajectory_ids": [
+        "t01-a",
+        "t04-a"
+      ],
+      "partial_targets": 0,
+      "sha256": "de9a2ce69674eb3c9ec9411e33b52bb4cd64ddfbfb8ee16aa594cfb1b33fce6d"
+    },
+    "B": {
+      "examples": 27,
+      "tasks": 2,
+      "loss_tokens": 6144,
+      "input_tokens": 180365,
+      "categories": {
+        "investigation": {
+          "actions": 12,
+          "actor_turns": 12,
+          "loss_tokens": 1019,
+          "loss_share": 0.16585286458333334
+        },
+        "post_edit_validation": {
+          "actions": 7,
+          "actor_turns": 7,
+          "loss_tokens": 1493,
+          "loss_share": 0.24300130208333334
+        },
+        "repo_edit": {
+          "actions": 3,
+          "actor_turns": 3,
+          "loss_tokens": 1203,
+          "loss_share": 0.19580078125
+        },
+        "repo_test_edit": {
+          "actions": 1,
+          "actor_turns": 1,
+          "loss_tokens": 818,
+          "loss_share": 0.13313802083333334
+        },
+        "submit": {
+          "actions": 1,
+          "actor_turns": 1,
+          "loss_tokens": 13,
+          "loss_share": 0.0021158854166666665
+        },
+        "verification_script": {
+          "actions": 3,
+          "actor_turns": 3,
+          "loss_tokens": 1598,
+          "loss_share": 0.2600911458333333
+        }
+      },
+      "optimizer_steps": 3,
+      "forwards": 29,
+      "actual_forward_input_tokens": 194522,
+      "task_loss_tokens": {
+        "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59": 3070,
+        "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0": 3074
+      },
+      "source_loss_tokens": {
+        "natural_submitted": 3243,
+        "recovery_B": 2901
+      },
+      "trajectory_ids": [
+        "t01-a",
+        "t01-b",
+        "t04-a",
+        "t04-b"
+      ],
+      "partial_targets": 0,
+      "sha256": "627aa1583c2db70da7547ee15002ebf7ddda1da8dd6e2cced7ce4855eb6dd4b9"
+    }
+  },
+  "exposure_control": {
+    "before": {
+      "A": 203662,
+      "B": 194522
+    },
+    "matched_real_input_tokens": 194522,
+    "padding_tokens": 0,
+    "repetition_to_fill_budget": false,
+    "older_observation_adjustments": [
+      {
+        "arm": "A",
+        "id": "284c97b38a4bf78dee3389ad57d7c4e75035ee514d7ee15c4972d15d5743ab94",
+        "source_message_index": 5,
+        "removed_input_tokens_per_forward": 1921,
+        "forward_multiplicity": 1
+      },
+      {
+        "arm": "A",
+        "id": "2ff450fe34ed3007be5923f8e3427feee94360a1a646ebee47aba521eca9bedc",
+        "source_message_index": 7,
+        "removed_input_tokens_per_forward": 1847,
+        "forward_multiplicity": 1
+      },
+      {
+        "arm": "A",
+        "id": "7cca6b0d48f5ad604a32fdae9f156ac65ac6fd9c23365d48d6e6e22f3e19e4a8",
+        "source_message_index": 9,
+        "removed_input_tokens_per_forward": 1921,
+        "forward_multiplicity": 1
+      },
+      {
+        "arm": "A",
+        "id": "7cca6b0d48f5ad604a32fdae9f156ac65ac6fd9c23365d48d6e6e22f3e19e4a8",
+        "source_message_index": 7,
+        "removed_input_tokens_per_forward": 1847,
+        "forward_multiplicity": 1
+      },
+      {
+        "arm": "A",
+        "id": "79e89414a247797a5d765fdefcfb790f9e8fc8822cf51ddea9b60d426e7baec5",
+        "source_message_index": 9,
+        "removed_input_tokens_per_forward": 1604,
+        "forward_multiplicity": 1
+      }
+    ]
+  },
+  "selected_actions": {
+    "A": [
+      {
+        "id": "4f2c27534aee5c83a22de61fa94bb5c8e790428d401f5541c376aa50a8c86274",
+        "trajectory_id": "t01-a",
+        "ordinal": 1,
+        "category": "pre_edit_validation",
+        "loss_tokens": 32,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "6090bbd9f572d0c4fe2e890e6d7d588ced17b7467cbf4b545d4e720cb31e1cc1",
+        "trajectory_id": "t01-a",
+        "ordinal": 2,
+        "category": "investigation",
+        "loss_tokens": 64,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "caee949f4a8542bd091c48a6abe345c8d1e16b97fb7603428c223abd6b349a24",
+        "trajectory_id": "t01-a",
+        "ordinal": 4,
+        "category": "investigation",
+        "loss_tokens": 202,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "284c97b38a4bf78dee3389ad57d7c4e75035ee514d7ee15c4972d15d5743ab94",
+        "trajectory_id": "t01-a",
+        "ordinal": 5,
+        "category": "investigation",
+        "loss_tokens": 138,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "2ff450fe34ed3007be5923f8e3427feee94360a1a646ebee47aba521eca9bedc",
+        "trajectory_id": "t01-a",
+        "ordinal": 6,
+        "category": "pre_edit_validation",
+        "loss_tokens": 133,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "7cca6b0d48f5ad604a32fdae9f156ac65ac6fd9c23365d48d6e6e22f3e19e4a8",
+        "trajectory_id": "t01-a",
+        "ordinal": 7,
+        "category": "investigation",
+        "loss_tokens": 56,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "79e89414a247797a5d765fdefcfb790f9e8fc8822cf51ddea9b60d426e7baec5",
+        "trajectory_id": "t01-a",
+        "ordinal": 8,
+        "category": "repo_edit",
+        "loss_tokens": 569,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "6e544f6360dbcb6e958a1fa2f1131923727f946524f18ec9034f3004410c42e2",
+        "trajectory_id": "t01-a",
+        "ordinal": 9,
+        "category": "post_edit_validation",
+        "loss_tokens": 626,
+        "tool_returncodes": [
+          1
+        ]
+      },
+      {
+        "id": "417c8ae1a6c3e75ee1b12b4a71425e6909611d8064bbb373ae8b50c12549b452",
+        "trajectory_id": "t01-a",
+        "ordinal": 11,
+        "category": "verification_script",
+        "loss_tokens": 654,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "cd56ea45f4c3cf8ba5eb9c47165c0176d01f54aaf042648e7bfd2703cbde3d65",
+        "trajectory_id": "t01-a",
+        "ordinal": 15,
+        "category": "post_edit_validation",
+        "loss_tokens": 41,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "b0251e0b17f9b496d6ce5cfbb65d0ba39daf7939b32f263786fc1352d404b8ce",
+        "trajectory_id": "t01-a",
+        "ordinal": 16,
+        "category": "post_edit_validation",
+        "loss_tokens": 343,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "60f80ab81ff8af130eab5b534c16215b31330e6b381faa5d7189cf51b162bfe0",
+        "trajectory_id": "t01-a",
+        "ordinal": 17,
+        "category": "repo_edit",
+        "loss_tokens": 199,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "8df764002ba64f5d32f4c9addcac0e110a876b7ddcb86fc6df74d9c2a3fb54da",
+        "trajectory_id": "t01-a",
+        "ordinal": 18,
+        "category": "submit",
+        "loss_tokens": 13,
+        "tool_returncodes": [
+          -1
+        ]
+      },
+      {
+        "id": "2c96aeec18adcc3d09ccd37f5b85a8ca2bb9e6788ae8a2a775684f3536e2db06",
+        "trajectory_id": "t04-a",
+        "ordinal": 1,
+        "category": "investigation",
+        "loss_tokens": 29,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "673468b79a1c4f29d7ab0a6938622e1e6a99621d0ca582b700055cfeb3ebac51",
+        "trajectory_id": "t04-a",
+        "ordinal": 2,
+        "category": "investigation",
+        "loss_tokens": 29,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "aaacf97a181d6da3b207cb656b81417ea24b05f329c32d67d3f4fb83cc6fde2c",
+        "trajectory_id": "t04-a",
+        "ordinal": 3,
+        "category": "investigation",
+        "loss_tokens": 55,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "245f8e8fd2280266281139589e71f84d85320113ef75efb95d52f15eb559463f",
+        "trajectory_id": "t04-a",
+        "ordinal": 4,
+        "category": "investigation",
+        "loss_tokens": 29,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "c86ee16016fa15e195fb170db1b6f6968f251a80ca523922338492fa88b54546",
+        "trajectory_id": "t04-a",
+        "ordinal": 5,
+        "category": "investigation",
+        "loss_tokens": 39,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "918eb3b866279cd160535eb42775f6a442264a7e85477ce110e1ba7b373b4f2c",
+        "trajectory_id": "t04-a",
+        "ordinal": 8,
+        "category": "investigation",
+        "loss_tokens": 29,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "309cfc8f0f444256150d1eeff92c8a7a39a5f88691bc19b74ff2a56b886b9d3a",
+        "trajectory_id": "t04-a",
+        "ordinal": 9,
+        "category": "repo_edit",
+        "loss_tokens": 412,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "9e2b183d0b1c64a1b750bfc64b131f93bd342ad1eb8f3ff2b1d523c4868a5875",
+        "trajectory_id": "t04-a",
+        "ordinal": 10,
+        "category": "post_edit_validation",
+        "loss_tokens": 13,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "4ddcff3d40c64446bcb40d58d94904b6dc13a0eb8b8c7a0c9fd678f08ec260b0",
+        "trajectory_id": "t04-a",
+        "ordinal": 11,
+        "category": "investigation",
+        "loss_tokens": 30,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "7bfccc8bd1c38134555adaa82fc620cab6d866770bf91af15433c6f50575cf3c",
+        "trajectory_id": "t04-a",
+        "ordinal": 12,
+        "category": "verification_script",
+        "loss_tokens": 879,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "ac9eb19739f58231956622f3f078efb6b790d280dc86b2263523142ac4293876",
+        "trajectory_id": "t04-a",
+        "ordinal": 13,
+        "category": "investigation",
+        "loss_tokens": 30,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "94baad5d1a9918a313c297d242dd22ca553f4537c1ee6bd4f22c7a1b84e16ef8",
+        "trajectory_id": "t04-a",
+        "ordinal": 14,
+        "category": "repo_test_edit",
+        "loss_tokens": 815,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "142332ff6be33eca8e679fe75500c282a3fb3c608b86fb3f3d1dac88a2c23d4b",
+        "trajectory_id": "t04-a",
+        "ordinal": 15,
+        "category": "verification_script",
+        "loss_tokens": 634,
+        "tool_returncodes": [
+          -1
+        ]
+      },
+      {
+        "id": "de9b7b06f432eb3e1b157d7f74d0fd41acb88826557c5934e79d1c44dd6126b4",
+        "trajectory_id": "t04-a",
+        "ordinal": 16,
+        "category": "post_edit_validation",
+        "loss_tokens": 25,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "41bdc8a0c8e8d903fa3d83b2dd9d6c32d839bfe47361456f06a61e11588bd40f",
+        "trajectory_id": "t04-a",
+        "ordinal": 17,
+        "category": "post_edit_validation",
+        "loss_tokens": 13,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "3defb6a83a471d81abe26d84ce013a3efe58c895b1ec4680445adff5e1788b98",
+        "trajectory_id": "t04-a",
+        "ordinal": 18,
+        "category": "submit",
+        "loss_tokens": 13,
+        "tool_returncodes": [
+          -1
+        ]
+      }
+    ],
+    "B": [
+      {
+        "id": "18dc626e9f330a20674fd3830c6c4b13e2b207064c13f251b3788ccffb54a272",
+        "trajectory_id": "t01-a",
+        "ordinal": 3,
+        "category": "investigation",
+        "loss_tokens": 50,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "caee949f4a8542bd091c48a6abe345c8d1e16b97fb7603428c223abd6b349a24",
+        "trajectory_id": "t01-a",
+        "ordinal": 4,
+        "category": "investigation",
+        "loss_tokens": 202,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "284c97b38a4bf78dee3389ad57d7c4e75035ee514d7ee15c4972d15d5743ab94",
+        "trajectory_id": "t01-a",
+        "ordinal": 5,
+        "category": "investigation",
+        "loss_tokens": 138,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "6e544f6360dbcb6e958a1fa2f1131923727f946524f18ec9034f3004410c42e2",
+        "trajectory_id": "t01-a",
+        "ordinal": 9,
+        "category": "post_edit_validation",
+        "loss_tokens": 626,
+        "tool_returncodes": [
+          1
+        ]
+      },
+      {
+        "id": "18cb116cccf4cb16b8637f2a0ea360bcaa3c1e498c1997378f01a43b1e2b7a84",
+        "trajectory_id": "t01-a",
+        "ordinal": 10,
+        "category": "investigation",
+        "loss_tokens": 359,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "1c5c8659bd0a09c2498d0ed4e73a4831e5ecbc6c86f7c5d4d5dc5cdfcff57d65",
+        "trajectory_id": "t01-a",
+        "ordinal": 12,
+        "category": "verification_script",
+        "loss_tokens": 85,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "9d316a6d3ae9a212d7520b42db8408a50d650053c5f60f22bae7da2b2c430d38",
+        "trajectory_id": "t01-b",
+        "ordinal": 9,
+        "category": "repo_edit",
+        "loss_tokens": 740,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "b9478e4523479f0a566dd24b91218dfce6ef27af631ecb9134513363ef0f4b6b",
+        "trajectory_id": "t01-b",
+        "ordinal": 10,
+        "category": "post_edit_validation",
+        "loss_tokens": 27,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "cc3339f96f21c84c71a66ec5eb5dee8d4c7351224491fe7d8d2bfb7fdd2733cf",
+        "trajectory_id": "t01-b",
+        "ordinal": 16,
+        "category": "post_edit_validation",
+        "loss_tokens": 37,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "093cba83038a72f6bb4e7b42ac3aea761c697e144ea82e0e98e5004eae5083da",
+        "trajectory_id": "t01-b",
+        "ordinal": 18,
+        "category": "repo_edit",
+        "loss_tokens": 64,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "073015ee3e91f8a9011d5c867f28836af9990270185c900fdb6daf1b0879d2e0",
+        "trajectory_id": "t01-b",
+        "ordinal": 19,
+        "category": "post_edit_validation",
+        "loss_tokens": 56,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "4ca57b1fb6d97b66a88bf6247c0f7c68f4a6af3d2d5e50f8b5327ba0359de9c9",
+        "trajectory_id": "t01-b",
+        "ordinal": 20,
+        "category": "post_edit_validation",
+        "loss_tokens": 686,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "2c96aeec18adcc3d09ccd37f5b85a8ca2bb9e6788ae8a2a775684f3536e2db06",
+        "trajectory_id": "t04-a",
+        "ordinal": 1,
+        "category": "investigation",
+        "loss_tokens": 29,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "673468b79a1c4f29d7ab0a6938622e1e6a99621d0ca582b700055cfeb3ebac51",
+        "trajectory_id": "t04-a",
+        "ordinal": 2,
+        "category": "investigation",
+        "loss_tokens": 29,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "aaacf97a181d6da3b207cb656b81417ea24b05f329c32d67d3f4fb83cc6fde2c",
+        "trajectory_id": "t04-a",
+        "ordinal": 3,
+        "category": "investigation",
+        "loss_tokens": 55,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "245f8e8fd2280266281139589e71f84d85320113ef75efb95d52f15eb559463f",
+        "trajectory_id": "t04-a",
+        "ordinal": 4,
+        "category": "investigation",
+        "loss_tokens": 29,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "c86ee16016fa15e195fb170db1b6f6968f251a80ca523922338492fa88b54546",
+        "trajectory_id": "t04-a",
+        "ordinal": 5,
+        "category": "investigation",
+        "loss_tokens": 39,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "918eb3b866279cd160535eb42775f6a442264a7e85477ce110e1ba7b373b4f2c",
+        "trajectory_id": "t04-a",
+        "ordinal": 8,
+        "category": "investigation",
+        "loss_tokens": 29,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "4ddcff3d40c64446bcb40d58d94904b6dc13a0eb8b8c7a0c9fd678f08ec260b0",
+        "trajectory_id": "t04-a",
+        "ordinal": 11,
+        "category": "investigation",
+        "loss_tokens": 30,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "7bfccc8bd1c38134555adaa82fc620cab6d866770bf91af15433c6f50575cf3c",
+        "trajectory_id": "t04-a",
+        "ordinal": 12,
+        "category": "verification_script",
+        "loss_tokens": 879,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "ac9eb19739f58231956622f3f078efb6b790d280dc86b2263523142ac4293876",
+        "trajectory_id": "t04-a",
+        "ordinal": 13,
+        "category": "investigation",
+        "loss_tokens": 30,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "142332ff6be33eca8e679fe75500c282a3fb3c608b86fb3f3d1dac88a2c23d4b",
+        "trajectory_id": "t04-a",
+        "ordinal": 15,
+        "category": "verification_script",
+        "loss_tokens": 634,
+        "tool_returncodes": [
+          -1
+        ]
+      },
+      {
+        "id": "43ff276288b89204cbfc3871675892d4fee4e32dcd60b647c26a8c55acacda7a",
+        "trajectory_id": "t04-b",
+        "ordinal": 9,
+        "category": "repo_edit",
+        "loss_tokens": 399,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "5af8eda160e27e09e181deb79e24fd16d37b4b8f9e3038ac44882ff09ae88c08",
+        "trajectory_id": "t04-b",
+        "ordinal": 11,
+        "category": "post_edit_validation",
+        "loss_tokens": 22,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "a3b19cf4fd9fc5192176af2cd9d650a51c1ee928c7c725291c3a437903b1cb87",
+        "trajectory_id": "t04-b",
+        "ordinal": 13,
+        "category": "repo_test_edit",
+        "loss_tokens": 818,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "b54e0e8d5d0c274bbe98a85a87e0717f077b1732cbe10c81e901002bf0b43f23",
+        "trajectory_id": "t04-b",
+        "ordinal": 14,
+        "category": "post_edit_validation",
+        "loss_tokens": 39,
+        "tool_returncodes": [
+          0
+        ]
+      },
+      {
+        "id": "62eae2fea2cbf446b1487df81c93d33529e4c6990a280c52de6d0951ab04f092",
+        "trajectory_id": "t04-b",
+        "ordinal": 15,
+        "category": "submit",
+        "loss_tokens": 13,
+        "tool_returncodes": [
+          -1
+        ]
+      }
+    ]
+  },
+  "scope": "two-task matched exploratory contrast; not a powered estimate of population recovery benefit",
+  "budget_success_control_tasks_not_admitted": [
+    "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+    "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d"
+  ]
+}

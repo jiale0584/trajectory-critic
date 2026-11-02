@@ -1,0 +1,11 @@
+{
+  "files": {
+    "training/recovery_sft.py": "b8b3fc9b5135e4219437d5691d2be1ce13c083270e0ac7884d1b43b72ea5f9ba",
+    "training/recovery_sft_summary.py": "0cccde5c3d9091429e80d8851f90753aedc0a29519238c1d6167acf56c46e1d2",
+    "training/recovery_sft_serve.py": "bad56e25211233815e27ba393991ce7229b81f6135e7c6c95e5a4c4408345f8b",
+    "training/recovery_sft_eval.py": "acf5f5699f63f403b93fa912ee935ccb80ba9c047ccc7d684a998aa9c25580cd",
+    "training/recovery_sft_session.py": "77449e09781639eaf609d63587c376f8e1880409f1b0ff85b27ab7bdf0a75596"
+  },
+  "gpu_train_source_matches_local": true,
+  "gpu_server_source_matches_local": true
+}

@@ -1,0 +1,365 @@
+{
+  "training_total": 115,
+  "by_exception": [
+    {
+      "category": "actor_sandbox_command_timeout",
+      "count": 7
+    },
+    {
+      "category": "environment_admission_failed_before_actor",
+      "count": 16
+    },
+    {
+      "category": "independent_verifier_timeout",
+      "count": 5
+    },
+    {
+      "category": "inference_remote_disconnected",
+      "count": 3
+    },
+    {
+      "category": "inference_tokenize_connection_refused",
+      "count": 84
+    }
+  ],
+  "by_round": [
+    {
+      "batch": "A-1",
+      "count": 29
+    },
+    {
+      "batch": "A-2",
+      "count": 6
+    },
+    {
+      "batch": "A-3",
+      "count": 18
+    },
+    {
+      "batch": "A-4",
+      "count": 3
+    },
+    {
+      "batch": "B-1",
+      "count": 14
+    },
+    {
+      "batch": "B-2",
+      "count": 24
+    },
+    {
+      "batch": "B-3",
+      "count": 18
+    },
+    {
+      "batch": "B-4",
+      "count": 3
+    }
+  ],
+  "by_repository": [
+    {
+      "repo": "django/django",
+      "count": 15
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "count": 5
+    },
+    {
+      "repo": "psf/requests",
+      "count": 25
+    },
+    {
+      "repo": "pytest-dev/pytest",
+      "count": 28
+    },
+    {
+      "repo": "scikit-learn/scikit-learn",
+      "count": 28
+    },
+    {
+      "repo": "sympy/sympy",
+      "count": 14
+    }
+  ],
+  "by_round_task_repository_exception": [
+    {
+      "batch": "A-1",
+      "task": "django__django-16032",
+      "repo": "django/django",
+      "category": "independent_verifier_timeout",
+      "count": 1
+    },
+    {
+      "batch": "A-1",
+      "task": "psf__requests-6028",
+      "repo": "psf/requests",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-1",
+      "task": "pytest-dev__pytest-5262",
+      "repo": "pytest-dev/pytest",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-1",
+      "task": "pytest-dev__pytest-6202",
+      "repo": "pytest-dev/pytest",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-1",
+      "task": "scikit-learn__scikit-learn-25232",
+      "repo": "scikit-learn/scikit-learn",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-1",
+      "task": "scikit-learn__scikit-learn-26194",
+      "repo": "scikit-learn/scikit-learn",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-1",
+      "task": "sympy__sympy-13877",
+      "repo": "sympy/sympy",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-1",
+      "task": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-2",
+      "task": "django__django-7530",
+      "repo": "django/django",
+      "category": "environment_admission_failed_before_actor",
+      "count": 4
+    },
+    {
+      "batch": "A-2",
+      "task": "matplotlib__matplotlib-25332",
+      "repo": "matplotlib/matplotlib",
+      "category": "independent_verifier_timeout",
+      "count": 1
+    },
+    {
+      "batch": "A-2",
+      "task": "pytest-dev__pytest-7324",
+      "repo": "pytest-dev/pytest",
+      "category": "independent_verifier_timeout",
+      "count": 1
+    },
+    {
+      "batch": "A-3",
+      "task": "psf__requests-1921",
+      "repo": "psf/requests",
+      "category": "environment_admission_failed_before_actor",
+      "count": 4
+    },
+    {
+      "batch": "A-3",
+      "task": "psf__requests-2317",
+      "repo": "psf/requests",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-3",
+      "task": "pytest-dev__pytest-10051",
+      "repo": "pytest-dev/pytest",
+      "category": "inference_remote_disconnected",
+      "count": 1
+    },
+    {
+      "batch": "A-3",
+      "task": "pytest-dev__pytest-10051",
+      "repo": "pytest-dev/pytest",
+      "category": "inference_tokenize_connection_refused",
+      "count": 1
+    },
+    {
+      "batch": "A-3",
+      "task": "pytest-dev__pytest-7982",
+      "repo": "pytest-dev/pytest",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-3",
+      "task": "scikit-learn__scikit-learn-14087",
+      "repo": "scikit-learn/scikit-learn",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "A-4",
+      "task": "psf__requests-1724",
+      "repo": "psf/requests",
+      "category": "actor_sandbox_command_timeout",
+      "count": 2
+    },
+    {
+      "batch": "A-4",
+      "task": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "category": "actor_sandbox_command_timeout",
+      "count": 1
+    },
+    {
+      "batch": "B-1",
+      "task": "django__django-16032",
+      "repo": "django/django",
+      "category": "independent_verifier_timeout",
+      "count": 2
+    },
+    {
+      "batch": "B-1",
+      "task": "pytest-dev__pytest-5262",
+      "repo": "pytest-dev/pytest",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-1",
+      "task": "scikit-learn__scikit-learn-25232",
+      "repo": "scikit-learn/scikit-learn",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-1",
+      "task": "scikit-learn__scikit-learn-26194",
+      "repo": "scikit-learn/scikit-learn",
+      "category": "inference_remote_disconnected",
+      "count": 2
+    },
+    {
+      "batch": "B-1",
+      "task": "scikit-learn__scikit-learn-26194",
+      "repo": "scikit-learn/scikit-learn",
+      "category": "inference_tokenize_connection_refused",
+      "count": 2
+    },
+    {
+      "batch": "B-2",
+      "task": "django__django-11815",
+      "repo": "django/django",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-2",
+      "task": "django__django-7530",
+      "repo": "django/django",
+      "category": "environment_admission_failed_before_actor",
+      "count": 4
+    },
+    {
+      "batch": "B-2",
+      "task": "matplotlib__matplotlib-25332",
+      "repo": "matplotlib/matplotlib",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-2",
+      "task": "pytest-dev__pytest-7324",
+      "repo": "pytest-dev/pytest",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-2",
+      "task": "scikit-learn__scikit-learn-12585",
+      "repo": "scikit-learn/scikit-learn",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-2",
+      "task": "sympy__sympy-19346",
+      "repo": "sympy/sympy",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-3",
+      "task": "psf__requests-1921",
+      "repo": "psf/requests",
+      "category": "environment_admission_failed_before_actor",
+      "count": 4
+    },
+    {
+      "batch": "B-3",
+      "task": "psf__requests-2317",
+      "repo": "psf/requests",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-3",
+      "task": "pytest-dev__pytest-10051",
+      "repo": "pytest-dev/pytest",
+      "category": "inference_tokenize_connection_refused",
+      "count": 1
+    },
+    {
+      "batch": "B-3",
+      "task": "pytest-dev__pytest-7982",
+      "repo": "pytest-dev/pytest",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-3",
+      "task": "scikit-learn__scikit-learn-14087",
+      "repo": "scikit-learn/scikit-learn",
+      "category": "inference_tokenize_connection_refused",
+      "count": 4
+    },
+    {
+      "batch": "B-3",
+      "task": "sympy__sympy-21596",
+      "repo": "sympy/sympy",
+      "category": "actor_sandbox_command_timeout",
+      "count": 1
+    },
+    {
+      "batch": "B-4",
+      "task": "psf__requests-1724",
+      "repo": "psf/requests",
+      "category": "actor_sandbox_command_timeout",
+      "count": 3
+    }
+  ],
+  "feasibility": [
+    {
+      "rescore_feasibility": "completed_patch_verifier_retry_candidate",
+      "count": 5
+    },
+    {
+      "rescore_feasibility": "empty_patch_only_no_completed_model_submission",
+      "count": 77
+    },
+    {
+      "rescore_feasibility": "no_patch_no_independent_rescore",
+      "count": 16
+    },
+    {
+      "rescore_feasibility": "partial_patch_only_not_completed_policy_rollout",
+      "count": 17
+    }
+  ],
+  "model_failure_note": "Null rewards are execution/admission/verifier exceptions, not reward=0. Seven command timeouts have unresolved model-command vs infrastructure causality; partial patches cannot recover interrupted-policy outcomes."
+}

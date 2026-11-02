@@ -1,0 +1,1217 @@
+Running selected tests: tests/unit/completion/test_models.py
+============================= test session starts ==============================
+platform linux -- Python 3.9.23, pytest-6.2.1, py-1.10.0, pluggy-0.13.1 -- /usr/local/bin/python
+cachedir: .pytest_cache
+PyQt5 5.15.2 -- Qt runtime 5.15.2 -- Qt compiled 5.15.2
+hypothesis profile 'default' -> deadline=timedelta(milliseconds=600), suppress_health_check=[HealthCheck.function_scoped_fixture], database=DirectoryBasedExampleDatabase('/app/.hypothesis/examples')
+benchmark: 3.2.3 (defaults: timer=time.perf_counter disable_gc=False min_rounds=5 min_time=0.000005 max_time=1.0 calibration_precision=10 warmup=False warmup_iterations=100000)
+rootdir: /app, configfile: pytest.ini
+plugins: forked-1.3.0, instafail-0.4.2, qt-3.3.0, hypothesis-6.0.2, mock-3.5.1, benchmark-3.2.3, rerunfailures-9.1.1, xvfb-2.0.0, xdist-2.2.0, repeat-0.9.1, icdiff-0.5, bdd-4.0.2, clarity-0.3.0a0, cov-2.11.0
+collecting ... collected 69 items
+
+tests/unit/completion/test_models.py::test_command_completion PASSED     [  1%]
+tests/unit/completion/test_models.py::test_help_completion PASSED        [  2%]
+tests/unit/completion/test_models.py::test_open_categories PASSED        [  4%]
+tests/unit/completion/test_models.py::test_open_categories_remove_all PASSED [  5%]
+tests/unit/completion/test_models.py::test_open_categories_remove_one PASSED [  7%]
+tests/unit/completion/test_models.py::test_filesystem_completion RERUN   [  8%]
+tests/unit/completion/test_models.py::test_filesystem_completion RERUN   [  8%]
+tests/unit/completion/test_models.py::test_filesystem_completion RERUN   [  8%]
+tests/unit/completion/test_models.py::test_filesystem_completion FAILED  [  8%]
+__________________________ test_filesystem_completion __________________________
+tests/unit/completion/test_models.py:414: in test_filesystem_completion
+    config_stub.val.completion.open_categories = ['filesystem']
+qutebrowser/config/config.py:607: in __setattr__
+    self._config.set_obj(name, value, pattern=self._pattern)
+qutebrowser/config/config.py:453: in set_obj
+    self._set_value(opt, value, pattern=pattern,
+qutebrowser/config/config.py:313: in _set_value
+    opt.typ.to_py(value)  # for validation
+qutebrowser/config/configtypes.py:691: in to_py
+    vals = super().to_py(value)
+qutebrowser/config/configtypes.py:548: in to_py
+    return [self.valtype.to_py(v) for v in value]
+qutebrowser/config/configtypes.py:548: in <listcomp>
+    return [self.valtype.to_py(v) for v in value]
+qutebrowser/config/configtypes.py:436: in to_py
+    self._validate_valid_values(value)
+qutebrowser/config/configtypes.py:251: in _validate_valid_values
+    raise configexc.ValidationError(
+E   qutebrowser.config.configexc.ValidationError: Invalid value 'filesystem' - valid values: searchengines, quickmarks, bookmarks, history
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+
+tests/unit/completion/test_models.py::test_default_filesystem_completion RERUN [ 10%]
+tests/unit/completion/test_models.py::test_default_filesystem_completion RERUN [ 10%]
+tests/unit/completion/test_models.py::test_default_filesystem_completion RERUN [ 10%]
+tests/unit/completion/test_models.py::test_default_filesystem_completion FAILED [ 10%]
+______________________ test_default_filesystem_completion ______________________
+tests/unit/completion/test_models.py:430: in test_default_filesystem_completion
+    config_stub.val.completion.open_categories = ['filesystem']
+qutebrowser/config/config.py:607: in __setattr__
+    self._config.set_obj(name, value, pattern=self._pattern)
+qutebrowser/config/config.py:453: in set_obj
+    self._set_value(opt, value, pattern=pattern,
+qutebrowser/config/config.py:313: in _set_value
+    opt.typ.to_py(value)  # for validation
+qutebrowser/config/configtypes.py:691: in to_py
+    vals = super().to_py(value)
+qutebrowser/config/configtypes.py:548: in to_py
+    return [self.valtype.to_py(v) for v in value]
+qutebrowser/config/configtypes.py:548: in <listcomp>
+    return [self.valtype.to_py(v) for v in value]
+qutebrowser/config/configtypes.py:436: in to_py
+    self._validate_valid_values(value)
+qutebrowser/config/configtypes.py:251: in _validate_valid_values
+    raise configexc.ValidationError(
+E   qutebrowser.config.configexc.ValidationError: Invalid value 'filesystem' - valid values: searchengines, quickmarks, bookmarks, history
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+
+tests/unit/completion/test_models.py::test_quickmark_completion PASSED   [ 11%]
+tests/unit/completion/test_models.py::test_quickmark_completion_delete[0-aw] PASSED [ 13%]
+tests/unit/completion/test_models.py::test_quickmark_completion_delete[1-wiki] PASSED [ 14%]
+tests/unit/completion/test_models.py::test_quickmark_completion_delete[2-ddg] PASSED [ 15%]
+tests/unit/completion/test_models.py::test_bookmark_completion PASSED    [ 17%]
+tests/unit/completion/test_models.py::test_bookmark_completion_delete[0-https://github.com] PASSED [ 18%]
+tests/unit/completion/test_models.py::test_bookmark_completion_delete[1-https://python.org] PASSED [ 20%]
+tests/unit/completion/test_models.py::test_bookmark_completion_delete[2-http://qutebrowser.org] PASSED [ 21%]
+tests/unit/completion/test_models.py::test_url_completion PASSED         [ 23%]
+tests/unit/completion/test_models.py::test_search_only_default PASSED    [ 24%]
+tests/unit/completion/test_models.py::test_url_completion_no_quickmarks RERUN [ 26%]
+tests/unit/completion/test_models.py::test_url_completion_no_quickmarks RERUN [ 26%]
+tests/unit/completion/test_models.py::test_url_completion_no_quickmarks RERUN [ 26%]
+tests/unit/completion/test_models.py::test_url_completion_no_quickmarks FAILED [ 26%]
+______________________ test_url_completion_no_quickmarks _______________________
+tests/unit/completion/test_models.py:599: in test_url_completion_no_quickmarks
+    _check_completions(model, {
+E   assert left == right failed.
+E     [0mShowing split diff:
+E     
+E     [0m[1m[36mleft:  [0m[1m[32m2[0m
+E     [0m[1m[36mright: [0m[1m[31m3[0m
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+----------------------------- Captured stdout call -----------------------------
+modeltest: Using Qt C++ tester
+------------------------------ Captured log call -------------------------------
+DEBUG    completion:completionmodel.py:181 Setting completion pattern ''
+VDEBUG   sql:sql.py:241 Preparing: SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:278 SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:282     {':0': '%%'}
+DEBUG    sql:debug.py:302 Running completion query took 0.000133 seconds.
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+----------------------------- Captured stdout call -----------------------------
+modeltest: Using Qt C++ tester
+------------------------------ Captured log call -------------------------------
+DEBUG    completion:completionmodel.py:181 Setting completion pattern ''
+VDEBUG   sql:sql.py:241 Preparing: SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:278 SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:282     {':0': '%%'}
+DEBUG    sql:debug.py:302 Running completion query took 0.000173 seconds.
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+----------------------------- Captured stdout call -----------------------------
+modeltest: Using Qt C++ tester
+------------------------------ Captured log call -------------------------------
+DEBUG    completion:completionmodel.py:181 Setting completion pattern ''
+VDEBUG   sql:sql.py:241 Preparing: SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:278 SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:282     {':0': '%%'}
+DEBUG    sql:debug.py:302 Running completion query took 0.000129 seconds.
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+----------------------------- Captured stdout call -----------------------------
+modeltest: Using Qt C++ tester
+------------------------------ Captured log call -------------------------------
+DEBUG    completion:completionmodel.py:181 Setting completion pattern ''
+VDEBUG   sql:sql.py:241 Preparing: SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:278 SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:282     {':0': '%%'}
+DEBUG    sql:debug.py:302 Running completion query took 0.000131 seconds.
+
+tests/unit/completion/test_models.py::test_url_completion_no_bookmarks RERUN [ 27%]
+tests/unit/completion/test_models.py::test_url_completion_no_bookmarks RERUN [ 27%]
+tests/unit/completion/test_models.py::test_url_completion_no_bookmarks RERUN [ 27%]
+tests/unit/completion/test_models.py::test_url_completion_no_bookmarks FAILED [ 27%]
+_______________________ test_url_completion_no_bookmarks _______________________
+tests/unit/completion/test_models.py:621: in test_url_completion_no_bookmarks
+    _check_completions(model, {
+E   assert left == right failed.
+E     [0mShowing split diff:
+E     
+E     [0m[1m[36mleft:  [0m[1m[32m2[0m
+E     [0m[1m[36mright: [0m[1m[31m3[0m
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+----------------------------- Captured stdout call -----------------------------
+modeltest: Using Qt C++ tester
+------------------------------ Captured log call -------------------------------
+DEBUG    completion:completionmodel.py:181 Setting completion pattern ''
+VDEBUG   sql:sql.py:241 Preparing: SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:278 SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:282     {':0': '%%'}
+DEBUG    sql:debug.py:302 Running completion query took 0.000134 seconds.
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+----------------------------- Captured stdout call -----------------------------
+modeltest: Using Qt C++ tester
+------------------------------ Captured log call -------------------------------
+DEBUG    completion:completionmodel.py:181 Setting completion pattern ''
+VDEBUG   sql:sql.py:241 Preparing: SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:278 SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:282     {':0': '%%'}
+DEBUG    sql:debug.py:302 Running completion query took 0.000143 seconds.
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+----------------------------- Captured stdout call -----------------------------
+modeltest: Using Qt C++ tester
+------------------------------ Captured log call -------------------------------
+DEBUG    completion:completionmodel.py:181 Setting completion pattern ''
+VDEBUG   sql:sql.py:241 Preparing: SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:278 SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:282     {':0': '%%'}
+DEBUG    sql:debug.py:302 Running completion query took 0.00013 seconds.
+------------------------------ Captured log setup ------------------------------
+VDEBUG   sql:sql.py:241 Preparing: pragma user_version
+DEBUG    sql:sql.py:278 pragma user_version
+DEBUG    sql:sql.py:194 Migrating from version 0.0 to 0.3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA user_version = 3
+DEBUG    sql:sql.py:278 PRAGMA user_version = 3
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA journal_mode=WAL
+DEBUG    sql:sql.py:278 PRAGMA journal_mode=WAL
+VDEBUG   sql:sql.py:241 Preparing: PRAGMA synchronous=NORMAL
+DEBUG    sql:sql.py:278 PRAGMA synchronous=NORMAL
+DEBUG    config:config.py:319 Config option changed: completion.timestamp_format = %Y-%m-%d
+DEBUG    config:config.py:319 Config option changed: completion.web_history.max_items = -1
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS History (url NOT NULL, title NOT NULL, atime NOT NULL, redirect NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionHistory (url PRIMARY KEY, title NOT NULL, last_atime NOT NULL)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS CompletionHistoryAtimeIndex ON CompletionHistory (last_atime)
+VDEBUG   sql:sql.py:241 Preparing: CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+DEBUG    sql:sql.py:278 CREATE TABLE IF NOT EXISTS CompletionMetaInfo (key PRIMARY KEY, value )
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:278 SELECT EXISTS(SELECT * FROM CompletionMetaInfo WHERE key = :val)
+DEBUG    sql:sql.py:282     {':val': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionMetaInfo (key, value) values(:key, :value)
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns', ':value': ''}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:278 DELETE FROM CompletionMetaInfo where key = :val
+DEBUG    sql:sql.py:282     {':val': 'force_rebuild'}
+VDEBUG   sql:sql.py:241 Preparing: DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:sql.py:278 DELETE FROM History WHERE url LIKE 'data:%' OR url LIKE 'view-source:%' OR url LIKE 'qute://back%' OR url LIKE 'qute://pdfjs%'
+DEBUG    sql:history.py:259 Cleanup removed 0 items
+VDEBUG   sql:sql.py:241 Preparing: SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:278 SELECT value FROM CompletionMetaInfo WHERE key = :key
+DEBUG    sql:sql.py:282     {':key': 'excluded_patterns'}
+VDEBUG   sql:sql.py:241 Preparing: SELECT 1 FROM CompletionHistory LIMIT 1
+DEBUG    sql:sql.py:278 SELECT 1 FROM CompletionHistory LIMIT 1
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryIndex ON History (url)
+VDEBUG   sql:sql.py:241 Preparing: CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+DEBUG    sql:sql.py:278 CREATE INDEX IF NOT EXISTS HistoryAtimeIndex ON History (atime)
+VDEBUG   sql:sql.py:241 Preparing: SELECT EXISTS(SELECT * FROM History WHERE url = :val)
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime > :earliest and atime <= :latest ORDER BY atime desc
+VDEBUG   sql:sql.py:241 Preparing: SELECT * FROM History where not redirect and not url like "qute://%" and atime <= :latest ORDER BY atime desc limit :limit offset :offset
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1441411200, ':redirect': False, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1441411200, ':title': 'qutebrowser', ':url': 'http://qutebrowser.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1457395200, ':redirect': False, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1457395200, ':title': 'Welcome to Python.org', ':url': 'https://python.org'}
+VDEBUG   sql:sql.py:241 Preparing: INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:278 INSERT INTO History (url, title, atime, redirect) values(:url, :title, :atime, :redirect)
+DEBUG    sql:sql.py:282     {':atime': 1462060800, ':redirect': False, ':title': 'https://github.com', ':url': 'https://github.com'}
+VDEBUG   sql:sql.py:241 Preparing: REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:278 REPLACE INTO CompletionHistory (url, title, last_atime) values(:url, :title, :last_atime)
+DEBUG    sql:sql.py:282     {':last_atime': 1462060800, ':title': 'https://github.com', ':url': 'https://github.com'}
+----------------------------- Captured stdout call -----------------------------
+modeltest: Using Qt C++ tester
+------------------------------ Captured log call -------------------------------
+DEBUG    completion:completionmodel.py:181 Setting completion pattern ''
+VDEBUG   sql:sql.py:241 Preparing: SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:278 SELECT url, title, strftime('%Y-%m-%d', last_atime, 'unixepoch', 'localtime') FROM CompletionHistory WHERE ((url LIKE :0 escape '\' OR title LIKE :0 escape '\'))  ORDER BY last_atime DESC
+DEBUG    sql:sql.py:282     {':0': '%%'}
+DEBUG    sql:debug.py:302 Running completion query took 0.000131 seconds.
+
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title--1] PASSED [ 28%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-ex-1] PASSED [ 30%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-am-1] PASSED [ 31%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-com-1] PASSED [ 33%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-ex com-1] PASSED [ 34%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-com ex-1] PASSED [ 36%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-ex foo-0] PASSED [ 37%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-foo com-0] PASSED [ 39%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-exm-0] PASSED [ 40%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-Si Ti-1] PASSED [ 42%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com-Site Title-Ti Si-1] PASSED [ 43%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[example.com--foo-0] PASSED [ 44%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[foo_bar--_-1] PASSED [ 46%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[foobar--_-0] PASSED [ 47%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[foo%bar--%-1] PASSED [ 49%]
+tests/unit/completion/test_models.py::test_url_completion_pattern[foobar--%-0] PASSED [ 50%]
+tests/unit/completion/test_models.py::test_url_completion_delete_bookmark PASSED [ 52%]
+tests/unit/completion/test_models.py::test_url_completion_delete_quickmark PASSED [ 53%]
+tests/unit/completion/test_models.py::test_url_completion_delete_history PASSED [ 55%]
+tests/unit/completion/test_models.py::test_url_completion_zero_limit PASSED [ 56%]
+tests/unit/completion/test_models.py::test_session_completion PASSED     [ 57%]
+tests/unit/completion/test_models.py::test_tab_completion PASSED         [ 59%]
+tests/unit/completion/test_models.py::test_tab_completion_delete PASSED  [ 60%]
+tests/unit/completion/test_models.py::test_tab_completion_not_sorted PASSED [ 62%]
+tests/unit/completion/test_models.py::test_tab_completion_tabs_are_windows PASSED [ 63%]
+tests/unit/completion/test_models.py::test_other_buffer_completion PASSED [ 65%]
+tests/unit/completion/test_models.py::test_other_buffer_completion_id0 PASSED [ 66%]
+tests/unit/completion/test_models.py::test_tab_focus_completion PASSED   [ 68%]
+tests/unit/completion/test_models.py::test_window_completion PASSED      [ 69%]
+tests/unit/completion/test_models.py::test_setting_option_completion PASSED [ 71%]
+tests/unit/completion/test_models.py::test_setting_dict_option_completion PASSED [ 72%]
+tests/unit/completion/test_models.py::test_setting_list_option_completion PASSED [ 73%]
+tests/unit/completion/test_models.py::test_setting_customized_option_completion PASSED [ 75%]
+tests/unit/completion/test_models.py::test_setting_value_completion PASSED [ 76%]
+tests/unit/completion/test_models.py::test_setting_value_no_completions PASSED [ 78%]
+tests/unit/completion/test_models.py::test_setting_value_completion_invalid PASSED [ 79%]
+tests/unit/completion/test_models.py::test_setting_value_cycle[args0-expected0] PASSED [ 81%]
+tests/unit/completion/test_models.py::test_setting_value_cycle[args1-expected1] PASSED [ 82%]
+tests/unit/completion/test_models.py::test_setting_value_cycle[args2-expected2] PASSED [ 84%]
+tests/unit/completion/test_models.py::test_setting_value_cycle[args3-expected3] PASSED [ 85%]
+tests/unit/completion/test_models.py::test_bind_completion PASSED        [ 86%]
+tests/unit/completion/test_models.py::test_bind_completion_invalid PASSED [ 88%]
+tests/unit/completion/test_models.py::test_bind_completion_invalid_binding PASSED [ 89%]
+tests/unit/completion/test_models.py::test_bind_completion_no_binding PASSED [ 91%]
+tests/unit/completion/test_models.py::test_bind_completion_changed PASSED [ 92%]
+tests/unit/completion/test_models.py::test_url_completion_benchmark PASSED [ 94%]
+tests/unit/completion/test_models.py::test_back_completion PASSED        [ 95%]
+tests/unit/completion/test_models.py::test_forward_completion PASSED     [ 97%]
+tests/unit/completion/test_models.py::test_undo_completion PASSED        [ 98%]
+tests/unit/completion/test_models.py::test_listcategory_hypothesis PASSED [100%]
+
+=========================== short test summary info ============================
+FAILED tests/unit/completion/test_models.py::test_filesystem_completion - qut...
+FAILED tests/unit/completion/test_models.py::test_default_filesystem_completion
+FAILED tests/unit/completion/test_models.py::test_url_completion_no_quickmarks
+FAILED tests/unit/completion/test_models.py::test_url_completion_no_bookmarks
+==================== 4 failed, 65 passed, 12 rerun in 4.36s ====================
+XIO:  fatal IO error 0 (Success) on X server ":0"
+      after 32 requests (32 known processed) with 0 events remaining.

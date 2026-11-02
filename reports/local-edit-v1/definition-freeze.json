@@ -1,0 +1,474 @@
+{
+  "schema": "tc-agent-protocol-ac-definition-freeze-v1",
+  "gpu_executed": false,
+  "protocol": {
+    "schema": "tc-agent-protocol-ac-001",
+    "label_scope": "A/C are action-interface labels, NOT CISPO/GiGPO/Critic algorithm arms",
+    "task_manifest": "actor/ab_v2_tasks_frozen.json",
+    "base_config": "actor/config-7b.json",
+    "config_overrides": {
+      "max_context_tokens": 5120
+    },
+    "numeric_protocol": "actor/ab_v21_protocol.json",
+    "protocols": {
+      "A": "tc-repository-actions-v2.3",
+      "C": "tc-search-replace-actions-v1"
+    },
+    "task_seeds": [
+      {
+        "task_id": "ab2-replace-observable",
+        "seeds": [
+          2026120101,
+          2026120201
+        ]
+      },
+      {
+        "task_id": "ab2-iso-observable",
+        "seeds": [
+          2026121101,
+          2026121201
+        ]
+      },
+      {
+        "task_id": "ab2-indexed-slice",
+        "seeds": [
+          2026122101,
+          2026122201
+        ]
+      },
+      {
+        "task_id": "ab2-addlist-two-copy",
+        "seeds": [
+          2026123101,
+          2026123201
+        ]
+      }
+    ],
+    "decision_seed_rule": "episode_seed + zero_based_decision_index",
+    "order": "task order, then listed seeds; even pair A,C; odd pair C,A",
+    "episodes_per_protocol": 8,
+    "total_episodes": 16,
+    "optimizer_steps": 0,
+    "budget": {
+      "max_steps": 12,
+      "max_new_tokens": 768,
+      "max_episode_generated_tokens": 4096,
+      "episode_timeout_seconds": 600,
+      "tool_timeout_seconds": 8,
+      "max_tool_output_chars": 4000,
+      "max_file_bytes": 1048576
+    },
+    "runtime_versions": {
+      "torch": "2.6.0+cu124",
+      "cuda": "12.4",
+      "transformers": "4.48.3",
+      "peft": "0.14.0"
+    },
+    "session_timeout_seconds": 14400,
+    "sampling_policy": "one raw unupdated Actor and behavior snapshot; no replacement, top-up, seed swap, best-run selection, or failed-episode replay",
+    "metric_definitions": {
+      "parser_valid_rate": "parsed responses / all responses",
+      "tool_error_rate": "parsed dispatches with tool_error / parsed dispatches; failed public tests are separate",
+      "edit_apply_rate": "successful edit dispatches / parsed edit dispatches; includes idempotent edits, reported separately",
+      "edit_changed_rate": "edit dispatches changing real files / parsed edit dispatches",
+      "failure_loop_rate": "error-to-error next-decision transitions with unchanged state / errors with a next decision in the same episode",
+      "exact_repeated_failed_action": "repeat of same state + parsed action (or raw failed response) + error code/message within an episode",
+      "budget_exhaustion_rate": "decision/context/episode token/time limit episodes / all episodes",
+      "private_success_rate": "independent terminal reward == 1 / all episodes"
+    },
+    "screening": {
+      "min_C_parser_valid_rate": 0.9,
+      "min_C_edit_apply_rate": 0.8,
+      "max_C_failure_loop_relative_to_A": 0.5,
+      "min_C_successful_tasks": 2,
+      "require_C_more_successes_than_A": true,
+      "max_C_budget_exhaustion_rate": 0.5,
+      "interpretation": "small protocol-development screen only; never proves RL efficacy or replaces formal calibration"
+    }
+  },
+  "schedule": [
+    {
+      "episode_id": "p00-A",
+      "pair": 0,
+      "task_id": "ab2-replace-observable",
+      "seed": 2026120101,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p00-C",
+      "pair": 0,
+      "task_id": "ab2-replace-observable",
+      "seed": 2026120101,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p01-C",
+      "pair": 1,
+      "task_id": "ab2-replace-observable",
+      "seed": 2026120201,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p01-A",
+      "pair": 1,
+      "task_id": "ab2-replace-observable",
+      "seed": 2026120201,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p02-A",
+      "pair": 2,
+      "task_id": "ab2-iso-observable",
+      "seed": 2026121101,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p02-C",
+      "pair": 2,
+      "task_id": "ab2-iso-observable",
+      "seed": 2026121101,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p03-C",
+      "pair": 3,
+      "task_id": "ab2-iso-observable",
+      "seed": 2026121201,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p03-A",
+      "pair": 3,
+      "task_id": "ab2-iso-observable",
+      "seed": 2026121201,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p04-A",
+      "pair": 4,
+      "task_id": "ab2-indexed-slice",
+      "seed": 2026122101,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p04-C",
+      "pair": 4,
+      "task_id": "ab2-indexed-slice",
+      "seed": 2026122101,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p05-C",
+      "pair": 5,
+      "task_id": "ab2-indexed-slice",
+      "seed": 2026122201,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p05-A",
+      "pair": 5,
+      "task_id": "ab2-indexed-slice",
+      "seed": 2026122201,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p06-A",
+      "pair": 6,
+      "task_id": "ab2-addlist-two-copy",
+      "seed": 2026123101,
+      "protocol_label": "A"
+    },
+    {
+      "episode_id": "p06-C",
+      "pair": 6,
+      "task_id": "ab2-addlist-two-copy",
+      "seed": 2026123101,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p07-C",
+      "pair": 7,
+      "task_id": "ab2-addlist-two-copy",
+      "seed": 2026123201,
+      "protocol_label": "C"
+    },
+    {
+      "episode_id": "p07-A",
+      "pair": 7,
+      "task_id": "ab2-addlist-two-copy",
+      "seed": 2026123201,
+      "protocol_label": "A"
+    }
+  ],
+  "config": {
+    "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+    "base_files_sha256": {
+      "model-00001-of-00004.safetensors": "0b6f069918b07c064cbba8ae4f00f529aa9bbf84b7cdfcb7fc2694a40f6aa8ef",
+      "model-00002-of-00004.safetensors": "c3d46733e7aa054ea7b063fbccd0a5a08446e7bd1814bef26936c5aa1331da62",
+      "model-00003-of-00004.safetensors": "9fe45dacee087385b3d2d6dd27a7413a8a56d95f145772facc148fa86fc73446",
+      "model-00004-of-00004.safetensors": "5aa6e5cbe642377fd441fb4e60e83cca96b2bcd9820e245b9ea06d94653f17f2"
+    },
+    "metadata_git_blobs": {
+      "config.json": "1a2ea88621f4248fccfb575beaf64c1ea5d9587f",
+      "generation_config.json": "b7849b3dad857bc1e227afd6ca21d1e4cb3f8f82",
+      "model.safetensors.index.json": "6ca5084b88f1a95fef37f1b94c6e87ff69422bb7",
+      "tokenizer.json": "443909a61d429dff23010e5bddd28ff530edda00",
+      "tokenizer_config.json": "acee076f49bf3c0298e15de0909d1da7b392f0c3",
+      "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569",
+      "merges.txt": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+    },
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "max_context_tokens": 5120,
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "max_new_tokens": 1024
+    },
+    "learning_rate": 1e-05,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "adam_eps": 1e-08,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "epsilon_low": 1.0,
+    "epsilon_high": 0.2,
+    "logit_chunk_tokens": 16,
+    "cuda_numerical_recipe": "bf16_matmul_fp32_residual_head",
+    "cuda_numerical_controls": {
+      "allow_tf32": false,
+      "allow_bf16_reduced_precision_reduction": false,
+      "torch_version": "2.6.0+cu124",
+      "cuda_version": "12.4"
+    },
+    "bf16_logprob_parity_atol": 0.1,
+    "fp32_logprob_parity_atol": 0.001,
+    "seed": 20261025
+  },
+  "numeric_rule": {
+    "mode": "isolate_v2.1",
+    "max_absolute_logprob_error": 0.1,
+    "review_fraction": 0.02,
+    "pause_fraction": 0.2,
+    "comparisons": [
+      "behavior_eval_vs_actual_cached",
+      "current_train_differentiable_vs_actual_cached"
+    ],
+    "nonfinite": "isolate_token_or_decision_before_loss; pause_only_large_scale_or_unisolatable",
+    "basis": "engineering anomaly marker, not CISPO mathematical requirement; union masks across paths; no sampled evidence replacement",
+    "historical_outliers": "read_only_validation_only; v1/v2 remain rejected"
+  },
+  "tasks": [
+    {
+      "task_id": "ab2-replace-observable",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "0a3084e3058fd814684b1fc98343ec2e76d13ddc",
+      "upstream_fix": "435774ef8b10c1355bf77483a837945034011754",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-replace-empty",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/strutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix MultiReplace so an empty mapping or empty pair iterable is an identity operation, while nonempty literal/regex replacements retain their semantics. Inspect MultiReplace.sub, its constructor and callback in boltons/strutils.py to understand how replacement state is represented. Public TEST includes an empty case and normal replacement feedback. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "ab2-iso-observable",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "eb659013fbe4f355561fbead2116868366ba6e26",
+      "upstream_fix": "1f37cce42f8d3146342ccbd45492d3b3d9c52698",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-iso-fraction",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/timeutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix isoparse fractional seconds in boltons/timeutils.py: scale fractional digits to microseconds, preserve leading-zero precision, truncate beyond six digits, and preserve whole-second/date fields. Inspect isoparse and the splitting expression it uses. Public TEST includes a fractional-second example. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "ab2-indexed-slice",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "979fa9b613fa8c0a455ae16ea6f2ec91c11ecafe",
+      "upstream_fix": "609cabe932a1ea1423b24568644945abb1b8bb84",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-indexed-dead-slots",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/setutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix IndexedSet slicing after removals. Slice bounds refer to the live apparent sequence, not internal dead slots. Normalize negative bounds with clamping; support None bounds and positive strides. Preserve the historical negative-step convention: slice the reversed live stream using forward bounds (with negative bounds normalized by live length). Keep legal integer access, pop and mutation behavior working. Integer out-of-range/negative-overflow repair is a separate defect and is NOT required by this contract. Inspect IndexedSet.iter_slice, _get_real_index, __getitem__ and iteration in boltons/setutils.py. Public TEST exercises a deletion followed by slicing. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    {
+      "task_id": "ab2-addlist-two-copy",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "d45cc414e33aa4e08a73e0993574df4397e2e9db",
+      "upstream_fix": "a1ea1030ed85137e999c0bd9b11d16368d3ab241",
+      "source_cache": "training/artifacts/multifile-source-boltons",
+      "package": "boltons",
+      "editable_paths": [
+        "boltons/dictutils.py",
+        "boltons/urlutils.py"
+      ],
+      "description": "Fix OrderedMultiDict.addlist for one-shot iterators/generators in BOTH boltons/dictutils.py and the vendored implementation in boltons/urlutils.py. Nonempty and empty iterators must behave like lists: preserve existing values, do not introduce keys for empty inputs, and keep getlist/get/keys/iteritems internally consistent. Read both implementations and relevant helpers to understand the representation; preserve list/tuple inputs. Public TEST supplies iterator feedback for each implementation. Do not modify tests.",
+      "split": "train",
+      "repair_family": "boltons-addlist",
+      "difficulty": "harder",
+      "grading_suite": "ab-repairs-v2",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    }
+  ],
+  "frozen_tasks": {
+    "ab2-replace-observable": {
+      "initial_snapshot_sha256": "6c5b0b027495aa45b93832c094f972cff6bc7e703e4981c4ade36b0efb6ab143",
+      "archive_sha256": "9ecd26f94122f4f14d3c690dc79c28cfe557d1b63bec8413ad08007804baa1de",
+      "private_harness_sha256": "0228348dbad18c31663d19e94f62400ec5426d26c16384e40142efbbcb7d3541",
+      "public_harness_sha256": "5e6876dc290b02a194c6edda026cb88417ddab9b7e7623d581146e565f0dbf30"
+    },
+    "ab2-iso-observable": {
+      "initial_snapshot_sha256": "6546010b0d17caf64511694ad855c4819dccc225ecbe0c5cb15f396db76f942c",
+      "archive_sha256": "af78dad72cd122504bb38480d4962841c167b96d8135958a2ec713eb39d99137",
+      "private_harness_sha256": "0228348dbad18c31663d19e94f62400ec5426d26c16384e40142efbbcb7d3541",
+      "public_harness_sha256": "5e6876dc290b02a194c6edda026cb88417ddab9b7e7623d581146e565f0dbf30"
+    },
+    "ab2-indexed-slice": {
+      "initial_snapshot_sha256": "c87b71b03f9c5b81411ff11421ef023013e8a1055bb1e6d78c8513c27f582889",
+      "archive_sha256": "56a36b008bfc5d00ca5e9a30966963809997c3fa209afd80b1118fd176b6f11d",
+      "private_harness_sha256": "0228348dbad18c31663d19e94f62400ec5426d26c16384e40142efbbcb7d3541",
+      "public_harness_sha256": "5e6876dc290b02a194c6edda026cb88417ddab9b7e7623d581146e565f0dbf30"
+    },
+    "ab2-addlist-two-copy": {
+      "initial_snapshot_sha256": "3306059b53b838c3cda6d46704053107500eead78cb257d55633425cfa134be4",
+      "archive_sha256": "7d9aaa76dc1cb546810d5a01ca562ca3a3e041ca5318ca858c39e0b24c0857f7",
+      "private_harness_sha256": "0228348dbad18c31663d19e94f62400ec5426d26c16384e40142efbbcb7d3541",
+      "public_harness_sha256": "5e6876dc290b02a194c6edda026cb88417ddab9b7e7623d581146e565f0dbf30"
+    }
+  },
+  "protocol_sha256": "89557abd496fd2a1453b7e9f4506f3f77e18fa4cc666ff53d5feabb368fe02b2",
+  "task_manifest_sha256": "7a8016dcf0c509360f3ec19212fb024131aedbab430880ccd930b9901d5caa7b",
+  "numeric_protocol_sha256": "4d913698ec6c0be9285c8d577e1f6423a60aa25c3dd57467b5c0e9547431d31c",
+  "code_sha256": {
+    "__init__.py": "4c9a02280a44e2ffcdf0cd7db9f80e4fc5a12660f77e1f00490cbd3fc073ab09",
+    "ab_archive_audit.py": "86a221baba925a14613a5674c074175ba342e405ee6aff6988f3755179772253",
+    "ab_local_verify.py": "722d273f71aa537541857dede6b1fda9a9ff2a367b9473665c7fbd111c5961c4",
+    "ab_prepare.py": "89b2e5d3284ab7f7425834c5f3783fb804c263d09a8d45f8a2abd4892cd18b2c",
+    "ab_private_harness.py": "b1cf027519c2238c3bbbe56f7731a37e939aafa70ff94d4a6a59b27c2a6e2566",
+    "ab_public_harness.py": "bbaf887fbad60a4558aa68b1a3890d096978880b2cf76947b08660e447c692c7",
+    "ab_report.py": "87155700a13385413eff8d98cc1b00bc97f7a1f0300b0a81f5c3ac07ff4dc78d",
+    "ab_tasks.py": "04af4c14771f6d473d8fe3c442435ec27f40f2695b36c775cad80d4cbb77cf50",
+    "ab_tests.py": "31714bea7ce1ac47a66cb4cbf532c2accc66de411ebd82868e46b243db3e87a8",
+    "ab_train.py": "bc1f141df2ef0ff5a24ddac1fb373dcf8d3b11a8a4e7ba7d3d67a59f0aa4a815",
+    "ab_v2_audit.py": "d0e176690621e46e938085e612f5c910fda927c0f01ec5f9ea01e8882c3d7e70",
+    "ab_v2_freeze.py": "7d608d26bb530aa3ac70d7386dbf0377c6bb5cec24295f1f3048bb7c0e1a9693",
+    "ab_v2_local_verify.py": "25e4207223e7c0e353fcccd144b5351c27595739ec3ba06bfc3c907ab620cf8b",
+    "ab_v2_numerics.py": "9ed7a551452e7a67508bc930b26471a8bf70b5a6cb4704caca33a1a67fd975ee",
+    "ab_v2_private_harness.py": "0228348dbad18c31663d19e94f62400ec5426d26c16384e40142efbbcb7d3541",
+    "ab_v2_public_harness.py": "5e6876dc290b02a194c6edda026cb88417ddab9b7e7623d581146e565f0dbf30",
+    "ab_v2_run.py": "6e1929397ad428e26e6cb1b786c23097a399850c73863666270275da99c2e644",
+    "ab_v2_tasks.py": "66aa4341bd4d1cb3ef001f781102e4d3646697764429c1c64df975c6e94e14d8",
+    "ab_v2_tests.py": "517e0af570a4c3dc3c2ebaef8212949cf9f4321389f6d4f825c1b39cdddfca21",
+    "anchors.py": "c1e208f3841f9621af3100766a5a9e717c910ec1a2b0edaa031225dcc5ec723b",
+    "audit_numerics.py": "6d0f71565a3175132e45eca65c1ef35a0f3c1d707faca262d5444ef01c18854d",
+    "checkpoint.py": "92b6d9781efaa81482b7c822641e10365a8f521d75591e576b8adb02cbaec76b",
+    "chroot_seccomp.py": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500",
+    "cispo.py": "cf39c11cd5a9a41cb799e3ba748ca702883fa96fb012f45b6cd89b1a4acba1ff",
+    "gigpo.py": "467db935f9ff21aedddf219e55bc3fe7d8dd58458438582251facfc57da98fd8",
+    "gigpo_scope_tests.py": "05040c7ba5f46cef1d4244cda9dd5120b6c863553c1a9aa93528179761aa1fcc",
+    "gigpo_scopes.py": "54e3069b9bf0fa5c052264d8f0c348816ce2ed9084b25ea2023662c8cf019e46",
+    "gigpo_tests.py": "f2b471dc60490cebc688ccf1eb8f147c603af79bf67b503df6d52561d90d5f10",
+    "gpu_acceptance.py": "96a22c8e0571fa52a73adf0af8050ff6de09f02214ca06dff8b434c1c1befd54",
+    "gpu_report.py": "1a3dc85d0b0b27b93f971ec20ea5c918f94c98bded5117355619fba078d92178",
+    "gradient_compare.py": "d496c6827fc4de40568a46a21d8a8c9e36062c30ecb98a06cf75d5ee7567d08f",
+    "local_edit.py": "279b3e9eb4dc7ca1578c4b74d572296782d71d9cb6c6df8b02733f0f33abbe61",
+    "local_edit_history.py": "8e5afd7043e4bd1860e71dc94a87983df236503dc009a47c7fa43cc20a39f71e",
+    "local_edit_tests.py": "ba3abd1cd5dd6e073eba6adddb8b625515b69028274500695b3b51700901523c",
+    "model_identity.py": "58f802aafe5cbfab44cbd26829ad7aaedcc18859b70439c71936e406f48f2184",
+    "multifile.py": "fd8f5a387ea47bd2748518dd2c7f5969ec41968d4945f85e2de791ddefd8cd3a",
+    "multifile_report.py": "a206b1f8eeabee6d44443c7c21f69807e8be6e22d6b69204f28646a13f95f73b",
+    "multistep.py": "f6bcb299cd687cd8531b400608cea54414bb4cb3e18c1a4c58665bdf7a95bca7",
+    "multistep_report.py": "145e82838b694b20cb34d4980df19e72b8ccfa7a63f5f945bad136abf7f774bc",
+    "multistep_tests.py": "e5f9692604065ef573a818e648cf33673fa63837f5cad1c59b82570293d9d31d",
+    "numeric_filter.py": "b443c652d71591212685e3c8054c362922b3908c2a7edfb9393cd22092c9a666",
+    "numeric_filter_tests.py": "5848005cbbfd7043fd707e2de7bda448bc0a850c795d7ccadf4e4765143b9767",
+    "pilot_7b.py": "35190f558b242a1b8acd9376b3b85caad466b5740baeded483ce6eea3ac57dfb",
+    "preparation_tests.py": "b6c6edf8f4167ca72be59315818f3d3008d0f222493a770e9bff20280288961b",
+    "protocol_audit.py": "8f879ad1f9d7b27ab4b29bbd94399f21575287d37fd300b5de622a5e9206f9e4",
+    "protocol_compare.py": "0719bbf20bf0adc9800e479f6df0d676709580390c59b932c1aade6a8bdf9b06",
+    "repo_development_harness.py": "ad983adab6db5f51d16e6c2baf0384d61e79e02a1c7bad0a0f8c7de513723ef7",
+    "repo_environment.py": "4343c904bb5682b2a5bd3c3c10d33188749d384609ad9bcf09befc94054b182b",
+    "repo_harness.py": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+    "repo_prepare.py": "f1281bf73391c1d7133b6779c81158af7024f8424860f45e7303a5873d5458a5",
+    "repo_public_harness.py": "db798127c0492d092432dccbb8576168123396bbb0e1b39008cd533ba92cb11c",
+    "repo_tests.py": "2d116d1d9724e9b4cfc3c6aaba04657c284ac146293cc7ab0fda10fe6c42f2b2",
+    "report.py": "641daad5c34471a83bc1269605e1b7988ef97a2a9a85e4b69081e1138380d957",
+    "rewards.py": "7a470c65dc8240e056cf12dc367e1427dfc84370f0d0d26b49e8f9e2894b5d3a",
+    "sandbox_probe.py": "3ca1ced3737019870a592dae02bea3f2c2384dcaaa0444f3a643ee9319c84705",
+    "schema.py": "aea4ea09d7c18d718dae718d0d54b4834d9c4dadca03e7d88d44c4f73e98cc89",
+    "smoke.py": "0cb14b8f693fd0ee97d3248950c66b16156638a9e63d992e0e60d907acddaa03",
+    "stress.py": "2353f088fe9eba68579ca9a460ca0feed14c6591cc7ed68025907e838d63b603",
+    "tests.py": "b9ec9b62fb5e926b4b3a8cbe7af062138e4411323cf89a67bd571d3bc78462f8",
+    "train_step.py": "25f2189081e5d8a4a4d599b7fa7a74c6caf55f01e20669698fb22fc6eba84ce9",
+    "transport.py": "335ac20b69cdacbf05412e77065aca18c9480e85592734bda4fde5405f76bfe2"
+  },
+  "historical_archive_sha256": "e666609dbbbc45856cda1b38b1a678a0b185d89ebf77d1bea119bdfc28de4710",
+  "legacy_executor_sha256": "4343c904bb5682b2a5bd3c3c10d33188749d384609ad9bcf09befc94054b182b",
+  "reused_isolation": {
+    "sandbox_backend": "chroot_seccomp",
+    "sandbox_runtime_sha256": "45ac82215e81553d5dcd213f7eb8a1a310665b9e242624a57dbf1d19a2a5961f",
+    "linux_isolation_probe": {
+      "host_file_denied": true,
+      "outside_write_denied": true,
+      "network_denied": true,
+      "workspace_write_allowed": true,
+      "unprivileged": true,
+      "host_proc_absent": true,
+      "runtime_readonly": true,
+      "fork_denied": true
+    }
+  },
+  "optimizer_steps": 0,
+  "new_actor_samples": 0,
+  "local_tests_sha256": "5b7a0dff2aa5d25dcde0669e08ecbac413f2c12b836c795e877f63b6a13455b9",
+  "history_intents_sha256": "7951d9dd3f464e5c6474252dd89174ecb9cd1a5b202e19fe9d34cf546b5e890c",
+  "comparison_is_not_formal_algorithm_ABC": true
+}

@@ -1,0 +1,449 @@
+{
+  "schema": "tc-ab-v2-calibration-readonly-review-v1",
+  "archive_sha256": "e666609dbbbc45856cda1b38b1a678a0b185d89ebf77d1bea119bdfc28de4710",
+  "formal_training_rounds": 0,
+  "formal_optimizer_steps": 0,
+  "calibration_episodes": 32,
+  "calibration_successes": 1.0,
+  "calibration_decisions": 349,
+  "generated_tokens": 43159,
+  "termination_counts": {
+    "decision_limit": 25,
+    "context_limit": 5,
+    "actor_finish": 2
+  },
+  "tool_status_counts": [
+    {
+      "tool": "edit_function",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "tool": "edit_function",
+      "status": "tool_error",
+      "count": 117
+    },
+    {
+      "tool": "finish",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "tool": "list_files",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "tool": "parse_failure",
+      "status": "invalid_action",
+      "count": 55
+    },
+    {
+      "tool": "read_file",
+      "status": "ok",
+      "count": 43
+    },
+    {
+      "tool": "read_file",
+      "status": "tool_error",
+      "count": 29
+    },
+    {
+      "tool": "read_files",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "tool": "run_tests",
+      "status": "ok",
+      "count": 49
+    }
+  ],
+  "common_tool_errors": [
+    [
+      "expected READ path [symbol], EDIT path symbol plus complete def, TEST, LIST, FINISH; use READ path symbol, EDIT path symbol plus def, TEST, LIST, FINISH",
+      44
+    ],
+    [
+      "one complete definition with unchanged function name required",
+      33
+    ],
+    [
+      "Multiple tool actions in one EDIT response. Send exactly ONE complete replacement function for ONE file; wait for its result before another action.",
+      23
+    ],
+    [
+      "symbol not found: iter_slice",
+      16
+    ],
+    [
+      "invalid syntax (<unknown>, line 11)",
+      12
+    ],
+    [
+      "symbol not found: MultiReplace.",
+      11
+    ],
+    [
+      "EDIT supports undecorated functions/methods",
+      10
+    ],
+    [
+      "invalid syntax (<unknown>, line 1)",
+      10
+    ],
+    [
+      "EDIT header alone cannot edit: include the complete replacement def in this SAME response; no function body will be inferred; use READ path symbol, EDIT path symbol plus def, TEST, LIST, FINISH",
+      6
+    ],
+    [
+      "send the action alone; remove surrounding prose and fences; use READ path symbol, EDIT path symbol plus def, TEST, LIST, FINISH",
+      5
+    ],
+    [
+      "invalid syntax (<unknown>, line 31)",
+      5
+    ],
+    [
+      "symbol not found: __getitem__",
+      5
+    ]
+  ],
+  "probability_all_finite": true,
+  "over_limit_decision_path_rows": 6,
+  "over_limit_distinct_decisions": 3,
+  "outlier_rows": [
+    {
+      "episode_id": "e005",
+      "step_id": 6,
+      "path": "behavior_eval",
+      "finite": true,
+      "max_absolute_error": 0.12248063087463379,
+      "worst_generated_token_index": 296,
+      "worst_signed_log_ratio": 0.12248063087463379,
+      "task_id": "ab2-replace-observable",
+      "sampled_token_id": 921,
+      "sampled_logprob": -3.865997552871704
+    },
+    {
+      "episode_id": "e005",
+      "step_id": 6,
+      "path": "current_train",
+      "finite": true,
+      "max_absolute_error": 0.12248063087463379,
+      "worst_generated_token_index": 296,
+      "worst_signed_log_ratio": 0.12248063087463379,
+      "task_id": "ab2-replace-observable",
+      "sampled_token_id": 921,
+      "sampled_logprob": -3.865997552871704
+    },
+    {
+      "episode_id": "e008",
+      "step_id": 7,
+      "path": "behavior_eval",
+      "finite": true,
+      "max_absolute_error": 0.10899972915649414,
+      "worst_generated_token_index": 421,
+      "worst_signed_log_ratio": -0.10899972915649414,
+      "task_id": "ab2-iso-observable",
+      "sampled_token_id": 4409,
+      "sampled_logprob": -3.5850462913513184
+    },
+    {
+      "episode_id": "e008",
+      "step_id": 7,
+      "path": "current_train",
+      "finite": true,
+      "max_absolute_error": 0.10899972915649414,
+      "worst_generated_token_index": 421,
+      "worst_signed_log_ratio": -0.10899972915649414,
+      "task_id": "ab2-iso-observable",
+      "sampled_token_id": 4409,
+      "sampled_logprob": -3.5850462913513184
+    },
+    {
+      "episode_id": "e019",
+      "step_id": 4,
+      "path": "behavior_eval",
+      "finite": true,
+      "max_absolute_error": 0.16787028312683105,
+      "worst_generated_token_index": 167,
+      "worst_signed_log_ratio": -0.16787028312683105,
+      "task_id": "ab2-indexed-slice",
+      "sampled_token_id": 50834,
+      "sampled_logprob": -1.735795259475708
+    },
+    {
+      "episode_id": "e019",
+      "step_id": 4,
+      "path": "current_train",
+      "finite": true,
+      "max_absolute_error": 0.16787028312683105,
+      "worst_generated_token_index": 167,
+      "worst_signed_log_ratio": -0.16787028312683105,
+      "task_id": "ab2-indexed-slice",
+      "sampled_token_id": 50834,
+      "sampled_logprob": -1.735795259475708
+    }
+  ],
+  "scope_diagnostics": {
+    "paper_environment": {
+      "matched_groups": 34,
+      "cross_episode_groups": 6,
+      "same_episode_only_matched_groups": 28,
+      "signal_groups": 1,
+      "statistics": {
+        "decisions": 349,
+        "tokens": 43159,
+        "min": -0.13043478260869565,
+        "max": 0.8695652173913043,
+        "mean": 0.0,
+        "nonzero_decisions": 46,
+        "nonzero_tokens": 10448,
+        "sum": 0.0,
+        "absolute_sum": 10.434782608695652,
+        "decision_coverage": 0.1318051575931232,
+        "token_coverage": 0.2420816052271832
+      },
+      "matched_decisions": 345,
+      "matched_decision_fraction": 0.9885386819484241,
+      "cross_episode_matched_decisions": 269,
+      "contributions": {
+        "step_zero": {
+          "decisions": 32,
+          "tokens": 719,
+          "min": -0.13043478260869565,
+          "max": 0.8695652173913043,
+          "mean": -0.001358695652173913,
+          "nonzero_decisions": 8,
+          "nonzero_tokens": 89,
+          "sum": -0.043478260869565216,
+          "absolute_sum": 1.7826086956521738
+        },
+        "initial_environment_revisit": {
+          "decisions": 222,
+          "tokens": 31332,
+          "min": -0.13043478260869565,
+          "max": 0.8695652173913043,
+          "mean": 0.00019584802193497845,
+          "nonzero_decisions": 38,
+          "nonzero_tokens": 10359,
+          "sum": 0.043478260869565216,
+          "absolute_sum": 8.652173913043478
+        },
+        "noninitial_environment": {
+          "decisions": 95,
+          "tokens": 11108,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 80,
+          "tokens": 9325,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 269,
+          "tokens": 33834,
+          "min": -0.13043478260869565,
+          "max": 0.8695652173913043,
+          "mean": 0.0,
+          "nonzero_decisions": 46,
+          "nonzero_tokens": 10448,
+          "sum": 0.0,
+          "absolute_sum": 10.434782608695652
+        }
+      }
+    },
+    "noninitial_environment": {
+      "matched_groups": 30,
+      "cross_episode_groups": 2,
+      "same_episode_only_matched_groups": 28,
+      "signal_groups": 0,
+      "statistics": {
+        "decisions": 95,
+        "tokens": 11108,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0,
+        "sum": 0.0,
+        "absolute_sum": 0.0,
+        "decision_coverage": 0.0,
+        "token_coverage": 0.0
+      },
+      "matched_decisions": 91,
+      "matched_decision_fraction": 0.9578947368421052,
+      "cross_episode_matched_decisions": 15,
+      "contributions": {
+        "step_zero": {
+          "decisions": 0,
+          "tokens": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0,
+          "absolute_sum": 0
+        },
+        "initial_environment_revisit": {
+          "decisions": 0,
+          "tokens": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0,
+          "absolute_sum": 0
+        },
+        "noninitial_environment": {
+          "decisions": 95,
+          "tokens": 11108,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 80,
+          "tokens": 9325,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 15,
+          "tokens": 1783,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        }
+      }
+    },
+    "strict_all_diagnostic": {
+      "matched_groups": 0,
+      "cross_episode_groups": 0,
+      "same_episode_only_matched_groups": 0,
+      "signal_groups": 0,
+      "statistics": {
+        "decisions": 349,
+        "tokens": 43159,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "nonzero_decisions": 0,
+        "nonzero_tokens": 0,
+        "sum": 0.0,
+        "absolute_sum": 0.0,
+        "decision_coverage": 0.0,
+        "token_coverage": 0.0
+      },
+      "matched_decisions": 0,
+      "matched_decision_fraction": 0.0,
+      "cross_episode_matched_decisions": 0,
+      "contributions": {
+        "step_zero": {
+          "decisions": 32,
+          "tokens": 719,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "initial_environment_revisit": {
+          "decisions": 222,
+          "tokens": 31332,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "noninitial_environment": {
+          "decisions": 95,
+          "tokens": 11108,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "single_episode_groups": {
+          "decisions": 349,
+          "tokens": 43159,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0.0,
+          "absolute_sum": 0.0
+        },
+        "cross_episode_groups": {
+          "decisions": 0,
+          "tokens": 0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "nonzero_decisions": 0,
+          "nonzero_tokens": 0,
+          "sum": 0,
+          "absolute_sum": 0
+        }
+      }
+    }
+  },
+  "numeric_cosine_reporting_notes": [
+    {
+      "episode_id": "e008",
+      "step_id": 1,
+      "raw_reported_cosine": 1.0027209520339966,
+      "raw_cosine_out_of_mathematical_range": true,
+      "cosine_from_reported_norm_identity_approximation": 0.9984724827676231,
+      "note": "Derived from rounded FP32 norm scalars, not an FP64 vector recomputation; raw evidence unchanged."
+    },
+    {
+      "episode_id": "e021",
+      "step_id": 3,
+      "raw_reported_cosine": 1.0021231174468994,
+      "raw_cosine_out_of_mathematical_range": true,
+      "cosine_from_reported_norm_identity_approximation": 0.9983977792428289,
+      "note": "Derived from rounded FP32 norm scalars, not an FP64 vector recomputation; raw evidence unchanged."
+    }
+  ],
+  "B_minus_A_gradients_measured_on_calibration": false,
+  "policy_learning_effect_measured": false,
+  "historical_and_fresh_rejected_probabilities_unchanged": true
+}

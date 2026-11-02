@@ -1,0 +1,12 @@
+{
+  "TC_REPO_SANDBOX": "chroot_seccomp",
+  "TC_JAIL_RUNTIME": "/workspace/p2-ab002-jail",
+  "MODEL_PATH": "/workspace/models/Qwen2.5-Coder-7B-Instruct",
+  "HOURLY_COST": "2.15",
+  "PYTHON": "/workspace/p2-ab002-venv/bin/python",
+  "FREEZE": "training/artifacts/ab-linux-freeze-001/freeze.json",
+  "RUNS": "training/artifacts/ab-v1",
+  "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+  "OMP_NUM_THREADS": "4",
+  "MKL_NUM_THREADS": "4"
+}

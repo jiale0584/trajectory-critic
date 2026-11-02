@@ -1,0 +1,22 @@
+{
+  "templates": [
+    {
+      "alias": "are-5df8adca-60e44187-v7",
+      "template_id": "kxvdxm0c4yt4yjydcegg",
+      "build_id": "d09c0585-40a3-4feb-a829-99bc556913a7",
+      "status": "ready",
+      "build": {
+        "buildID": "d09c0585-40a3-4feb-a829-99bc556913a7"
+      }
+    },
+    {
+      "alias": "are-6351ce34-104d4414-v7",
+      "template_id": "6144heeitnh4onivam6t",
+      "build_id": "41067a5d-fd4e-4824-87e4-8da58f3d21b7",
+      "status": "ready",
+      "build": {
+        "buildID": "41067a5d-fd4e-4824-87e4-8da58f3d21b7"
+      }
+    }
+  ]
+}

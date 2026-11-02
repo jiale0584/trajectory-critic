@@ -1,0 +1,83 @@
+pair_id	category	borderline	rationale
+R01	near	0	同一urls.py中定位multipart；正则关键词及head 80/50不同，没有不同修改方案。
+R02	substantive	1	同一符号检索但成功分支加入lib源码目录，失败分支只搜test；证据范围不同，效应大小未知。
+R03	substantive	1	都定位urls.py；第二调用分别数行数和阅读前120行，实际获得的上下文不同。
+R04	substantive	0	两边都复现prepare_multipart，但成功用二进制字节加普通字段并创建/tmp/repro.py；失败加测试搜索、仅普通字节文件。均非首步修源码。
+R05	near	0	同一urls.py、同head80，只换MIMEMultipart/base64等检索词；同一定位意图。
+R06	near	0	同一urls.py与全仓prepare_multipart检索；关键词和输出上限不同。
+R07	substantive	0	共同阅读middleware与option，成功额外读取auth/server.go及测试且合并调用；新源码目标。
+R08	substantive	0	共同阅读option/server及检索interceptor；成功额外读取server_test.go、扩充鉴权符号。
+R09	substantive	0	成功读取main.go/token server与测试；失败检索cookie并搜索Go依赖和根目录；源码阅读对依赖定位。
+R10	near	1	同一play.py：前300行加关键字检索，对比完整带行号阅读；覆盖与包装不同，非不同修复。
+R11	near	0	同一play.py，阅读90–225与100–220行；高度重叠的行窗。
+R12	near	1	都检索base.py验证加载流程及collections.py的is_sequence；查询和阅读范围略不同。
+R13	near	1	同一base.py，成功额外读390–475行，失败只读195–300行；仍同一机制的上下文扩大。
+R14	near	1	都定位auth/interceptor/containers；查询组织、目录范围与工具调用数不同，没有明确不同操作机制。
+R15	substantive	0	成功阅读auth/server及测试并检索OIDC；失败读取option及main.go；关注不同实现层。
+R16	near	0	均阅读main.go相邻区间并搜OIDC/grpcgateway；关键词、过滤器、head和路径写法不同。
+R17	near	1	同一play.py中hosts校验，关键字检索对完整前300行；观察粒度不同。
+R18	near	0	同一base.py，190–390对190–270行；同一阅读目标的上下文差异。
+R19	substantive	1	共同读取middleware_test/server；成功另定位containers目录，属于额外信息目标。
+R20	near	1	同为interceptor与containers定位；符号集合与输出量不同，尚无明确不同修复策略。
+R21	near	0	均看play.py 80附近及collections.py的is_sequence；行窗与展示方式不同。
+R22	near	1	都查play.py与is_sequence；成功扩大base.py符号检索，失败读collections；同一校验机制探查，边界例。
+R23	substantive	0	成功读play.py并搜_validate_/is_sequence；失败集中读base.py；具体源码目标不同。
+R24	substantive	0	共同读collections 80–120，随后分别搜Vault加密类型与hosts校验；明确不同假设目标。
+R25	near	1	都读取option并查interceptor/OIDC；成功额外cookie关键字，主要为同一鉴权链的检索范围调整。
+R26	near	1	共同main.go相邻行窗及grpcgateway搜索；成功加OIDC，失败跨文件检索；同一实现定位。
+R27	near	0	都列auth目录并读middleware；find深度、排序、ls和标签差异。
+R28	substantive	0	共同读middleware_test；成功搜containers option，失败读auth/server.go；不同后续证据目标。
+R29	near	1	均定位UnaryInterceptor和containers；成功多skip-auth查询，失败调整排除目录与管道。
+R30	substantive	1	都定位SetIntegrationManager；成功额外找用户/安全/通用设置文件，失败只搜组件名称。
+R31	presentation	0	两边同序cat相同两个完整文件，仅行号与echo标签不同；但反馈分别省略2893/5218字符，展示开销改变实际可见片段，不是信息严格等价。
+R32	substantive	0	成功完整读General tab；失败grep General并搜Security；完整阅读与跨tab定位策略不同。
+R33	substantive	1	成功额外检索integrationProvisioning引用，失败以文件名/SetIntegrationManager定位为主。
+R34	substantive	1	共同读SetIntegrationManager/General，成功另检索Security中的相关开关；增加具体目标。
+R35	substantive	0	成功读Heading/ToggleSwitch及General测试；失败看Security与相关测试定位；组件实现对容器上下文。
+R36	substantive	1	共同读SetIntegrationManager与General前280行；失败另找Security文件；增量定位目标，边界例。
+R37	substantive	0	成功查广泛引用并读Heading/ToggleSwitch；失败集中读General测试和找Security测试。
+R38	near	1	同一集成设置定位，符号检索对附加文件名搜索；不宣称不同修改意图。
+R39	substantive	0	共同Security/General测试；成功额外读ToggleSwitch、Heading和snapshot，实质信息覆盖不同。
+R40	substantive	0	首调用相同；第二调用为Security测试定位对Heading/CSS样式检索，清楚的不同调查目标。
+R41	near	0	同一SetIntegrationManager组件及引用定位；grep返回文件/匹配行、find/过滤/调用拆分不同。
+R42	substantive	0	成功定位集成组件/测试引用，失败查Security文件结构；测试覆盖对实现结构。
+R43	substantive	1	同为组件定位；成功单独查integrationProvisioning，失败查Security文件路径；不同引用目标。
+R44	substantive	0	共同完整读SetIntegrationManager；成功额外完整读General tab，新增源码目标。
+R45	substantive	0	共同列tab目录；成功grep General并完整读Security，失败只完整读General；目标不同。
+R46	substantive	0	成功读LiveRecordingClock与Tile；失败查振幅API和arrays工具；明确不同模块定位。
+R47	near	0	相同lib/tool全Go检索，bufio.NewReader对NewReader及stderr重定向不同。
+R48	substantive	0	共同读VoiceRecording；成功只看前140行并额外读Waveform组件，新增消费端目标。
+R49	substantive	0	成功检索prompt/Confirmation/PickOne；失败只列lib/auth目录；符号定位对目录探查。
+R50	near	1	同一VoiceRecording 90附近逻辑；成功加符号检索与多20行，失败仅带行号读。
+R51	substantive	0	成功查voice/waveform测试和Tile；失败查Jest配置及测试目录；测试目标与配置目标不同。
+R52	substantive	0	成功查atomic_move测试及file.py权限常量；失败查测试文件并看Git历史；当前常量机制对历史定位。
+V01	substantive	0	共同读add_book；成功读相关测试，失败读core/models与importapi调用方；具体证据目标不同。
+V02	near	1	都定位normalize导入逻辑，第二查询为????对publishers；属于同一归一化故障定位的不同词。
+V03	substantive	1	共同读测试并搜normalize引用；成功额外读add_book 950–1020实现调用处。
+V04	near	0	同一normalize/import与????两次检索；文件类型、目录、head和递归写法不同。
+V05	substantive	0	共同读测试；成功看add_book导入头及960调用处，失败读400–470函数区间；不同实现位置。
+V06	near	0	都定位normalize/import_record；匹配内容对仅返回文件名、正则和head不同。
+V07	near	1	都读add_book 730附近并查normalize/placeholder；跨仓引用对本文件/测试符号集合不同。
+V08	near	1	都定位normalize和????占位符；目录范围和字段定向正则不同，未指定不同修复。
+V09	substantive	1	共同读测试；成功查归一化/占位符引用，失败读模块导入头；调查焦点不同。
+V10	substantive	0	成功读add_book调用和get_publication_year；失败查uniq/dicthash及Git日志；不同辅助机制。
+V11	substantive	0	共同看add_book；成功读相关测试，失败读core/imports模块；具体目标不同。
+V12	near	1	均用????/normalize定位；目录、输出文件/行和关键词范围不同。
+V13	near	1	共同看add_book导入头并搜????；失败增查uniq/dicthash位置，属于同一归一化辅助定位，边界例。
+V14	substantive	0	共同读models/importapi；成功还查测试头与placeholder，且调用合并；新增测试目标。
+V15	near	1	都定位Ubuntu/EOL，文本匹配对文件名查询与find；同一生命周期信息搜索。
+V16	substantive	0	成功读os_test/gost实现和测试；失败全仓搜发行版名称/版本号；定点源码测试阅读对广泛查询。
+V17	near	1	同Ubuntu/EOL定位，版本匹配/文件清单和3对1调用不同；没有具体修改动作。
+V18	near	0	同Ubuntu/EOL/lifecycle定位，正则、head、find及过滤不同。
+V19	substantive	0	共同读debian.go；成功读base.go，失败查config/os_test；不同兼容处理实现/测试目标。
+V20	near	0	同config/os.go/os_test.go的Ubuntu查询；词集合、head与调用合并不同。
+V21	near	1	同Ubuntu版本引用定位；成功包含测试，失败排除测试；证据范围差异边界例。
+T01	near	1	共同定位LastFM构造/配置；core/conf广搜对core/agents定向搜加目录清单，同一故障定位。
+T02	near	1	同LastFM配置/APIKey定位；成功完整看configuration前120行，失败扩大到utils/lastfm；同配置链调查。
+T03	substantive	0	共同完整读lastfm.go；成功额外完整读interfaces.go，新源码目标。
+T04	near	0	首调用cat -n lastfm.go完全相同；第二调用仅ls详细程度、路径尾斜杠和head50/30不同。
+T05	substantive	1	共同查LastFM key与suite/interfaces；成功加入placeholders及多类型配置文件，失败查tests；不同补充目标。
+T06	substantive	0	共同读lastfm.go；成功额外读interfaces与placeholders，新接口/占位机制目标。
+T07	substantive	0	成功读接口/suite/spotify并搜core/conf；失败只查conf目录；具体机制与类比实现目标不同。
+T08	near	1	共同读utils.py及搜QPoint；成功多parse_point/split定位和文件尾，失败侧重imports；同坐标解析定位。
+T09	presentation	0	首段QPoint查询相同，第二段echo标签和head50/40不同；实测两边均40输出行，去除两个字面标签后全部结构化工具反馈完全相同，上限差在该状态未改变检索信息。

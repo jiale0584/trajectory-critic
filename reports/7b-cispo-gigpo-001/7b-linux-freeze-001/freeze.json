@@ -1,0 +1,151 @@
+{
+  "schema": "tc-multifile-tasks-v1",
+  "tasks": [
+    {
+      "task_id": "boltons-addlist-iterators",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "d45cc414e33aa4e08a73e0993574df4397e2e9db",
+      "upstream_fix": "a1ea1030ed85137e999c0bd9b11d16368d3ab241",
+      "source_cache": "training/artifacts/multifile-source-boltons",
+      "package": "boltons",
+      "editable_paths": [
+        "boltons/dictutils.py",
+        "boltons/urlutils.py"
+      ],
+      "description": "Fix OrderedMultiDict.addlist accepting one-shot iterators/generators. Nonempty and empty iterators must behave like lists, preserving existing values and keeping getlist/get/keys/iteritems internally consistent. There are TWO separate implementations: boltons/dictutils.py and the vendored OrderedMultiDict in boltons/urlutils.py; fix both. Inspect their addlist methods and their helper methods if needed. Keep normal list/tuple inputs working. Do not modify tests."
+    },
+    {
+      "task_id": "more-itertools-ichunked-boundaries",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": [
+        "more_itertools/more.py",
+        "more_itertools/recipes.py"
+      ],
+      "description": "Fix ichunked(iterable, n) in more_itertools/more.py to agree with chunked for n=0 and negative n: zero must yield no chunks and must not consume the source, even for a nonempty source; negative n must raise ValueError with 'n must be at least 0'. Preserve positive-size lazy chunks and out-of-order chunk reading. Understand the existing chunked contract and its take helper in more_itertools/recipes.py, and package exports in more_itertools/__init__.py. Do not modify tests."
+    }
+  ],
+  "budget": {
+    "samples_per_task": 4,
+    "max_steps": 16,
+    "max_new_tokens": 1024,
+    "max_episode_generated_tokens": 8192,
+    "episode_timeout_seconds": 900,
+    "tool_timeout_seconds": 8,
+    "max_tool_output_chars": 6000,
+    "max_file_bytes": 1048576
+  },
+  "reward": "binary: all private regression methods pass in pristine independent checkout; infrastructure error null; no partial rewards",
+  "state_equivalence": "all archived files including untracked files, bytes SHA256/mode/symlink target, fixed repository revision, executor/harness/Python/sandbox identity, logical cwd; no git index because archive has no .git; no pending processes; no mtime (tools only read content; tests always fresh copy, bytecode/cache disabled)",
+  "pilot": {
+    "schema": "tc-7b-development-pilot-v1",
+    "split": "development_only_not_formal_test",
+    "task_manifest": "actor/repo_tasks.json",
+    "task_ids": [
+      "boltons-addlist-iterators",
+      "more-itertools-ichunked-boundaries"
+    ],
+    "budget": {
+      "samples_per_task": 4,
+      "max_steps": 16,
+      "max_new_tokens": 1024,
+      "max_episode_generated_tokens": 8192,
+      "episode_timeout_seconds": 900,
+      "tool_timeout_seconds": 8,
+      "max_tool_output_chars": 6000,
+      "max_file_bytes": 1048576
+    },
+    "session_timeout_seconds": 10800,
+    "reward": "binary_private_terminal_only",
+    "sampling": "unconstrained_full_support_categorical",
+    "budget_status": "initial_candidate_revise_from_development_resource_measurements_before_formal_freeze"
+  },
+  "pilot_sha256": "4c0fc56f32ed5447e8574efd4a8bda9bdc0c09f363d300f5e47e88b75b6640af",
+  "actor_config_sha256": "e434d161b133c7528dff8b42fe6f2146aafe562fffb843f1b7e66f086e8356cf",
+  "collection_code_sha256": {
+    "__init__.py": "4c9a02280a44e2ffcdf0cd7db9f80e4fc5a12660f77e1f00490cbd3fc073ab09",
+    "anchors.py": "c1e208f3841f9621af3100766a5a9e717c910ec1a2b0edaa031225dcc5ec723b",
+    "audit_numerics.py": "6d0f71565a3175132e45eca65c1ef35a0f3c1d707faca262d5444ef01c18854d",
+    "checkpoint.py": "92b6d9781efaa81482b7c822641e10365a8f521d75591e576b8adb02cbaec76b",
+    "cispo.py": "cf39c11cd5a9a41cb799e3ba748ca702883fa96fb012f45b6cd89b1a4acba1ff",
+    "gigpo.py": "467db935f9ff21aedddf219e55bc3fe7d8dd58458438582251facfc57da98fd8",
+    "gigpo_scope_tests.py": "05040c7ba5f46cef1d4244cda9dd5120b6c863553c1a9aa93528179761aa1fcc",
+    "gigpo_scopes.py": "54e3069b9bf0fa5c052264d8f0c348816ce2ed9084b25ea2023662c8cf019e46",
+    "gigpo_tests.py": "f2b471dc60490cebc688ccf1eb8f147c603af79bf67b503df6d52561d90d5f10",
+    "gpu_acceptance.py": "96a22c8e0571fa52a73adf0af8050ff6de09f02214ca06dff8b434c1c1befd54",
+    "gpu_report.py": "1a3dc85d0b0b27b93f971ec20ea5c918f94c98bded5117355619fba078d92178",
+    "gradient_compare.py": "d496c6827fc4de40568a46a21d8a8c9e36062c30ecb98a06cf75d5ee7567d08f",
+    "model_identity.py": "58f802aafe5cbfab44cbd26829ad7aaedcc18859b70439c71936e406f48f2184",
+    "multifile.py": "fd8f5a387ea47bd2748518dd2c7f5969ec41968d4945f85e2de791ddefd8cd3a",
+    "multifile_report.py": "a206b1f8eeabee6d44443c7c21f69807e8be6e22d6b69204f28646a13f95f73b",
+    "multistep.py": "2c2007770e5bfaaa605be8db62e6c1340b5cbba2e56d736692202748ed3895b5",
+    "multistep_report.py": "145e82838b694b20cb34d4980df19e72b8ccfa7a63f5f945bad136abf7f774bc",
+    "multistep_tests.py": "e5f9692604065ef573a818e648cf33673fa63837f5cad1c59b82570293d9d31d",
+    "pilot_7b.py": "0f928451b35be5fa15e2f522c0449f766c9e39785e94644a8d1b7b489978af00",
+    "preparation_tests.py": "eac913cae8a3cd3c96ad44a79866745a8aa4cc23bf079e34f6e68645fd035221",
+    "protocol_audit.py": "8f879ad1f9d7b27ab4b29bbd94399f21575287d37fd300b5de622a5e9206f9e4",
+    "repo_environment.py": "cbb000baf48e6ff6665bf8d95d7e4404ab5e0250ffc4e6350e837fb5bff32b29",
+    "repo_harness.py": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+    "repo_prepare.py": "ec7751936c56c74a6d0328f7c92f5f9e24e858bca2192b02cbda84c9f76eeda3",
+    "repo_public_harness.py": "db798127c0492d092432dccbb8576168123396bbb0e1b39008cd533ba92cb11c",
+    "repo_tests.py": "2d116d1d9724e9b4cfc3c6aaba04657c284ac146293cc7ab0fda10fe6c42f2b2",
+    "report.py": "641daad5c34471a83bc1269605e1b7988ef97a2a9a85e4b69081e1138380d957",
+    "rewards.py": "7a470c65dc8240e056cf12dc367e1427dfc84370f0d0d26b49e8f9e2894b5d3a",
+    "sandbox_probe.py": "3ca1ced3737019870a592dae02bea3f2c2384dcaaa0444f3a643ee9319c84705",
+    "schema.py": "aea4ea09d7c18d718dae718d0d54b4834d9c4dadca03e7d88d44c4f73e98cc89",
+    "smoke.py": "0cb14b8f693fd0ee97d3248950c66b16156638a9e63d992e0e60d907acddaa03",
+    "stress.py": "2353f088fe9eba68579ca9a460ca0feed14c6591cc7ed68025907e838d63b603",
+    "tests.py": "b9ec9b62fb5e926b4b3a8cbe7af062138e4411323cf89a67bd571d3bc78462f8",
+    "train_step.py": "c8681aefde02e14dab78f4efc7713618e0207f9e2c951cf5f41517a0c54e6233",
+    "transport.py": "da20a7b897a9f982c21d64603681015e7f46621a64c03b96c1f82406c8ffa4c9",
+    "chroot_seccomp.py": "7519ec6dc9292fb2c98bb6a45c7f6f5584f6617d64003c2cea84807963ec1500"
+  },
+  "source_manifest_sha256": "8f743eaa0e752e6c7229e1f82e8c59d6aae15d17df6ed001d2c2281860f90de4",
+  "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+  "public_harness_sha256": "db798127c0492d092432dccbb8576168123396bbb0e1b39008cd533ba92cb11c",
+  "executor_sha256": "cbb000baf48e6ff6665bf8d95d7e4404ab5e0250ffc4e6350e837fb5bff32b29",
+  "frozen_tasks": {
+    "boltons-addlist-iterators": {
+      "initial_snapshot_sha256": "3306059b53b838c3cda6d46704053107500eead78cb257d55633425cfa134be4",
+      "archive_sha256": "7d9aaa76dc1cb546810d5a01ca562ca3a3e041ca5318ca858c39e0b24c0857f7",
+      "license_sha256": "c301912653a8d8c99eab6212aa3aea8d164ea249d8ad53c941e0558a0a5ac1e3",
+      "source_file_count": 112,
+      "upstream_regression_test_path": "tests/test_dictutils.py",
+      "upstream_regression_test_sha256": "25fc6f2a8cdb0dbe33047f44f315d6f4a8a18e90dfe246efc66c282d9901993b"
+    },
+    "more-itertools-ichunked-boundaries": {
+      "initial_snapshot_sha256": "0ddb45bf65f16450bdd449e9065ad3cc6f35d672d6ea27f4540f1608cffa99df",
+      "archive_sha256": "c48acd2e2389896ec13432ebe6040ef93607ac6534e2a297b7f30795c1d25477",
+      "license_sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+      "source_file_count": 39,
+      "upstream_regression_test_path": "tests/test_more.py",
+      "upstream_regression_test_sha256": "0cd2fcebc8b1d801bebeb8bea4a77ef105f5afc4c6cc16ac29fcad24ce0136cf"
+    }
+  },
+  "linux_isolation_probe": {
+    "host_file_denied": true,
+    "outside_write_denied": true,
+    "network_denied": true,
+    "workspace_write_allowed": true,
+    "unprivileged": true,
+    "host_proc_absent": true,
+    "runtime_readonly": true,
+    "fork_denied": true
+  },
+  "rollout_seed": 20261024,
+  "gigpo": {
+    "version": "tc-gigpo-environment-terminal-v2",
+    "paper": "https://arxiv.org/html/2505.10978v3#S4.E7",
+    "normalization": "mean_centered_F_norm_1_paper_v3_wo_std",
+    "gamma": 1.0,
+    "omega": 1.0,
+    "grouping": "exact_environment_all_occurrences",
+    "initial_exclusion": "none",
+    "local_group_requirements": "same_batch_behavior_task_initial_repository_environment; all_occurrences_including_same_episode; no_action_diversity_gate",
+    "noninitial_diagnostic": "exclude_step_zero_and_environment_equal_to_task_initial",
+    "strict_diagnostic": "full_prompt_environment_budget_policy; never_gate_paper_advantage"
+  }
+}

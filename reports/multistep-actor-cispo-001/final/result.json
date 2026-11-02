@@ -1,0 +1,195 @@
+{
+  "status": "updated",
+  "optimizer_step": true,
+  "valid_tokens": 394,
+  "microbatches": 16,
+  "normalization": "sum_loss_over_all_generated_tokens_in_window",
+  "loss": 0.017244824014596816,
+  "gradient_l2_before_clip": 0.21209867298603058,
+  "parameter_delta_l2": 0.03202894638941021,
+  "parameter_delta_max": 9.999986104958225e-06,
+  "actor_version_before": "2259b5f7c971ce99ba4627656659bc0648a71d4e949aa7ab6f6d9c9df5c439f7",
+  "actor_version_after": "b948d83a32c615ff6aed5be9a733b12c19ab5355d191d505a91e592f243e73c4",
+  "behavior_version": "2259b5f7c971ce99ba4627656659bc0648a71d4e949aa7ab6f6d9c9df5c439f7",
+  "behavior_adapter_sha_unchanged": "2de2e679fc9a4b1cb3c874a23e9ea87f52be291bd45ac302d80eab7dc2231ca6",
+  "diagnostics": [
+    {
+      "valid_tokens": 4,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999777419622505,
+      "log_ratio_max": -1.1933589121326804e-06,
+      "weight_min": 0.9999523758888245,
+      "weight_max": 0.9999988079071045
+    },
+    {
+      "valid_tokens": 24,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999617355631781,
+      "log_ratio_max": 4.764679033542052e-07,
+      "weight_min": 0.9998173117637634,
+      "weight_max": 1.0000004768371582
+    },
+    {
+      "valid_tokens": 24,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.999982149061803,
+      "log_ratio_max": 9.536197467241436e-07,
+      "weight_min": 0.9998450875282288,
+      "weight_max": 1.0000009536743164
+    },
+    {
+      "valid_tokens": 24,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999955905463919,
+      "log_ratio_max": 7.152029866119847e-07,
+      "weight_min": 0.9999366998672485,
+      "weight_max": 1.0000007152557373
+    },
+    {
+      "valid_tokens": 4,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999777419622505,
+      "log_ratio_max": -1.1933589121326804e-06,
+      "weight_min": 0.9999523758888245,
+      "weight_max": 0.9999988079071045
+    },
+    {
+      "valid_tokens": 39,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.999973311131779,
+      "log_ratio_max": 3.8463622331619263e-07,
+      "weight_min": 0.999817430973053,
+      "weight_max": 1.0000003576278687
+    },
+    {
+      "valid_tokens": 3,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999888267190479,
+      "log_ratio_max": 8.307106327265501e-07,
+      "weight_min": 0.9999755620956421,
+      "weight_max": 1.0000008344650269
+    },
+    {
+      "valid_tokens": 3,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999986966231122,
+      "log_ratio_max": -3.7800054997205734e-07,
+      "weight_min": 0.9999976754188538,
+      "weight_max": 0.9999996423721313
+    },
+    {
+      "valid_tokens": 4,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999777419622505,
+      "log_ratio_max": -1.1933589121326804e-06,
+      "weight_min": 0.9999523758888245,
+      "weight_max": 0.9999988079071045
+    },
+    {
+      "valid_tokens": 24,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.999959014692623,
+      "log_ratio_max": 1.787733708624728e-06,
+      "weight_min": 0.9998022317886353,
+      "weight_max": 1.0000017881393433
+    },
+    {
+      "valid_tokens": 24,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999807448979495,
+      "log_ratio_max": 5.9604326452245e-07,
+      "weight_min": 0.9998457431793213,
+      "weight_max": 1.0000005960464478
+    },
+    {
+      "valid_tokens": 6,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999750959647261,
+      "log_ratio_max": 5.975598469376564e-07,
+      "weight_min": 0.9999330043792725,
+      "weight_max": 1.0000005960464478
+    },
+    {
+      "valid_tokens": 4,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999777419622505,
+      "log_ratio_max": -1.1933589121326804e-06,
+      "weight_min": 0.9999523758888245,
+      "weight_max": 0.9999988079071045
+    },
+    {
+      "valid_tokens": 73,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999798133541703,
+      "log_ratio_max": 5.543231964111328e-06,
+      "weight_min": 0.9998041391372681,
+      "weight_max": 1.0000056028366089
+    },
+    {
+      "valid_tokens": 67,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.999992890547453,
+      "log_ratio_max": 8.344611615029862e-07,
+      "weight_min": 0.9998278021812439,
+      "weight_max": 1.0000008344650269
+    },
+    {
+      "valid_tokens": 67,
+      "clip_fraction": 0.0,
+      "ratio_mean": 0.9999974866316207,
+      "log_ratio_max": 8.343895387952216e-07,
+      "weight_min": 0.9998753666877747,
+      "weight_max": 1.0000008344650269
+    }
+  ],
+  "device": "cpu",
+  "dtype": "float32",
+  "episodes": 4,
+  "decisions": 16,
+  "reward_counts": {
+    "0.0": 2,
+    "1.0": 2
+  },
+  "nonzero_advantage_steps": 16,
+  "nonzero_advantage_episodes": 4,
+  "context_audit": {
+    "decisions_checked": 16,
+    "exact_prompt_reconstruction": true,
+    "tool_feedback_in_next_context": true,
+    "prompt_history_tool_loss_mask_zero": true,
+    "action_tokens": 394,
+    "later_step_action_tokens": 378
+  },
+  "behavior_logprob_parity": {
+    "max_absolute_error": 0.0001977682113647461,
+    "tolerance": 0.001,
+    "mean_absolute_error": 1.698209780442994e-05,
+    "max_ratio_deviation": 0.0001977682113647461,
+    "current_vs_recorded_max_absolute_error": 0.0001977682113647461,
+    "scored_tokens": 394,
+    "compares": "actual sampled cached logprob vs frozen-old teacher force on exact token IDs"
+  },
+  "old_snapshot_parity_after_update": {
+    "max_absolute_error": 0.0001977682113647461,
+    "tolerance": 0.001,
+    "mean_absolute_error": 1.698209780442994e-05,
+    "max_ratio_deviation": 0.0001977682113647461,
+    "current_vs_recorded_max_absolute_error": 0.4763732850551605,
+    "scored_tokens": 394,
+    "compares": "actual sampled cached logprob vs frozen-old teacher force on exact token IDs"
+  },
+  "recovery": {
+    "optimizer_exact": true,
+    "rng_exact": true,
+    "cursor_exact": true,
+    "actor_version_exact": true,
+    "behavior_version_exact": true,
+    "logprobs_exact": true
+  },
+  "first_action_logprob_max_change": 0.00237274169921875,
+  "all_episodes_multidecision": true,
+  "multistep_per_task_verified": true,
+  "multistep_reward_driven_update": true,
+  "elapsed_seconds": 357.4858337501064,
+  "paid_compute_cost": 0
+}

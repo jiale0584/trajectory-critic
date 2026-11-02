@@ -1,0 +1,768 @@
+{
+  "more-itertools-zero-dev": {
+    "task": {
+      "task_id": "more-itertools-zero-dev",
+      "repository": "https://github.com/more-itertools/more-itertools",
+      "revision": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "upstream_fix": "f89d7a3331ba6b5421273e556c0a738e3dd1dd35",
+      "source_cache": "training/artifacts/multifile-source-more-itertools",
+      "package": "more_itertools",
+      "editable_paths": [
+        "more_itertools/more.py",
+        "more_itertools/recipes.py"
+      ],
+      "grading_suite": "independent-boundary-development-v1",
+      "description": "Development task: fix ONLY the zero-size behavior of ichunked(iterable, n) in more_itertools/more.py. For n=0 it must yield no chunks at all and must not consume the source, including for a nonempty source. Preserve positive-size lazy chunks and out-of-order chunk reading. Negative-size validation is outside THIS task's contract. Do not modify tests.",
+      "split": "dev",
+      "repair_family": "more-itertools-ichunked-boundaries",
+      "difficulty": "calibration"
+    },
+    "files": {
+      "more_itertools/more.py": {
+        "initial_sha256": "a05c57c1a0e206e0fb13aa9b205eba86e1af2e1282a3b23bad8ce85afac71098",
+        "initial_lines": 5636,
+        "initial_chars": 175085,
+        "module_bindings": [],
+        "reference_diff": "--- before/more_itertools/more.py\n+++ after/more_itertools/more.py\n@@ -3718,6 +3718,11 @@\n     [8, 9, 10, 11]\n \n     \"\"\"\n+    if n is not None and n < 0:\n+        raise ValueError('n must be at least 0')\n+    if n == 0:\n+        return\n+\n     iterator = iter(iterable)\n     for first in iterator:\n         rest = islice(iterator, n - 1)\n",
+        "reference_added_lines": 5,
+        "reference_removed_lines": 0,
+        "symbols": {
+          "ichunked": {
+            "initial_lines": 27,
+            "initial_chars": 913,
+            "initial_body_ast_statements": 8,
+            "initial_source": "def ichunked(iterable, n):\n    \"\"\"Break *iterable* into sub-iterables with *n* elements each.\n    :func:`ichunked` is like :func:`chunked`, but it yields iterables\n    instead of lists.\n\n    If the sub-iterables are read in order, the elements of *iterable*\n    won't be stored in memory.\n    If they are read out of order, :func:`itertools.tee` is used to cache\n    elements as necessary.\n\n    >>> from itertools import count\n    >>> all_chunks = ichunked(count(), 4)\n    >>> c_1, c_2, c_3 = next(all_chunks), next(all_chunks), next(all_chunks)\n    >>> list(c_2)  # c_1's elements have been cached; c_3's haven't been\n    [4, 5, 6, 7]\n    >>> list(c_1)\n    [0, 1, 2, 3]\n    >>> list(c_3)\n    [8, 9, 10, 11]\n\n    \"\"\"\n    iterator = iter(iterable)\n    for first in iterator:\n        rest = islice(iterator, n - 1)\n        cache, cacher = tee(rest)\n        yield chain([first], rest, cache)\n        consume(cacher)\n",
+            "reference_source": "def ichunked(iterable, n):\n    \"\"\"Break *iterable* into sub-iterables with *n* elements each.\n    :func:`ichunked` is like :func:`chunked`, but it yields iterables\n    instead of lists.\n\n    If the sub-iterables are read in order, the elements of *iterable*\n    won't be stored in memory.\n    If they are read out of order, :func:`itertools.tee` is used to cache\n    elements as necessary.\n\n    >>> from itertools import count\n    >>> all_chunks = ichunked(count(), 4)\n    >>> c_1, c_2, c_3 = next(all_chunks), next(all_chunks), next(all_chunks)\n    >>> list(c_2)  # c_1's elements have been cached; c_3's haven't been\n    [4, 5, 6, 7]\n    >>> list(c_1)\n    [0, 1, 2, 3]\n    >>> list(c_3)\n    [8, 9, 10, 11]\n\n    \"\"\"\n    if n is not None and n < 0:\n        raise ValueError('n must be at least 0')\n    if n == 0:\n        return\n\n    iterator = iter(iterable)\n    for first in iterator:\n        rest = islice(iterator, n - 1)\n        cache, cacher = tee(rest)\n        yield chain([first], rest, cache)\n        consume(cacher)\n",
+            "full_reference_edit_tokens": 332,
+            "compact_reference_edit_tokens": 103,
+            "compact_reference_source": "def ichunked(iterable, n):\n    if n is not None and n < 0:\n        raise ValueError('n must be at least 0')\n    if n == 0:\n        return\n    iterator = iter(iterable)\n    for first in iterator:\n        rest = islice(iterator, n - 1)\n        cache, cacher = tee(rest)\n        yield chain([first], rest, cache)\n        consume(cacher)\n",
+            "source_changed": true
+          },
+          "chunked": {
+            "initial_lines": 36,
+            "initial_chars": 1136,
+            "initial_body_ast_statements": 15,
+            "initial_source": "def chunked(iterable, n, strict=False):\n    \"\"\"Break *iterable* into lists of length *n*:\n\n        >>> list(chunked([1, 2, 3, 4, 5, 6], 3))\n        [[1, 2, 3], [4, 5, 6]]\n\n    By the default, the last yielded list will have fewer than *n* elements\n    if the length of *iterable* is not divisible by *n*:\n\n        >>> list(chunked([1, 2, 3, 4, 5, 6, 7, 8], 3))\n        [[1, 2, 3], [4, 5, 6], [7, 8]]\n\n    To use a fill-in value instead, see the :func:`grouper` recipe.\n\n    If the length of *iterable* is not divisible by *n* and *strict* is\n    ``True``, then ``ValueError`` will be raised before the last\n    list is yielded.\n\n    \"\"\"\n    if n is not None and n < 0:\n        raise ValueError('n must be at least 0')\n\n    iterator = iter(partial(take, n, iter(iterable)), [])\n    if strict:\n        if n is None:\n            raise ValueError('n must not be None when using strict mode.')\n\n        def ret():\n            for chunk in iterator:\n                if len(chunk) != n:\n                    raise ValueError('iterable is not divisible by n.')\n                yield chunk\n\n        return ret()\n    else:\n        return iterator\n",
+            "reference_source": "def chunked(iterable, n, strict=False):\n    \"\"\"Break *iterable* into lists of length *n*:\n\n        >>> list(chunked([1, 2, 3, 4, 5, 6], 3))\n        [[1, 2, 3], [4, 5, 6]]\n\n    By the default, the last yielded list will have fewer than *n* elements\n    if the length of *iterable* is not divisible by *n*:\n\n        >>> list(chunked([1, 2, 3, 4, 5, 6, 7, 8], 3))\n        [[1, 2, 3], [4, 5, 6], [7, 8]]\n\n    To use a fill-in value instead, see the :func:`grouper` recipe.\n\n    If the length of *iterable* is not divisible by *n* and *strict* is\n    ``True``, then ``ValueError`` will be raised before the last\n    list is yielded.\n\n    \"\"\"\n    if n is not None and n < 0:\n        raise ValueError('n must be at least 0')\n\n    iterator = iter(partial(take, n, iter(iterable)), [])\n    if strict:\n        if n is None:\n            raise ValueError('n must not be None when using strict mode.')\n\n        def ret():\n            for chunk in iterator:\n                if len(chunk) != n:\n                    raise ValueError('iterable is not divisible by n.')\n                yield chunk\n\n        return ret()\n    else:\n        return iterator\n",
+            "full_reference_edit_tokens": 347,
+            "compact_reference_edit_tokens": 130,
+            "compact_reference_source": "def chunked(iterable, n, strict=False):\n    if n is not None and n < 0:\n        raise ValueError('n must be at least 0')\n    iterator = iter(partial(take, n, iter(iterable)), [])\n    if strict:\n        if n is None:\n            raise ValueError('n must not be None when using strict mode.')\n\n        def ret():\n            for chunk in iterator:\n                if len(chunk) != n:\n                    raise ValueError('iterable is not divisible by n.')\n                yield chunk\n        return ret()\n    else:\n        return iterator\n",
+            "source_changed": false
+          }
+        }
+      },
+      "more_itertools/recipes.py": {
+        "initial_sha256": "ea9ac19767d3949d72bd0fc24f51aff33f24a693201b5d8e595a0d58ef8f4b1c",
+        "initial_lines": 1627,
+        "initial_chars": 46565,
+        "module_bindings": [],
+        "reference_diff": "",
+        "reference_added_lines": 0,
+        "reference_removed_lines": 0,
+        "symbols": {}
+      }
+    }
+  },
+  "ab-replace-empty": {
+    "task": {
+      "task_id": "ab-replace-empty",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "0a3084e3058fd814684b1fc98343ec2e76d13ddc",
+      "upstream_fix": "435774ef8b10c1355bf77483a837945034011754",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-replace-empty",
+      "difficulty": "easy",
+      "grading_suite": "ab-repairs-v1",
+      "editable_paths": [
+        "boltons/strutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "An empty MultiReplace mapping must be an identity operation for all strings. Preserve nonempty replacement behavior. Inspect boltons/strutils.py (MultiReplace.sub). Do not modify tests."
+    },
+    "files": {
+      "boltons/strutils.py": {
+        "initial_sha256": "81e6696057db543d3cc7e099c33840d1f598bd6f39b98b165d21251d62a1737b",
+        "initial_lines": 1324,
+        "initial_chars": 44884,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/strutils.py\n+++ after/boltons/strutils.py\n@@ -1230,6 +1230,8 @@\n         Given an input string, run all substitutions given in the\n         constructor.\n         \"\"\"\n+        if not self.group_map:\n+            return text\n         return self.combined_pattern.sub(self._get_value, text)\n \n \n",
+        "reference_added_lines": 2,
+        "reference_removed_lines": 0,
+        "symbols": {
+          "MultiReplace.__init__": {
+            "initial_lines": 31,
+            "initial_chars": 997,
+            "initial_body_ast_statements": 18,
+            "initial_source": "    def __init__(self, sub_map, **kwargs):\n        \"\"\"Compile any regular expressions that have been passed.\"\"\"\n        options = {\n            'regex': False,\n            'flags': 0,\n        }\n        options.update(kwargs)\n        self.group_map = {}\n        regex_values = []\n\n        if isinstance(sub_map, Mapping):\n            sub_map = sub_map.items()\n\n        for idx, vals in enumerate(sub_map):\n            group_name = f'group{idx}'\n            if isinstance(vals[0], str):\n                # If we're not treating input strings like a regex, escape it\n                if not options['regex']:\n                    exp = re.escape(vals[0])\n                else:\n                    exp = vals[0]\n            else:\n                exp = vals[0].pattern\n\n            regex_values.append(f'(?P<{group_name}>{exp})')\n            self.group_map[group_name] = vals[1]\n\n        self.combined_pattern = re.compile(\n            '|'.join(regex_values),\n            flags=options['flags']\n        )\n",
+            "reference_source": "    def __init__(self, sub_map, **kwargs):\n        \"\"\"Compile any regular expressions that have been passed.\"\"\"\n        options = {\n            'regex': False,\n            'flags': 0,\n        }\n        options.update(kwargs)\n        self.group_map = {}\n        regex_values = []\n\n        if isinstance(sub_map, Mapping):\n            sub_map = sub_map.items()\n\n        for idx, vals in enumerate(sub_map):\n            group_name = f'group{idx}'\n            if isinstance(vals[0], str):\n                # If we're not treating input strings like a regex, escape it\n                if not options['regex']:\n                    exp = re.escape(vals[0])\n                else:\n                    exp = vals[0]\n            else:\n                exp = vals[0].pattern\n\n            regex_values.append(f'(?P<{group_name}>{exp})')\n            self.group_map[group_name] = vals[1]\n\n        self.combined_pattern = re.compile(\n            '|'.join(regex_values),\n            flags=options['flags']\n        )\n",
+            "full_reference_edit_tokens": 222,
+            "compact_reference_edit_tokens": 184,
+            "compact_reference_source": "def __init__(self, sub_map, **kwargs):\n    options = {'regex': False, 'flags': 0}\n    options.update(kwargs)\n    self.group_map = {}\n    regex_values = []\n    if isinstance(sub_map, Mapping):\n        sub_map = sub_map.items()\n    for idx, vals in enumerate(sub_map):\n        group_name = f'group{idx}'\n        if isinstance(vals[0], str):\n            if not options['regex']:\n                exp = re.escape(vals[0])\n            else:\n                exp = vals[0]\n        else:\n            exp = vals[0].pattern\n        regex_values.append(f'(?P<{group_name}>{exp})')\n        self.group_map[group_name] = vals[1]\n    self.combined_pattern = re.compile('|'.join(regex_values), flags=options['flags'])\n",
+            "source_changed": false
+          },
+          "MultiReplace.sub": {
+            "initial_lines": 8,
+            "initial_chars": 246,
+            "initial_body_ast_statements": 3,
+            "initial_source": "    def sub(self, text):\n        \"\"\"\n        Run substitutions on the input text.\n\n        Given an input string, run all substitutions given in the\n        constructor.\n        \"\"\"\n        return self.combined_pattern.sub(self._get_value, text)\n",
+            "reference_source": "    def sub(self, text):\n        \"\"\"\n        Run substitutions on the input text.\n\n        Given an input string, run all substitutions given in the\n        constructor.\n        \"\"\"\n        if not self.group_map:\n            return text\n        return self.combined_pattern.sub(self._get_value, text)\n",
+            "full_reference_edit_tokens": 72,
+            "compact_reference_edit_tokens": 43,
+            "compact_reference_source": "def sub(self, text):\n    if not self.group_map:\n        return text\n    return self.combined_pattern.sub(self._get_value, text)\n",
+            "source_changed": true
+          },
+          "MultiReplace._get_value": {
+            "initial_lines": 3,
+            "initial_chars": 139,
+            "initial_body_ast_statements": 3,
+            "initial_source": "    def _get_value(self, match):\n        \"\"\"Given a match object find replacement value.\"\"\"\n        return self.group_map[match.lastgroup]\n",
+            "reference_source": "    def _get_value(self, match):\n        \"\"\"Given a match object find replacement value.\"\"\"\n        return self.group_map[match.lastgroup]\n",
+            "full_reference_edit_tokens": 42,
+            "compact_reference_edit_tokens": 31,
+            "compact_reference_source": "def _get_value(self, match):\n    return self.group_map[match.lastgroup]\n",
+            "source_changed": false
+          }
+        }
+      }
+    }
+  },
+  "ab-iso-fraction": {
+    "task": {
+      "task_id": "ab-iso-fraction",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "eb659013fbe4f355561fbead2116868366ba6e26",
+      "upstream_fix": "1f37cce42f8d3146342ccbd45492d3b3d9c52698",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-iso-fraction",
+      "difficulty": "easy",
+      "grading_suite": "ab-repairs-v1",
+      "editable_paths": [
+        "boltons/timeutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Scale ISO fractional seconds to microseconds: .1 means 100000, .051 means 51000. Truncate digits beyond six; preserve whole-second timestamps. Inspect boltons/timeutils.py (isoparse). Do not modify tests."
+    },
+    "files": {
+      "boltons/timeutils.py": {
+        "initial_sha256": "fdefe22ae394666b95195e5b290c9969cdb5ce979cc9c37805cefcc02abe2df5",
+        "initial_lines": 566,
+        "initial_chars": 20306,
+        "module_bindings": [
+          "_NONDIGIT_RE = re.compile(r'\\D')"
+        ],
+        "reference_diff": "--- before/boltons/timeutils.py\n+++ after/boltons/timeutils.py\n@@ -116,8 +116,17 @@\n     .. _iso8601: https://pypi.python.org/pypi/iso8601\n     .. _dateutil: https://pypi.python.org/pypi/python-dateutil\n \n-    \"\"\"\n-    dt_args = [int(p) for p in _NONDIGIT_RE.split(iso_str)]\n+    >>> isoparse('1970-01-01T00:00:00.851')\n+    datetime.datetime(1970, 1, 1, 0, 0, 0, 851000)\n+\n+    \"\"\"\n+    parts = _NONDIGIT_RE.split(iso_str)\n+    dt_args = [int(p) for p in parts]\n+    if len(parts) > 6:\n+        # fractional-second digits are not microseconds until scaled:\n+        # '.851' means 851000us, not 851us. Digits past microsecond\n+        # precision are truncated (e.g. nanosecond timestamps).\n+        dt_args[6] = int(parts[6].ljust(6, '0')[:6])\n     return datetime(*dt_args)\n \n \n",
+        "reference_added_lines": 11,
+        "reference_removed_lines": 2,
+        "symbols": {
+          "isoparse": {
+            "initial_lines": 25,
+            "initial_chars": 933,
+            "initial_body_ast_statements": 4,
+            "initial_source": "def isoparse(iso_str):\n    \"\"\"Parses the limited subset of `ISO8601-formatted time`_ strings as\n    returned by :meth:`datetime.datetime.isoformat`.\n\n    >>> epoch_dt = datetime.fromtimestamp(0, timezone.utc).replace(tzinfo=None)\n    >>> iso_str = epoch_dt.isoformat()\n    >>> print(iso_str)\n    1970-01-01T00:00:00\n    >>> isoparse(iso_str)\n    datetime.datetime(1970, 1, 1, 0, 0)\n\n    >>> utcnow = datetime.now(timezone.utc).replace(tzinfo=None)\n    >>> utcnow == isoparse(utcnow.isoformat())\n    True\n\n    For further datetime parsing, see the `iso8601`_ package for strict\n    ISO parsing and `dateutil`_ package for loose parsing and more.\n\n    .. _ISO8601-formatted time: https://en.wikipedia.org/wiki/ISO_8601\n    .. _iso8601: https://pypi.python.org/pypi/iso8601\n    .. _dateutil: https://pypi.python.org/pypi/python-dateutil\n\n    \"\"\"\n    dt_args = [int(p) for p in _NONDIGIT_RE.split(iso_str)]\n    return datetime(*dt_args)\n",
+            "reference_source": "def isoparse(iso_str):\n    \"\"\"Parses the limited subset of `ISO8601-formatted time`_ strings as\n    returned by :meth:`datetime.datetime.isoformat`.\n\n    >>> epoch_dt = datetime.fromtimestamp(0, timezone.utc).replace(tzinfo=None)\n    >>> iso_str = epoch_dt.isoformat()\n    >>> print(iso_str)\n    1970-01-01T00:00:00\n    >>> isoparse(iso_str)\n    datetime.datetime(1970, 1, 1, 0, 0)\n\n    >>> utcnow = datetime.now(timezone.utc).replace(tzinfo=None)\n    >>> utcnow == isoparse(utcnow.isoformat())\n    True\n\n    For further datetime parsing, see the `iso8601`_ package for strict\n    ISO parsing and `dateutil`_ package for loose parsing and more.\n\n    .. _ISO8601-formatted time: https://en.wikipedia.org/wiki/ISO_8601\n    .. _iso8601: https://pypi.python.org/pypi/iso8601\n    .. _dateutil: https://pypi.python.org/pypi/python-dateutil\n\n    >>> isoparse('1970-01-01T00:00:00.851')\n    datetime.datetime(1970, 1, 1, 0, 0, 0, 851000)\n\n    \"\"\"\n    parts = _NONDIGIT_RE.split(iso_str)\n    dt_args = [int(p) for p in parts]\n    if len(parts) > 6:\n        # fractional-second digits are not microseconds until scaled:\n        # '.851' means 851000us, not 851us. Digits past microsecond\n        # precision are truncated (e.g. nanosecond timestamps).\n        dt_args[6] = int(parts[6].ljust(6, '0')[:6])\n    return datetime(*dt_args)\n",
+            "full_reference_edit_tokens": 463,
+            "compact_reference_edit_tokens": 83,
+            "compact_reference_source": "def isoparse(iso_str):\n    parts = _NONDIGIT_RE.split(iso_str)\n    dt_args = [int(p) for p in parts]\n    if len(parts) > 6:\n        dt_args[6] = int(parts[6].ljust(6, '0')[:6])\n    return datetime(*dt_args)\n",
+            "source_changed": true
+          }
+        }
+      }
+    }
+  },
+  "ab-backoff-unit": {
+    "task": {
+      "task_id": "ab-backoff-unit",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "57cb026b7f47cd2765a0d5acdc83849ed5f1f6a3",
+      "upstream_fix": "ead236e278ca0466bf468de746b5960fb12d7e5b",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-backoff-unit",
+      "difficulty": "medium",
+      "grading_suite": "ab-repairs-v1",
+      "editable_paths": [
+        "boltons/iterutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "For valid stop>0, with factor=1 and count=None, equal start/stop yields exactly one value; unequal start/stop raises ValueError. Explicit finite count and repeat must still work, including zero start. Keep rejecting stop=0 and preserve growing factors. Inspect boltons/iterutils.py (backoff_iter). Do not modify tests."
+    },
+    "files": {
+      "boltons/iterutils.py": {
+        "initial_sha256": "c5cf8da7231fcb72f14f7f5507ff7c0b8778e5c495d69c596c4eb2ef48e8cfda",
+        "initial_lines": 1652,
+        "initial_chars": 59033,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/iterutils.py\n+++ after/boltons/iterutils.py\n@@ -648,8 +648,14 @@\n         raise ValueError('expected stop >= start, not %r' % stop)\n     if count is None:\n         denom = start if start else 1\n-        count = 1 + math.ceil(math.log(stop/denom, factor))\n-        count = count if start else count + 1\n+        if factor == 1.0:\n+            if start != stop:\n+                raise ValueError('expected factor > 1.0 when count is None'\n+                                 ' and start != stop, not %r' % factor)\n+            count = 1\n+        else:\n+            count = 1 + math.ceil(math.log(stop/denom, factor))\n+            count = count if start else count + 1\n     if count != 'repeat' and count < 0:\n         raise ValueError('count must be positive or \"repeat\", not %r' % count)\n     if jitter:\n",
+        "reference_added_lines": 8,
+        "reference_removed_lines": 2,
+        "symbols": {
+          "backoff_iter": {
+            "initial_lines": 92,
+            "initial_chars": 3519,
+            "initial_body_ast_statements": 38,
+            "initial_source": "def backoff_iter(start, stop, count=None, factor=2.0, jitter=False):\n    \"\"\"Generates a sequence of geometrically-increasing floats, suitable\n    for usage with `exponential backoff`_. Starts with *start*,\n    increasing by *factor* until *stop* is reached, optionally\n    stopping iteration once *count* numbers are yielded. *factor*\n    defaults to 2. In general retrying with properly-configured\n    backoff creates a better-behaved component for a larger service\n    ecosystem.\n\n    .. _exponential backoff: https://en.wikipedia.org/wiki/Exponential_backoff\n\n    >>> list(backoff_iter(1.0, 10.0, count=5))\n    [1.0, 2.0, 4.0, 8.0, 10.0]\n    >>> list(backoff_iter(1.0, 10.0, count=8))\n    [1.0, 2.0, 4.0, 8.0, 10.0, 10.0, 10.0, 10.0]\n    >>> list(backoff_iter(0.25, 100.0, factor=10))\n    [0.25, 2.5, 25.0, 100.0]\n\n    A simplified usage example:\n\n    .. code-block:: python\n\n      for timeout in backoff_iter(0.25, 5.0):\n          try:\n              res = network_call()\n              break\n          except Exception as e:\n              log(e)\n              time.sleep(timeout)\n\n    An enhancement for large-scale systems would be to add variation,\n    or *jitter*, to timeout values. This is done to avoid a thundering\n    herd on the receiving end of the network call.\n\n    Finally, for *count*, the special value ``'repeat'`` can be passed to\n    continue yielding indefinitely.\n\n    Args:\n\n        start (float): Positive number for baseline.\n        stop (float): Positive number for maximum.\n        count (int): Number of steps before stopping\n            iteration. Defaults to the number of steps between *start* and\n            *stop*. Pass the string, `'repeat'`, to continue iteration\n            indefinitely.\n        factor (float): Rate of exponential increase. Defaults to `2.0`,\n            e.g., `[1, 2, 4, 8, 16]`.\n        jitter (float): A factor between `-1.0` and `1.0`, used to\n            uniformly randomize and thus spread out timeouts in a distributed\n            system, avoiding rhythm effects. Positive values use the base\n            backoff curve as a maximum, negative values use the curve as a\n            minimum. Set to 1.0 or `True` for a jitter approximating\n            Ethernet's time-tested backoff solution. Defaults to `False`.\n\n    \"\"\"\n    start = float(start)\n    stop = float(stop)\n    factor = float(factor)\n    if start < 0.0:\n        raise ValueError('expected start >= 0, not %r' % start)\n    if factor < 1.0:\n        raise ValueError('expected factor >= 1.0, not %r' % factor)\n    if stop == 0.0:\n        raise ValueError('expected stop >= 0')\n    if stop < start:\n        raise ValueError('expected stop >= start, not %r' % stop)\n    if count is None:\n        denom = start if start else 1\n        count = 1 + math.ceil(math.log(stop/denom, factor))\n        count = count if start else count + 1\n    if count != 'repeat' and count < 0:\n        raise ValueError('count must be positive or \"repeat\", not %r' % count)\n    if jitter:\n        jitter = float(jitter)\n        if not (-1.0 <= jitter <= 1.0):\n            raise ValueError('expected jitter -1 <= j <= 1, not: %r' % jitter)\n\n    cur, i = start, 0\n    while count == 'repeat' or i < count:\n        if not jitter:\n            cur_ret = cur\n        elif jitter:\n            cur_ret = cur - (cur * jitter * random.random())\n        yield cur_ret\n        i += 1\n        if cur == 0:\n            cur = 1\n        elif cur < stop:\n            cur *= factor\n        if cur > stop:\n            cur = stop\n    return\n",
+            "reference_source": "def backoff_iter(start, stop, count=None, factor=2.0, jitter=False):\n    \"\"\"Generates a sequence of geometrically-increasing floats, suitable\n    for usage with `exponential backoff`_. Starts with *start*,\n    increasing by *factor* until *stop* is reached, optionally\n    stopping iteration once *count* numbers are yielded. *factor*\n    defaults to 2. In general retrying with properly-configured\n    backoff creates a better-behaved component for a larger service\n    ecosystem.\n\n    .. _exponential backoff: https://en.wikipedia.org/wiki/Exponential_backoff\n\n    >>> list(backoff_iter(1.0, 10.0, count=5))\n    [1.0, 2.0, 4.0, 8.0, 10.0]\n    >>> list(backoff_iter(1.0, 10.0, count=8))\n    [1.0, 2.0, 4.0, 8.0, 10.0, 10.0, 10.0, 10.0]\n    >>> list(backoff_iter(0.25, 100.0, factor=10))\n    [0.25, 2.5, 25.0, 100.0]\n\n    A simplified usage example:\n\n    .. code-block:: python\n\n      for timeout in backoff_iter(0.25, 5.0):\n          try:\n              res = network_call()\n              break\n          except Exception as e:\n              log(e)\n              time.sleep(timeout)\n\n    An enhancement for large-scale systems would be to add variation,\n    or *jitter*, to timeout values. This is done to avoid a thundering\n    herd on the receiving end of the network call.\n\n    Finally, for *count*, the special value ``'repeat'`` can be passed to\n    continue yielding indefinitely.\n\n    Args:\n\n        start (float): Positive number for baseline.\n        stop (float): Positive number for maximum.\n        count (int): Number of steps before stopping\n            iteration. Defaults to the number of steps between *start* and\n            *stop*. Pass the string, `'repeat'`, to continue iteration\n            indefinitely.\n        factor (float): Rate of exponential increase. Defaults to `2.0`,\n            e.g., `[1, 2, 4, 8, 16]`.\n        jitter (float): A factor between `-1.0` and `1.0`, used to\n            uniformly randomize and thus spread out timeouts in a distributed\n            system, avoiding rhythm effects. Positive values use the base\n            backoff curve as a maximum, negative values use the curve as a\n            minimum. Set to 1.0 or `True` for a jitter approximating\n            Ethernet's time-tested backoff solution. Defaults to `False`.\n\n    \"\"\"\n    start = float(start)\n    stop = float(stop)\n    factor = float(factor)\n    if start < 0.0:\n        raise ValueError('expected start >= 0, not %r' % start)\n    if factor < 1.0:\n        raise ValueError('expected factor >= 1.0, not %r' % factor)\n    if stop == 0.0:\n        raise ValueError('expected stop >= 0')\n    if stop < start:\n        raise ValueError('expected stop >= start, not %r' % stop)\n    if count is None:\n        denom = start if start else 1\n        if factor == 1.0:\n            if start != stop:\n                raise ValueError('expected factor > 1.0 when count is None'\n                                 ' and start != stop, not %r' % factor)\n            count = 1\n        else:\n            count = 1 + math.ceil(math.log(stop/denom, factor))\n            count = count if start else count + 1\n    if count != 'repeat' and count < 0:\n        raise ValueError('count must be positive or \"repeat\", not %r' % count)\n    if jitter:\n        jitter = float(jitter)\n        if not (-1.0 <= jitter <= 1.0):\n            raise ValueError('expected jitter -1 <= j <= 1, not: %r' % jitter)\n\n    cur, i = start, 0\n    while count == 'repeat' or i < count:\n        if not jitter:\n            cur_ret = cur\n        elif jitter:\n            cur_ret = cur - (cur * jitter * random.random())\n        yield cur_ret\n        i += 1\n        if cur == 0:\n            cur = 1\n        elif cur < stop:\n            cur *= factor\n        if cur > stop:\n            cur = stop\n    return\n",
+            "full_reference_edit_tokens": 1031,
+            "compact_reference_edit_tokens": 419,
+            "compact_reference_source": "def backoff_iter(start, stop, count=None, factor=2.0, jitter=False):\n    start = float(start)\n    stop = float(stop)\n    factor = float(factor)\n    if start < 0.0:\n        raise ValueError('expected start >= 0, not %r' % start)\n    if factor < 1.0:\n        raise ValueError('expected factor >= 1.0, not %r' % factor)\n    if stop == 0.0:\n        raise ValueError('expected stop >= 0')\n    if stop < start:\n        raise ValueError('expected stop >= start, not %r' % stop)\n    if count is None:\n        denom = start if start else 1\n        if factor == 1.0:\n            if start != stop:\n                raise ValueError('expected factor > 1.0 when count is None and start != stop, not %r' % factor)\n            count = 1\n        else:\n            count = 1 + math.ceil(math.log(stop / denom, factor))\n            count = count if start else count + 1\n    if count != 'repeat' and count < 0:\n        raise ValueError('count must be positive or \"repeat\", not %r' % count)\n    if jitter:\n        jitter = float(jitter)\n        if not -1.0 <= jitter <= 1.0:\n            raise ValueError('expected jitter -1 <= j <= 1, not: %r' % jitter)\n    cur, i = (start, 0)\n    while count == 'repeat' or i < count:\n        if not jitter:\n            cur_ret = cur\n        elif jitter:\n            cur_ret = cur - cur * jitter * random.random()\n        yield cur_ret\n        i += 1\n        if cur == 0:\n            cur = 1\n        elif cur < stop:\n            cur *= factor\n        if cur > stop:\n            cur = stop\n    return\n",
+            "source_changed": true
+          }
+        }
+      }
+    }
+  },
+  "ab-indexed-dead-slots": {
+    "task": {
+      "task_id": "ab-indexed-dead-slots",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "979fa9b613fa8c0a455ae16ea6f2ec91c11ecafe",
+      "upstream_fix": "d0a284fc7ef1aebceb54798600d73be4eeb76ed8",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-indexed-dead-slots",
+      "difficulty": "hard",
+      "grading_suite": "ab-repairs-v1",
+      "editable_paths": [
+        "boltons/setutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix IndexedSet slicing after removals using apparent indices, not dead slots; negative bounds clamp to zero. Preserve the historical negative-step convention of slicing the reversed stream with forward bounds. Integer indexing and pop must reject indices outside [-len, len), including negative overflow, before and after removals. Inspect iter_slice, _get_real_index, __getitem__, pop; more than one method may need editing. Inspect boltons/setutils.py (IndexedSet.iter_slice and IndexedSet._get_real_index and IndexedSet.__getitem__). Do not modify tests."
+    },
+    "files": {
+      "boltons/setutils.py": {
+        "initial_sha256": "6dc3c91b2c3bc30d319d62803a5ba1ac326022fce7b24e3402d455c897f3c478",
+        "initial_lines": 969,
+        "initial_chars": 33482,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/setutils.py\n+++ after/boltons/setutils.py\n@@ -158,6 +158,8 @@\n     def _get_real_index(self, index):\n         if index < 0:\n             index += len(self)\n+        if index < 0 or index >= len(self):\n+            raise IndexError('IndexedSet index out of range')\n         if not self.dead_indices:\n             return index\n         real_index = index\n@@ -392,10 +394,16 @@\n     def iter_slice(self, start, stop, step=None):\n         \"iterate over a slice of the set\"\n         iterable = self\n-        if start is not None:\n-            start = self._get_real_index(start)\n-        if stop is not None:\n-            stop = self._get_real_index(stop)\n+        # start/stop are apparent (dead-slot-free) indices, the same space\n+        # islice consumes; mapping them through _get_real_index() (item_list\n+        # space) over-counted by the dead slots before each bound. Only\n+        # negatives need normalizing, as islice rejects them.\n+        # NB: a negative step slices the reversed stream with forward bounds\n+        # (x[2:4:-1] == reversed(x)[2:4]), behavior since 2013.\n+        if start is not None and start < 0:\n+            start = max(len(self) + start, 0)\n+        if stop is not None and stop < 0:\n+            stop = max(len(self) + stop, 0)\n         if step is not None and step < 0:\n             step = -step\n             iterable = reversed(self)\n@@ -410,14 +418,8 @@\n         else:\n             iter_slice = self.iter_slice(start, stop, step)\n             return self.from_iterable(iter_slice)\n-        if index < 0:\n-            index += len(self)\n         real_index = self._get_real_index(index)\n-        try:\n-            ret = self.item_list[real_index]\n-        except IndexError:\n-            raise IndexError('IndexedSet index out of range')\n-        return ret\n+        return self.item_list[real_index]\n \n     def pop(self, index=None):\n         \"pop(index) -> remove the item at a given index (-1 by default)\"\n",
+        "reference_added_lines": 13,
+        "reference_removed_lines": 11,
+        "symbols": {
+          "IndexedSet.iter_slice": {
+            "initial_lines": 11,
+            "initial_chars": 425,
+            "initial_body_ast_statements": 11,
+            "initial_source": "    def iter_slice(self, start, stop, step=None):\n        \"iterate over a slice of the set\"\n        iterable = self\n        if start is not None:\n            start = self._get_real_index(start)\n        if stop is not None:\n            stop = self._get_real_index(stop)\n        if step is not None and step < 0:\n            step = -step\n            iterable = reversed(self)\n        return islice(iterable, start, stop, step)\n",
+            "reference_source": "    def iter_slice(self, start, stop, step=None):\n        \"iterate over a slice of the set\"\n        iterable = self\n        # start/stop are apparent (dead-slot-free) indices, the same space\n        # islice consumes; mapping them through _get_real_index() (item_list\n        # space) over-counted by the dead slots before each bound. Only\n        # negatives need normalizing, as islice rejects them.\n        # NB: a negative step slices the reversed stream with forward bounds\n        # (x[2:4:-1] == reversed(x)[2:4]), behavior since 2013.\n        if start is not None and start < 0:\n            start = max(len(self) + start, 0)\n        if stop is not None and stop < 0:\n            stop = max(len(self) + stop, 0)\n        if step is not None and step < 0:\n            step = -step\n            iterable = reversed(self)\n        return islice(iterable, start, stop, step)\n",
+            "full_reference_edit_tokens": 234,
+            "compact_reference_edit_tokens": 115,
+            "compact_reference_source": "def iter_slice(self, start, stop, step=None):\n    iterable = self\n    if start is not None and start < 0:\n        start = max(len(self) + start, 0)\n    if stop is not None and stop < 0:\n        stop = max(len(self) + stop, 0)\n    if step is not None and step < 0:\n        step = -step\n        iterable = reversed(self)\n    return islice(iterable, start, stop, step)\n",
+            "source_changed": true
+          },
+          "IndexedSet._get_real_index": {
+            "initial_lines": 11,
+            "initial_chars": 355,
+            "initial_body_ast_statements": 11,
+            "initial_source": "    def _get_real_index(self, index):\n        if index < 0:\n            index += len(self)\n        if not self.dead_indices:\n            return index\n        real_index = index\n        for d_start, d_stop in self.dead_indices:\n            if real_index < d_start:\n                break\n            real_index += d_stop - d_start\n        return real_index\n",
+            "reference_source": "    def _get_real_index(self, index):\n        if index < 0:\n            index += len(self)\n        if index < 0 or index >= len(self):\n            raise IndexError('IndexedSet index out of range')\n        if not self.dead_indices:\n            return index\n        real_index = index\n        for d_start, d_stop in self.dead_indices:\n            if real_index < d_start:\n                break\n            real_index += d_stop - d_start\n        return real_index\n",
+            "full_reference_edit_tokens": 114,
+            "compact_reference_edit_tokens": 113,
+            "compact_reference_source": "def _get_real_index(self, index):\n    if index < 0:\n        index += len(self)\n    if index < 0 or index >= len(self):\n        raise IndexError('IndexedSet index out of range')\n    if not self.dead_indices:\n        return index\n    real_index = index\n    for d_start, d_stop in self.dead_indices:\n        if real_index < d_start:\n            break\n        real_index += d_stop - d_start\n    return real_index\n",
+            "source_changed": true
+          },
+          "IndexedSet.__getitem__": {
+            "initial_lines": 16,
+            "initial_chars": 580,
+            "initial_body_ast_statements": 13,
+            "initial_source": "    def __getitem__(self, index):\n        try:\n            start, stop, step = index.start, index.stop, index.step\n        except AttributeError:\n            index = operator.index(index)\n        else:\n            iter_slice = self.iter_slice(start, stop, step)\n            return self.from_iterable(iter_slice)\n        if index < 0:\n            index += len(self)\n        real_index = self._get_real_index(index)\n        try:\n            ret = self.item_list[real_index]\n        except IndexError:\n            raise IndexError('IndexedSet index out of range')\n        return ret\n",
+            "reference_source": "    def __getitem__(self, index):\n        try:\n            start, stop, step = index.start, index.stop, index.step\n        except AttributeError:\n            index = operator.index(index)\n        else:\n            iter_slice = self.iter_slice(start, stop, step)\n            return self.from_iterable(iter_slice)\n        real_index = self._get_real_index(index)\n        return self.item_list[real_index]\n",
+            "full_reference_edit_tokens": 95,
+            "compact_reference_edit_tokens": 95,
+            "compact_reference_source": "def __getitem__(self, index):\n    try:\n        start, stop, step = (index.start, index.stop, index.step)\n    except AttributeError:\n        index = operator.index(index)\n    else:\n        iter_slice = self.iter_slice(start, stop, step)\n        return self.from_iterable(iter_slice)\n    real_index = self._get_real_index(index)\n    return self.item_list[real_index]\n",
+            "source_changed": true
+          },
+          "IndexedSet.pop": {
+            "initial_lines": 15,
+            "initial_chars": 606,
+            "initial_body_ast_statements": 14,
+            "initial_source": "    def pop(self, index=None):\n        \"pop(index) -> remove the item at a given index (-1 by default)\"\n        item_index_map = self.item_index_map\n        len_self = len(item_index_map)\n        if index is None or index == -1 or index == len_self - 1:\n            ret = self.item_list.pop()\n            del item_index_map[ret]\n        else:\n            real_index = self._get_real_index(index)\n            ret = self.item_list[real_index]\n            self.item_list[real_index] = _MISSING\n            del item_index_map[ret]\n            self._add_dead(real_index)\n        self._cull()\n        return ret\n",
+            "reference_source": "    def pop(self, index=None):\n        \"pop(index) -> remove the item at a given index (-1 by default)\"\n        item_index_map = self.item_index_map\n        len_self = len(item_index_map)\n        if index is None or index == -1 or index == len_self - 1:\n            ret = self.item_list.pop()\n            del item_index_map[ret]\n        else:\n            real_index = self._get_real_index(index)\n            ret = self.item_list[real_index]\n            self.item_list[real_index] = _MISSING\n            del item_index_map[ret]\n            self._add_dead(real_index)\n        self._cull()\n        return ret\n",
+            "full_reference_edit_tokens": 153,
+            "compact_reference_edit_tokens": 134,
+            "compact_reference_source": "def pop(self, index=None):\n    item_index_map = self.item_index_map\n    len_self = len(item_index_map)\n    if index is None or index == -1 or index == len_self - 1:\n        ret = self.item_list.pop()\n        del item_index_map[ret]\n    else:\n        real_index = self._get_real_index(index)\n        ret = self.item_list[real_index]\n        self.item_list[real_index] = _MISSING\n        del item_index_map[ret]\n        self._add_dead(real_index)\n    self._cull()\n    return ret\n",
+            "source_changed": false
+          }
+        }
+      }
+    }
+  },
+  "ab-jsonl-seek": {
+    "task": {
+      "task_id": "ab-jsonl-seek",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "435774ef8b10c1355bf77483a837945034011754",
+      "upstream_fix": "f1034b07ddf71f4d9285134a47a4ade16fe40789",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-jsonl-seek",
+      "difficulty": "hard",
+      "grading_suite": "ab-repairs-v1",
+      "editable_paths": [
+        "boltons/jsonutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix JSONLIterator negative rel_seek normalization (-0.5 means halfway from end) and nontermination when aligning past the last newline. At EOF alignment must stop at EOF, not spin. Preserve normal forward iteration and complete-line alignment. Inspect boltons/jsonutils.py (JSONLIterator.__init__ and JSONLIterator._align_to_newline). Do not modify tests."
+    },
+    "files": {
+      "boltons/jsonutils.py": {
+        "initial_sha256": "f71876a97e818d3988b3296cf2a11788d0513cf251f269f8eb7fd42aab591094",
+        "initial_lines": 267,
+        "initial_chars": 9864,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/jsonutils.py\n+++ after/boltons/jsonutils.py\n@@ -156,7 +156,7 @@\n             raise ValueError(\"'rel_seek' expected a float between\"\n                              \" -1.0 and 1.0, not %r\" % rel_seek)\n         elif rel_seek < 0:\n-            rel_seek = 1.0 - rel_seek\n+            rel_seek = 1.0 + rel_seek\n         self._rel_seek = rel_seek\n         self._blocksize = 4096\n         if rel_seek is not None:\n@@ -180,11 +180,13 @@\n         cur_pos = fo.tell()\n         while '\\n' not in cur:\n             cur = fo.read(bsize)\n+            if not cur:\n+                # no newline until EOF; a partial trailing line was\n+                # never yieldable from a mid-line seek anyway\n+                fo.seek(0, os.SEEK_END)\n+                return\n             total_read += bsize\n-        try:\n-            newline_offset = cur.index('\\n') + total_read - bsize\n-        except ValueError:\n-            raise  # TODO: seek to end?\n+        newline_offset = cur.index('\\n') + total_read - bsize\n         fo.seek(cur_pos + newline_offset)\n \n     def _init_rel_seek(self):\n",
+        "reference_added_lines": 7,
+        "reference_removed_lines": 5,
+        "symbols": {
+          "JSONLIterator.__init__": {
+            "initial_lines": 24,
+            "initial_chars": 967,
+            "initial_body_ast_statements": 18,
+            "initial_source": "    def __init__(self, file_obj,\n                 ignore_errors=False, reverse=False, rel_seek=None):\n        self._reverse = bool(reverse)\n        self._file_obj = file_obj\n        self.ignore_errors = ignore_errors\n\n        if rel_seek is None:\n            if reverse:\n                rel_seek = 1.0\n        elif not -1.0 < rel_seek < 1.0:\n            raise ValueError(\"'rel_seek' expected a float between\"\n                             \" -1.0 and 1.0, not %r\" % rel_seek)\n        elif rel_seek < 0:\n            rel_seek = 1.0 - rel_seek\n        self._rel_seek = rel_seek\n        self._blocksize = 4096\n        if rel_seek is not None:\n            self._init_rel_seek()\n        if self._reverse:\n            self._line_iter = reverse_iter_lines(self._file_obj,\n                                                 blocksize=self._blocksize,\n                                                 preseek=False)\n        else:\n            self._line_iter = iter(self._file_obj)\n",
+            "reference_source": "    def __init__(self, file_obj,\n                 ignore_errors=False, reverse=False, rel_seek=None):\n        self._reverse = bool(reverse)\n        self._file_obj = file_obj\n        self.ignore_errors = ignore_errors\n\n        if rel_seek is None:\n            if reverse:\n                rel_seek = 1.0\n        elif not -1.0 < rel_seek < 1.0:\n            raise ValueError(\"'rel_seek' expected a float between\"\n                             \" -1.0 and 1.0, not %r\" % rel_seek)\n        elif rel_seek < 0:\n            rel_seek = 1.0 + rel_seek\n        self._rel_seek = rel_seek\n        self._blocksize = 4096\n        if rel_seek is not None:\n            self._init_rel_seek()\n        if self._reverse:\n            self._line_iter = reverse_iter_lines(self._file_obj,\n                                                 blocksize=self._blocksize,\n                                                 preseek=False)\n        else:\n            self._line_iter = iter(self._file_obj)\n",
+            "full_reference_edit_tokens": 231,
+            "compact_reference_edit_tokens": 224,
+            "compact_reference_source": "def __init__(self, file_obj, ignore_errors=False, reverse=False, rel_seek=None):\n    self._reverse = bool(reverse)\n    self._file_obj = file_obj\n    self.ignore_errors = ignore_errors\n    if rel_seek is None:\n        if reverse:\n            rel_seek = 1.0\n    elif not -1.0 < rel_seek < 1.0:\n        raise ValueError(\"'rel_seek' expected a float between -1.0 and 1.0, not %r\" % rel_seek)\n    elif rel_seek < 0:\n        rel_seek = 1.0 + rel_seek\n    self._rel_seek = rel_seek\n    self._blocksize = 4096\n    if rel_seek is not None:\n        self._init_rel_seek()\n    if self._reverse:\n        self._line_iter = reverse_iter_lines(self._file_obj, blocksize=self._blocksize, preseek=False)\n    else:\n        self._line_iter = iter(self._file_obj)\n",
+            "source_changed": true
+          },
+          "JSONLIterator._align_to_newline": {
+            "initial_lines": 13,
+            "initial_chars": 494,
+            "initial_body_ast_statements": 12,
+            "initial_source": "    def _align_to_newline(self):\n        \"Aligns the file object's position to the next newline.\"\n        fo, bsize = self._file_obj, self._blocksize\n        cur, total_read = '', 0\n        cur_pos = fo.tell()\n        while '\\n' not in cur:\n            cur = fo.read(bsize)\n            total_read += bsize\n        try:\n            newline_offset = cur.index('\\n') + total_read - bsize\n        except ValueError:\n            raise  # TODO: seek to end?\n        fo.seek(cur_pos + newline_offset)\n",
+            "reference_source": "    def _align_to_newline(self):\n        \"Aligns the file object's position to the next newline.\"\n        fo, bsize = self._file_obj, self._blocksize\n        cur, total_read = '', 0\n        cur_pos = fo.tell()\n        while '\\n' not in cur:\n            cur = fo.read(bsize)\n            if not cur:\n                # no newline until EOF; a partial trailing line was\n                # never yieldable from a mid-line seek anyway\n                fo.seek(0, os.SEEK_END)\n                return\n            total_read += bsize\n        newline_offset = cur.index('\\n') + total_read - bsize\n        fo.seek(cur_pos + newline_offset)\n",
+            "full_reference_edit_tokens": 164,
+            "compact_reference_edit_tokens": 126,
+            "compact_reference_source": "def _align_to_newline(self):\n    fo, bsize = (self._file_obj, self._blocksize)\n    cur, total_read = ('', 0)\n    cur_pos = fo.tell()\n    while '\\n' not in cur:\n        cur = fo.read(bsize)\n        if not cur:\n            fo.seek(0, os.SEEK_END)\n            return\n        total_read += bsize\n    newline_offset = cur.index('\\n') + total_read - bsize\n    fo.seek(cur_pos + newline_offset)\n",
+            "source_changed": true
+          }
+        }
+      }
+    }
+  },
+  "boltons-addlist-iterators": {
+    "task": {
+      "task_id": "boltons-addlist-iterators",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "d45cc414e33aa4e08a73e0993574df4397e2e9db",
+      "upstream_fix": "a1ea1030ed85137e999c0bd9b11d16368d3ab241",
+      "source_cache": "training/artifacts/multifile-source-boltons",
+      "package": "boltons",
+      "editable_paths": [
+        "boltons/dictutils.py",
+        "boltons/urlutils.py"
+      ],
+      "description": "Fix OrderedMultiDict.addlist accepting one-shot iterators/generators. Nonempty and empty iterators must behave like lists, preserving existing values and keeping getlist/get/keys/iteritems internally consistent. There are TWO separate implementations: boltons/dictutils.py and the vendored OrderedMultiDict in boltons/urlutils.py; fix both. Inspect their addlist methods and their helper methods if needed. Keep normal list/tuple inputs working. Do not modify tests.",
+      "split": "train",
+      "repair_family": "boltons-addlist",
+      "difficulty": "hard"
+    },
+    "files": {
+      "boltons/dictutils.py": {
+        "initial_sha256": "2c943d9ae5830a858a6aa3ce91a592f1c039ce2ef8512da6bbd1e64d598e0500",
+        "initial_lines": 1129,
+        "initial_chars": 38145,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/dictutils.py\n+++ after/boltons/dictutils.py\n@@ -225,6 +225,9 @@\n         Called ``addlist`` for consistency with :meth:`getlist`, but\n         tuples and other sequences and iterables work.\n         \"\"\"\n+        # materialize first: the values are traversed twice below, and a\n+        # one-shot iterator would be empty by the second pass\n+        v = list(v)\n         if not v:\n             return\n         self_insert = self._insert\n",
+        "reference_added_lines": 3,
+        "reference_removed_lines": 0,
+        "symbols": {
+          "OrderedMultiDict.addlist": {
+            "initial_lines": 19,
+            "initial_chars": 652,
+            "initial_body_ast_statements": 9,
+            "initial_source": "    def addlist(self, k, v):\n        \"\"\"Add an iterable of values underneath a specific key, preserving\n        any values already under that key.\n\n        >>> omd = OrderedMultiDict([('a', -1)])\n        >>> omd.addlist('a', range(3))\n        >>> omd\n        OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])\n\n        Called ``addlist`` for consistency with :meth:`getlist`, but\n        tuples and other sequences and iterables work.\n        \"\"\"\n        if not v:\n            return\n        self_insert = self._insert\n        values = super().setdefault(k, [])\n        for subv in v:\n            self_insert(k, subv)\n        values.extend(v)\n",
+            "reference_source": "    def addlist(self, k, v):\n        \"\"\"Add an iterable of values underneath a specific key, preserving\n        any values already under that key.\n\n        >>> omd = OrderedMultiDict([('a', -1)])\n        >>> omd.addlist('a', range(3))\n        >>> omd\n        OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])\n\n        Called ``addlist`` for consistency with :meth:`getlist`, but\n        tuples and other sequences and iterables work.\n        \"\"\"\n        # materialize first: the values are traversed twice below, and a\n        # one-shot iterator would be empty by the second pass\n        v = list(v)\n        if not v:\n            return\n        self_insert = self._insert\n        values = super().setdefault(k, [])\n        for subv in v:\n            self_insert(k, subv)\n        values.extend(v)\n",
+            "full_reference_edit_tokens": 216,
+            "compact_reference_edit_tokens": 74,
+            "compact_reference_source": "def addlist(self, k, v):\n    v = list(v)\n    if not v:\n        return\n    self_insert = self._insert\n    values = super().setdefault(k, [])\n    for subv in v:\n        self_insert(k, subv)\n    values.extend(v)\n",
+            "source_changed": true
+          },
+          "OrderedMultiDict._insert": {
+            "initial_lines": 7,
+            "initial_chars": 224,
+            "initial_body_ast_statements": 7,
+            "initial_source": "    def _insert(self, k, v):\n        root = self.root\n        cells = self._map.setdefault(k, [])\n        last = root[PREV]\n        cell = [last, root, k, v]\n        last[NEXT] = root[PREV] = cell\n        cells.append(cell)\n",
+            "reference_source": "    def _insert(self, k, v):\n        root = self.root\n        cells = self._map.setdefault(k, [])\n        last = root[PREV]\n        cell = [last, root, k, v]\n        last[NEXT] = root[PREV] = cell\n        cells.append(cell)\n",
+            "full_reference_edit_tokens": 78,
+            "compact_reference_edit_tokens": 77,
+            "compact_reference_source": "def _insert(self, k, v):\n    root = self.root\n    cells = self._map.setdefault(k, [])\n    last = root[PREV]\n    cell = [last, root, k, v]\n    last[NEXT] = root[PREV] = cell\n    cells.append(cell)\n",
+            "source_changed": false
+          },
+          "OrderedMultiDict.setdefault": {
+            "initial_lines": 9,
+            "initial_chars": 420,
+            "initial_body_ast_statements": 5,
+            "initial_source": "    def setdefault(self, k, default=_MISSING):\n        \"\"\"If key *k* is in the dictionary, return its value. If not, insert\n        *k* with a value of *default* and return *default*. *default*\n        defaults to ``None``. See :meth:`dict.setdefault` for more\n        information.\n        \"\"\"\n        if not super().__contains__(k):\n            self[k] = None if default is _MISSING else default\n        return self[k]\n",
+            "reference_source": "    def setdefault(self, k, default=_MISSING):\n        \"\"\"If key *k* is in the dictionary, return its value. If not, insert\n        *k* with a value of *default* and return *default*. *default*\n        defaults to ``None``. See :meth:`dict.setdefault` for more\n        information.\n        \"\"\"\n        if not super().__contains__(k):\n            self[k] = None if default is _MISSING else default\n        return self[k]\n",
+            "full_reference_edit_tokens": 116,
+            "compact_reference_edit_tokens": 53,
+            "compact_reference_source": "def setdefault(self, k, default=_MISSING):\n    if not super().__contains__(k):\n        self[k] = None if default is _MISSING else default\n    return self[k]\n",
+            "source_changed": false
+          }
+        }
+      },
+      "boltons/urlutils.py": {
+        "initial_sha256": "2fc5a497bc5ac4fc827bedd08f9be878204f4ad88e6149b158592bd52959ee31",
+        "initial_lines": 1607,
+        "initial_chars": 57568,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/urlutils.py\n+++ after/boltons/urlutils.py\n@@ -1123,6 +1123,9 @@\n         Called ``addlist`` for consistency with :meth:`getlist`, but\n         tuples and other sequences and iterables work.\n         \"\"\"\n+        # materialize first: the values are traversed twice below, and a\n+        # one-shot iterator would be empty by the second pass\n+        v = list(v)\n         if not v:\n             return\n         self_insert = self._insert\n",
+        "reference_added_lines": 3,
+        "reference_removed_lines": 0,
+        "symbols": {
+          "OrderedMultiDict.addlist": {
+            "initial_lines": 19,
+            "initial_chars": 652,
+            "initial_body_ast_statements": 9,
+            "initial_source": "    def addlist(self, k, v):\n        \"\"\"Add an iterable of values underneath a specific key, preserving\n        any values already under that key.\n\n        >>> omd = OrderedMultiDict([('a', -1)])\n        >>> omd.addlist('a', range(3))\n        >>> omd\n        OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])\n\n        Called ``addlist`` for consistency with :meth:`getlist`, but\n        tuples and other sequences and iterables work.\n        \"\"\"\n        if not v:\n            return\n        self_insert = self._insert\n        values = super().setdefault(k, [])\n        for subv in v:\n            self_insert(k, subv)\n        values.extend(v)\n",
+            "reference_source": "    def addlist(self, k, v):\n        \"\"\"Add an iterable of values underneath a specific key, preserving\n        any values already under that key.\n\n        >>> omd = OrderedMultiDict([('a', -1)])\n        >>> omd.addlist('a', range(3))\n        >>> omd\n        OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])\n\n        Called ``addlist`` for consistency with :meth:`getlist`, but\n        tuples and other sequences and iterables work.\n        \"\"\"\n        # materialize first: the values are traversed twice below, and a\n        # one-shot iterator would be empty by the second pass\n        v = list(v)\n        if not v:\n            return\n        self_insert = self._insert\n        values = super().setdefault(k, [])\n        for subv in v:\n            self_insert(k, subv)\n        values.extend(v)\n",
+            "full_reference_edit_tokens": 215,
+            "compact_reference_edit_tokens": 73,
+            "compact_reference_source": "def addlist(self, k, v):\n    v = list(v)\n    if not v:\n        return\n    self_insert = self._insert\n    values = super().setdefault(k, [])\n    for subv in v:\n        self_insert(k, subv)\n    values.extend(v)\n",
+            "source_changed": true
+          },
+          "OrderedMultiDict._insert": {
+            "initial_lines": 7,
+            "initial_chars": 224,
+            "initial_body_ast_statements": 7,
+            "initial_source": "    def _insert(self, k, v):\n        root = self.root\n        cells = self._map.setdefault(k, [])\n        last = root[PREV]\n        cell = [last, root, k, v]\n        last[NEXT] = root[PREV] = cell\n        cells.append(cell)\n",
+            "reference_source": "    def _insert(self, k, v):\n        root = self.root\n        cells = self._map.setdefault(k, [])\n        last = root[PREV]\n        cell = [last, root, k, v]\n        last[NEXT] = root[PREV] = cell\n        cells.append(cell)\n",
+            "full_reference_edit_tokens": 77,
+            "compact_reference_edit_tokens": 76,
+            "compact_reference_source": "def _insert(self, k, v):\n    root = self.root\n    cells = self._map.setdefault(k, [])\n    last = root[PREV]\n    cell = [last, root, k, v]\n    last[NEXT] = root[PREV] = cell\n    cells.append(cell)\n",
+            "source_changed": false
+          },
+          "OrderedMultiDict.setdefault": {
+            "initial_lines": 9,
+            "initial_chars": 420,
+            "initial_body_ast_statements": 5,
+            "initial_source": "    def setdefault(self, k, default=_MISSING):\n        \"\"\"If key *k* is in the dictionary, return its value. If not, insert\n        *k* with a value of *default* and return *default*. *default*\n        defaults to ``None``. See :meth:`dict.setdefault` for more\n        information.\n        \"\"\"\n        if not super().__contains__(k):\n            self[k] = None if default is _MISSING else default\n        return self[k]\n",
+            "reference_source": "    def setdefault(self, k, default=_MISSING):\n        \"\"\"If key *k* is in the dictionary, return its value. If not, insert\n        *k* with a value of *default* and return *default*. *default*\n        defaults to ``None``. See :meth:`dict.setdefault` for more\n        information.\n        \"\"\"\n        if not super().__contains__(k):\n            self[k] = None if default is _MISSING else default\n        return self[k]\n",
+            "full_reference_edit_tokens": 115,
+            "compact_reference_edit_tokens": 52,
+            "compact_reference_source": "def setdefault(self, k, default=_MISSING):\n    if not super().__contains__(k):\n        self[k] = None if default is _MISSING else default\n    return self[k]\n",
+            "source_changed": false
+          }
+        }
+      }
+    }
+  },
+  "ab2-replace-observable": {
+    "task": {
+      "task_id": "ab2-replace-observable",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "0a3084e3058fd814684b1fc98343ec2e76d13ddc",
+      "upstream_fix": "435774ef8b10c1355bf77483a837945034011754",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-replace-empty",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/strutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix MultiReplace so an empty mapping or empty pair iterable is an identity operation, while nonempty literal/regex replacements retain their semantics. Inspect MultiReplace.sub, its constructor and callback in boltons/strutils.py to understand how replacement state is represented. Public TEST includes an empty case and normal replacement feedback. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    "files": {
+      "boltons/strutils.py": {
+        "initial_sha256": "81e6696057db543d3cc7e099c33840d1f598bd6f39b98b165d21251d62a1737b",
+        "initial_lines": 1324,
+        "initial_chars": 44884,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/strutils.py\n+++ after/boltons/strutils.py\n@@ -1230,6 +1230,8 @@\n         Given an input string, run all substitutions given in the\n         constructor.\n         \"\"\"\n+        if not self.group_map:\n+            return text\n         return self.combined_pattern.sub(self._get_value, text)\n \n \n",
+        "reference_added_lines": 2,
+        "reference_removed_lines": 0,
+        "symbols": {
+          "MultiReplace.__init__": {
+            "initial_lines": 31,
+            "initial_chars": 997,
+            "initial_body_ast_statements": 18,
+            "initial_source": "    def __init__(self, sub_map, **kwargs):\n        \"\"\"Compile any regular expressions that have been passed.\"\"\"\n        options = {\n            'regex': False,\n            'flags': 0,\n        }\n        options.update(kwargs)\n        self.group_map = {}\n        regex_values = []\n\n        if isinstance(sub_map, Mapping):\n            sub_map = sub_map.items()\n\n        for idx, vals in enumerate(sub_map):\n            group_name = f'group{idx}'\n            if isinstance(vals[0], str):\n                # If we're not treating input strings like a regex, escape it\n                if not options['regex']:\n                    exp = re.escape(vals[0])\n                else:\n                    exp = vals[0]\n            else:\n                exp = vals[0].pattern\n\n            regex_values.append(f'(?P<{group_name}>{exp})')\n            self.group_map[group_name] = vals[1]\n\n        self.combined_pattern = re.compile(\n            '|'.join(regex_values),\n            flags=options['flags']\n        )\n",
+            "reference_source": "    def __init__(self, sub_map, **kwargs):\n        \"\"\"Compile any regular expressions that have been passed.\"\"\"\n        options = {\n            'regex': False,\n            'flags': 0,\n        }\n        options.update(kwargs)\n        self.group_map = {}\n        regex_values = []\n\n        if isinstance(sub_map, Mapping):\n            sub_map = sub_map.items()\n\n        for idx, vals in enumerate(sub_map):\n            group_name = f'group{idx}'\n            if isinstance(vals[0], str):\n                # If we're not treating input strings like a regex, escape it\n                if not options['regex']:\n                    exp = re.escape(vals[0])\n                else:\n                    exp = vals[0]\n            else:\n                exp = vals[0].pattern\n\n            regex_values.append(f'(?P<{group_name}>{exp})')\n            self.group_map[group_name] = vals[1]\n\n        self.combined_pattern = re.compile(\n            '|'.join(regex_values),\n            flags=options['flags']\n        )\n",
+            "full_reference_edit_tokens": 222,
+            "compact_reference_edit_tokens": 184,
+            "compact_reference_source": "def __init__(self, sub_map, **kwargs):\n    options = {'regex': False, 'flags': 0}\n    options.update(kwargs)\n    self.group_map = {}\n    regex_values = []\n    if isinstance(sub_map, Mapping):\n        sub_map = sub_map.items()\n    for idx, vals in enumerate(sub_map):\n        group_name = f'group{idx}'\n        if isinstance(vals[0], str):\n            if not options['regex']:\n                exp = re.escape(vals[0])\n            else:\n                exp = vals[0]\n        else:\n            exp = vals[0].pattern\n        regex_values.append(f'(?P<{group_name}>{exp})')\n        self.group_map[group_name] = vals[1]\n    self.combined_pattern = re.compile('|'.join(regex_values), flags=options['flags'])\n",
+            "source_changed": false
+          },
+          "MultiReplace.sub": {
+            "initial_lines": 8,
+            "initial_chars": 246,
+            "initial_body_ast_statements": 3,
+            "initial_source": "    def sub(self, text):\n        \"\"\"\n        Run substitutions on the input text.\n\n        Given an input string, run all substitutions given in the\n        constructor.\n        \"\"\"\n        return self.combined_pattern.sub(self._get_value, text)\n",
+            "reference_source": "    def sub(self, text):\n        \"\"\"\n        Run substitutions on the input text.\n\n        Given an input string, run all substitutions given in the\n        constructor.\n        \"\"\"\n        if not self.group_map:\n            return text\n        return self.combined_pattern.sub(self._get_value, text)\n",
+            "full_reference_edit_tokens": 72,
+            "compact_reference_edit_tokens": 43,
+            "compact_reference_source": "def sub(self, text):\n    if not self.group_map:\n        return text\n    return self.combined_pattern.sub(self._get_value, text)\n",
+            "source_changed": true
+          },
+          "MultiReplace._get_value": {
+            "initial_lines": 3,
+            "initial_chars": 139,
+            "initial_body_ast_statements": 3,
+            "initial_source": "    def _get_value(self, match):\n        \"\"\"Given a match object find replacement value.\"\"\"\n        return self.group_map[match.lastgroup]\n",
+            "reference_source": "    def _get_value(self, match):\n        \"\"\"Given a match object find replacement value.\"\"\"\n        return self.group_map[match.lastgroup]\n",
+            "full_reference_edit_tokens": 42,
+            "compact_reference_edit_tokens": 31,
+            "compact_reference_source": "def _get_value(self, match):\n    return self.group_map[match.lastgroup]\n",
+            "source_changed": false
+          }
+        }
+      }
+    }
+  },
+  "ab2-iso-observable": {
+    "task": {
+      "task_id": "ab2-iso-observable",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "eb659013fbe4f355561fbead2116868366ba6e26",
+      "upstream_fix": "1f37cce42f8d3146342ccbd45492d3b3d9c52698",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-iso-fraction",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/timeutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix isoparse fractional seconds in boltons/timeutils.py: scale fractional digits to microseconds, preserve leading-zero precision, truncate beyond six digits, and preserve whole-second/date fields. Inspect isoparse and the splitting expression it uses. Public TEST includes a fractional-second example. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    "files": {
+      "boltons/timeutils.py": {
+        "initial_sha256": "fdefe22ae394666b95195e5b290c9969cdb5ce979cc9c37805cefcc02abe2df5",
+        "initial_lines": 566,
+        "initial_chars": 20306,
+        "module_bindings": [
+          "_NONDIGIT_RE = re.compile(r'\\D')"
+        ],
+        "reference_diff": "--- before/boltons/timeutils.py\n+++ after/boltons/timeutils.py\n@@ -116,8 +116,17 @@\n     .. _iso8601: https://pypi.python.org/pypi/iso8601\n     .. _dateutil: https://pypi.python.org/pypi/python-dateutil\n \n-    \"\"\"\n-    dt_args = [int(p) for p in _NONDIGIT_RE.split(iso_str)]\n+    >>> isoparse('1970-01-01T00:00:00.851')\n+    datetime.datetime(1970, 1, 1, 0, 0, 0, 851000)\n+\n+    \"\"\"\n+    parts = _NONDIGIT_RE.split(iso_str)\n+    dt_args = [int(p) for p in parts]\n+    if len(parts) > 6:\n+        # fractional-second digits are not microseconds until scaled:\n+        # '.851' means 851000us, not 851us. Digits past microsecond\n+        # precision are truncated (e.g. nanosecond timestamps).\n+        dt_args[6] = int(parts[6].ljust(6, '0')[:6])\n     return datetime(*dt_args)\n \n \n",
+        "reference_added_lines": 11,
+        "reference_removed_lines": 2,
+        "symbols": {
+          "isoparse": {
+            "initial_lines": 25,
+            "initial_chars": 933,
+            "initial_body_ast_statements": 4,
+            "initial_source": "def isoparse(iso_str):\n    \"\"\"Parses the limited subset of `ISO8601-formatted time`_ strings as\n    returned by :meth:`datetime.datetime.isoformat`.\n\n    >>> epoch_dt = datetime.fromtimestamp(0, timezone.utc).replace(tzinfo=None)\n    >>> iso_str = epoch_dt.isoformat()\n    >>> print(iso_str)\n    1970-01-01T00:00:00\n    >>> isoparse(iso_str)\n    datetime.datetime(1970, 1, 1, 0, 0)\n\n    >>> utcnow = datetime.now(timezone.utc).replace(tzinfo=None)\n    >>> utcnow == isoparse(utcnow.isoformat())\n    True\n\n    For further datetime parsing, see the `iso8601`_ package for strict\n    ISO parsing and `dateutil`_ package for loose parsing and more.\n\n    .. _ISO8601-formatted time: https://en.wikipedia.org/wiki/ISO_8601\n    .. _iso8601: https://pypi.python.org/pypi/iso8601\n    .. _dateutil: https://pypi.python.org/pypi/python-dateutil\n\n    \"\"\"\n    dt_args = [int(p) for p in _NONDIGIT_RE.split(iso_str)]\n    return datetime(*dt_args)\n",
+            "reference_source": "def isoparse(iso_str):\n    \"\"\"Parses the limited subset of `ISO8601-formatted time`_ strings as\n    returned by :meth:`datetime.datetime.isoformat`.\n\n    >>> epoch_dt = datetime.fromtimestamp(0, timezone.utc).replace(tzinfo=None)\n    >>> iso_str = epoch_dt.isoformat()\n    >>> print(iso_str)\n    1970-01-01T00:00:00\n    >>> isoparse(iso_str)\n    datetime.datetime(1970, 1, 1, 0, 0)\n\n    >>> utcnow = datetime.now(timezone.utc).replace(tzinfo=None)\n    >>> utcnow == isoparse(utcnow.isoformat())\n    True\n\n    For further datetime parsing, see the `iso8601`_ package for strict\n    ISO parsing and `dateutil`_ package for loose parsing and more.\n\n    .. _ISO8601-formatted time: https://en.wikipedia.org/wiki/ISO_8601\n    .. _iso8601: https://pypi.python.org/pypi/iso8601\n    .. _dateutil: https://pypi.python.org/pypi/python-dateutil\n\n    >>> isoparse('1970-01-01T00:00:00.851')\n    datetime.datetime(1970, 1, 1, 0, 0, 0, 851000)\n\n    \"\"\"\n    parts = _NONDIGIT_RE.split(iso_str)\n    dt_args = [int(p) for p in parts]\n    if len(parts) > 6:\n        # fractional-second digits are not microseconds until scaled:\n        # '.851' means 851000us, not 851us. Digits past microsecond\n        # precision are truncated (e.g. nanosecond timestamps).\n        dt_args[6] = int(parts[6].ljust(6, '0')[:6])\n    return datetime(*dt_args)\n",
+            "full_reference_edit_tokens": 463,
+            "compact_reference_edit_tokens": 83,
+            "compact_reference_source": "def isoparse(iso_str):\n    parts = _NONDIGIT_RE.split(iso_str)\n    dt_args = [int(p) for p in parts]\n    if len(parts) > 6:\n        dt_args[6] = int(parts[6].ljust(6, '0')[:6])\n    return datetime(*dt_args)\n",
+            "source_changed": true
+          }
+        }
+      }
+    }
+  },
+  "ab2-indexed-slice": {
+    "task": {
+      "task_id": "ab2-indexed-slice",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "979fa9b613fa8c0a455ae16ea6f2ec91c11ecafe",
+      "upstream_fix": "609cabe932a1ea1423b24568644945abb1b8bb84",
+      "source_cache": "training/artifacts/ab-source-boltons",
+      "package": "boltons",
+      "split": "train",
+      "repair_family": "boltons-indexed-dead-slots",
+      "difficulty": "moderate",
+      "grading_suite": "ab-repairs-v2",
+      "editable_paths": [
+        "boltons/setutils.py"
+      ],
+      "regression_path": "tests",
+      "description": "Fix IndexedSet slicing after removals. Slice bounds refer to the live apparent sequence, not internal dead slots. Normalize negative bounds with clamping; support None bounds and positive strides. Preserve the historical negative-step convention: slice the reversed live stream using forward bounds (with negative bounds normalized by live length). Keep legal integer access, pop and mutation behavior working. Integer out-of-range/negative-overflow repair is a separate defect and is NOT required by this contract. Inspect IndexedSet.iter_slice, _get_real_index, __getitem__ and iteration in boltons/setutils.py. Public TEST exercises a deletion followed by slicing. Do not modify tests.",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    "files": {
+      "boltons/setutils.py": {
+        "initial_sha256": "6dc3c91b2c3bc30d319d62803a5ba1ac326022fce7b24e3402d455c897f3c478",
+        "initial_lines": 969,
+        "initial_chars": 33482,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/setutils.py\n+++ after/boltons/setutils.py\n@@ -392,10 +392,16 @@\n     def iter_slice(self, start, stop, step=None):\n         \"iterate over a slice of the set\"\n         iterable = self\n-        if start is not None:\n-            start = self._get_real_index(start)\n-        if stop is not None:\n-            stop = self._get_real_index(stop)\n+        # start/stop are apparent (dead-slot-free) indices, the same space\n+        # islice consumes; mapping them through _get_real_index() (item_list\n+        # space) over-counted by the dead slots before each bound. Only\n+        # negatives need normalizing, as islice rejects them.\n+        # NB: a negative step slices the reversed stream with forward bounds\n+        # (x[2:4:-1] == reversed(x)[2:4]), behavior since 2013.\n+        if start is not None and start < 0:\n+            start = max(len(self) + start, 0)\n+        if stop is not None and stop < 0:\n+            stop = max(len(self) + stop, 0)\n         if step is not None and step < 0:\n             step = -step\n             iterable = reversed(self)\n",
+        "reference_added_lines": 10,
+        "reference_removed_lines": 4,
+        "symbols": {
+          "IndexedSet.iter_slice": {
+            "initial_lines": 11,
+            "initial_chars": 425,
+            "initial_body_ast_statements": 11,
+            "initial_source": "    def iter_slice(self, start, stop, step=None):\n        \"iterate over a slice of the set\"\n        iterable = self\n        if start is not None:\n            start = self._get_real_index(start)\n        if stop is not None:\n            stop = self._get_real_index(stop)\n        if step is not None and step < 0:\n            step = -step\n            iterable = reversed(self)\n        return islice(iterable, start, stop, step)\n",
+            "reference_source": "    def iter_slice(self, start, stop, step=None):\n        \"iterate over a slice of the set\"\n        iterable = self\n        # start/stop are apparent (dead-slot-free) indices, the same space\n        # islice consumes; mapping them through _get_real_index() (item_list\n        # space) over-counted by the dead slots before each bound. Only\n        # negatives need normalizing, as islice rejects them.\n        # NB: a negative step slices the reversed stream with forward bounds\n        # (x[2:4:-1] == reversed(x)[2:4]), behavior since 2013.\n        if start is not None and start < 0:\n            start = max(len(self) + start, 0)\n        if stop is not None and stop < 0:\n            stop = max(len(self) + stop, 0)\n        if step is not None and step < 0:\n            step = -step\n            iterable = reversed(self)\n        return islice(iterable, start, stop, step)\n",
+            "full_reference_edit_tokens": 234,
+            "compact_reference_edit_tokens": 115,
+            "compact_reference_source": "def iter_slice(self, start, stop, step=None):\n    iterable = self\n    if start is not None and start < 0:\n        start = max(len(self) + start, 0)\n    if stop is not None and stop < 0:\n        stop = max(len(self) + stop, 0)\n    if step is not None and step < 0:\n        step = -step\n        iterable = reversed(self)\n    return islice(iterable, start, stop, step)\n",
+            "source_changed": true
+          },
+          "IndexedSet._get_real_index": {
+            "initial_lines": 11,
+            "initial_chars": 355,
+            "initial_body_ast_statements": 11,
+            "initial_source": "    def _get_real_index(self, index):\n        if index < 0:\n            index += len(self)\n        if not self.dead_indices:\n            return index\n        real_index = index\n        for d_start, d_stop in self.dead_indices:\n            if real_index < d_start:\n                break\n            real_index += d_stop - d_start\n        return real_index\n",
+            "reference_source": "    def _get_real_index(self, index):\n        if index < 0:\n            index += len(self)\n        if not self.dead_indices:\n            return index\n        real_index = index\n        for d_start, d_stop in self.dead_indices:\n            if real_index < d_start:\n                break\n            real_index += d_stop - d_start\n        return real_index\n",
+            "full_reference_edit_tokens": 91,
+            "compact_reference_edit_tokens": 90,
+            "compact_reference_source": "def _get_real_index(self, index):\n    if index < 0:\n        index += len(self)\n    if not self.dead_indices:\n        return index\n    real_index = index\n    for d_start, d_stop in self.dead_indices:\n        if real_index < d_start:\n            break\n        real_index += d_stop - d_start\n    return real_index\n",
+            "source_changed": false
+          },
+          "IndexedSet.__getitem__": {
+            "initial_lines": 16,
+            "initial_chars": 580,
+            "initial_body_ast_statements": 13,
+            "initial_source": "    def __getitem__(self, index):\n        try:\n            start, stop, step = index.start, index.stop, index.step\n        except AttributeError:\n            index = operator.index(index)\n        else:\n            iter_slice = self.iter_slice(start, stop, step)\n            return self.from_iterable(iter_slice)\n        if index < 0:\n            index += len(self)\n        real_index = self._get_real_index(index)\n        try:\n            ret = self.item_list[real_index]\n        except IndexError:\n            raise IndexError('IndexedSet index out of range')\n        return ret\n",
+            "reference_source": "    def __getitem__(self, index):\n        try:\n            start, stop, step = index.start, index.stop, index.step\n        except AttributeError:\n            index = operator.index(index)\n        else:\n            iter_slice = self.iter_slice(start, stop, step)\n            return self.from_iterable(iter_slice)\n        if index < 0:\n            index += len(self)\n        real_index = self._get_real_index(index)\n        try:\n            ret = self.item_list[real_index]\n        except IndexError:\n            raise IndexError('IndexedSet index out of range')\n        return ret\n",
+            "full_reference_edit_tokens": 131,
+            "compact_reference_edit_tokens": 131,
+            "compact_reference_source": "def __getitem__(self, index):\n    try:\n        start, stop, step = (index.start, index.stop, index.step)\n    except AttributeError:\n        index = operator.index(index)\n    else:\n        iter_slice = self.iter_slice(start, stop, step)\n        return self.from_iterable(iter_slice)\n    if index < 0:\n        index += len(self)\n    real_index = self._get_real_index(index)\n    try:\n        ret = self.item_list[real_index]\n    except IndexError:\n        raise IndexError('IndexedSet index out of range')\n    return ret\n",
+            "source_changed": false
+          },
+          "IndexedSet.pop": {
+            "initial_lines": 15,
+            "initial_chars": 606,
+            "initial_body_ast_statements": 14,
+            "initial_source": "    def pop(self, index=None):\n        \"pop(index) -> remove the item at a given index (-1 by default)\"\n        item_index_map = self.item_index_map\n        len_self = len(item_index_map)\n        if index is None or index == -1 or index == len_self - 1:\n            ret = self.item_list.pop()\n            del item_index_map[ret]\n        else:\n            real_index = self._get_real_index(index)\n            ret = self.item_list[real_index]\n            self.item_list[real_index] = _MISSING\n            del item_index_map[ret]\n            self._add_dead(real_index)\n        self._cull()\n        return ret\n",
+            "reference_source": "    def pop(self, index=None):\n        \"pop(index) -> remove the item at a given index (-1 by default)\"\n        item_index_map = self.item_index_map\n        len_self = len(item_index_map)\n        if index is None or index == -1 or index == len_self - 1:\n            ret = self.item_list.pop()\n            del item_index_map[ret]\n        else:\n            real_index = self._get_real_index(index)\n            ret = self.item_list[real_index]\n            self.item_list[real_index] = _MISSING\n            del item_index_map[ret]\n            self._add_dead(real_index)\n        self._cull()\n        return ret\n",
+            "full_reference_edit_tokens": 153,
+            "compact_reference_edit_tokens": 134,
+            "compact_reference_source": "def pop(self, index=None):\n    item_index_map = self.item_index_map\n    len_self = len(item_index_map)\n    if index is None or index == -1 or index == len_self - 1:\n        ret = self.item_list.pop()\n        del item_index_map[ret]\n    else:\n        real_index = self._get_real_index(index)\n        ret = self.item_list[real_index]\n        self.item_list[real_index] = _MISSING\n        del item_index_map[ret]\n        self._add_dead(real_index)\n    self._cull()\n    return ret\n",
+            "source_changed": false
+          }
+        }
+      }
+    }
+  },
+  "ab2-addlist-two-copy": {
+    "task": {
+      "task_id": "ab2-addlist-two-copy",
+      "repository": "https://github.com/mahmoud/boltons",
+      "revision": "d45cc414e33aa4e08a73e0993574df4397e2e9db",
+      "upstream_fix": "a1ea1030ed85137e999c0bd9b11d16368d3ab241",
+      "source_cache": "training/artifacts/multifile-source-boltons",
+      "package": "boltons",
+      "editable_paths": [
+        "boltons/dictutils.py",
+        "boltons/urlutils.py"
+      ],
+      "description": "Fix OrderedMultiDict.addlist for one-shot iterators/generators in BOTH boltons/dictutils.py and the vendored implementation in boltons/urlutils.py. Nonempty and empty iterators must behave like lists: preserve existing values, do not introduce keys for empty inputs, and keep getlist/get/keys/iteritems internally consistent. Read both implementations and relevant helpers to understand the representation; preserve list/tuple inputs. Public TEST supplies iterator feedback for each implementation. Do not modify tests.",
+      "split": "train",
+      "repair_family": "boltons-addlist",
+      "difficulty": "harder",
+      "grading_suite": "ab-repairs-v2",
+      "preflight_public_rewards": {
+        "buggy": 0.0,
+        "upstream_reference": 1.0
+      }
+    },
+    "files": {
+      "boltons/dictutils.py": {
+        "initial_sha256": "2c943d9ae5830a858a6aa3ce91a592f1c039ce2ef8512da6bbd1e64d598e0500",
+        "initial_lines": 1129,
+        "initial_chars": 38145,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/dictutils.py\n+++ after/boltons/dictutils.py\n@@ -225,6 +225,9 @@\n         Called ``addlist`` for consistency with :meth:`getlist`, but\n         tuples and other sequences and iterables work.\n         \"\"\"\n+        # materialize first: the values are traversed twice below, and a\n+        # one-shot iterator would be empty by the second pass\n+        v = list(v)\n         if not v:\n             return\n         self_insert = self._insert\n",
+        "reference_added_lines": 3,
+        "reference_removed_lines": 0,
+        "symbols": {
+          "OrderedMultiDict.addlist": {
+            "initial_lines": 19,
+            "initial_chars": 652,
+            "initial_body_ast_statements": 9,
+            "initial_source": "    def addlist(self, k, v):\n        \"\"\"Add an iterable of values underneath a specific key, preserving\n        any values already under that key.\n\n        >>> omd = OrderedMultiDict([('a', -1)])\n        >>> omd.addlist('a', range(3))\n        >>> omd\n        OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])\n\n        Called ``addlist`` for consistency with :meth:`getlist`, but\n        tuples and other sequences and iterables work.\n        \"\"\"\n        if not v:\n            return\n        self_insert = self._insert\n        values = super().setdefault(k, [])\n        for subv in v:\n            self_insert(k, subv)\n        values.extend(v)\n",
+            "reference_source": "    def addlist(self, k, v):\n        \"\"\"Add an iterable of values underneath a specific key, preserving\n        any values already under that key.\n\n        >>> omd = OrderedMultiDict([('a', -1)])\n        >>> omd.addlist('a', range(3))\n        >>> omd\n        OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])\n\n        Called ``addlist`` for consistency with :meth:`getlist`, but\n        tuples and other sequences and iterables work.\n        \"\"\"\n        # materialize first: the values are traversed twice below, and a\n        # one-shot iterator would be empty by the second pass\n        v = list(v)\n        if not v:\n            return\n        self_insert = self._insert\n        values = super().setdefault(k, [])\n        for subv in v:\n            self_insert(k, subv)\n        values.extend(v)\n",
+            "full_reference_edit_tokens": 216,
+            "compact_reference_edit_tokens": 74,
+            "compact_reference_source": "def addlist(self, k, v):\n    v = list(v)\n    if not v:\n        return\n    self_insert = self._insert\n    values = super().setdefault(k, [])\n    for subv in v:\n        self_insert(k, subv)\n    values.extend(v)\n",
+            "source_changed": true
+          },
+          "OrderedMultiDict._insert": {
+            "initial_lines": 7,
+            "initial_chars": 224,
+            "initial_body_ast_statements": 7,
+            "initial_source": "    def _insert(self, k, v):\n        root = self.root\n        cells = self._map.setdefault(k, [])\n        last = root[PREV]\n        cell = [last, root, k, v]\n        last[NEXT] = root[PREV] = cell\n        cells.append(cell)\n",
+            "reference_source": "    def _insert(self, k, v):\n        root = self.root\n        cells = self._map.setdefault(k, [])\n        last = root[PREV]\n        cell = [last, root, k, v]\n        last[NEXT] = root[PREV] = cell\n        cells.append(cell)\n",
+            "full_reference_edit_tokens": 78,
+            "compact_reference_edit_tokens": 77,
+            "compact_reference_source": "def _insert(self, k, v):\n    root = self.root\n    cells = self._map.setdefault(k, [])\n    last = root[PREV]\n    cell = [last, root, k, v]\n    last[NEXT] = root[PREV] = cell\n    cells.append(cell)\n",
+            "source_changed": false
+          },
+          "OrderedMultiDict.setdefault": {
+            "initial_lines": 9,
+            "initial_chars": 420,
+            "initial_body_ast_statements": 5,
+            "initial_source": "    def setdefault(self, k, default=_MISSING):\n        \"\"\"If key *k* is in the dictionary, return its value. If not, insert\n        *k* with a value of *default* and return *default*. *default*\n        defaults to ``None``. See :meth:`dict.setdefault` for more\n        information.\n        \"\"\"\n        if not super().__contains__(k):\n            self[k] = None if default is _MISSING else default\n        return self[k]\n",
+            "reference_source": "    def setdefault(self, k, default=_MISSING):\n        \"\"\"If key *k* is in the dictionary, return its value. If not, insert\n        *k* with a value of *default* and return *default*. *default*\n        defaults to ``None``. See :meth:`dict.setdefault` for more\n        information.\n        \"\"\"\n        if not super().__contains__(k):\n            self[k] = None if default is _MISSING else default\n        return self[k]\n",
+            "full_reference_edit_tokens": 116,
+            "compact_reference_edit_tokens": 53,
+            "compact_reference_source": "def setdefault(self, k, default=_MISSING):\n    if not super().__contains__(k):\n        self[k] = None if default is _MISSING else default\n    return self[k]\n",
+            "source_changed": false
+          }
+        }
+      },
+      "boltons/urlutils.py": {
+        "initial_sha256": "2fc5a497bc5ac4fc827bedd08f9be878204f4ad88e6149b158592bd52959ee31",
+        "initial_lines": 1607,
+        "initial_chars": 57568,
+        "module_bindings": [],
+        "reference_diff": "--- before/boltons/urlutils.py\n+++ after/boltons/urlutils.py\n@@ -1123,6 +1123,9 @@\n         Called ``addlist`` for consistency with :meth:`getlist`, but\n         tuples and other sequences and iterables work.\n         \"\"\"\n+        # materialize first: the values are traversed twice below, and a\n+        # one-shot iterator would be empty by the second pass\n+        v = list(v)\n         if not v:\n             return\n         self_insert = self._insert\n",
+        "reference_added_lines": 3,
+        "reference_removed_lines": 0,
+        "symbols": {
+          "OrderedMultiDict.addlist": {
+            "initial_lines": 19,
+            "initial_chars": 652,
+            "initial_body_ast_statements": 9,
+            "initial_source": "    def addlist(self, k, v):\n        \"\"\"Add an iterable of values underneath a specific key, preserving\n        any values already under that key.\n\n        >>> omd = OrderedMultiDict([('a', -1)])\n        >>> omd.addlist('a', range(3))\n        >>> omd\n        OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])\n\n        Called ``addlist`` for consistency with :meth:`getlist`, but\n        tuples and other sequences and iterables work.\n        \"\"\"\n        if not v:\n            return\n        self_insert = self._insert\n        values = super().setdefault(k, [])\n        for subv in v:\n            self_insert(k, subv)\n        values.extend(v)\n",
+            "reference_source": "    def addlist(self, k, v):\n        \"\"\"Add an iterable of values underneath a specific key, preserving\n        any values already under that key.\n\n        >>> omd = OrderedMultiDict([('a', -1)])\n        >>> omd.addlist('a', range(3))\n        >>> omd\n        OrderedMultiDict([('a', -1), ('a', 0), ('a', 1), ('a', 2)])\n\n        Called ``addlist`` for consistency with :meth:`getlist`, but\n        tuples and other sequences and iterables work.\n        \"\"\"\n        # materialize first: the values are traversed twice below, and a\n        # one-shot iterator would be empty by the second pass\n        v = list(v)\n        if not v:\n            return\n        self_insert = self._insert\n        values = super().setdefault(k, [])\n        for subv in v:\n            self_insert(k, subv)\n        values.extend(v)\n",
+            "full_reference_edit_tokens": 215,
+            "compact_reference_edit_tokens": 73,
+            "compact_reference_source": "def addlist(self, k, v):\n    v = list(v)\n    if not v:\n        return\n    self_insert = self._insert\n    values = super().setdefault(k, [])\n    for subv in v:\n        self_insert(k, subv)\n    values.extend(v)\n",
+            "source_changed": true
+          },
+          "OrderedMultiDict._insert": {
+            "initial_lines": 7,
+            "initial_chars": 224,
+            "initial_body_ast_statements": 7,
+            "initial_source": "    def _insert(self, k, v):\n        root = self.root\n        cells = self._map.setdefault(k, [])\n        last = root[PREV]\n        cell = [last, root, k, v]\n        last[NEXT] = root[PREV] = cell\n        cells.append(cell)\n",
+            "reference_source": "    def _insert(self, k, v):\n        root = self.root\n        cells = self._map.setdefault(k, [])\n        last = root[PREV]\n        cell = [last, root, k, v]\n        last[NEXT] = root[PREV] = cell\n        cells.append(cell)\n",
+            "full_reference_edit_tokens": 77,
+            "compact_reference_edit_tokens": 76,
+            "compact_reference_source": "def _insert(self, k, v):\n    root = self.root\n    cells = self._map.setdefault(k, [])\n    last = root[PREV]\n    cell = [last, root, k, v]\n    last[NEXT] = root[PREV] = cell\n    cells.append(cell)\n",
+            "source_changed": false
+          },
+          "OrderedMultiDict.setdefault": {
+            "initial_lines": 9,
+            "initial_chars": 420,
+            "initial_body_ast_statements": 5,
+            "initial_source": "    def setdefault(self, k, default=_MISSING):\n        \"\"\"If key *k* is in the dictionary, return its value. If not, insert\n        *k* with a value of *default* and return *default*. *default*\n        defaults to ``None``. See :meth:`dict.setdefault` for more\n        information.\n        \"\"\"\n        if not super().__contains__(k):\n            self[k] = None if default is _MISSING else default\n        return self[k]\n",
+            "reference_source": "    def setdefault(self, k, default=_MISSING):\n        \"\"\"If key *k* is in the dictionary, return its value. If not, insert\n        *k* with a value of *default* and return *default*. *default*\n        defaults to ``None``. See :meth:`dict.setdefault` for more\n        information.\n        \"\"\"\n        if not super().__contains__(k):\n            self[k] = None if default is _MISSING else default\n        return self[k]\n",
+            "full_reference_edit_tokens": 115,
+            "compact_reference_edit_tokens": 52,
+            "compact_reference_source": "def setdefault(self, k, default=_MISSING):\n    if not super().__contains__(k):\n        self[k] = None if default is _MISSING else default\n    return self[k]\n",
+            "source_changed": false
+          }
+        }
+      }
+    }
+  }
+}

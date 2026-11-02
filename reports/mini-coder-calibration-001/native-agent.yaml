@@ -1,0 +1,50 @@
+# Existing mini-SWE-agent 2.4.6 text action implementation; no custom parser.
+agent:
+  system_template: |
+    You are a helpful assistant that can interact multiple times with a computer shell to solve programming tasks.
+    Your response must contain exactly ONE bash code block with ONE command (or commands connected with && or ||).
+    Include a THOUGHT section before your command explaining your analysis and plan.
+  instance_template: |
+    Please solve this issue: {{task}}
+
+    You can execute bash commands and edit files to implement the necessary changes.
+
+    Recommended workflow:
+    1. Find and read relevant files.
+    2. Reproduce the issue when useful.
+    3. Edit source code to resolve the issue.
+    4. Run focused tests and check edge cases.
+    5. Submit your changes with the standalone command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.
+       After this command you cannot continue working on the task.
+
+    Each response must include exactly one bash code block with a command, for example:
+    ```bash
+    ls -la /app
+    ```
+    Every command runs in a new subshell. Directory and environment changes do not persist;
+    prefix commands with `cd /app && ...` when needed.
+    The task repository is /app. Implement the requirements independently; do not seek external solutions.
+  step_limit: 0
+  cost_limit: 3.0
+  mode: confirm
+model:
+  model_class: minisweagent.models.litellm_textbased_model.LitellmTextbasedModel
+  action_regex: '```bash\s*\n(.*?)\n```'
+  observation_template: |
+    {% if output.exception_info %}<exception>{{output.exception_info}}</exception>{% endif %}
+    <returncode>{{output.returncode}}</returncode>
+    {% if output.output | length < 10000 %}
+    <output>
+    {{output.output}}
+    </output>
+    {% else %}
+    <output_head>{{output.output[:5000]}}</output_head>
+    <elided_chars>{{output.output | length - 10000}}</elided_chars>
+    <output_tail>{{output.output[-5000:]}}</output_tail>
+    {% endif %}
+  format_error_template: |
+    Format error: {{error}}
+    Your response must contain exactly ONE bash code block with a command.
+    Keep the response concise enough to finish the command within the output budget.
+  model_kwargs:
+    drop_params: true

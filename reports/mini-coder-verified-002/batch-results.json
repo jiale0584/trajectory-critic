@@ -1,0 +1,251 @@
+{
+  "epoch": 1793212324.305962,
+  "results": [
+    {
+      "instance_id": "django__django-14559",
+      "repo": "django/django",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/django/db/models/query.py b/django/db/models/query.py\nindex 387deca527..d2f28b58b9 100644\n--- a/django/db/models/query.py\n+++ b/django/db/models/query.py\n@@ -524,49 +524,7 @@ class QuerySet:\n \n         return objs\n \n-    def bulk_update(self, objs, fields, batch_size=None):\n-        \"\"\"\n-        Update the given fields in each of the given objects in the database.\n-        \"\"\"\n-        if batch_size is not None and batch_size < 0:\n-            raise ValueError('Batch size must be a positive integer.')\n-        if not fields:\n-            raise ValueError('Field names must be given to bulk_update().')\n-        objs = tuple(objs)\n-        if any(obj.pk is None for obj in objs):\n-            raise ValueError('All bulk_update() objects must have a primary key set.')\n-        fields = [self.model._meta.get_field(name) for name in fields]\n-        if any(not f.concrete or f.many_to_many for f in fields):\n-            raise ValueError('bulk_update() can only be used with concrete fields.')\n-        if any(f.primary_key for f in fields):\n-            raise ValueError('bulk_update() cannot be used with primary key fields.')\n-        if not objs:\n-            return\n-        # PK is used twice in the resulting update query, once in the filter\n-        # and once in the WHEN. Each field will also have one CAST.\n-        max_batch_size = connections[self.db].ops.bulk_batch_size(['pk', 'pk'] + fields, objs)\n-        batch_size = min(batch_size, max_batch_size) if batch_size else max_batch_size\n-        requires_casting = connections[self.db].features.requires_casted_case_in_updates\n-        batches = (objs[i:i + batch_size] for i in range(0, len(objs), batch_size))\n-        updates = []\n-        for batch_objs in batches:\n-            update_kwargs = {}\n-            for field in fields:\n-                when_statements = []\n-                for obj in batch_objs:\n-                    attr = getattr(obj, field.attname)\n-                    if not isinstance(attr, Expression):\n-                        attr = Value(attr, output_field=field)\n-                    when_statements.append(When(pk=obj.pk, then=attr))\n-                case_statement = Case(*when_statements, output_field=field)\n-                if requires_casting:\n-                    case_statement = Cast(case_statement, output_field=field)\n-                update_kwargs[field.attname] = case_statement\n-            updates.append(([obj.pk for obj in batch_objs], update_kwargs))\n-        with transaction.atomic(using=self.db, savepoint=False):\n-            for pks, update_kwargs in updates:\n-                self.filter(pk__in=pks).update(**update_kwargs)\n-    bulk_update.alters_data = True\n+\n \n     def get_or_create(self, defaults=None, **kwargs):\n         \"\"\"\n@@ -2031,3 +1989,49 @@ def get_related_populators(klass_info, select, db):\n         rel_cls = RelatedPopulator(rel_klass_info, select, db)\n         iterators.append(rel_cls)\n     return iterators\n+    def bulk_update(self, objs, fields, batch_size=None):\n+        \"\"\"\n+        Update the given fields in each of the given objects in the database.\n+        \"\"\"\n+        if batch_size is not None and batch_size < 0:\n+            raise ValueError('Batch size must be a positive integer.')\n+        if not fields:\n+            raise ValueError('Field names must be given to bulk_update().')\n+        objs = tuple(objs)\n+        if any(obj.pk is None for obj in objs):\n+            raise ValueError('All bulk_update() objects must have a primary key set.')\n+        fields = [self.model._meta.get_field(name) for name in fields]\n+        if any(not f.concrete or f.many_to_many for f in fields):\n+            raise ValueError('bulk_update() can only be used with concrete fields.')\n+        if any(f.primary_key for f in fields):\n+            raise ValueError('bulk_update() cannot be used with primary key fields.')\n+        if not objs:\n+            return\n+        # PK is used twice in the resulting update query, once in the filter\n+        # and once in the WHEN. Each field will also have one CAST.\n+        max_batch_size = connections[self.db].ops.bulk_batch_size(['pk', 'pk'] + fields, objs)\n+        batch_size = min(batch_size, max_batch_size) if batch_size else max_batch_size\n+        requires_casting = connections[self.db].features.requires_casted_case_in_updates\n+        batches = (objs[i:i + batch_size] for i in range(0, len(objs), batch_size))\n+        updates = []\n+        for batch_objs in batches:\n+            update_kwargs = {}\n+            for field in fields:\n+                when_statements = []\n+                for obj in batch_objs:\n+                    attr = getattr(obj, field.attname)\n+                    if not isinstance(attr, Expression):\n+                        attr = Value(attr, output_field=field)\n+                    when_statements.append(When(pk=obj.pk, then=attr))\n+                case_statement = Case(*when_statements, output_field=field)\n+                if requires_casting:\n+                    case_statement = Cast(case_statement, output_field=field)\n+                update_kwargs[field.attname] = case_statement\n+            updates.append(([obj.pk for obj in batch_objs], update_kwargs))\n+        with transaction.atomic(using=self.db, savepoint=False):\n+            total_rows = 0\n+            for pks, update_kwargs in updates:\n+                rows = self.filter(pk__in=pks).update(**update_kwargs)\n+                total_rows += rows\n+        return total_rows\n+    bulk_update.alters_data = True\n"
+      },
+      "tools": 26,
+      "context_exhausted": false,
+      "started_epoch": 1793211190.44841,
+      "ended_epoch": 1793211292.0017128,
+      "seconds": 101.55330395698547,
+      "terminal_patch_sha256": "e154b58b56aac20460ae2b912b1ae0ff74162c8a8adbbbda95377272ede047c4",
+      "evaluation": {
+        "reward": 0,
+        "valid": true,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": false,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [],
+              "failure": [
+                "test_empty_objects (queries.test_bulk_update.BulkUpdateTests)",
+                "test_large_batch (queries.test_bulk_update.BulkUpdateTests)",
+                "test_updated_rows_when_passing_duplicates (queries.test_bulk_update.BulkUpdateTests)"
+              ]
+            },
+            "PASS_TO_PASS": {
+              "success": [],
+              "failure": [
+                "test_batch_size (queries.test_bulk_update.BulkUpdateNoteTests)",
+                "test_foreign_keys_do_not_lookup (queries.test_bulk_update.BulkUpdateNoteTests)",
+                "test_functions (queries.test_bulk_update.BulkUpdateNoteTests)",
+                "test_multiple_fields (queries.test_bulk_update.BulkUpdateNoteTests)",
+                "test_set_field_to_null (queries.test_bulk_update.BulkUpdateNoteTests)",
+                "test_set_mixed_fields_to_null (queries.test_bulk_update.BulkUpdateNoteTests)",
+                "test_simple (queries.test_bulk_update.BulkUpdateNoteTests)",
+                "test_unsaved_models (queries.test_bulk_update.BulkUpdateNoteTests)",
+                "test_booleanfield (queries.test_bulk_update.BulkUpdateTests)",
+                "test_custom_db_columns (queries.test_bulk_update.BulkUpdateTests)",
+                "test_custom_pk (queries.test_bulk_update.BulkUpdateTests)",
+                "test_datetime_field (queries.test_bulk_update.BulkUpdateTests)",
+                "test_falsey_pk_value (queries.test_bulk_update.BulkUpdateTests)",
+                "test_field_references (queries.test_bulk_update.BulkUpdateTests)",
+                "test_inherited_fields (queries.test_bulk_update.BulkUpdateTests)",
+                "test_invalid_batch_size (queries.test_bulk_update.BulkUpdateTests)",
+                "test_ipaddressfield (queries.test_bulk_update.BulkUpdateTests)",
+                "test_json_field (queries.test_bulk_update.BulkUpdateTests)",
+                "test_no_fields (queries.test_bulk_update.BulkUpdateTests)",
+                "test_nonexistent_field (queries.test_bulk_update.BulkUpdateTests)",
+                "test_only_concrete_fields_allowed (queries.test_bulk_update.BulkUpdateTests)",
+                "test_update_custom_primary_key (queries.test_bulk_update.BulkUpdateTests)",
+                "test_update_primary_key (queries.test_bulk_update.BulkUpdateTests)"
+              ]
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "eval_returncode": 0,
+        "seconds": 11.739593029022217
+      }
+    },
+    {
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/sympy/sets/contains.py b/sympy/sets/contains.py\nindex b2d4268d12..6191e98ebb 100644\n--- a/sympy/sets/contains.py\n+++ b/sympy/sets/contains.py\n@@ -45,4 +45,5 @@ def binary_symbols(self):\n             isinstance(i, (Eq, Ne))])\n \n     def as_set(self):\n+        return self.args[1]\n         raise NotImplementedError()\n"
+      },
+      "tools": 22,
+      "context_exhausted": false,
+      "started_epoch": 1793211190.448395,
+      "ended_epoch": 1793211304.01871,
+      "seconds": 113.57031488418579,
+      "terminal_patch_sha256": "e7f799021f48b7df627339a4b1e890e3f6229228b73832868d2dc20249a1104d",
+      "evaluation": {
+        "reward": 1,
+        "valid": true,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": true,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [
+                "test_as_set"
+              ],
+              "failure": []
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_contains_basic",
+                "test_issue_6194",
+                "test_issue_10326",
+                "test_binary_symbols"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "eval_returncode": 0,
+        "seconds": 4.514985084533691
+      }
+    },
+    {
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/sympy/combinatorics/permutations.py b/sympy/combinatorics/permutations.py\nindex 136ed5a47..72b503c35 100755\n--- a/sympy/combinatorics/permutations.py\n+++ b/sympy/combinatorics/permutations.py\n@@ -895,7 +895,7 @@ def __new__(cls, *args, **kwargs):\n         # counting starts from 1.\n \n         temp = flatten(args)\n-        if has_dups(temp):\n+        if has_dups(temp) and not is_cycle:\n             if is_cycle:\n                 raise ValueError('there were repeated elements; to resolve '\n                 'cycles use Cycle%s.' % ''.join([str(tuple(c)) for c in args]))\n"
+      },
+      "tools": 26,
+      "context_exhausted": false,
+      "started_epoch": 1793211190.4484868,
+      "ended_epoch": 1793211355.354638,
+      "seconds": 164.90615129470825,
+      "terminal_patch_sha256": "45d518c312c9423c8a7adf2c8f9073d80219277d54e545f9865e26823c87fef9",
+      "evaluation": {
+        "reward": 1,
+        "valid": true,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": true,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [
+                "test_args"
+              ],
+              "failure": []
+            },
+            "PASS_TO_PASS": {
+              "success": [
+                "test_Permutation",
+                "test_josephus",
+                "test_ranking",
+                "test_mul",
+                "test_Cycle",
+                "test_from_sequence",
+                "test_printing_cyclic"
+              ],
+              "failure": []
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "eval_returncode": 0,
+        "seconds": 5.847157955169678
+      }
+    },
+    {
+      "instance_id": "django__django-16642",
+      "repo": "django/django",
+      "exit": {
+        "exit_status": "Submitted",
+        "submission": "diff --git a/django/http/response.py b/django/http/response.py\nindex f62dec8ce9..0a0935a8c8 100644\n--- a/django/http/response.py\n+++ b/django/http/response.py\n@@ -605,13 +605,7 @@ class FileResponse(StreamingHttpResponse):\n         filename = os.path.basename(self.filename or filename)\n         if self._no_explicit_content_type:\n             if filename:\n-                content_type, encoding = mimetypes.guess_type(filename)\n-                # Encoding isn't set to prevent browsers from automatically\n-                # uncompressing files.\n-                content_type = {\n-                    \"bzip2\": \"application/x-bzip\",\n-                    \"gzip\": \"application/gzip\",\n-                    \"xz\": \"application/x-xz\",\n+                    content_type = \"application/octet-stream\"\n                 }.get(encoding, content_type)\n                 self.headers[\"Content-Type\"] = (\n                     content_type or \"application/octet-stream\"\n@@ -747,3 +741,19 @@ class JsonResponse(HttpResponse):\n         kwargs.setdefault(\"content_type\", \"application/json\")\n         data = json.dumps(data, cls=encoder, **json_dumps_params)\n         super().__init__(content=data, **kwargs)\n+                content_type, encoding = mimetypes.guess_type(filename)\n+                # Encoding isn't set to prevent browsers from automatically\n+                # uncompressing files.\n+                content_type = {\n+                    \"bzip2\": \"application/x-bzip\",\n+                    \"gzip\": \"application/gzip\",\n+                    \"xz\": \"application/x-xz\",\n+                    \"br\": \"application/octet-stream\",\n+                    \"compress\": \"application/octet-stream\",\n+                }.get(encoding, content_type)\n+                # Special handling for .Z and .br extensions to avoid text/html\n+                if filename.endswith((\".Z\", \".br\")):\n+                    content_type = \"application/octet-stream\"\n+                self.headers[\"Content-Type\"] = (\n+                    content_type or \"application/octet-stream\"\n+                )\n"
+      },
+      "tools": 57,
+      "context_exhausted": false,
+      "started_epoch": 1793211190.4484322,
+      "ended_epoch": 1793211423.79789,
+      "seconds": 233.3494577407837,
+      "terminal_patch_sha256": "19b8225bd4edb07ddae3f43cddfb11a69ca4b822e69b930f59ef55465e21f284",
+      "evaluation": {
+        "reward": 0,
+        "valid": true,
+        "report": {
+          "patch_is_None": false,
+          "patch_exists": true,
+          "patch_successfully_applied": true,
+          "resolved": false,
+          "tests_status": {
+            "FAIL_TO_PASS": {
+              "success": [],
+              "failure": [
+                "If compressed responses are served with the uncompressed Content-Type"
+              ]
+            },
+            "PASS_TO_PASS": {
+              "success": [],
+              "failure": [
+                "Headers are set correctly with a buffer when an absolute filename is",
+                "test_content_disposition_buffer (responses.test_fileresponse.FileResponseTests.test_content_disposition_buffer)",
+                "test_content_disposition_buffer_attachment (responses.test_fileresponse.FileResponseTests.test_content_disposition_buffer_attachment)",
+                "test_content_disposition_buffer_explicit_filename (responses.test_fileresponse.FileResponseTests.test_content_disposition_buffer_explicit_filename)",
+                "test_content_disposition_escaping (responses.test_fileresponse.FileResponseTests.test_content_disposition_escaping)",
+                "test_content_disposition_file (responses.test_fileresponse.FileResponseTests.test_content_disposition_file)",
+                "test_content_length_buffer (responses.test_fileresponse.FileResponseTests.test_content_length_buffer)",
+                "test_content_length_file (responses.test_fileresponse.FileResponseTests.test_content_length_file)",
+                "test_content_length_nonzero_starting_position_buffer (responses.test_fileresponse.FileResponseTests.test_content_length_nonzero_starting_position_buffer)",
+                "test_content_length_nonzero_starting_position_file (responses.test_fileresponse.FileResponseTests.test_content_length_nonzero_starting_position_file)",
+                "test_content_length_nonzero_starting_position_file_seekable_no_tell (responses.test_fileresponse.FileResponseTests.test_content_length_nonzero_starting_position_file_seekable_no_tell)",
+                "test_content_type_buffer (responses.test_fileresponse.FileResponseTests.test_content_type_buffer)",
+                "test_content_type_buffer_explicit (responses.test_fileresponse.FileResponseTests.test_content_type_buffer_explicit)",
+                "test_content_type_buffer_explicit_default (responses.test_fileresponse.FileResponseTests.test_content_type_buffer_explicit_default)",
+                "test_content_type_buffer_named (responses.test_fileresponse.FileResponseTests.test_content_type_buffer_named)",
+                "test_content_type_file (responses.test_fileresponse.FileResponseTests.test_content_type_file)",
+                "test_file_from_named_pipe_response (responses.test_fileresponse.FileResponseTests.test_file_from_named_pipe_response)",
+                "test_repr (responses.test_fileresponse.FileResponseTests.test_repr)",
+                "test_response_buffer (responses.test_fileresponse.FileResponseTests.test_response_buffer)",
+                "test_response_nonzero_starting_position (responses.test_fileresponse.FileResponseTests.test_response_nonzero_starting_position)",
+                "test_unicode_attachment (responses.test_fileresponse.FileResponseTests.test_unicode_attachment)"
+              ]
+            },
+            "FAIL_TO_FAIL": {
+              "success": [],
+              "failure": []
+            },
+            "PASS_TO_FAIL": {
+              "success": [],
+              "failure": []
+            }
+          }
+        },
+        "eval_returncode": 0,
+        "seconds": 12.351838827133179
+      }
+    }
+  ],
+  "training": false
+}

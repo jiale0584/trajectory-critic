@@ -1,0 +1,1 @@
+{"version": "tc-test-in-loop-v1", "kind": "action_boundary", "reason": "unchanged", "changed_paths": [], "tests": 0, "actor_action": 4, "remaining": {"tests": 2, "test_seconds": 5.965226499829441, "tool_calls": 55}}

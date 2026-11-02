@@ -1,0 +1,11 @@
+{
+  "pid": 67997,
+  "epoch": 1793203541.830109,
+  "command": [
+    "/Users/Apple/Projects/trajectory-critic/.venv-prep/bin/python",
+    "-u",
+    "-B",
+    "/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/opencode/mini_coder_batch.py"
+  ],
+  "prior_attempt": "Python symlink resolved outside venv; failed before any formal admission"
+}

@@ -1,0 +1,24 @@
+{
+  "exit_status": "RepeatedFormatError",
+  "api_calls": 3,
+  "cost_usd": 0.0,
+  "message_count": 6,
+  "restore_seconds": null,
+  "agent_seconds": 46.842597533,
+  "model_seconds": 46.817470558000004,
+  "tool_seconds": 0.0,
+  "checkpoint_seconds": 0.0,
+  "failure_stage": null,
+  "termination_kind": "completed",
+  "termination_reason": "RepeatedFormatError",
+  "artifact_provenance": {
+    "status": "completed",
+    "source": "live_repository_after_agent_exit",
+    "path": "/logs/agent/model.patch",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "truncated": false
+  },
+  "request_budget": null,
+  "patch_export_seconds": 0.11756820906884968
+}

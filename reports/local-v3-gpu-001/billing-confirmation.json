@@ -1,0 +1,38 @@
+{
+  "instance_id": "gpu-instance-f7cfb46e",
+  "observed_utc": "2026-10-26T14:53:42.197974+00:00",
+  "source": "authenticated completed current-session compute order details",
+  "orders": [
+    {
+      "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026053004712909972?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+      "order_number": "20261026057004712885292",
+      "amount_cny": 0.79,
+      "payment_status": "已完成",
+      "created_beijing": "2026-10-26 22:01:34",
+      "period_start_beijing": "2026-10-26 21:37:53",
+      "period_end_beijing": "2026-10-26 22:00:00",
+      "resource_id": "gpu-instance-f7cfb46e",
+      "product_type": "容器实例"
+    },
+    {
+      "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026053007737174639?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+      "order_number": "20261026056907737157426",
+      "amount_cny": 1.86,
+      "payment_status": "已完成",
+      "created_beijing": "2026-10-26 22:51:59",
+      "period_start_beijing": "2026-10-26 22:00:00",
+      "period_end_beijing": "2026-10-26 22:51:58",
+      "resource_id": "gpu-instance-f7cfb46e",
+      "product_type": "容器实例"
+    }
+  ],
+  "compute_paid_cny": 2.65,
+  "compute_period_seconds_from_orders": 4445,
+  "instance_cumulative_usage_seconds": 11855,
+  "prior_usage_seconds": 7409,
+  "current_session_usage_seconds": 4446,
+  "running_compute_cny_hour": 2.15,
+  "retained_disk_displayed_cny_hour": 0,
+  "prior_sessions_compute_excluded": true,
+  "note": "Includes time from manual platform startup, before takeover, execution, archive and stop. Retained disk currently quoted at zero."
+}

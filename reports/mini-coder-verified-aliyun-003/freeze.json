@@ -1,0 +1,273 @@
+{
+  "experiment_id": "tc-mini-coder-verified-aliyun-003",
+  "epoch": 1793241328.681567,
+  "parent_freeze_sha256": "46b32ca06ec20b1497c99e92d1e57bc1204b6475aab7c676be14363910bb49ca",
+  "parent_results_sha256": "541c69b6e7159acf072bad72e8fc0e9c0c33fd2060749a666dce6d77ac9aeb3e",
+  "rollouts_sha256": "856647943fc5255d549ba93ffc9d23fd54aa51aa7173c542bd381faa836c0bc4",
+  "rollouts": [
+    {
+      "run_id": "resume-matplotlib__matplotlib-25122",
+      "cohort": "verified_remaining_eight",
+      "instance_id": "matplotlib__matplotlib-25122",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "5ec2bd279729ff534719b8bf238dbbca907b93c5",
+      "version": "3.6",
+      "root_seed": 1585027319,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "resume-matplotlib__matplotlib-14623",
+      "cohort": "verified_remaining_eight",
+      "instance_id": "matplotlib__matplotlib-14623",
+      "repo": "matplotlib/matplotlib",
+      "base_commit": "d65c9ca20ddf81ef91199e6d819f9d3506ef477c",
+      "version": "3.1",
+      "root_seed": 2132970806,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "resume-scikit-learn__scikit-learn-26194",
+      "cohort": "verified_remaining_eight",
+      "instance_id": "scikit-learn__scikit-learn-26194",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "e886ce4e1444c61b865e7839c9cff5464ee20ace",
+      "version": "1.3",
+      "root_seed": 2703032665,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "resume-scikit-learn__scikit-learn-14894",
+      "cohort": "verified_remaining_eight",
+      "instance_id": "scikit-learn__scikit-learn-14894",
+      "repo": "scikit-learn/scikit-learn",
+      "base_commit": "fdbaa58acbead5a254f2e6d597dc1ab3b947f4c6",
+      "version": "0.22",
+      "root_seed": 1261581923,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "resume-psf__requests-1724",
+      "cohort": "verified_remaining_eight",
+      "instance_id": "psf__requests-1724",
+      "repo": "psf/requests",
+      "base_commit": "1ba83c47ce7b177efe90d5f51f7760680f72eda0",
+      "version": "2.0",
+      "root_seed": 3236471522,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "resume-psf__requests-6028",
+      "cohort": "verified_remaining_eight",
+      "instance_id": "psf__requests-6028",
+      "repo": "psf/requests",
+      "base_commit": "0192aac24123735b3eaf9b08df46429bb770c283",
+      "version": "2.27",
+      "root_seed": 3820576259,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "resume-pytest-dev__pytest-7324",
+      "cohort": "verified_remaining_eight",
+      "instance_id": "pytest-dev__pytest-7324",
+      "repo": "pytest-dev/pytest",
+      "base_commit": "19ad5889353c7f5f2b65cc2acd346b7a9e95dfcd",
+      "version": "5.4",
+      "root_seed": 3416584140,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "resume-pytest-dev__pytest-6202",
+      "cohort": "verified_remaining_eight",
+      "instance_id": "pytest-dev__pytest-6202",
+      "repo": "pytest-dev/pytest",
+      "base_commit": "3a668ea6ff24b0c8f00498c3144c63bac561d925",
+      "version": "5.2",
+      "root_seed": 2412647570,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-1-seed-01",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "version": "1.0",
+      "root_seed": 2026103001,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-1-seed-02",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "version": "1.0",
+      "root_seed": 2026103002,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-1-seed-03",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "version": "1.0",
+      "root_seed": 2026103003,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-1-seed-04",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "version": "1.0",
+      "root_seed": 2026103004,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-1-seed-05",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "version": "1.0",
+      "root_seed": 2026103005,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-1-seed-06",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "version": "1.0",
+      "root_seed": 2026103006,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-1-seed-07",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "version": "1.0",
+      "root_seed": 2026103007,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-1-seed-08",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-12481",
+      "repo": "sympy/sympy",
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "version": "1.0",
+      "root_seed": 2026103008,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-2-seed-01",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "base_commit": "88664e6e0b781d0a8b5347896af74b555e92891e",
+      "version": "1.12",
+      "root_seed": 2026103009,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-2-seed-02",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "base_commit": "88664e6e0b781d0a8b5347896af74b555e92891e",
+      "version": "1.12",
+      "root_seed": 2026103010,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-2-seed-03",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "base_commit": "88664e6e0b781d0a8b5347896af74b555e92891e",
+      "version": "1.12",
+      "root_seed": 2026103011,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-2-seed-04",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "base_commit": "88664e6e0b781d0a8b5347896af74b555e92891e",
+      "version": "1.12",
+      "root_seed": 2026103012,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-2-seed-05",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "base_commit": "88664e6e0b781d0a8b5347896af74b555e92891e",
+      "version": "1.12",
+      "root_seed": 2026103013,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-2-seed-06",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "base_commit": "88664e6e0b781d0a8b5347896af74b555e92891e",
+      "version": "1.12",
+      "root_seed": 2026103014,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-2-seed-07",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "base_commit": "88664e6e0b781d0a8b5347896af74b555e92891e",
+      "version": "1.12",
+      "root_seed": 2026103015,
+      "historical_rollout_repeated": false
+    },
+    {
+      "run_id": "sympy-2-seed-08",
+      "cohort": "targeted_sympy_multiseed",
+      "instance_id": "sympy__sympy-23950",
+      "repo": "sympy/sympy",
+      "base_commit": "88664e6e0b781d0a8b5347896af74b555e92891e",
+      "version": "1.12",
+      "root_seed": 2026103016,
+      "historical_rollout_repeated": false
+    }
+  ],
+  "protocol": {
+    "model_id": "ricdomolm/mini-coder-4b",
+    "revision": "c87892d046a62415a349a6b3aa244bb630fb7417",
+    "dtype": "bfloat16",
+    "max_model_len": 65536,
+    "max_new_tokens": 4096,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "agent_workers": 4,
+    "max_tool_calls": 60
+  },
+  "turn_seed_derivation": "sha256(root_seed:zero_based_turn)[:8], integer",
+  "initial_agent_state": "native verified-002 system + instance templates; no prior rollout messages",
+  "independent_pristine_sandbox_per_rollout": true,
+  "verifier": "official swebench 3.0.15 make_test_spec/get_eval_report on separate pristine sandbox",
+  "targeted_selection_bias": "two tasks selected because historical reward=1; excluded from unbiased Verified rate",
+  "new_seeds_per_selected_task": 8,
+  "outcome_dependent_resampling": false,
+  "training_steps": 0,
+  "gpu_instance_id": "gpu-instance-38e4d58d",
+  "gpu_start_requires_all_needed_templates_admitted": true,
+  "per_task_infrastructure_failure_cancels_other_tasks": false,
+  "same_environment_state_is_not_same_full_agent_decision_state": true
+}

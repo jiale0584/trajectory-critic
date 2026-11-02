@@ -1,0 +1,101 @@
+{
+  "status": "completed",
+  "arm": "base",
+  "repository": "flipt-io__flipt",
+  "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+  "probe": false,
+  "summary": {
+    "branch_id": "t01-base",
+    "harbor_job": "tc-failure-aware-sft-v2-003-t01-base",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_flipt-io__flipt-524f277__7DTJMxR",
+    "first_resumed_api_call": 1,
+    "final_api_calls": 10,
+    "incremental_calls": 10,
+    "final_cost": 0.0,
+    "incremental_cost": 0.0,
+    "first_effective_modification": null,
+    "first_nonempty_checkpoint_patch": null,
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "termination_reason": "Submitted",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": null,
+    "timing": {
+      "rollout_wall_seconds": 163.82762987492606,
+      "restore_seconds": null,
+      "agent_seconds": 21.499403406,
+      "model_seconds": 20.956612118000002,
+      "tool_seconds": 0.5059605750000031,
+      "patch_export_seconds": 0.10471424995921552,
+      "sandbox_and_harbor_overhead_seconds": 142.22351221896685,
+      "regrade_wall_seconds": 132.50334500009194,
+      "checkpoint_seconds": 0.0,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 163.82705624983646,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 162.046513,
+            "sandbox_create_ready_seconds": 3.314441,
+            "agent_setup_seconds": 0.775863,
+            "agent_execution_seconds": 30.312706,
+            "verifier_seconds": 127.125448,
+            "harbor_unattributed_seconds": 0.5180550000000039,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 132.50212187506258,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 130.695836,
+            "sandbox_create_ready_seconds": 2.901472,
+            "agent_setup_seconds": 5e-05,
+            "agent_execution_seconds": 0.271299,
+            "verifier_seconds": 127.047707,
+            "harbor_unattributed_seconds": 0.4753080000000125,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-003/records/roots/t01-base/root.json"
+  },
+  "reward": 0.0,
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-003/harbor/jobs/tc-failure-aware-sft-v2-003-t01-base/instance_flipt-io__flipt-524f277__7DTJMxR/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-003/harbor/jobs/tc-failure-aware-sft-v2-003-t01-base-regrade",
+  "model_calls": 10,
+  "tool_calls": 8,
+  "paired_tool_responses": 8,
+  "seconds": 296.33227705955505
+}

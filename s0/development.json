@@ -1,0 +1,400 @@
+{
+  "schema": "tc-s0-development-v1",
+  "selection": "fixed task roster; source cf-ID then checkpoint step; visible targets/current checkpoint progress/remaining calls; prefer different parent; no reward or final-patch selection",
+  "mode": "executable_only",
+  "live_execution_authorized": false,
+  "states": [
+    {
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "parent": "v0.7-b01-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-01-001",
+      "sample_id": "6bcbdbb708bb63798c271af8e8bc1a854d58ada810061cab1011f7117cb4e1ea",
+      "trace_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-000/instance_ansible__ansible-106909__4EjtcwR/agent/mini-swe-agent.trajectory.json",
+      "trace_sha256": "6dfd4e31a80434be8394fe117081cf0954a3ca34ba299de32f3aa1d5e1c26764",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-000/instance_ansible__ansible-106909__4EjtcwR/agent/checkpoints/step-0004",
+      "manifest_sha256": "bd75942ebacd4b0d96e3d220a9ab58bd64cb2816d19a1d820d3d534d3e152d9e",
+      "step": 4,
+      "recorded_calls_remaining": 8,
+      "recorded_agent_wall_limit": 1200,
+      "recorded_elapsed_seconds": 2.8616981506347656,
+      "source_config_sha256": "40b8d5f6a723e502a2133b591440628d1f795c9e6969f46429c77b5dc62637de",
+      "visible_evidence_markers": [
+        "lib/ansible/module_utils/urls.py",
+        "test/units/module_utils/urls/"
+      ],
+      "state_id": "S0-01",
+      "stage": "information",
+      "checkpoint_fingerprint": "66f1b0eed0d36d250bb2e1e695901256d0d0ab054d1c253d39e2408ccb40f5f1",
+      "visible_prefix_hash": "ec1cfec0c17fef5307ac945189312f1e8778c7d3726a0a6e067d020de5a3f7e4",
+      "budget": {
+        "model_calls": 2,
+        "tool_calls": 2,
+        "wall_seconds": 5.0,
+        "tool_timeout": 1.0,
+        "action_decisions": 1
+      },
+      "budget_scope": "new explicit MOCK action budget, not a reconstructed live suffix envelope",
+      "candidates": [
+        {
+          "candidate_id": "A",
+          "purpose": "inspect multipart implementation",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1000,1130p' lib/ansible/module_utils/urls.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "4e306993fa8cc1b2a5532e40cf360700cd540156b03a036389d4bd5d8c452cd2",
+          "treatment_hash": "4bad519744cb9f8c8c87d7c5ba8e8c328600b02fa3a3b244218b9f9532f97fbc",
+          "q": 0.5
+        },
+        {
+          "candidate_id": "B",
+          "purpose": "locate multipart tests",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -R -n \\\\\\\"prepare_multipart\\\\\\\" test/units/module_utils/urls/\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "fe77cf50d4bdc50cf889f8fced23f991de38347163729897839c7fb976c48dde",
+          "treatment_hash": "066a308aa642fa93e5b133512bc5d00e3485dc01ec8b6a3aa060342e79ff43f7",
+          "q": 0.5
+        }
+      ],
+      "result_exposed_development_only": true
+    },
+    {
+      "task_id": "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59",
+      "parent": "v0.7-b01-v0.7.1-trace_contrastive-seed-20261009-root-task-01-000",
+      "sample_id": "2a76f56780f838d4d9b23c418a09306a53000692f45fddfa9bc2bf5e42f038d9",
+      "trace_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-017/instance_ansible__ansible-106909__Awh8EWK/agent/mini-swe-agent.trajectory.json",
+      "trace_sha256": "a4d5c19597a4c6f156b4407d2d41466baed8f7a3663192b99e78a44bcab7f305",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-017/instance_ansible__ansible-106909__Awh8EWK/agent/checkpoints/step-0009",
+      "manifest_sha256": "e7944308e161b5a2106ff60e20e5babc1df5da31c07f94347205b787a20b8641",
+      "step": 9,
+      "recorded_calls_remaining": 2,
+      "recorded_agent_wall_limit": 1200,
+      "recorded_elapsed_seconds": 30.35455846786499,
+      "source_config_sha256": "10a15b81f16d430672c4d462f2cf382f23a8365d82d3eba2724dd4fd31450f1a",
+      "visible_evidence_markers": [
+        "test/units/module_utils/urls/test_prepare_multipart.py"
+      ],
+      "state_id": "S0-02",
+      "stage": "verification",
+      "checkpoint_fingerprint": "f6f80105cc28e31cde6854ee806a9755d78405aa0b7aa6201be0f1d610f0f90e",
+      "visible_prefix_hash": "85d434ce79f153e2c819ccdffe06935d6a204d2b20978873117a0330e3c1603c",
+      "budget": {
+        "model_calls": 2,
+        "tool_calls": 2,
+        "wall_seconds": 5.0,
+        "tool_timeout": 1.0,
+        "action_decisions": 1
+      },
+      "budget_scope": "new explicit MOCK action budget, not a reconstructed live suffix envelope",
+      "candidates": [
+        {
+          "candidate_id": "A",
+          "purpose": "focused multipart behavioral tests",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && PYTHONPATH=lib python3 -m pytest test/units/module_utils/urls/test_prepare_multipart.py -q\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "b22caabb6e33ae282e1ae095771ebbf98dc99f622f32a5377cd4babcfdea9a68",
+          "treatment_hash": "c3f438f81d6263e5fb0d81fbca85f628486cd80d0930d2d4e0e71dd98c65d870",
+          "q": 0.5
+        },
+        {
+          "candidate_id": "B",
+          "purpose": "broader URL module regression tests",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && PYTHONPATH=lib python3 -m pytest test/units/module_utils/urls/ -q\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "257eede792dcea3d555b188a1b511acf89710ad2fb42075f280618ae5836937b",
+          "treatment_hash": "db3fac225c4d2a5c2d666498d44081fa1eaf6fc7ac1896d88eee0dbbaf5c1da0",
+          "q": 0.5
+        }
+      ],
+      "result_exposed_development_only": true
+    },
+    {
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-03-004",
+      "sample_id": "d84f8674e06b6f58f2b19cadf609ec21321e916f02e9e376d15cdb25a5f3ac2a",
+      "trace_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-002/instance_element-hq__element-web__r533MWR/agent/mini-swe-agent.trajectory.json",
+      "trace_sha256": "31aa1e9721332a5d0bb4ba496b8ee1fedebf439fed950ecde4fcfec943539ca3",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-002/instance_element-hq__element-web__r533MWR/agent/checkpoints/step-0005",
+      "manifest_sha256": "d66692000a4156fcbb2e96da664e4159fff5eaf4f4e69b8bfa9b7a1092199b77",
+      "step": 5,
+      "recorded_calls_remaining": 9,
+      "recorded_agent_wall_limit": 1200,
+      "recorded_elapsed_seconds": 1.4013774394989014,
+      "source_config_sha256": "f69975af632274c949cfa8a9d007b118cf268ca24f69cc57092ef7b2829d989e",
+      "visible_evidence_markers": [
+        "SetIntegrationManager.tsx",
+        "GeneralUserSettingsTab.tsx"
+      ],
+      "state_id": "S0-03",
+      "stage": "information",
+      "checkpoint_fingerprint": "d7a1c0e7a77e26a5c261745e05695ae8bd36f0263582e55d1da3b44cbe0e3347",
+      "visible_prefix_hash": "51ececfd98ca47ff51204cc8728bc5744f8afe4d5345b6a1dc010b31371edaa6",
+      "budget": {
+        "model_calls": 2,
+        "tool_calls": 2,
+        "wall_seconds": 5.0,
+        "tool_timeout": 1.0,
+        "action_decisions": 1
+      },
+      "budget_scope": "new explicit MOCK action budget, not a reconstructed live suffix envelope",
+      "candidates": [
+        {
+          "candidate_id": "A",
+          "purpose": "inspect integration component",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/SetIntegrationManager.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "8b3612891030865978f7bf821f453a18eb477554338d7b3108d570850619bf04",
+          "treatment_hash": "c503546c564f3d76d9dd76aaa4d14ed3313f7c7b5c07ecefba44918686801f06",
+          "q": 0.5
+        },
+        {
+          "candidate_id": "B",
+          "purpose": "inspect general settings container",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && cat src/components/views/settings/tabs/user/GeneralUserSettingsTab.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "f7a16387cd73de3e5e85fc390e8e1a93d5034e7aa83b3561a110df42b034e75e",
+          "treatment_hash": "ffc62c69d8526f5813ee0430d4def6d1e42706d14634f272c5ebf8a3193774a2",
+          "q": 0.5
+        }
+      ],
+      "result_exposed_development_only": true
+    },
+    {
+      "task_id": "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-03-004",
+      "sample_id": "4dbb0da91eccd677c626a4cd41d972c4fe47ac567835876630dbd83c28a2d9b5",
+      "trace_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-011/instance_element-hq__element-web__vX23KAg/agent/mini-swe-agent.trajectory.json",
+      "trace_sha256": "8aa272bdb457080a1fe667be74bf690a36777bfcc59988551acba62a67cab97f",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-011/instance_element-hq__element-web__vX23KAg/agent/checkpoints/step-0010",
+      "manifest_sha256": "b26af29a82518f13b0b6b73a988f23b2910170cbafcd897805def3d625e3477f",
+      "step": 10,
+      "recorded_calls_remaining": 1,
+      "recorded_agent_wall_limit": 1200,
+      "recorded_elapsed_seconds": 26.959592580795288,
+      "source_config_sha256": "80c3abab394f4f46b0b8d45ca0df31109effb38e1ff0d6930f0ed2b115eae1c5",
+      "visible_evidence_markers": [
+        "GeneralUserSettingsTab-test.tsx",
+        "SecurityUserSettingsTab-test.tsx"
+      ],
+      "state_id": "S0-04",
+      "stage": "verification",
+      "checkpoint_fingerprint": "a7f6227b287d9362058e4204cd4b1cd38fd212e85c2fd813eef40a1cb83718d6",
+      "visible_prefix_hash": "f9e3ca540fe9494c83ddc1c20e1115481741292fede16cbadc3091c86b35ac97",
+      "budget": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "wall_seconds": 5.0,
+        "tool_timeout": 1.0,
+        "action_decisions": 1
+      },
+      "budget_scope": "new explicit MOCK action budget, not a reconstructed live suffix envelope",
+      "candidates": [
+        {
+          "candidate_id": "A",
+          "purpose": "general settings component tests",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && yarn jest --runInBand test/components/views/settings/tabs/user/GeneralUserSettingsTab-test.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "a320ec237c87c871ff6de5029d2f3a84ea44ece24a8df60c52a42a96bc6947e6",
+          "treatment_hash": "2cee56d8b5b6eb814b32efac77d664c200789ddf1773c3283cfd737d48e0ae58",
+          "q": 0.5
+        },
+        {
+          "candidate_id": "B",
+          "purpose": "security settings component tests",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && yarn jest --runInBand test/components/views/settings/tabs/user/SecurityUserSettingsTab-test.tsx\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "ace3248c6644787d1cbc1e6e58a56fad946aeae810ded90c5be395b4f752023e",
+          "treatment_hash": "0d2b7df83dd6bd4c35539d6a3edd0c6862c7dda8e447ed84fab0f2dff3be7992",
+          "q": 0.5
+        }
+      ],
+      "result_exposed_development_only": true
+    },
+    {
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "parent": "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-02-002",
+      "sample_id": "f8e74a68a970172c2490fd046f0a0181a1491f0931b651af4032ed342b228ae4",
+      "trace_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-005/instance_future-architect__vuls__auCkSPZ/agent/mini-swe-agent.trajectory.json",
+      "trace_sha256": "d2f93823bdea571256c4c6b0ccd561d296b789a9f4f0533ac45394f632f5ee70",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-005/instance_future-architect__vuls__auCkSPZ/agent/checkpoints/step-0004",
+      "manifest_sha256": "2542be53d077fb3b9f305d1ad974abe112d0eecb4957580534cf63dd2dbb9905",
+      "step": 4,
+      "recorded_calls_remaining": 9,
+      "recorded_agent_wall_limit": 1200,
+      "recorded_elapsed_seconds": 1.290914535522461,
+      "source_config_sha256": "030272a8b641c831525932b3f80e087a7f78ec5143597f5560dc0d491245ffb2",
+      "visible_evidence_markers": [
+        "config/os.go",
+        "gost/ubuntu.go"
+      ],
+      "state_id": "S0-05",
+      "stage": "information",
+      "checkpoint_fingerprint": "b0debe83b72f896dd95fdb8d207bfe68ccef37782abfb0a5d599afbe6804d3b2",
+      "visible_prefix_hash": "27cbaf36b521c343f604fab5964dafb369cda55e27227d32ed626cbc97af49af",
+      "budget": {
+        "model_calls": 2,
+        "tool_calls": 2,
+        "wall_seconds": 5.0,
+        "tool_timeout": 1.0,
+        "action_decisions": 1
+      },
+      "budget_scope": "new explicit MOCK action budget, not a reconstructed live suffix envelope",
+      "candidates": [
+        {
+          "candidate_id": "A",
+          "purpose": "inspect EOL configuration",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '90,180p' config/os.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "41748cf056aac96ee875240699e59bd3f546fefd8512734cdd4abb62faa753f9",
+          "treatment_hash": "9e604c6258fb590fddadb3d72202545f6565756400eb6efe7bac52bf85846ebd",
+          "q": 0.5
+        },
+        {
+          "candidate_id": "B",
+          "purpose": "inspect Ubuntu advisory mapping",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '1,180p' gost/ubuntu.go\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "18662e93f33cbc035e7b7ad44e484e49f8507b17db7cc1a59d97852931d9a48d",
+          "treatment_hash": "4ab6fb58285e1d9a775f30ded556e54d6358b43f30d8c1dfbc375b72cb3fbfb7",
+          "q": 0.5
+        }
+      ],
+      "result_exposed_development_only": true
+    },
+    {
+      "task_id": "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0",
+      "parent": "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-02-002",
+      "sample_id": "017d7d9a67a354fc634ce6d156edc65838548337909e4a690938edf84614d32d",
+      "trace_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-054/instance_future-architect__vuls__fXoLekM/agent/mini-swe-agent.trajectory.json",
+      "trace_sha256": "dcba99871ed54965c41e749a43fe9dd91bf75890e6b7472da3564c795749b186",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-054/instance_future-architect__vuls__fXoLekM/agent/checkpoints/step-0013",
+      "manifest_sha256": "d0eb13399f26eabd437afb8606ea2fbbc593c759269b1dcbf0c0e5e4cc51f23a",
+      "step": 13,
+      "recorded_calls_remaining": 1,
+      "recorded_agent_wall_limit": 1200,
+      "recorded_elapsed_seconds": 21.079680919647217,
+      "source_config_sha256": "141ea57da64ed9943897d186e280f74c5d3c2efef01a33822511c7327bb0ab44",
+      "visible_evidence_markers": [
+        "config/os_test.go",
+        "gost/ubuntu_test.go"
+      ],
+      "state_id": "S0-06",
+      "stage": "verification",
+      "checkpoint_fingerprint": "fa66ad9f65a53ee8bc9ac8b84bc71d53acba5e0f2389479080d7c708b879be90",
+      "visible_prefix_hash": "3d5623fb5d8fa7d8993707c778b9d9e422259919ef887421e54bbfe04eb2ea11",
+      "budget": {
+        "model_calls": 1,
+        "tool_calls": 2,
+        "wall_seconds": 5.0,
+        "tool_timeout": 1.0,
+        "action_decisions": 1
+      },
+      "budget_scope": "new explicit MOCK action budget, not a reconstructed live suffix envelope",
+      "candidates": [
+        {
+          "candidate_id": "A",
+          "purpose": "EOL behavior tests",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && go test ./config -run TestEOL -count=1\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "9afdf694f813bb317e108e9800645009bf30f8f8e55106c2550e42b627b1d0bc",
+          "treatment_hash": "1dba573e2e6ab4131b57a4e3c51f1f52b0a7af942a8e0957e958aec9edcc2280",
+          "q": 0.5
+        },
+        {
+          "candidate_id": "B",
+          "purpose": "Ubuntu advisory mapping tests",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && go test ./gost -run Ubuntu -count=1\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "f647c0b527afe286f2045f1cb31841ca7ac8ffdec51e9667e076685216a00bbe",
+          "treatment_hash": "7eedc1bf7bada607b74ddd23a24b2c0b4a63ba6fc703d8d4b9edd2670f652631",
+          "q": 0.5
+        }
+      ],
+      "result_exposed_development_only": true
+    },
+    {
+      "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "parent": "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-01-000",
+      "sample_id": "24388f35a9111e303cf86f9f702c1230a8de25fdcaadd6d2b7f6d164e0c7e675",
+      "trace_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-008/instance_qutebrowser__qutebrowse__HZJBgmc/agent/mini-swe-agent.trajectory.json",
+      "trace_sha256": "4de4d61a957b6e9f31b6f3de6507b2a92837ce28307010229630350e31981a5d",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-008/instance_qutebrowser__qutebrowse__HZJBgmc/agent/checkpoints/step-0003",
+      "manifest_sha256": "a570a0b7c56cda4d16a8e4b3f3abf53d1e2cbe6cc72daabeb3de75e0bac0934b",
+      "step": 3,
+      "recorded_calls_remaining": 8,
+      "recorded_agent_wall_limit": 1200,
+      "recorded_elapsed_seconds": 3.4219117164611816,
+      "source_config_sha256": "6f233eab75c65519d0cf74510ede63dfd72c128cf3e589b3d8d10e9057222011",
+      "visible_evidence_markers": [
+        "qutebrowser/utils/utils.py",
+        "tests/unit/utils/test_utils.py"
+      ],
+      "state_id": "S0-07",
+      "stage": "information",
+      "checkpoint_fingerprint": "f451c49e01cae9bab23a261015cc0b694688125da1acc89a4c03e85a3dcf9771",
+      "visible_prefix_hash": "677f5bd22ca06d758ed79885ea1359914686e1af54041953dc2123968aebd8c4",
+      "budget": {
+        "model_calls": 2,
+        "tool_calls": 2,
+        "wall_seconds": 5.0,
+        "tool_timeout": 1.0,
+        "action_decisions": 1
+      },
+      "budget_scope": "new explicit MOCK action budget, not a reconstructed live suffix envelope",
+      "candidates": [
+        {
+          "candidate_id": "A",
+          "purpose": "inspect point/rectangle implementation",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && sed -n '780,870p' qutebrowser/utils/utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "84e85fb11c40887d5aaf107c932fb52829a1c908d9c6a80efae2c1e3714cfafd",
+          "treatment_hash": "0c48b57fcfd18d1cabfa06a6d358ae0139f999fba17558ca2916b6d3d40bc315",
+          "q": 0.5
+        },
+        {
+          "candidate_id": "B",
+          "purpose": "inspect utility behavioral tests",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && grep -n \\\\\\\"parse_rect\\\\\\\\|QPoint\\\\\\\\|parse_point\\\\\\\" tests/unit/utils/test_utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "5c146a85d6a9c8eb933bf41b36803f14e2be3938f4ba862228a1765d4838e9ae",
+          "treatment_hash": "cea61392cc5a8644f992bf5a841237977170a3ccc4420b1209619b1221f48861",
+          "q": 0.5
+        }
+      ],
+      "result_exposed_development_only": true
+    },
+    {
+      "task_id": "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+      "parent": "v0.7-b09-v0.7.1-trace_contrastive-seed-20261009-root-task-01-000",
+      "sample_id": "d6e9fa033781930c8cc1944658500285824622a880a39c8790314c8c32561936",
+      "trace_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-016/instance_qutebrowser__qutebrowse__hXijXJv/agent/mini-swe-agent.trajectory.json",
+      "trace_sha256": "d0ffe3df7638c373cf1f57d7269a1b2bdcd7eb659c2dfd9c7927b24b75aa5ee2",
+      "checkpoint_path": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-016/instance_qutebrowser__qutebrowse__hXijXJv/agent/checkpoints/step-0007",
+      "manifest_sha256": "e95940386d5a83616208ef1f8313834c3aacb0ba5e447e6c17906904c197627a",
+      "step": 7,
+      "recorded_calls_remaining": 4,
+      "recorded_agent_wall_limit": 1200,
+      "recorded_elapsed_seconds": 13.53448224067688,
+      "source_config_sha256": "fcc75534ac37dfa746889a77b7c6df4e09f41aa24d9f697335ea9385754ea117",
+      "visible_evidence_markers": [
+        "tests/unit/utils/test_utils.py",
+        "qutebrowser/utils/utils.py"
+      ],
+      "state_id": "S0-08",
+      "stage": "verification",
+      "checkpoint_fingerprint": "abfb9423168d162e0485b4b5f1c54b27ff17d15610c8eadd3540fac17bdacb27",
+      "visible_prefix_hash": "dd193ef6611ac4d713371b866d9ccf40bb0790998a597da9ab334b5f53a1b004",
+      "budget": {
+        "model_calls": 2,
+        "tool_calls": 2,
+        "wall_seconds": 5.0,
+        "tool_timeout": 1.0,
+        "action_decisions": 1
+      },
+      "budget_scope": "new explicit MOCK action budget, not a reconstructed live suffix envelope",
+      "candidates": [
+        {
+          "candidate_id": "A",
+          "purpose": "utility behavioral test suite",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && python3 -m pytest tests/unit/utils/test_utils.py -q\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "7f437075cf1f12d28d69b956ceea0e382a2ffcc0bd9ecbeb1c1f8a3d7078fba3",
+          "treatment_hash": "76fbe95fa42e0b156546214ecca69bdedf40ac1e5b3765200d405aaf0b68c18d",
+          "q": 0.5
+        },
+        {
+          "candidate_id": "B",
+          "purpose": "syntax-only compilation check",
+          "raw_message": "{\"content\":\"\",\"role\":\"assistant\",\"tool_calls\":[{\"function\":{\"arguments\":\"{\\\"command\\\":\\\"cd /app && python3 -m py_compile qutebrowser/utils/utils.py\\\"}\",\"name\":\"bash\"},\"type\":\"function\"}]}",
+          "executable_hash": "7c580d617bf511335d89539581d62ff47fee4f0a9f8f92f56fe2a83d25a73797",
+          "treatment_hash": "780d5c55cd476e669958ee1cba5161dc8f99642128b7d13f27cb474215196463",
+          "q": 0.5
+        }
+      ],
+      "result_exposed_development_only": true
+    }
+  ],
+  "gaps": []
+}

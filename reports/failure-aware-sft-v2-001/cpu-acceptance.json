@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "checks": [
+    "repository exclusion",
+    "target-only token intervals",
+    "exact matched token budget",
+    "budget-terminated source excluded",
+    "Python syntax"
+  ],
+  "arms": {
+    "A": {
+      "supervised_tokens": 16384,
+      "source_loss_tokens": {
+        "natural_submitted": 16384
+      },
+      "repository_examples": {
+        "gravitational__teleport": 46,
+        "navidrome__navidrome": 9
+      },
+      "full_ordinary_trajectory_candidates": 48,
+      "candidate_file_sha256": "167c86fb66493130e4fe125821c6e48975e6ee6d645417730664f4e314f301e9",
+      "partial_target_examples": 1
+    },
+    "B": {
+      "supervised_tokens": 16384,
+      "source_loss_tokens": {
+        "verified_recovery_B": 3519,
+        "natural_submitted": 8192,
+        "verified_recovery_C": 4673
+      },
+      "repository_examples": {
+        "navidrome__navidrome": 20,
+        "future-architect__vuls": 11,
+        "gravitational__teleport": 31,
+        "element-hq__element-web": 11,
+        "ansible__ansible": 12
+      },
+      "full_ordinary_trajectory_candidates": 48,
+      "candidate_file_sha256": "167c86fb66493130e4fe125821c6e48975e6ee6d645417730664f4e314f301e9",
+      "partial_target_examples": 2
+    }
+  },
+  "tokenizer_identity": {
+    "tokenizer.json": "pinned git blob matches",
+    "tokenizer_config.json": "pinned git blob matches",
+    "vocab.json": "pinned git blob matches",
+    "merges.txt": "pinned git blob matches"
+  },
+  "source_code_sha256": {
+    "training/recovery_sft.py": "b8b3fc9b5135e4219437d5691d2be1ce13c083270e0ac7884d1b43b72ea5f9ba",
+    "training/recovery_sft_serve.py": "5b102d542befaa778f87e13804d02e78342c4a62f4d981c0a0e231449c763532",
+    "training/recovery_sft_eval.py": "f032c7ebba2905e88f1206e37a1f97b81fba766e888e705ec944affae1428cb8",
+    "training/recovery_sft_session.py": "77449e09781639eaf609d63587c376f8e1880409f1b0ff85b27ab7bdf0a75596"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "observed_utc": "2026-10-26T14:17:40.257Z",
+  "instance_id": "gpu-instance-f7cfb46e",
+  "state": "Running",
+  "start_epoch": 1793021873,
+  "usage_seconds_observed": 9796,
+  "charge": {
+    "UhostId": "gpu-instance-f7cfb46e",
+    "InstancePrice": 2.15,
+    "DiskPriceInfo": [
+      {
+        "ChargeType": "Postpay",
+        "Price": 0,
+        "IsBoot": true
+      }
+    ],
+    "ChargeType": "Postpay"
+  }
+}

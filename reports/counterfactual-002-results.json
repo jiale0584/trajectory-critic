@@ -1,0 +1,1866 @@
+{
+  "acceptance": {
+    "epoch": 1792569727.654488,
+    "batch": "counterfactual-002",
+    "passed": true,
+    "queue_size": 126,
+    "validated_completed": 126,
+    "strict_state_aligned": 126,
+    "canonical_paid_rollout_sets": 126,
+    "canonical_valid_regrade_sets": 126,
+    "archived_model_rollout_sets": 0,
+    "baseline_contrasts": 12,
+    "new_strict_contrasts": 70,
+    "snapshot": {
+      "directory": "/Users/Apple/Projects/trajectory-critic/data/0b543e15ef46e1a5",
+      "validated_continuations": 855,
+      "reward_counts": {
+        "0.0": 547,
+        "1.0": 308
+      },
+      "unique_checkpoints": 564,
+      "strict_decision_groups": 565,
+      "same_state_distinct_action_outcome_pairs": 82,
+      "pairs_are_independent_causal_labels": false,
+      "rejected_count": 0,
+      "candidate_states": 74,
+      "source_counts": {
+        "r3": 528,
+        "formal": 108,
+        "collected": 219
+      },
+      "candidate_policy": "evidence-gap-v2",
+      "all_candidate_states": 565,
+      "on_policy_rl_ready": 0
+    },
+    "live_chain_acceptance": {
+      "passed": true,
+      "epoch": 1792569218.787392,
+      "branch": "cf-006",
+      "reward": 1.0,
+      "state_id": "22975dd9d3da5699e7e04ffc37fbdfc1dd1a9dd7bcf723b56b9b41323c1e2fdf",
+      "result": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/results/cf-006.json",
+      "result_sha256": "c4310349c92ebfac0d909bfc5dd62f320fd3447b3a02b5115c4836a34b6dca5b",
+      "restore_prefix_aligned": true,
+      "patch_sha256": "d4a2371cdc4dfc5c4897693df060fc08d0efc9a7db5b379e8c3ef1acafe0de13",
+      "pristine_regrade": "/Users/Apple/Projects/trajectory-critic/runs/counterfactual-002/harbor/jobs/trajectory-critic-counterfactual-002-cf-006-regrade",
+      "model_calls": 10,
+      "model_cost_usd": 0.009430667999999998
+    },
+    "remaining_not_validated": 0
+  },
+  "night_001": {
+    "valid_continuations": 93,
+    "successes": 88,
+    "failures": 5,
+    "new_strict_contrasts": 5,
+    "new_first_actions_exact": 92,
+    "different_patch_hashes": 92,
+    "model_calls": 773,
+    "model_usd": 0.700458195,
+    "mean_model_usd_per_recorded_call": 0.000906155491591203,
+    "mean_model_usd_per_valid_continuation": 0.007531808548387096,
+    "model_usd_per_new_strict_contrast": 0.140091639,
+    "model_calls_per_new_strict_contrast": 154.6,
+    "summed_harbor_wall_seconds": 15226.663086544024,
+    "harbor_wall_seconds_per_new_strict_contrast": 3045.332617308805,
+    "sandbox_reference_cny": 0.9897331006253616,
+    "sandbox_reference_cny_per_new_strict_contrast": 0.1979466201250723,
+    "failure_primary_reasons": {
+      "no_patch": 3,
+      "implementation_test_failure_or_regression": 2
+    },
+    "failed_at_call_budget": 5,
+    "failed_with_empty_patch": 3,
+    "termination_counts": {
+      "LimitsExceeded": 47,
+      "Submitted": 46
+    },
+    "contrast_rate_per_valid_continuation": 0.053763440860215055,
+    "batch": "night-001",
+    "queue_size": 93,
+    "admitted": 93,
+    "unclaimed": 0,
+    "unresolved_execution_failures": 0,
+    "unsettled": 0,
+    "tasks_covered": 10,
+    "parent_prefixes_covered": 37,
+    "historical_infrastructure_failure_events": 49,
+    "infrastructure_trial_wall_seconds": 1513.379659827333,
+    "total_recorded_wall_seconds_with_infrastructure": 16740.042746371357,
+    "total_reference_cny_with_infrastructure_wall_proxy": 1.0881027785141384,
+    "recovered_infrastructure_types": {
+      "template": 12,
+      "regrade_provisioning": 36,
+      "regrade_failure": 1
+    },
+    "actual_rollout_execution_peak": {
+      "peak": 46,
+      "at_epoch": 1792554818.392994,
+      "intervals": 93
+    },
+    "actual_pristine_regrade_peak": {
+      "peak": 36,
+      "at_epoch": 1792556114.302203,
+      "intervals": 93
+    },
+    "actual_harbor_trial_peak_including_setup": {
+      "peak": 49,
+      "at_epoch": 1792554789.84713,
+      "intervals": 186
+    },
+    "resource_scope": "Model USD from recorded runner/phase increments; Harbor wall durations include overhead. Failed pre-agent trials are included separately. Sandbox CNY from wall times is a reference proxy (including network waits), not provider invoice.",
+    "concurrency_scope": "Agent/tool/verifier intervals, not simultaneous model HTTP requests; trial peak includes setup.",
+    "causal_scope": "Exact command/patch differences are not semantic policy differences; suffix rewards are not causal first-action labels."
+  },
+  "counterfactual_002": {
+    "valid_continuations": 126,
+    "successes": 71,
+    "failures": 55,
+    "new_strict_contrasts": 70,
+    "new_first_actions_exact": 124,
+    "different_patch_hashes": 83,
+    "model_calls": 1254,
+    "model_usd": 1.449716976,
+    "mean_model_usd_per_recorded_call": 0.0011560741435406698,
+    "mean_model_usd_per_valid_continuation": 0.011505690285714285,
+    "model_usd_per_new_strict_contrast": 0.020710242514285715,
+    "model_calls_per_new_strict_contrast": 17.914285714285715,
+    "summed_harbor_wall_seconds": 21717.064723861637,
+    "harbor_wall_seconds_per_new_strict_contrast": 310.24378176945197,
+    "sandbox_reference_cny": 1.4116092070510065,
+    "sandbox_reference_cny_per_new_strict_contrast": 0.020165845815014377,
+    "failure_primary_reasons": {
+      "no_patch": 45,
+      "implementation_test_failure_or_regression": 8,
+      "implementation_compile_failure": 2
+    },
+    "failed_at_call_budget": 55,
+    "failed_with_empty_patch": 45,
+    "termination_counts": {
+      "LimitsExceeded": 121,
+      "Submitted": 5
+    },
+    "contrast_rate_per_valid_continuation": 0.5555555555555556,
+    "batch": "counterfactual-002",
+    "queue_size": 126,
+    "admitted": 126,
+    "unclaimed": 0,
+    "unresolved_execution_failures": 0,
+    "unsettled": 0,
+    "tasks_covered": 9,
+    "parent_prefixes_covered": 42,
+    "historical_infrastructure_failure_events": 55,
+    "infrastructure_trial_wall_seconds": 20052.686982393265,
+    "total_recorded_wall_seconds_with_infrastructure": 41769.7517062549,
+    "total_reference_cny_with_infrastructure_wall_proxy": 2.7150338609065687,
+    "recovered_infrastructure_types": {
+      "ConnectError": 32,
+      "WriteTimeout": 10,
+      "AgentSetupTimeoutError": 5,
+      "ReadTimeout": 7,
+      "ConnectTimeout": 1
+    },
+    "actual_rollout_execution_peak": {
+      "peak": 60,
+      "at_epoch": 1792569102.799921,
+      "intervals": 126
+    },
+    "actual_pristine_regrade_peak": {
+      "peak": 27,
+      "at_epoch": 1792569193.020183,
+      "intervals": 126
+    },
+    "actual_harbor_trial_peak_including_setup": {
+      "peak": 60,
+      "at_epoch": 1792569096.394401,
+      "intervals": 252
+    },
+    "resource_scope": "Model USD from recorded runner/phase increments; Harbor wall durations include overhead. Failed pre-agent trials are included separately. Sandbox CNY from wall times is a reference proxy (including network waits), not provider invoice.",
+    "concurrency_scope": "Agent/tool/verifier intervals, not simultaneous model HTTP requests; trial peak includes setup.",
+    "causal_scope": "Exact command/patch differences are not semantic policy differences; suffix rewards are not causal first-action labels."
+  },
+  "strata": {
+    "task_id": {
+      "instance_ansible__ansible-106909db8b730480615f4a33de0eb5b710944e78-v0f01c69f1e2528b935359cfe578530722bca2c59": {
+        "valid_continuations": 6,
+        "successes": 4,
+        "failures": 2,
+        "new_strict_contrasts": 4,
+        "new_first_actions_exact": 6,
+        "different_patch_hashes": 4,
+        "model_calls": 60,
+        "model_usd": 0.08399601599999999,
+        "mean_model_usd_per_recorded_call": 0.0013999336,
+        "mean_model_usd_per_valid_continuation": 0.013999336,
+        "model_usd_per_new_strict_contrast": 0.020999003999999998,
+        "model_calls_per_new_strict_contrast": 15.0,
+        "summed_harbor_wall_seconds": 879.4841730818152,
+        "harbor_wall_seconds_per_new_strict_contrast": 219.8710432704538,
+        "sandbox_reference_cny": 0.05716647125031799,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.014291617812579498,
+        "failure_primary_reasons": {
+          "no_patch": 2
+        },
+        "failed_at_call_budget": 2,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 6
+        },
+        "contrast_rate_per_valid_continuation": 0.6666666666666666
+      },
+      "instance_ansible__ansible-cd473dfb2fdbc97acf3293c134b21cbbcfa89ec3-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5": {
+        "valid_continuations": 22,
+        "successes": 10,
+        "failures": 12,
+        "new_strict_contrasts": 10,
+        "new_first_actions_exact": 22,
+        "different_patch_hashes": 12,
+        "model_calls": 220,
+        "model_usd": 0.250610844,
+        "mean_model_usd_per_recorded_call": 0.0011391402,
+        "mean_model_usd_per_valid_continuation": 0.011391402,
+        "model_usd_per_new_strict_contrast": 0.0250610844,
+        "model_calls_per_new_strict_contrast": 22.0,
+        "summed_harbor_wall_seconds": 3184.5509457904845,
+        "harbor_wall_seconds_per_new_strict_contrast": 318.4550945790485,
+        "sandbox_reference_cny": 0.2069958114763815,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.02069958114763815,
+        "failure_primary_reasons": {
+          "no_patch": 10,
+          "implementation_test_failure_or_regression": 2
+        },
+        "failed_at_call_budget": 12,
+        "failed_with_empty_patch": 10,
+        "termination_counts": {
+          "LimitsExceeded": 22
+        },
+        "contrast_rate_per_valid_continuation": 0.45454545454545453
+      },
+      "instance_element-hq__element-web-44b98896a79ede48f5ad7ff22619a39d5f6ff03c-vnan": {
+        "valid_continuations": 23,
+        "successes": 17,
+        "failures": 6,
+        "new_strict_contrasts": 16,
+        "new_first_actions_exact": 22,
+        "different_patch_hashes": 17,
+        "model_calls": 230,
+        "model_usd": 0.30503658,
+        "mean_model_usd_per_recorded_call": 0.0013262460000000001,
+        "mean_model_usd_per_valid_continuation": 0.01326246,
+        "model_usd_per_new_strict_contrast": 0.01906478625,
+        "model_calls_per_new_strict_contrast": 14.375,
+        "summed_harbor_wall_seconds": 5597.192946078954,
+        "harbor_wall_seconds_per_new_strict_contrast": 349.82455912993464,
+        "sandbox_reference_cny": 0.36381754149513207,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.022738596343445754,
+        "failure_primary_reasons": {
+          "no_patch": 6
+        },
+        "failed_at_call_budget": 6,
+        "failed_with_empty_patch": 6,
+        "termination_counts": {
+          "LimitsExceeded": 23
+        },
+        "contrast_rate_per_valid_continuation": 0.6956521739130435
+      },
+      "instance_element-hq__element-web-ec0f940ef0e8e3b61078f145f34dc40d1938e6c5-vnan": {
+        "valid_continuations": 1,
+        "successes": 0,
+        "failures": 1,
+        "new_strict_contrasts": 0,
+        "new_first_actions_exact": 1,
+        "different_patch_hashes": 0,
+        "model_calls": 10,
+        "model_usd": 0.019967184,
+        "mean_model_usd_per_recorded_call": 0.0019967184,
+        "mean_model_usd_per_valid_continuation": 0.019967184,
+        "model_usd_per_new_strict_contrast": null,
+        "model_calls_per_new_strict_contrast": null,
+        "summed_harbor_wall_seconds": 163.89227691688575,
+        "harbor_wall_seconds_per_new_strict_contrast": null,
+        "sandbox_reference_cny": 0.010652997999597574,
+        "sandbox_reference_cny_per_new_strict_contrast": null,
+        "failure_primary_reasons": {
+          "no_patch": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 0.0
+      },
+      "instance_flipt-io__flipt-6fe76d024ee0c50ddb09c86f4ae0bd4c208fd65f": {
+        "valid_continuations": 19,
+        "successes": 12,
+        "failures": 7,
+        "new_strict_contrasts": 12,
+        "new_first_actions_exact": 19,
+        "different_patch_hashes": 13,
+        "model_calls": 190,
+        "model_usd": 0.24463232399999998,
+        "mean_model_usd_per_recorded_call": 0.001287538547368421,
+        "mean_model_usd_per_valid_continuation": 0.01287538547368421,
+        "model_usd_per_new_strict_contrast": 0.020386026999999998,
+        "model_calls_per_new_strict_contrast": 15.833333333333334,
+        "summed_harbor_wall_seconds": 4368.768391128862,
+        "harbor_wall_seconds_per_new_strict_contrast": 364.0640325940719,
+        "sandbox_reference_cny": 0.28396994542337606,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.023664162118614673,
+        "failure_primary_reasons": {
+          "no_patch": 7
+        },
+        "failed_at_call_budget": 7,
+        "failed_with_empty_patch": 7,
+        "termination_counts": {
+          "LimitsExceeded": 19
+        },
+        "contrast_rate_per_valid_continuation": 0.631578947368421
+      },
+      "instance_future-architect__vuls-cc63a0eccfdd318e67c0a6edeffc7bf09b6025c0": {
+        "valid_continuations": 22,
+        "successes": 6,
+        "failures": 16,
+        "new_strict_contrasts": 6,
+        "new_first_actions_exact": 21,
+        "different_patch_hashes": 12,
+        "model_calls": 220,
+        "model_usd": 0.24443078399999998,
+        "mean_model_usd_per_recorded_call": 0.001111049018181818,
+        "mean_model_usd_per_valid_continuation": 0.011110490181818181,
+        "model_usd_per_new_strict_contrast": 0.040738463999999995,
+        "model_calls_per_new_strict_contrast": 36.666666666666664,
+        "summed_harbor_wall_seconds": 3100.5121356220916,
+        "harbor_wall_seconds_per_new_strict_contrast": 516.7520226036819,
+        "sandbox_reference_cny": 0.20153328881543597,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.03358888146923933,
+        "failure_primary_reasons": {
+          "no_patch": 11,
+          "implementation_test_failure_or_regression": 5
+        },
+        "failed_at_call_budget": 16,
+        "failed_with_empty_patch": 11,
+        "termination_counts": {
+          "LimitsExceeded": 22
+        },
+        "contrast_rate_per_valid_continuation": 0.2727272727272727
+      },
+      "instance_internetarchive__openlibrary-fdbc0d8f418333c7e575c40b661b582c301ef7ac-v13642507b4fc1f8d234172bf8129942da2c2ca26": {
+        "valid_continuations": 14,
+        "successes": 13,
+        "failures": 1,
+        "new_strict_contrasts": 13,
+        "new_first_actions_exact": 14,
+        "different_patch_hashes": 14,
+        "model_calls": 135,
+        "model_usd": 0.12007634399999999,
+        "mean_model_usd_per_recorded_call": 0.0008894543999999999,
+        "mean_model_usd_per_valid_continuation": 0.008576881714285714,
+        "model_usd_per_new_strict_contrast": 0.009236641846153845,
+        "model_calls_per_new_strict_contrast": 10.384615384615385,
+        "summed_harbor_wall_seconds": 1610.838592746295,
+        "harbor_wall_seconds_per_new_strict_contrast": 123.91066098048424,
+        "sandbox_reference_cny": 0.10470450852850918,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.008054192963731475,
+        "failure_primary_reasons": {
+          "implementation_test_failure_or_regression": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 11,
+          "Submitted": 3
+        },
+        "contrast_rate_per_valid_continuation": 0.9285714285714286
+      },
+      "instance_navidrome__navidrome-b3980532237e57ab15b2b93c49d5cd5b2d050013": {
+        "valid_continuations": 17,
+        "successes": 7,
+        "failures": 10,
+        "new_strict_contrasts": 7,
+        "new_first_actions_exact": 17,
+        "different_patch_hashes": 9,
+        "model_calls": 170,
+        "model_usd": 0.16645274399999999,
+        "mean_model_usd_per_recorded_call": 0.000979133788235294,
+        "mean_model_usd_per_valid_continuation": 0.00979133788235294,
+        "model_usd_per_new_strict_contrast": 0.023778963428571425,
+        "model_calls_per_new_strict_contrast": 24.285714285714285,
+        "summed_harbor_wall_seconds": 2571.2996208295226,
+        "harbor_wall_seconds_per_new_strict_contrast": 367.3285172613604,
+        "sandbox_reference_cny": 0.16713447535391898,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.023876353621988426,
+        "failure_primary_reasons": {
+          "no_patch": 8,
+          "implementation_compile_failure": 2
+        },
+        "failed_at_call_budget": 10,
+        "failed_with_empty_patch": 8,
+        "termination_counts": {
+          "LimitsExceeded": 16,
+          "Submitted": 1
+        },
+        "contrast_rate_per_valid_continuation": 0.4117647058823529
+      },
+      "instance_qutebrowser__qutebrowser-85b867fe8d4378c8e371f055c70452f546055854-v2ef375ac784985212b1805e1d0431dc8f1b3c171": {
+        "valid_continuations": 2,
+        "successes": 2,
+        "failures": 0,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 2,
+        "different_patch_hashes": 2,
+        "model_calls": 19,
+        "model_usd": 0.014514156,
+        "mean_model_usd_per_recorded_call": 0.000763902947368421,
+        "mean_model_usd_per_valid_continuation": 0.007257078,
+        "model_usd_per_new_strict_contrast": 0.007257078,
+        "model_calls_per_new_strict_contrast": 9.5,
+        "summed_harbor_wall_seconds": 240.52564166672528,
+        "harbor_wall_seconds_per_new_strict_contrast": 120.26282083336264,
+        "sandbox_reference_cny": 0.015634166708337144,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.007817083354168572,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "Submitted": 1,
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      }
+    },
+    "repository": {
+      "ansible__ansible": {
+        "valid_continuations": 28,
+        "successes": 14,
+        "failures": 14,
+        "new_strict_contrasts": 14,
+        "new_first_actions_exact": 28,
+        "different_patch_hashes": 16,
+        "model_calls": 280,
+        "model_usd": 0.33460686,
+        "mean_model_usd_per_recorded_call": 0.0011950245,
+        "mean_model_usd_per_valid_continuation": 0.011950245,
+        "model_usd_per_new_strict_contrast": 0.02390049,
+        "model_calls_per_new_strict_contrast": 20.0,
+        "summed_harbor_wall_seconds": 4064.0351188723,
+        "harbor_wall_seconds_per_new_strict_contrast": 290.2882227765928,
+        "sandbox_reference_cny": 0.2641622827266995,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.018868734480478537,
+        "failure_primary_reasons": {
+          "no_patch": 12,
+          "implementation_test_failure_or_regression": 2
+        },
+        "failed_at_call_budget": 14,
+        "failed_with_empty_patch": 12,
+        "termination_counts": {
+          "LimitsExceeded": 28
+        },
+        "contrast_rate_per_valid_continuation": 0.5
+      },
+      "element-hq__element-web": {
+        "valid_continuations": 24,
+        "successes": 17,
+        "failures": 7,
+        "new_strict_contrasts": 16,
+        "new_first_actions_exact": 23,
+        "different_patch_hashes": 17,
+        "model_calls": 240,
+        "model_usd": 0.325003764,
+        "mean_model_usd_per_recorded_call": 0.00135418235,
+        "mean_model_usd_per_valid_continuation": 0.0135418235,
+        "model_usd_per_new_strict_contrast": 0.02031273525,
+        "model_calls_per_new_strict_contrast": 15.0,
+        "summed_harbor_wall_seconds": 5761.08522299584,
+        "harbor_wall_seconds_per_new_strict_contrast": 360.06782643724,
+        "sandbox_reference_cny": 0.37447053949472964,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.023404408718420602,
+        "failure_primary_reasons": {
+          "no_patch": 7
+        },
+        "failed_at_call_budget": 7,
+        "failed_with_empty_patch": 7,
+        "termination_counts": {
+          "LimitsExceeded": 24
+        },
+        "contrast_rate_per_valid_continuation": 0.6666666666666666
+      },
+      "flipt-io__flipt": {
+        "valid_continuations": 19,
+        "successes": 12,
+        "failures": 7,
+        "new_strict_contrasts": 12,
+        "new_first_actions_exact": 19,
+        "different_patch_hashes": 13,
+        "model_calls": 190,
+        "model_usd": 0.24463232399999998,
+        "mean_model_usd_per_recorded_call": 0.001287538547368421,
+        "mean_model_usd_per_valid_continuation": 0.01287538547368421,
+        "model_usd_per_new_strict_contrast": 0.020386026999999998,
+        "model_calls_per_new_strict_contrast": 15.833333333333334,
+        "summed_harbor_wall_seconds": 4368.768391128862,
+        "harbor_wall_seconds_per_new_strict_contrast": 364.0640325940719,
+        "sandbox_reference_cny": 0.28396994542337606,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.023664162118614673,
+        "failure_primary_reasons": {
+          "no_patch": 7
+        },
+        "failed_at_call_budget": 7,
+        "failed_with_empty_patch": 7,
+        "termination_counts": {
+          "LimitsExceeded": 19
+        },
+        "contrast_rate_per_valid_continuation": 0.631578947368421
+      },
+      "future-architect__vuls": {
+        "valid_continuations": 22,
+        "successes": 6,
+        "failures": 16,
+        "new_strict_contrasts": 6,
+        "new_first_actions_exact": 21,
+        "different_patch_hashes": 12,
+        "model_calls": 220,
+        "model_usd": 0.24443078399999998,
+        "mean_model_usd_per_recorded_call": 0.001111049018181818,
+        "mean_model_usd_per_valid_continuation": 0.011110490181818181,
+        "model_usd_per_new_strict_contrast": 0.040738463999999995,
+        "model_calls_per_new_strict_contrast": 36.666666666666664,
+        "summed_harbor_wall_seconds": 3100.5121356220916,
+        "harbor_wall_seconds_per_new_strict_contrast": 516.7520226036819,
+        "sandbox_reference_cny": 0.20153328881543597,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.03358888146923933,
+        "failure_primary_reasons": {
+          "no_patch": 11,
+          "implementation_test_failure_or_regression": 5
+        },
+        "failed_at_call_budget": 16,
+        "failed_with_empty_patch": 11,
+        "termination_counts": {
+          "LimitsExceeded": 22
+        },
+        "contrast_rate_per_valid_continuation": 0.2727272727272727
+      },
+      "internetarchive__openlibrary": {
+        "valid_continuations": 14,
+        "successes": 13,
+        "failures": 1,
+        "new_strict_contrasts": 13,
+        "new_first_actions_exact": 14,
+        "different_patch_hashes": 14,
+        "model_calls": 135,
+        "model_usd": 0.12007634399999999,
+        "mean_model_usd_per_recorded_call": 0.0008894543999999999,
+        "mean_model_usd_per_valid_continuation": 0.008576881714285714,
+        "model_usd_per_new_strict_contrast": 0.009236641846153845,
+        "model_calls_per_new_strict_contrast": 10.384615384615385,
+        "summed_harbor_wall_seconds": 1610.838592746295,
+        "harbor_wall_seconds_per_new_strict_contrast": 123.91066098048424,
+        "sandbox_reference_cny": 0.10470450852850918,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.008054192963731475,
+        "failure_primary_reasons": {
+          "implementation_test_failure_or_regression": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 11,
+          "Submitted": 3
+        },
+        "contrast_rate_per_valid_continuation": 0.9285714285714286
+      },
+      "navidrome__navidrome": {
+        "valid_continuations": 17,
+        "successes": 7,
+        "failures": 10,
+        "new_strict_contrasts": 7,
+        "new_first_actions_exact": 17,
+        "different_patch_hashes": 9,
+        "model_calls": 170,
+        "model_usd": 0.16645274399999999,
+        "mean_model_usd_per_recorded_call": 0.000979133788235294,
+        "mean_model_usd_per_valid_continuation": 0.00979133788235294,
+        "model_usd_per_new_strict_contrast": 0.023778963428571425,
+        "model_calls_per_new_strict_contrast": 24.285714285714285,
+        "summed_harbor_wall_seconds": 2571.2996208295226,
+        "harbor_wall_seconds_per_new_strict_contrast": 367.3285172613604,
+        "sandbox_reference_cny": 0.16713447535391898,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.023876353621988426,
+        "failure_primary_reasons": {
+          "no_patch": 8,
+          "implementation_compile_failure": 2
+        },
+        "failed_at_call_budget": 10,
+        "failed_with_empty_patch": 8,
+        "termination_counts": {
+          "LimitsExceeded": 16,
+          "Submitted": 1
+        },
+        "contrast_rate_per_valid_continuation": 0.4117647058823529
+      },
+      "qutebrowser__qutebrowser": {
+        "valid_continuations": 2,
+        "successes": 2,
+        "failures": 0,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 2,
+        "different_patch_hashes": 2,
+        "model_calls": 19,
+        "model_usd": 0.014514156,
+        "mean_model_usd_per_recorded_call": 0.000763902947368421,
+        "mean_model_usd_per_valid_continuation": 0.007257078,
+        "model_usd_per_new_strict_contrast": 0.007257078,
+        "model_calls_per_new_strict_contrast": 9.5,
+        "summed_harbor_wall_seconds": 240.52564166672528,
+        "harbor_wall_seconds_per_new_strict_contrast": 120.26282083336264,
+        "sandbox_reference_cny": 0.015634166708337144,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.007817083354168572,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "Submitted": 1,
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      }
+    },
+    "checkpoint_step": {
+      "2": {
+        "valid_continuations": 33,
+        "successes": 17,
+        "failures": 16,
+        "new_strict_contrasts": 17,
+        "new_first_actions_exact": 33,
+        "different_patch_hashes": 20,
+        "model_calls": 330,
+        "model_usd": 0.36179416799999997,
+        "mean_model_usd_per_recorded_call": 0.0010963459636363635,
+        "mean_model_usd_per_valid_continuation": 0.010963459636363635,
+        "model_usd_per_new_strict_contrast": 0.02128200988235294,
+        "model_calls_per_new_strict_contrast": 19.41176470588235,
+        "summed_harbor_wall_seconds": 5735.946390705416,
+        "harbor_wall_seconds_per_new_strict_contrast": 337.40861121796564,
+        "sandbox_reference_cny": 0.37283651539585205,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.021931559729167768,
+        "failure_primary_reasons": {
+          "no_patch": 14,
+          "implementation_test_failure_or_regression": 2
+        },
+        "failed_at_call_budget": 16,
+        "failed_with_empty_patch": 14,
+        "termination_counts": {
+          "LimitsExceeded": 32,
+          "Submitted": 1
+        },
+        "contrast_rate_per_valid_continuation": 0.5151515151515151
+      },
+      "1": {
+        "valid_continuations": 38,
+        "successes": 25,
+        "failures": 13,
+        "new_strict_contrasts": 25,
+        "new_first_actions_exact": 38,
+        "different_patch_hashes": 28,
+        "model_calls": 379,
+        "model_usd": 0.42932561999999996,
+        "mean_model_usd_per_recorded_call": 0.0011327852770448548,
+        "mean_model_usd_per_valid_continuation": 0.011298042631578947,
+        "model_usd_per_new_strict_contrast": 0.0171730248,
+        "model_calls_per_new_strict_contrast": 15.16,
+        "summed_harbor_wall_seconds": 6972.855295414571,
+        "harbor_wall_seconds_per_new_strict_contrast": 278.91421181658285,
+        "sandbox_reference_cny": 0.45323559420194715,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.018129423768077885,
+        "failure_primary_reasons": {
+          "no_patch": 10,
+          "implementation_test_failure_or_regression": 1,
+          "implementation_compile_failure": 2
+        },
+        "failed_at_call_budget": 13,
+        "failed_with_empty_patch": 10,
+        "termination_counts": {
+          "LimitsExceeded": 37,
+          "Submitted": 1
+        },
+        "contrast_rate_per_valid_continuation": 0.6578947368421053
+      },
+      "4": {
+        "valid_continuations": 26,
+        "successes": 15,
+        "failures": 11,
+        "new_strict_contrasts": 14,
+        "new_first_actions_exact": 25,
+        "different_patch_hashes": 17,
+        "model_calls": 258,
+        "model_usd": 0.304186116,
+        "mean_model_usd_per_recorded_call": 0.001179015953488372,
+        "mean_model_usd_per_valid_continuation": 0.011699466,
+        "model_usd_per_new_strict_contrast": 0.021727579714285714,
+        "model_calls_per_new_strict_contrast": 18.428571428571427,
+        "summed_harbor_wall_seconds": 4473.365734577645,
+        "harbor_wall_seconds_per_new_strict_contrast": 319.52612389840317,
+        "sandbox_reference_cny": 0.2907687727475469,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.02076919805339621,
+        "failure_primary_reasons": {
+          "no_patch": 9,
+          "implementation_test_failure_or_regression": 2
+        },
+        "failed_at_call_budget": 11,
+        "failed_with_empty_patch": 9,
+        "termination_counts": {
+          "LimitsExceeded": 25,
+          "Submitted": 1
+        },
+        "contrast_rate_per_valid_continuation": 0.5384615384615384
+      },
+      "3": {
+        "valid_continuations": 29,
+        "successes": 14,
+        "failures": 15,
+        "new_strict_contrasts": 14,
+        "new_first_actions_exact": 28,
+        "different_patch_hashes": 18,
+        "model_calls": 287,
+        "model_usd": 0.354411072,
+        "mean_model_usd_per_recorded_call": 0.0012348817839721255,
+        "mean_model_usd_per_valid_continuation": 0.012221071448275863,
+        "model_usd_per_new_strict_contrast": 0.02531507657142857,
+        "model_calls_per_new_strict_contrast": 20.5,
+        "summed_harbor_wall_seconds": 4534.897303164005,
+        "harbor_wall_seconds_per_new_strict_contrast": 323.92123594028607,
+        "sandbox_reference_cny": 0.29476832470566033,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.021054880336118596,
+        "failure_primary_reasons": {
+          "no_patch": 12,
+          "implementation_test_failure_or_regression": 3
+        },
+        "failed_at_call_budget": 15,
+        "failed_with_empty_patch": 12,
+        "termination_counts": {
+          "LimitsExceeded": 27,
+          "Submitted": 2
+        },
+        "contrast_rate_per_valid_continuation": 0.4827586206896552
+      }
+    },
+    "parent_run_id": {
+      "v0.7-b01-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-01-001": {
+        "valid_continuations": 3,
+        "successes": 2,
+        "failures": 1,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 2,
+        "model_calls": 30,
+        "model_usd": 0.04248874799999999,
+        "mean_model_usd_per_recorded_call": 0.0014162915999999998,
+        "mean_model_usd_per_valid_continuation": 0.014162915999999998,
+        "model_usd_per_new_strict_contrast": 0.021244373999999996,
+        "model_calls_per_new_strict_contrast": 15.0,
+        "summed_harbor_wall_seconds": 439.3175785418134,
+        "harbor_wall_seconds_per_new_strict_contrast": 219.6587892709067,
+        "sandbox_reference_cny": 0.028555642605217875,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.014277821302608937,
+        "failure_primary_reasons": {
+          "no_patch": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 3
+        },
+        "contrast_rate_per_valid_continuation": 0.6666666666666666
+      },
+      "v0.7-b03-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-01-000": {
+        "valid_continuations": 2,
+        "successes": 0,
+        "failures": 2,
+        "new_strict_contrasts": 0,
+        "new_first_actions_exact": 2,
+        "different_patch_hashes": 1,
+        "model_calls": 20,
+        "model_usd": 0.024767472,
+        "mean_model_usd_per_recorded_call": 0.0012383735999999998,
+        "mean_model_usd_per_valid_continuation": 0.012383736,
+        "model_usd_per_new_strict_contrast": null,
+        "model_calls_per_new_strict_contrast": null,
+        "summed_harbor_wall_seconds": 278.0108695407398,
+        "harbor_wall_seconds_per_new_strict_contrast": null,
+        "sandbox_reference_cny": 0.018070706520148087,
+        "sandbox_reference_cny_per_new_strict_contrast": null,
+        "failure_primary_reasons": {
+          "no_patch": 1,
+          "implementation_test_failure_or_regression": 1
+        },
+        "failed_at_call_budget": 2,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 2
+        },
+        "contrast_rate_per_valid_continuation": 0.0
+      },
+      "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-03-004": {
+        "valid_continuations": 4,
+        "successes": 3,
+        "failures": 1,
+        "new_strict_contrasts": 3,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 3,
+        "model_calls": 40,
+        "model_usd": 0.052454591999999994,
+        "mean_model_usd_per_recorded_call": 0.0013113647999999998,
+        "mean_model_usd_per_valid_continuation": 0.013113647999999999,
+        "model_usd_per_new_strict_contrast": 0.017484864,
+        "model_calls_per_new_strict_contrast": 13.333333333333334,
+        "summed_harbor_wall_seconds": 837.057803291129,
+        "harbor_wall_seconds_per_new_strict_contrast": 279.01926776370965,
+        "sandbox_reference_cny": 0.05440875721392339,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.018136252404641128,
+        "failure_primary_reasons": {
+          "no_patch": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.75
+      },
+      "agentic-rl-three-strategy-canary-v1-seed-20261015-attempt-2-v7": {
+        "valid_continuations": 1,
+        "successes": 0,
+        "failures": 1,
+        "new_strict_contrasts": 0,
+        "new_first_actions_exact": 1,
+        "different_patch_hashes": 0,
+        "model_calls": 10,
+        "model_usd": 0.019967184,
+        "mean_model_usd_per_recorded_call": 0.0019967184,
+        "mean_model_usd_per_valid_continuation": 0.019967184,
+        "model_usd_per_new_strict_contrast": null,
+        "model_calls_per_new_strict_contrast": null,
+        "summed_harbor_wall_seconds": 163.89227691688575,
+        "harbor_wall_seconds_per_new_strict_contrast": null,
+        "sandbox_reference_cny": 0.010652997999597574,
+        "sandbox_reference_cny_per_new_strict_contrast": null,
+        "failure_primary_reasons": {
+          "no_patch": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 0.0
+      },
+      "v0.7-b03-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-02-003": {
+        "valid_continuations": 3,
+        "successes": 3,
+        "failures": 0,
+        "new_strict_contrasts": 3,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 3,
+        "model_calls": 30,
+        "model_usd": 0.052382903999999994,
+        "mean_model_usd_per_recorded_call": 0.0017460967999999998,
+        "mean_model_usd_per_valid_continuation": 0.017460967999999997,
+        "model_usd_per_new_strict_contrast": 0.017460967999999997,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 716.4267523749731,
+        "harbor_wall_seconds_per_new_strict_contrast": 238.80891745832437,
+        "sandbox_reference_cny": 0.046567738904373254,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.015522579634791084,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 3
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-02-002": {
+        "valid_continuations": 4,
+        "successes": 1,
+        "failures": 3,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 3,
+        "model_calls": 40,
+        "model_usd": 0.039168492,
+        "mean_model_usd_per_recorded_call": 0.0009792123,
+        "mean_model_usd_per_valid_continuation": 0.009792123,
+        "model_usd_per_new_strict_contrast": 0.039168492,
+        "model_calls_per_new_strict_contrast": 40.0,
+        "summed_harbor_wall_seconds": 491.39065949898213,
+        "harbor_wall_seconds_per_new_strict_contrast": 491.39065949898213,
+        "sandbox_reference_cny": 0.03194039286743384,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.03194039286743384,
+        "failure_primary_reasons": {
+          "no_patch": 2,
+          "implementation_test_failure_or_regression": 1
+        },
+        "failed_at_call_budget": 3,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.25
+      },
+      "v0.7-b06-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-01-001": {
+        "valid_continuations": 3,
+        "successes": 3,
+        "failures": 0,
+        "new_strict_contrasts": 3,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 3,
+        "model_calls": 29,
+        "model_usd": 0.029337191999999998,
+        "mean_model_usd_per_recorded_call": 0.0010116273103448275,
+        "mean_model_usd_per_valid_continuation": 0.009779063999999999,
+        "model_usd_per_new_strict_contrast": 0.009779063999999999,
+        "model_calls_per_new_strict_contrast": 9.666666666666666,
+        "summed_harbor_wall_seconds": 270.69111387385055,
+        "harbor_wall_seconds_per_new_strict_contrast": 90.23037129128352,
+        "sandbox_reference_cny": 0.017594922401800286,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.005864974133933429,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 2,
+          "Submitted": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b02-v0.7.1-cost_aware_contrastive-seed-20261009-root-task-02-003": {
+        "valid_continuations": 2,
+        "successes": 2,
+        "failures": 0,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 2,
+        "different_patch_hashes": 2,
+        "model_calls": 20,
+        "model_usd": 0.023045652,
+        "mean_model_usd_per_recorded_call": 0.0011522826,
+        "mean_model_usd_per_valid_continuation": 0.011522826,
+        "model_usd_per_new_strict_contrast": 0.011522826,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 338.8213272080757,
+        "harbor_wall_seconds_per_new_strict_contrast": 169.41066360403784,
+        "sandbox_reference_cny": 0.02202338626852492,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.01101169313426246,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 2
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-01-000": {
+        "valid_continuations": 1,
+        "successes": 1,
+        "failures": 0,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 1,
+        "different_patch_hashes": 1,
+        "model_calls": 9,
+        "model_usd": 0.007495884,
+        "mean_model_usd_per_recorded_call": 0.0008328760000000001,
+        "mean_model_usd_per_valid_continuation": 0.007495884,
+        "model_usd_per_new_strict_contrast": 0.007495884,
+        "model_calls_per_new_strict_contrast": 9.0,
+        "summed_harbor_wall_seconds": 119.9302797918208,
+        "harbor_wall_seconds_per_new_strict_contrast": 119.9302797918208,
+        "sandbox_reference_cny": 0.007795468186468352,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.007795468186468352,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "Submitted": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b01-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-01-000": {
+        "valid_continuations": 1,
+        "successes": 1,
+        "failures": 0,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 1,
+        "different_patch_hashes": 1,
+        "model_calls": 10,
+        "model_usd": 0.01677072,
+        "mean_model_usd_per_recorded_call": 0.001677072,
+        "mean_model_usd_per_valid_continuation": 0.01677072,
+        "model_usd_per_new_strict_contrast": 0.01677072,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 157.86786599992774,
+        "harbor_wall_seconds_per_new_strict_contrast": 157.86786599992774,
+        "sandbox_reference_cny": 0.010261411289995304,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.010261411289995304,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b03-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-01-001": {
+        "valid_continuations": 4,
+        "successes": 4,
+        "failures": 0,
+        "new_strict_contrasts": 4,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 4,
+        "model_calls": 40,
+        "model_usd": 0.05543872800000001,
+        "mean_model_usd_per_recorded_call": 0.0013859682,
+        "mean_model_usd_per_valid_continuation": 0.013859682000000002,
+        "model_usd_per_new_strict_contrast": 0.013859682000000002,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 509.58790245838463,
+        "harbor_wall_seconds_per_new_strict_contrast": 127.39697561459616,
+        "sandbox_reference_cny": 0.033123213659795,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.00828080341494875,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-03-004": {
+        "valid_continuations": 4,
+        "successes": 3,
+        "failures": 1,
+        "new_strict_contrasts": 3,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 3,
+        "model_calls": 40,
+        "model_usd": 0.052466388,
+        "mean_model_usd_per_recorded_call": 0.0013116597,
+        "mean_model_usd_per_valid_continuation": 0.013116597,
+        "model_usd_per_new_strict_contrast": 0.017488796,
+        "model_calls_per_new_strict_contrast": 13.333333333333334,
+        "summed_harbor_wall_seconds": 847.2197152897716,
+        "harbor_wall_seconds_per_new_strict_contrast": 282.4065717632572,
+        "sandbox_reference_cny": 0.05506928149383515,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.018356427164611718,
+        "failure_primary_reasons": {
+          "no_patch": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.75
+      },
+      "v0.7-b03-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-02-002": {
+        "valid_continuations": 2,
+        "successes": 1,
+        "failures": 1,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 2,
+        "different_patch_hashes": 1,
+        "model_calls": 20,
+        "model_usd": 0.022161803999999997,
+        "mean_model_usd_per_recorded_call": 0.0011080901999999998,
+        "mean_model_usd_per_valid_continuation": 0.011080901999999998,
+        "model_usd_per_new_strict_contrast": 0.022161803999999997,
+        "model_calls_per_new_strict_contrast": 20.0,
+        "summed_harbor_wall_seconds": 912.1563851251267,
+        "harbor_wall_seconds_per_new_strict_contrast": 912.1563851251267,
+        "sandbox_reference_cny": 0.05929016503313324,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.05929016503313324,
+        "failure_primary_reasons": {
+          "no_patch": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 2
+        },
+        "contrast_rate_per_valid_continuation": 0.5
+      },
+      "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-02-002": {
+        "valid_continuations": 4,
+        "successes": 1,
+        "failures": 3,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 2,
+        "model_calls": 40,
+        "model_usd": 0.055546452,
+        "mean_model_usd_per_recorded_call": 0.0013886613000000001,
+        "mean_model_usd_per_valid_continuation": 0.013886613,
+        "model_usd_per_new_strict_contrast": 0.055546452,
+        "model_calls_per_new_strict_contrast": 40.0,
+        "summed_harbor_wall_seconds": 527.1942557082511,
+        "harbor_wall_seconds_per_new_strict_contrast": 527.1942557082511,
+        "sandbox_reference_cny": 0.03426762662103633,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.03426762662103633,
+        "failure_primary_reasons": {
+          "no_patch": 2,
+          "implementation_test_failure_or_regression": 1
+        },
+        "failed_at_call_budget": 3,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.25
+      },
+      "v0.7-b06-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-01-001": {
+        "valid_continuations": 2,
+        "successes": 2,
+        "failures": 0,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 2,
+        "different_patch_hashes": 2,
+        "model_calls": 18,
+        "model_usd": 0.014883312000000001,
+        "mean_model_usd_per_recorded_call": 0.0008268506666666667,
+        "mean_model_usd_per_valid_continuation": 0.0074416560000000005,
+        "model_usd_per_new_strict_contrast": 0.0074416560000000005,
+        "model_calls_per_new_strict_contrast": 9.0,
+        "summed_harbor_wall_seconds": 168.48456995701417,
+        "harbor_wall_seconds_per_new_strict_contrast": 84.24228497850709,
+        "sandbox_reference_cny": 0.010951497047205922,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.005475748523602961,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "Submitted": 1,
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b02-v0.7.1-cost_aware_contrastive-seed-20261010-root-task-02-002": {
+        "valid_continuations": 3,
+        "successes": 1,
+        "failures": 2,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 1,
+        "model_calls": 30,
+        "model_usd": 0.02808504,
+        "mean_model_usd_per_recorded_call": 0.0009361679999999999,
+        "mean_model_usd_per_valid_continuation": 0.009361679999999999,
+        "model_usd_per_new_strict_contrast": 0.02808504,
+        "model_calls_per_new_strict_contrast": 30.0,
+        "summed_harbor_wall_seconds": 358.8440552924294,
+        "harbor_wall_seconds_per_new_strict_contrast": 358.8440552924294,
+        "sandbox_reference_cny": 0.023324863594007914,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.023324863594007914,
+        "failure_primary_reasons": {
+          "no_patch": 2
+        },
+        "failed_at_call_budget": 2,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 3
+        },
+        "contrast_rate_per_valid_continuation": 0.3333333333333333
+      },
+      "v0.7-b09-v0.7.1-trace_contrastive-seed-20261009-root-task-01-000": {
+        "valid_continuations": 1,
+        "successes": 1,
+        "failures": 0,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 1,
+        "different_patch_hashes": 1,
+        "model_calls": 10,
+        "model_usd": 0.007018272,
+        "mean_model_usd_per_recorded_call": 0.0007018272,
+        "mean_model_usd_per_valid_continuation": 0.007018272,
+        "model_usd_per_new_strict_contrast": 0.007018272,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 120.59536187490448,
+        "harbor_wall_seconds_per_new_strict_contrast": 120.59536187490448,
+        "sandbox_reference_cny": 0.007838698521868793,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.007838698521868793,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b01-v0.7.1-trace_contrastive-seed-20261009-root-task-01-000": {
+        "valid_continuations": 1,
+        "successes": 1,
+        "failures": 0,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 1,
+        "different_patch_hashes": 1,
+        "model_calls": 10,
+        "model_usd": 0.011393387999999999,
+        "mean_model_usd_per_recorded_call": 0.0011393388,
+        "mean_model_usd_per_valid_continuation": 0.011393387999999999,
+        "model_usd_per_new_strict_contrast": 0.011393387999999999,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 137.21476391609758,
+        "harbor_wall_seconds_per_new_strict_contrast": 137.21476391609758,
+        "sandbox_reference_cny": 0.008918959654546343,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.008918959654546343,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b03-v0.7.1-cost_aware_contrastive-seed-20261011-root-task-01-001": {
+        "valid_continuations": 4,
+        "successes": 0,
+        "failures": 4,
+        "new_strict_contrasts": 0,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 1,
+        "model_calls": 40,
+        "model_usd": 0.03892836,
+        "mean_model_usd_per_recorded_call": 0.000973209,
+        "mean_model_usd_per_valid_continuation": 0.00973209,
+        "model_usd_per_new_strict_contrast": null,
+        "model_calls_per_new_strict_contrast": null,
+        "summed_harbor_wall_seconds": 476.45608304045163,
+        "harbor_wall_seconds_per_new_strict_contrast": null,
+        "sandbox_reference_cny": 0.030969645397629357,
+        "sandbox_reference_cny_per_new_strict_contrast": null,
+        "failure_primary_reasons": {
+          "no_patch": 3,
+          "implementation_test_failure_or_regression": 1
+        },
+        "failed_at_call_budget": 4,
+        "failed_with_empty_patch": 3,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.0
+      },
+      "v0.7-b09-v0.7.1-cost_aware_contrastive-seed-20261011-root-task-03-004": {
+        "valid_continuations": 4,
+        "successes": 2,
+        "failures": 2,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 2,
+        "model_calls": 40,
+        "model_usd": 0.05230209599999999,
+        "mean_model_usd_per_recorded_call": 0.0013075523999999997,
+        "mean_model_usd_per_valid_continuation": 0.013075523999999998,
+        "model_usd_per_new_strict_contrast": 0.026151047999999996,
+        "model_calls_per_new_strict_contrast": 20.0,
+        "summed_harbor_wall_seconds": 1324.3441493741702,
+        "harbor_wall_seconds_per_new_strict_contrast": 662.1720746870851,
+        "sandbox_reference_cny": 0.08608236970932107,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.04304118485466053,
+        "failure_primary_reasons": {
+          "no_patch": 2
+        },
+        "failed_at_call_budget": 2,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.5
+      },
+      "v0.7-b03-v0.7.1-cost_aware_contrastive-seed-20261011-root-task-02-003": {
+        "valid_continuations": 3,
+        "successes": 1,
+        "failures": 2,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 2,
+        "model_calls": 30,
+        "model_usd": 0.031910256,
+        "mean_model_usd_per_recorded_call": 0.0010636751999999999,
+        "mean_model_usd_per_valid_continuation": 0.010636752,
+        "model_usd_per_new_strict_contrast": 0.031910256,
+        "model_calls_per_new_strict_contrast": 30.0,
+        "summed_harbor_wall_seconds": 582.2312638328876,
+        "harbor_wall_seconds_per_new_strict_contrast": 582.2312638328876,
+        "sandbox_reference_cny": 0.0378450321491377,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.0378450321491377,
+        "failure_primary_reasons": {
+          "no_patch": 2
+        },
+        "failed_at_call_budget": 2,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 3
+        },
+        "contrast_rate_per_valid_continuation": 0.3333333333333333
+      },
+      "v0.7-b07-v0.7.1-cost_aware_contrastive-seed-20261011-root-task-02-002": {
+        "valid_continuations": 4,
+        "successes": 0,
+        "failures": 4,
+        "new_strict_contrasts": 0,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 1,
+        "model_calls": 40,
+        "model_usd": 0.047522687999999993,
+        "mean_model_usd_per_recorded_call": 0.0011880671999999998,
+        "mean_model_usd_per_valid_continuation": 0.011880671999999998,
+        "model_usd_per_new_strict_contrast": null,
+        "model_calls_per_new_strict_contrast": null,
+        "summed_harbor_wall_seconds": 845.690039458219,
+        "harbor_wall_seconds_per_new_strict_contrast": null,
+        "sandbox_reference_cny": 0.05496985256478424,
+        "sandbox_reference_cny_per_new_strict_contrast": null,
+        "failure_primary_reasons": {
+          "no_patch": 3,
+          "implementation_test_failure_or_regression": 1
+        },
+        "failed_at_call_budget": 4,
+        "failed_with_empty_patch": 3,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.0
+      },
+      "v0.7-b06-v0.7.1-trace_contrastive-seed-20261009-root-task-01-000": {
+        "valid_continuations": 2,
+        "successes": 2,
+        "failures": 0,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 2,
+        "different_patch_hashes": 2,
+        "model_calls": 20,
+        "model_usd": 0.016219464,
+        "mean_model_usd_per_recorded_call": 0.0008109732,
+        "mean_model_usd_per_valid_continuation": 0.008109732,
+        "model_usd_per_new_strict_contrast": 0.008109732,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 625.9075669578742,
+        "harbor_wall_seconds_per_new_strict_contrast": 312.9537834789371,
+        "sandbox_reference_cny": 0.040683991852261826,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.020341995926130913,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 2
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b02-v0.7.1-cost_aware_contrastive-seed-20261011-root-task-02-003": {
+        "valid_continuations": 2,
+        "successes": 2,
+        "failures": 0,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 2,
+        "different_patch_hashes": 2,
+        "model_calls": 20,
+        "model_usd": 0.026988995999999994,
+        "mean_model_usd_per_recorded_call": 0.0013494497999999998,
+        "mean_model_usd_per_valid_continuation": 0.013494497999999997,
+        "model_usd_per_new_strict_contrast": 0.013494497999999997,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 768.1843594161328,
+        "harbor_wall_seconds_per_new_strict_contrast": 384.0921797080664,
+        "sandbox_reference_cny": 0.04993198336204863,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.024965991681024317,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "Submitted": 1,
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b01-v0.7.1-trace_contrastive-seed-20261010-root-task-01-001": {
+        "valid_continuations": 1,
+        "successes": 0,
+        "failures": 1,
+        "new_strict_contrasts": 0,
+        "new_first_actions_exact": 1,
+        "different_patch_hashes": 0,
+        "model_calls": 10,
+        "model_usd": 0.01334316,
+        "mean_model_usd_per_recorded_call": 0.0013343159999999999,
+        "mean_model_usd_per_valid_continuation": 0.01334316,
+        "model_usd_per_new_strict_contrast": null,
+        "model_calls_per_new_strict_contrast": null,
+        "summed_harbor_wall_seconds": 145.0839646239765,
+        "harbor_wall_seconds_per_new_strict_contrast": null,
+        "sandbox_reference_cny": 0.009430457700558474,
+        "sandbox_reference_cny_per_new_strict_contrast": null,
+        "failure_primary_reasons": {
+          "no_patch": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 1
+        },
+        "contrast_rate_per_valid_continuation": 0.0
+      },
+      "v0.7-b03-v0.7.1-trace_contrastive-seed-20261009-root-task-01-000": {
+        "valid_continuations": 4,
+        "successes": 2,
+        "failures": 2,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 2,
+        "model_calls": 40,
+        "model_usd": 0.045779351999999995,
+        "mean_model_usd_per_recorded_call": 0.0011444837999999998,
+        "mean_model_usd_per_valid_continuation": 0.011444837999999999,
+        "model_usd_per_new_strict_contrast": 0.022889675999999998,
+        "model_calls_per_new_strict_contrast": 20.0,
+        "summed_harbor_wall_seconds": 995.1399556247052,
+        "harbor_wall_seconds_per_new_strict_contrast": 497.5699778123526,
+        "sandbox_reference_cny": 0.06468409711560584,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.03234204855780292,
+        "failure_primary_reasons": {
+          "no_patch": 2
+        },
+        "failed_at_call_budget": 2,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.5
+      },
+      "v0.7-b09-v0.7.1-trace_contrastive-seed-20261009-root-task-03-005": {
+        "valid_continuations": 3,
+        "successes": 3,
+        "failures": 0,
+        "new_strict_contrasts": 3,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 3,
+        "model_calls": 30,
+        "model_usd": 0.0541227,
+        "mean_model_usd_per_recorded_call": 0.0018040900000000002,
+        "mean_model_usd_per_valid_continuation": 0.018040900000000002,
+        "model_usd_per_new_strict_contrast": 0.018040900000000002,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 852.8375310415868,
+        "harbor_wall_seconds_per_new_strict_contrast": 284.27917701386224,
+        "sandbox_reference_cny": 0.05543443951770314,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.018478146505901048,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 3
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b03-v0.7.1-trace_contrastive-seed-20261009-root-task-02-002": {
+        "valid_continuations": 4,
+        "successes": 2,
+        "failures": 2,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 2,
+        "model_calls": 40,
+        "model_usd": 0.041005584,
+        "mean_model_usd_per_recorded_call": 0.0010251396,
+        "mean_model_usd_per_valid_continuation": 0.010251396,
+        "model_usd_per_new_strict_contrast": 0.020502792,
+        "model_calls_per_new_strict_contrast": 20.0,
+        "summed_harbor_wall_seconds": 735.3594052512199,
+        "harbor_wall_seconds_per_new_strict_contrast": 367.67970262560993,
+        "sandbox_reference_cny": 0.04779836134132929,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.023899180670664644,
+        "failure_primary_reasons": {
+          "no_patch": 2
+        },
+        "failed_at_call_budget": 2,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.5
+      },
+      "v0.7-b07-v0.7.1-trace_contrastive-seed-20261009-root-task-02-002": {
+        "valid_continuations": 4,
+        "successes": 1,
+        "failures": 3,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 2,
+        "model_calls": 40,
+        "model_usd": 0.044551535999999996,
+        "mean_model_usd_per_recorded_call": 0.0011137883999999998,
+        "mean_model_usd_per_valid_continuation": 0.011137883999999999,
+        "model_usd_per_new_strict_contrast": 0.044551535999999996,
+        "model_calls_per_new_strict_contrast": 40.0,
+        "summed_harbor_wall_seconds": 497.6738134557381,
+        "harbor_wall_seconds_per_new_strict_contrast": 497.6738134557381,
+        "sandbox_reference_cny": 0.03234879787462298,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.03234879787462298,
+        "failure_primary_reasons": {
+          "implementation_test_failure_or_regression": 1,
+          "no_patch": 2
+        },
+        "failed_at_call_budget": 3,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.25
+      },
+      "v0.7-b06-v0.7.1-trace_contrastive-seed-20261010-root-task-01-000": {
+        "valid_continuations": 4,
+        "successes": 3,
+        "failures": 1,
+        "new_strict_contrasts": 3,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 4,
+        "model_calls": 40,
+        "model_usd": 0.036870612,
+        "mean_model_usd_per_recorded_call": 0.0009217653,
+        "mean_model_usd_per_valid_continuation": 0.009217653,
+        "model_usd_per_new_strict_contrast": 0.012290203999999999,
+        "model_calls_per_new_strict_contrast": 13.333333333333334,
+        "summed_harbor_wall_seconds": 328.27859733323567,
+        "harbor_wall_seconds_per_new_strict_contrast": 109.42619911107856,
+        "sandbox_reference_cny": 0.021338108826660318,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.007112702942220106,
+        "failure_primary_reasons": {
+          "implementation_test_failure_or_regression": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.75
+      },
+      "v0.7-b02-v0.7.1-trace_contrastive-seed-20261009-root-task-02-002": {
+        "valid_continuations": 4,
+        "successes": 0,
+        "failures": 4,
+        "new_strict_contrasts": 0,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 0,
+        "model_calls": 40,
+        "model_usd": 0.031964724,
+        "mean_model_usd_per_recorded_call": 0.0007991181,
+        "mean_model_usd_per_valid_continuation": 0.007991181,
+        "model_usd_per_new_strict_contrast": null,
+        "model_calls_per_new_strict_contrast": null,
+        "summed_harbor_wall_seconds": 430.859207540052,
+        "harbor_wall_seconds_per_new_strict_contrast": null,
+        "sandbox_reference_cny": 0.02800584849010338,
+        "sandbox_reference_cny_per_new_strict_contrast": null,
+        "failure_primary_reasons": {
+          "no_patch": 4
+        },
+        "failed_at_call_budget": 4,
+        "failed_with_empty_patch": 4,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.0
+      },
+      "v0.7-b03-v0.7.1-trace_contrastive-seed-20261010-root-task-01-001": {
+        "valid_continuations": 4,
+        "successes": 4,
+        "failures": 0,
+        "new_strict_contrasts": 4,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 4,
+        "model_calls": 40,
+        "model_usd": 0.047294892,
+        "mean_model_usd_per_recorded_call": 0.0011823723,
+        "mean_model_usd_per_valid_continuation": 0.011823723,
+        "model_usd_per_new_strict_contrast": 0.011823723,
+        "model_calls_per_new_strict_contrast": 10.0,
+        "summed_harbor_wall_seconds": 465.50494079338387,
+        "harbor_wall_seconds_per_new_strict_contrast": 116.37623519834597,
+        "sandbox_reference_cny": 0.030257821151569952,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.007564455287892488,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b09-v0.7.1-trace_contrastive-seed-20261010-root-task-03-004": {
+        "valid_continuations": 4,
+        "successes": 2,
+        "failures": 2,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 2,
+        "model_calls": 40,
+        "model_usd": 0.045439584,
+        "mean_model_usd_per_recorded_call": 0.0011359896,
+        "mean_model_usd_per_valid_continuation": 0.011359896,
+        "model_usd_per_new_strict_contrast": 0.022719792,
+        "model_calls_per_new_strict_contrast": 20.0,
+        "summed_harbor_wall_seconds": 828.1550503321923,
+        "harbor_wall_seconds_per_new_strict_contrast": 414.07752516609617,
+        "sandbox_reference_cny": 0.0538300782715925,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.02691503913579625,
+        "failure_primary_reasons": {
+          "no_patch": 2
+        },
+        "failed_at_call_budget": 2,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.5
+      },
+      "v0.7-b03-v0.7.1-trace_contrastive-seed-20261010-root-task-02-002": {
+        "valid_continuations": 3,
+        "successes": 2,
+        "failures": 1,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 2,
+        "model_calls": 30,
+        "model_usd": 0.043237319999999996,
+        "mean_model_usd_per_recorded_call": 0.001441244,
+        "mean_model_usd_per_valid_continuation": 0.014412439999999999,
+        "model_usd_per_new_strict_contrast": 0.021618659999999998,
+        "model_calls_per_new_strict_contrast": 15.0,
+        "summed_harbor_wall_seconds": 592.4931817501783,
+        "harbor_wall_seconds_per_new_strict_contrast": 296.24659087508917,
+        "sandbox_reference_cny": 0.03851205681376159,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.019256028406880794,
+        "failure_primary_reasons": {
+          "no_patch": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 3
+        },
+        "contrast_rate_per_valid_continuation": 0.6666666666666666
+      },
+      "v0.7-b07-v0.7.1-trace_contrastive-seed-20261010-root-task-02-002": {
+        "valid_continuations": 2,
+        "successes": 1,
+        "failures": 1,
+        "new_strict_contrasts": 1,
+        "new_first_actions_exact": 2,
+        "different_patch_hashes": 2,
+        "model_calls": 20,
+        "model_usd": 0.022209516,
+        "mean_model_usd_per_recorded_call": 0.0011104758,
+        "mean_model_usd_per_valid_continuation": 0.011104758,
+        "model_usd_per_new_strict_contrast": 0.022209516,
+        "model_calls_per_new_strict_contrast": 20.0,
+        "summed_harbor_wall_seconds": 258.7552907499485,
+        "harbor_wall_seconds_per_new_strict_contrast": 258.7552907499485,
+        "sandbox_reference_cny": 0.01681909389874665,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.01681909389874665,
+        "failure_primary_reasons": {
+          "implementation_test_failure_or_regression": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 2
+        },
+        "contrast_rate_per_valid_continuation": 0.5
+      },
+      "v0.7-b06-v0.7.1-trace_contrastive-seed-20261011-root-task-01-001": {
+        "valid_continuations": 3,
+        "successes": 3,
+        "failures": 0,
+        "new_strict_contrasts": 3,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 3,
+        "model_calls": 28,
+        "model_usd": 0.022765764,
+        "mean_model_usd_per_recorded_call": 0.000813063,
+        "mean_model_usd_per_valid_continuation": 0.007588588,
+        "model_usd_per_new_strict_contrast": 0.007588588,
+        "model_calls_per_new_strict_contrast": 9.333333333333334,
+        "summed_harbor_wall_seconds": 217.47674462432042,
+        "harbor_wall_seconds_per_new_strict_contrast": 72.4922482081068,
+        "sandbox_reference_cny": 0.014135988400580828,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.0047119961335269425,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 2,
+          "Submitted": 1
+        },
+        "contrast_rate_per_valid_continuation": 1.0
+      },
+      "v0.7-b02-v0.7.1-trace_contrastive-seed-20261010-root-task-02-002": {
+        "valid_continuations": 3,
+        "successes": 0,
+        "failures": 3,
+        "new_strict_contrasts": 0,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 1,
+        "model_calls": 30,
+        "model_usd": 0.022096968,
+        "mean_model_usd_per_recorded_call": 0.0007365656000000001,
+        "mean_model_usd_per_valid_continuation": 0.007365656000000001,
+        "model_usd_per_new_strict_contrast": null,
+        "model_calls_per_new_strict_contrast": null,
+        "summed_harbor_wall_seconds": 306.1174411661923,
+        "harbor_wall_seconds_per_new_strict_contrast": null,
+        "sandbox_reference_cny": 0.0198976336758025,
+        "sandbox_reference_cny_per_new_strict_contrast": null,
+        "failure_primary_reasons": {
+          "no_patch": 2,
+          "implementation_compile_failure": 1
+        },
+        "failed_at_call_budget": 3,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 3
+        },
+        "contrast_rate_per_valid_continuation": 0.0
+      },
+      "v0.7-b03-v0.7.1-trace_contrastive-seed-20261011-root-task-01-000": {
+        "valid_continuations": 4,
+        "successes": 0,
+        "failures": 4,
+        "new_strict_contrasts": 0,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 0,
+        "model_calls": 40,
+        "model_usd": 0.03840204,
+        "mean_model_usd_per_recorded_call": 0.000960051,
+        "mean_model_usd_per_valid_continuation": 0.00960051,
+        "model_usd_per_new_strict_contrast": null,
+        "model_calls_per_new_strict_contrast": null,
+        "summed_harbor_wall_seconds": 459.85119433281943,
+        "harbor_wall_seconds_per_new_strict_contrast": null,
+        "sandbox_reference_cny": 0.029890327631633268,
+        "sandbox_reference_cny_per_new_strict_contrast": null,
+        "failure_primary_reasons": {
+          "no_patch": 4
+        },
+        "failed_at_call_budget": 4,
+        "failed_with_empty_patch": 4,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.0
+      },
+      "v0.7-b09-v0.7.1-trace_contrastive-seed-20261011-root-task-03-005": {
+        "valid_continuations": 4,
+        "successes": 4,
+        "failures": 0,
+        "new_strict_contrasts": 3,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 4,
+        "model_calls": 40,
+        "model_usd": 0.04825122,
+        "mean_model_usd_per_recorded_call": 0.0012062804999999998,
+        "mean_model_usd_per_valid_continuation": 0.012062805,
+        "model_usd_per_new_strict_contrast": 0.01608374,
+        "model_calls_per_new_strict_contrast": 13.333333333333334,
+        "summed_harbor_wall_seconds": 907.5786967501044,
+        "harbor_wall_seconds_per_new_strict_contrast": 302.5262322500348,
+        "sandbox_reference_cny": 0.05899261528875679,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.019664205096252264,
+        "failure_primary_reasons": {},
+        "failed_at_call_budget": 0,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.75
+      },
+      "v0.7-b03-v0.7.1-trace_contrastive-seed-20261011-root-task-02-002": {
+        "valid_continuations": 4,
+        "successes": 3,
+        "failures": 1,
+        "new_strict_contrasts": 3,
+        "new_first_actions_exact": 4,
+        "different_patch_hashes": 3,
+        "model_calls": 40,
+        "model_usd": 0.053934456000000006,
+        "mean_model_usd_per_recorded_call": 0.0013483614,
+        "mean_model_usd_per_valid_continuation": 0.013483614000000001,
+        "model_usd_per_new_strict_contrast": 0.017978152,
+        "model_calls_per_new_strict_contrast": 13.333333333333334,
+        "summed_harbor_wall_seconds": 830.1014027944766,
+        "harbor_wall_seconds_per_new_strict_contrast": 276.70046759815887,
+        "sandbox_reference_cny": 0.05395659118164098,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.017985530393880327,
+        "failure_primary_reasons": {
+          "no_patch": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 1,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.75
+      },
+      "v0.7-b07-v0.7.1-trace_contrastive-seed-20261011-root-task-02-002": {
+        "valid_continuations": 4,
+        "successes": 2,
+        "failures": 2,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 2,
+        "model_calls": 40,
+        "model_usd": 0.0354321,
+        "mean_model_usd_per_recorded_call": 0.0008858025,
+        "mean_model_usd_per_valid_continuation": 0.008858025,
+        "model_usd_per_new_strict_contrast": 0.01771605,
+        "model_calls_per_new_strict_contrast": 20.0,
+        "summed_harbor_wall_seconds": 479.80807675095275,
+        "harbor_wall_seconds_per_new_strict_contrast": 239.90403837547638,
+        "sandbox_reference_cny": 0.03118752498881193,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.015593762494405965,
+        "failure_primary_reasons": {
+          "no_patch": 2
+        },
+        "failed_at_call_budget": 2,
+        "failed_with_empty_patch": 2,
+        "termination_counts": {
+          "LimitsExceeded": 4
+        },
+        "contrast_rate_per_valid_continuation": 0.5
+      },
+      "v0.7-b02-v0.7.1-trace_contrastive-seed-20261011-root-task-02-002": {
+        "valid_continuations": 3,
+        "successes": 2,
+        "failures": 1,
+        "new_strict_contrasts": 2,
+        "new_first_actions_exact": 3,
+        "different_patch_hashes": 3,
+        "model_calls": 30,
+        "model_usd": 0.034271364,
+        "mean_model_usd_per_recorded_call": 0.0011423788,
+        "mean_model_usd_per_valid_continuation": 0.011423787999999999,
+        "model_usd_per_new_strict_contrast": 0.017135682,
+        "model_calls_per_new_strict_contrast": 15.0,
+        "summed_harbor_wall_seconds": 368.47323020664044,
+        "harbor_wall_seconds_per_new_strict_contrast": 184.23661510332022,
+        "sandbox_reference_cny": 0.023950759963431628,
+        "sandbox_reference_cny_per_new_strict_contrast": 0.011975379981715814,
+        "failure_primary_reasons": {
+          "implementation_compile_failure": 1
+        },
+        "failed_at_call_budget": 1,
+        "failed_with_empty_patch": 0,
+        "termination_counts": {
+          "LimitsExceeded": 3
+        },
+        "contrast_rate_per_valid_continuation": 0.6666666666666666
+      }
+    }
+  },
+  "comparison_limit": "Different candidate distributions and nonrandom selection; descriptive yield differences do not identify causal strategy improvement."
+}

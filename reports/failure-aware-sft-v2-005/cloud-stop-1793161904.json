@@ -1,0 +1,6 @@
+{
+  "observed_epoch": 1793161904.416586,
+  "operation": "StopCompShareInstance",
+  "RetCode": 0,
+  "previous_state": "Running"
+}

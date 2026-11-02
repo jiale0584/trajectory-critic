@@ -1,0 +1,8 @@
+{
+  "optimizer_exact": true,
+  "rng_exact": true,
+  "cursor_exact": true,
+  "actor_version_exact": true,
+  "behavior_version_exact": true,
+  "first_step_logprobs_exact": true
+}

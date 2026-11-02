@@ -1,0 +1,10 @@
+{
+  "epoch": 1793261295.9299898,
+  "archive_path": "/Users/Apple/Projects/trajectory-critic/runs/mini-coder-verified-aliyun-003/collection-evidence.tar.gz",
+  "sha256": "49908a73d97773c5ff84e2db6272dfdeb9c3af9bac84d517de556c3d8e25f437",
+  "bytes": 279683285,
+  "payload_files": 9130,
+  "all_sha256_verified": true,
+  "gzip_crc_verified": true,
+  "secret_scan_matches": []
+}

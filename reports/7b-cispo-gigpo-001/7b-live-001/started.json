@@ -1,0 +1,10 @@
+{
+  "epoch": 1792876309.5244014,
+  "instance": "gpu-instance-dcf5d7fd",
+  "source_commit": "520f62861c87aea1e937c503bfdf5542cfe6853c",
+  "status": "",
+  "rate_cny_hour_compute": 2.15,
+  "rate_cny_hour_disk": 0.05,
+  "created_console_beijing": "2026-10-25 04:58",
+  "bounded_session_seconds": 7200
+}

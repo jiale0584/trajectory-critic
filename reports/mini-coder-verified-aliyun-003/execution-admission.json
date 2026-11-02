@@ -1,0 +1,32 @@
+{
+  "epoch": 1793255223.180217,
+  "admitted_run_ids": [
+    "resume-matplotlib__matplotlib-25122",
+    "resume-matplotlib__matplotlib-14623",
+    "resume-scikit-learn__scikit-learn-26194",
+    "resume-scikit-learn__scikit-learn-14894",
+    "resume-psf__requests-1724",
+    "resume-psf__requests-6028",
+    "resume-pytest-dev__pytest-7324",
+    "resume-pytest-dev__pytest-6202",
+    "sympy-1-seed-01",
+    "sympy-1-seed-02",
+    "sympy-1-seed-03",
+    "sympy-1-seed-04",
+    "sympy-1-seed-05",
+    "sympy-1-seed-06",
+    "sympy-1-seed-07",
+    "sympy-1-seed-08",
+    "sympy-2-seed-01",
+    "sympy-2-seed-02",
+    "sympy-2-seed-03",
+    "sympy-2-seed-04",
+    "sympy-2-seed-05",
+    "sympy-2-seed-06",
+    "sympy-2-seed-07",
+    "sympy-2-seed-08"
+  ],
+  "frozen_total": 24,
+  "unavailable_tasks_remain_unscored": true,
+  "no_task_or_seed_replacement": true
+}

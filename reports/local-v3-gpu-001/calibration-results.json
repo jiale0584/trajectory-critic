@@ -1,0 +1,220 @@
+{
+  "signal_checks": {
+    "complete_roster": true,
+    "mixed_independent_families": false,
+    "semantic_failure_observed": true,
+    "natural_successful_read_edit_test_finish": true
+  },
+  "task_signal_observed": false,
+  "tasks": {
+    "local3-bytes-boundary": {
+      "rewards": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "read_change_test_episodes": [
+        "e000",
+        "e001",
+        "e002",
+        "e003"
+      ],
+      "finish_episodes": [
+        "e001",
+        "e002"
+      ],
+      "semantic_failure_episodes": [
+        "e002",
+        "e003"
+      ],
+      "mixed": true,
+      "mixed_with_proven_semantic_failure": true
+    },
+    "local3-singular-ss": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "read_change_test_episodes": [
+        "e005"
+      ],
+      "finish_episodes": [
+        "e005"
+      ],
+      "semantic_failure_episodes": [
+        "e005"
+      ],
+      "mixed": false,
+      "mixed_with_proven_semantic_failure": false
+    },
+    "local3-split-zero": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "read_change_test_episodes": [
+        "e009"
+      ],
+      "finish_episodes": [],
+      "semantic_failure_episodes": [
+        "e009"
+      ],
+      "mixed": false,
+      "mixed_with_proven_semantic_failure": false
+    },
+    "local3-bits-negative": {
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "read_change_test_episodes": [
+        "e013",
+        "e015"
+      ],
+      "finish_episodes": [
+        "e015"
+      ],
+      "semantic_failure_episodes": [
+        "e015"
+      ],
+      "mixed": false,
+      "mixed_with_proven_semantic_failure": false
+    }
+  },
+  "semantic_failure_episodes": [
+    "e002",
+    "e003",
+    "e005",
+    "e009",
+    "e015"
+  ],
+  "natural_successful_chains": [
+    "e001"
+  ],
+  "parse_failure_fraction": 0.35135135135135137,
+  "budget_exhaustion_fraction": 0.75,
+  "terminations": {
+    "decision_limit": 10,
+    "actor_finish": 4,
+    "context_limit": 2
+  },
+  "tool_status_counts": [
+    {
+      "tool": "edit_function",
+      "status": "ok",
+      "count": 34
+    },
+    {
+      "tool": "edit_function",
+      "status": "tool_error",
+      "count": 8
+    },
+    {
+      "tool": "finish",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "tool": "parse_failure",
+      "status": "invalid_action",
+      "count": 52
+    },
+    {
+      "tool": "read_file",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "tool": "read_file",
+      "status": "tool_error",
+      "count": 3
+    },
+    {
+      "tool": "run_tests",
+      "status": "ok",
+      "count": 31
+    }
+  ],
+  "exact_repeated_failed_actions": 41,
+  "failure_loops": 52,
+  "error_transitions": 56,
+  "failure_loop_rate": 0.9285714285714286,
+  "parse_budget_loop_are_diagnostics_not_global_gates": true,
+  "generated_tokens": 12011,
+  "raw_actor_unchanged": true,
+  "optimizer_created": false,
+  "optimizer_steps": 0,
+  "valid_nonzero_episode_advantage_tokens": 3139,
+  "gigpo_statistics": {
+    "A_E": {
+      "decisions": 148,
+      "tokens": 12011,
+      "min": -0.5,
+      "max": 0.5,
+      "mean": 0.0,
+      "nonzero_decisions": 32,
+      "nonzero_tokens": 3139,
+      "sum": 0.0,
+      "absolute_sum": 16.0
+    },
+    "A_S": {
+      "decisions": 148,
+      "tokens": 12011,
+      "min": -0.5555555555555556,
+      "max": 0.4444444444444444,
+      "mean": -1.50030138462859e-18,
+      "nonzero_decisions": 9,
+      "nonzero_tokens": 1165,
+      "sum": -2.220446049250313e-16,
+      "absolute_sum": 4.444444444444445
+    },
+    "combined": {
+      "decisions": 148,
+      "tokens": 12011,
+      "min": -1.0555555555555556,
+      "max": 0.9444444444444444,
+      "mean": -1.50030138462859e-18,
+      "nonzero_decisions": 32,
+      "nonzero_tokens": 3139,
+      "sum": -2.220446049250313e-16,
+      "absolute_sum": 20.444444444444443
+    },
+    "B_minus_A": {
+      "decisions": 148,
+      "tokens": 12011,
+      "min": -0.5555555555555556,
+      "max": 0.4444444444444444,
+      "mean": -1.50030138462859e-18,
+      "nonzero_decisions": 9,
+      "nonzero_tokens": 1165,
+      "sum": -2.220446049250313e-16,
+      "absolute_sum": 4.444444444444445
+    }
+  },
+  "noninitial_diagnostics": {
+    "decisions": 57,
+    "tokens": 5011,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0,
+    "nonzero_decisions": 0,
+    "nonzero_tokens": 0,
+    "sum": 0.0,
+    "absolute_sum": 0.0,
+    "decision_coverage": 0.0,
+    "token_coverage": 0.0
+  },
+  "numeric_passed": true,
+  "numeric_pause": null,
+  "elapsed_seconds": 1217.6224790802225,
+  "freeze_sha256": "9e04e876553549d2b6bcc5855219bc7c9f427fe77b656bb776fdb4522d586806",
+  "ready_for_paired_short": false,
+  "automatic_training_started": false
+}

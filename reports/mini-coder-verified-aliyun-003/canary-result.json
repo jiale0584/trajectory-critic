@@ -1,0 +1,94 @@
+{
+  "epoch": 1793246007.976945,
+  "passed": true,
+  "result": {
+    "epoch": 1793245993.613483,
+    "instance_id": "sympy__sympy-12481",
+    "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+    "baseline": {
+      "valid": true,
+      "reward": 0,
+      "report": {
+        "patch_is_None": false,
+        "patch_exists": true,
+        "patch_successfully_applied": true,
+        "resolved": false,
+        "tests_status": {
+          "FAIL_TO_PASS": {
+            "success": [],
+            "failure": [
+              "test_args"
+            ]
+          },
+          "PASS_TO_PASS": {
+            "success": [
+              "test_Permutation",
+              "test_josephus",
+              "test_ranking",
+              "test_mul",
+              "test_Cycle",
+              "test_from_sequence",
+              "test_printing_cyclic"
+            ],
+            "failure": []
+          },
+          "FAIL_TO_FAIL": {
+            "success": [],
+            "failure": []
+          },
+          "PASS_TO_FAIL": {
+            "success": [],
+            "failure": []
+          }
+        }
+      },
+      "test_script_sha256": "1d35f04d761c29dc62671ef974e9cb446f8fbcf906ee1a716ee8ba50f9ca389e"
+    },
+    "positive_control": {
+      "valid": true,
+      "reward": 1,
+      "report": {
+        "patch_is_None": false,
+        "patch_exists": true,
+        "patch_successfully_applied": true,
+        "resolved": true,
+        "tests_status": {
+          "FAIL_TO_PASS": {
+            "success": [
+              "test_args"
+            ],
+            "failure": []
+          },
+          "PASS_TO_PASS": {
+            "success": [
+              "test_Permutation",
+              "test_josephus",
+              "test_ranking",
+              "test_mul",
+              "test_Cycle",
+              "test_from_sequence",
+              "test_printing_cyclic"
+            ],
+            "failure": []
+          },
+          "FAIL_TO_FAIL": {
+            "success": [],
+            "failure": []
+          },
+          "PASS_TO_FAIL": {
+            "success": [],
+            "failure": []
+          }
+        }
+      },
+      "test_script_sha256": "1d35f04d761c29dc62671ef974e9cb446f8fbcf906ee1a716ee8ba50f9ca389e"
+    },
+    "passed": true,
+    "model_calls": 0,
+    "gpu_started": false,
+    "official_test_patch_isolated": true
+  },
+  "checkpoint_restore_passed": true,
+  "gpu_started": false,
+  "model_calls": 0
+}

@@ -1,0 +1,10 @@
+{
+  "version": "trajectory-wash-v1",
+  "rows": 1111,
+  "cohorts": {
+    "history": 855,
+    "formal_ab": 256
+  },
+  "sources": 661,
+  "quarantine": 0
+}

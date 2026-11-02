@@ -1,0 +1,382 @@
+[
+  {
+    "episode_id": "e000",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "boltons-addlist-iterators",
+      "visibility": "private",
+      "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+      "task_sha256": "c4e596eef4afbec5012d907d039bc9f7b6e789288efb788d7eccde6d3dd17ef9",
+      "source_tree_sha256": "3306059b53b838c3cda6d46704053107500eead78cb257d55633425cfa134be4",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 41, in test_boltons_empty\\nAssertionError: 1 != 0\\n\"]], \"errors\": [], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 41, in test_boltons_empty\nAssertionError: 1 != 0\n"
+          ]
+        ],
+        "errors": [],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8.0,
+      "wall_seconds": 0.12228441704064608,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 41, in test_boltons_empty\\nAssertionError: 1 != 0\\n\"]], \"errors\": [], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "2c3cb74e4b3de2a20ea22a49118fb8a53487ede42cf01bd3f7945bfec1ec67b1",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    }
+  },
+  {
+    "episode_id": "e001",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "boltons-addlist-iterators",
+      "visibility": "private",
+      "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+      "task_sha256": "c4e596eef4afbec5012d907d039bc9f7b6e789288efb788d7eccde6d3dd17ef9",
+      "source_tree_sha256": "3306059b53b838c3cda6d46704053107500eead78cb257d55633425cfa134be4",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 41, in test_boltons_empty\\nAssertionError: 1 != 0\\n\"]], \"errors\": [], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 41, in test_boltons_empty\nAssertionError: 1 != 0\n"
+          ]
+        ],
+        "errors": [],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8.0,
+      "wall_seconds": 0.12496295804157853,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 41, in test_boltons_empty\\nAssertionError: 1 != 0\\n\"]], \"errors\": [], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "2c3cb74e4b3de2a20ea22a49118fb8a53487ede42cf01bd3f7945bfec1ec67b1",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    }
+  },
+  {
+    "episode_id": "e002",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "boltons-addlist-iterators",
+      "visibility": "private",
+      "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+      "task_sha256": "c4e596eef4afbec5012d907d039bc9f7b6e789288efb788d7eccde6d3dd17ef9",
+      "source_tree_sha256": "3306059b53b838c3cda6d46704053107500eead78cb257d55633425cfa134be4",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 41, in test_boltons_empty\\nAssertionError: 1 != 0\\n\"]], \"errors\": [], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 41, in test_boltons_empty\nAssertionError: 1 != 0\n"
+          ]
+        ],
+        "errors": [],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8.0,
+      "wall_seconds": 0.12602787488140166,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 41, in test_boltons_empty\\nAssertionError: 1 != 0\\n\"]], \"errors\": [], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "2c3cb74e4b3de2a20ea22a49118fb8a53487ede42cf01bd3f7945bfec1ec67b1",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    }
+  },
+  {
+    "episode_id": "e003",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "boltons-addlist-iterators",
+      "visibility": "private",
+      "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+      "task_sha256": "c4e596eef4afbec5012d907d039bc9f7b6e789288efb788d7eccde6d3dd17ef9",
+      "source_tree_sha256": "2190928de8d1d817fd3220e9402963dd2cb4b9d3d3cae79ed612e0f368c7061a",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 41, in test_boltons_empty\\nAssertionError: 1 != 0\\n\"]], \"errors\": [], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 3,
+        "expected_tests": 3,
+        "failures": [
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')",
+            "Traceback (most recent call last):\n  File \"<string>\", line 33, in test_boltons_iterators\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n1\n\n- [-1]\n+ [-1, 1, 2, 3]\n"
+          ],
+          [
+            "test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 41, in test_boltons_empty\nAssertionError: 1 != 0\n"
+          ]
+        ],
+        "errors": [],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8.0,
+      "wall_seconds": 0.12463666615076363,
+      "logical_stdout": "{\"tests_run\": 3, \"expected_tests\": 3, \"failures\": [[\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_iterators (__main__.RepositoryCases.test_boltons_iterators) (implementation='boltons.dictutils')\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 33, in test_boltons_iterators\\nAssertionError: Lists differ: [-1] != [-1, 1, 2, 3]\\n\\nSecond list contains 3 additional elements.\\nFirst extra element 1:\\n1\\n\\n- [-1]\\n+ [-1, 1, 2, 3]\\n\"], [\"test_boltons_empty (__main__.RepositoryCases.test_boltons_empty)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 41, in test_boltons_empty\\nAssertionError: 1 != 0\\n\"]], \"errors\": [], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "2c3cb74e4b3de2a20ea22a49118fb8a53487ede42cf01bd3f7945bfec1ec67b1",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    }
+  },
+  {
+    "episode_id": "e004",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-ichunked-boundaries",
+      "visibility": "private",
+      "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+      "task_sha256": "15528220a1e86b1f7e7646011bc31655db479d0ceb4860f996eeb4661594b6e6",
+      "source_tree_sha256": "0ddb45bf65f16450bdd449e9065ad3cc6f35d672d6ea27f4540f1608cffa99df",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 4, \"expected_tests\": 4, \"failures\": [[\"test_more_negative (__main__.RepositoryCases.test_more_negative)\", \"ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\\nDuring handling of the above exception, another exception occurred:\\n\\nTraceback (most recent call last):\\n  File \\\"<string>\\\", line 60, in test_more_negative\\nAssertionError: \\\"n must be at least 0\\\" does not match \\\"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\\"\\n\"]], \"errors\": [[\"test_more_zero (__main__.RepositoryCases.test_more_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 54, in test_more_zero\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-rop78twq/repo/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 4,
+        "expected_tests": 4,
+        "failures": [
+          [
+            "test_more_negative (__main__.RepositoryCases.test_more_negative)",
+            "ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 60, in test_more_negative\nAssertionError: \"n must be at least 0\" does not match \"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\"\n"
+          ]
+        ],
+        "errors": [
+          [
+            "test_more_zero (__main__.RepositoryCases.test_more_zero)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 54, in test_more_zero\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-rop78twq/repo/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+          ]
+        ],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8.0,
+      "wall_seconds": 0.10753504210151732,
+      "logical_stdout": "{\"tests_run\": 4, \"expected_tests\": 4, \"failures\": [[\"test_more_negative (__main__.RepositoryCases.test_more_negative)\", \"ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\\nDuring handling of the above exception, another exception occurred:\\n\\nTraceback (most recent call last):\\n  File \\\"<string>\\\", line 60, in test_more_negative\\nAssertionError: \\\"n must be at least 0\\\" does not match \\\"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\\"\\n\"]], \"errors\": [[\"test_more_zero (__main__.RepositoryCases.test_more_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 54, in test_more_zero\\n  File \\\"$TASK_ROOT/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "2c3cb74e4b3de2a20ea22a49118fb8a53487ede42cf01bd3f7945bfec1ec67b1",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    }
+  },
+  {
+    "episode_id": "e005",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-ichunked-boundaries",
+      "visibility": "private",
+      "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+      "task_sha256": "15528220a1e86b1f7e7646011bc31655db479d0ceb4860f996eeb4661594b6e6",
+      "source_tree_sha256": "0ddb45bf65f16450bdd449e9065ad3cc6f35d672d6ea27f4540f1608cffa99df",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 4, \"expected_tests\": 4, \"failures\": [[\"test_more_negative (__main__.RepositoryCases.test_more_negative)\", \"ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\\nDuring handling of the above exception, another exception occurred:\\n\\nTraceback (most recent call last):\\n  File \\\"<string>\\\", line 60, in test_more_negative\\nAssertionError: \\\"n must be at least 0\\\" does not match \\\"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\\"\\n\"]], \"errors\": [[\"test_more_zero (__main__.RepositoryCases.test_more_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 54, in test_more_zero\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-1hs6puhr/repo/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 4,
+        "expected_tests": 4,
+        "failures": [
+          [
+            "test_more_negative (__main__.RepositoryCases.test_more_negative)",
+            "ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 60, in test_more_negative\nAssertionError: \"n must be at least 0\" does not match \"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\"\n"
+          ]
+        ],
+        "errors": [
+          [
+            "test_more_zero (__main__.RepositoryCases.test_more_zero)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 54, in test_more_zero\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-1hs6puhr/repo/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+          ]
+        ],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8.0,
+      "wall_seconds": 0.1074484579730779,
+      "logical_stdout": "{\"tests_run\": 4, \"expected_tests\": 4, \"failures\": [[\"test_more_negative (__main__.RepositoryCases.test_more_negative)\", \"ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\\nDuring handling of the above exception, another exception occurred:\\n\\nTraceback (most recent call last):\\n  File \\\"<string>\\\", line 60, in test_more_negative\\nAssertionError: \\\"n must be at least 0\\\" does not match \\\"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\\"\\n\"]], \"errors\": [[\"test_more_zero (__main__.RepositoryCases.test_more_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 54, in test_more_zero\\n  File \\\"$TASK_ROOT/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "2c3cb74e4b3de2a20ea22a49118fb8a53487ede42cf01bd3f7945bfec1ec67b1",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    }
+  },
+  {
+    "episode_id": "e006",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-ichunked-boundaries",
+      "visibility": "private",
+      "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+      "task_sha256": "15528220a1e86b1f7e7646011bc31655db479d0ceb4860f996eeb4661594b6e6",
+      "source_tree_sha256": "0ddb45bf65f16450bdd449e9065ad3cc6f35d672d6ea27f4540f1608cffa99df",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 4, \"expected_tests\": 4, \"failures\": [[\"test_more_negative (__main__.RepositoryCases.test_more_negative)\", \"ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\\nDuring handling of the above exception, another exception occurred:\\n\\nTraceback (most recent call last):\\n  File \\\"<string>\\\", line 60, in test_more_negative\\nAssertionError: \\\"n must be at least 0\\\" does not match \\\"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\\"\\n\"]], \"errors\": [[\"test_more_zero (__main__.RepositoryCases.test_more_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 54, in test_more_zero\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-vkttw9lt/repo/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 4,
+        "expected_tests": 4,
+        "failures": [
+          [
+            "test_more_negative (__main__.RepositoryCases.test_more_negative)",
+            "ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 60, in test_more_negative\nAssertionError: \"n must be at least 0\" does not match \"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\"\n"
+          ]
+        ],
+        "errors": [
+          [
+            "test_more_zero (__main__.RepositoryCases.test_more_zero)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 54, in test_more_zero\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-vkttw9lt/repo/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+          ]
+        ],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8.0,
+      "wall_seconds": 0.1084225419908762,
+      "logical_stdout": "{\"tests_run\": 4, \"expected_tests\": 4, \"failures\": [[\"test_more_negative (__main__.RepositoryCases.test_more_negative)\", \"ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\\nDuring handling of the above exception, another exception occurred:\\n\\nTraceback (most recent call last):\\n  File \\\"<string>\\\", line 60, in test_more_negative\\nAssertionError: \\\"n must be at least 0\\\" does not match \\\"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\\"\\n\"]], \"errors\": [[\"test_more_zero (__main__.RepositoryCases.test_more_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 54, in test_more_zero\\n  File \\\"$TASK_ROOT/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "2c3cb74e4b3de2a20ea22a49118fb8a53487ede42cf01bd3f7945bfec1ec67b1",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    }
+  },
+  {
+    "episode_id": "e007",
+    "status": "graded",
+    "reward": 0.0,
+    "evidence": {
+      "kind": "pristine_repository_unittest",
+      "task_id": "more-itertools-ichunked-boundaries",
+      "visibility": "private",
+      "harness_sha256": "f575e0556748c0c89668d166ed0ab511d7f793c0cfaaa0b03d5d5dd6f51fe6a6",
+      "task_sha256": "15528220a1e86b1f7e7646011bc31655db479d0ceb4860f996eeb4661594b6e6",
+      "source_tree_sha256": "0ddb45bf65f16450bdd449e9065ad3cc6f35d672d6ea27f4540f1608cffa99df",
+      "independent_copy": true,
+      "returncode": 1,
+      "stdout": "{\"tests_run\": 4, \"expected_tests\": 4, \"failures\": [[\"test_more_negative (__main__.RepositoryCases.test_more_negative)\", \"ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\\nDuring handling of the above exception, another exception occurred:\\n\\nTraceback (most recent call last):\\n  File \\\"<string>\\\", line 60, in test_more_negative\\nAssertionError: \\\"n must be at least 0\\\" does not match \\\"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\\"\\n\"]], \"errors\": [[\"test_more_zero (__main__.RepositoryCases.test_more_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 54, in test_more_zero\\n  File \\\"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yj0ql0dr/repo/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "stderr": "",
+      "test_results": {
+        "tests_run": 4,
+        "expected_tests": 4,
+        "failures": [
+          [
+            "test_more_negative (__main__.RepositoryCases.test_more_negative)",
+            "ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 60, in test_more_negative\nAssertionError: \"n must be at least 0\" does not match \"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\"\n"
+          ]
+        ],
+        "errors": [
+          [
+            "test_more_zero (__main__.RepositoryCases.test_more_zero)",
+            "Traceback (most recent call last):\n  File \"<string>\", line 54, in test_more_zero\n  File \"/private/var/folders/46/rsj4fdps52l75hmd60hqdmbc0000gn/T/tc-repository-grade-yj0ql0dr/repo/more_itertools/more.py\", line 3723, in ichunked\n    rest = islice(iterator, n - 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\n"
+          ]
+        ],
+        "successful": false
+      },
+      "timeout": false,
+      "timeout_seconds": 8.0,
+      "wall_seconds": 0.10796170914545655,
+      "logical_stdout": "{\"tests_run\": 4, \"expected_tests\": 4, \"failures\": [[\"test_more_negative (__main__.RepositoryCases.test_more_negative)\", \"ValueError: Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\\nDuring handling of the above exception, another exception occurred:\\n\\nTraceback (most recent call last):\\n  File \\\"<string>\\\", line 60, in test_more_negative\\nAssertionError: \\\"n must be at least 0\\\" does not match \\\"Indices for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\\"\\n\"]], \"errors\": [[\"test_more_zero (__main__.RepositoryCases.test_more_zero)\", \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 54, in test_more_zero\\n  File \\\"$TASK_ROOT/more_itertools/more.py\\\", line 3723, in ichunked\\n    rest = islice(iterator, n - 1)\\n           ^^^^^^^^^^^^^^^^^^^^^^^\\nValueError: Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\\n\"]], \"successful\": false}\n",
+      "logical_stderr": "",
+      "sandbox_profile_sha256": "2c3cb74e4b3de2a20ea22a49118fb8a53487ede42cf01bd3f7945bfec1ec67b1",
+      "network_denied": true,
+      "writes_outside_evaluator_denied": true
+    }
+  }
+]

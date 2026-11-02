@@ -1,0 +1,4 @@
+# Existing local Docker provides separate linux/amd64 benchmark sandboxes.
+mini-swe-agent==2.4.6
+swebench==3.0.15
+socksio==1.0.0

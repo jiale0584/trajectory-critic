@@ -1,0 +1,6 @@
+{
+  "cuda": "12.8",
+  "name": "NVIDIA GeForce RTX 4090",
+  "bytes": 50894602240,
+  "ssh_ready": true
+}

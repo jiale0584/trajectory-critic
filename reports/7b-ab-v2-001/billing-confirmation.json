@@ -1,0 +1,58 @@
+{
+  "instance_id": "gpu-instance-f7cfb46e",
+  "observed_utc": "2026-10-26T01:13:32.570393+00:00",
+  "source": "authenticated completed compute order detail pages; disk completed order list",
+  "orders": [
+    {
+      "detail_id": "D20261026052944872708958",
+      "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026052944872708958?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+      "amount_cny": 0.39,
+      "payment_status": "已完成",
+      "order_number": "20261026057044872692713",
+      "created_beijing": "2026-10-26 09:10:54",
+      "period_start_beijing": "2026-10-26 09:00:00",
+      "period_end_beijing": "2026-10-26 09:10:54",
+      "resource_id": "gpu-instance-f7cfb46e",
+      "product_type": "容器实例"
+    },
+    {
+      "detail_id": "D20261026052944310496798",
+      "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026052944310496798?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+      "amount_cny": 2.15,
+      "payment_status": "已完成",
+      "order_number": "20261026057044310480546",
+      "created_beijing": "2026-10-26 09:01:32",
+      "period_start_beijing": "2026-10-26 08:00:00",
+      "period_end_beijing": "2026-10-26 09:00:00",
+      "resource_id": "gpu-instance-f7cfb46e",
+      "product_type": "容器实例"
+    },
+    {
+      "detail_id": "D20261026052940710544059",
+      "source_url": "https://console.compshare.cn/uaccount/order_detail/D20261026052940710544059?tabs=done&page=1&size=25&time=CURRENT_MONTH",
+      "amount_cny": 0.46,
+      "payment_status": "已完成",
+      "order_number": "20261026057040710528493",
+      "created_beijing": "2026-10-26 08:01:32",
+      "period_start_beijing": "2026-10-26 07:47:01",
+      "period_end_beijing": "2026-10-26 08:00:00",
+      "resource_id": "gpu-instance-f7cfb46e",
+      "product_type": "容器实例"
+    }
+  ],
+  "compute_paid_cny": 3.0,
+  "disk_paid_cny_as_observed": 0,
+  "total_paid_cny_as_observed": 3.0,
+  "instance_usage_seconds_console": 5033,
+  "compute_period_start_beijing": "2026-10-26 07:47:01",
+  "compute_period_end_beijing": "2026-10-26 09:10:54",
+  "compute_period_seconds_from_orders": 5033,
+  "running_compute_cny_hour": 2.15,
+  "retained_disk_displayed_cny_hour": 0,
+  "disk_resource_id": "gpu-volume-7540a407",
+  "disk_completed_zero_amount_order_numbers": [
+    "20261026057044863845685",
+    "20261026057041247480375"
+  ],
+  "billing_note": "All three compute orders closed. Instance stopped after verified Mac archive. Retained 50GB boot disk currently quoted at zero; no disk lifetime-cost guarantee."
+}

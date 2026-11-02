@@ -1,0 +1,124 @@
+{
+  "status": "completed",
+  "arm": "B",
+  "task_id": "instance_NodeBB__NodeBB-1ea9481af6125ffd6da0592ed439aa62af0bca11-vd59a5728dfc977f44533186ace531248c2917516",
+  "repository": "NodeBB__NodeBB",
+  "reward": 0.0,
+  "summary": {
+    "branch_id": "t00-b",
+    "harbor_job": "tc-failure-recovery-v2-001-t00-b",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_NodeBB__NodeBB-1ea9481a__xX5PffR",
+    "first_resumed_api_call": 2,
+    "final_api_calls": 21,
+    "incremental_calls": 20,
+    "final_cost": 0.015109151999999999,
+    "incremental_cost": 0.015023711999999998,
+    "first_effective_modification": {
+      "absolute_api_call": 17,
+      "suffix_api_call": 16,
+      "git_status": [
+        "?? test/concurrent-repro.js"
+      ]
+    },
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "80bf85c0084db4bd75535c8b2113382d901f6189a7334e9cfbc6a4fbfd0ab4e6",
+    "termination_reason": "LimitsExceeded",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 2469,
+      "sha256": "80bf85c0084db4bd75535c8b2113382d901f6189a7334e9cfbc6a4fbfd0ab4e6",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": 1.0894424130000004,
+    "timing": {
+      "rollout_wall_seconds": 128.1274016671814,
+      "restore_seconds": 1.0894424130000004,
+      "agent_seconds": 75.86087886499999,
+      "model_seconds": 65.966837064,
+      "tool_seconds": 8.788739412999998,
+      "patch_export_seconds": 0.09600037499330938,
+      "sandbox_and_harbor_overhead_seconds": 51.0810800141881,
+      "regrade_wall_seconds": 39.9898326669354,
+      "checkpoint_seconds": 1.006841197,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 128.12678354186937,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 126.493738,
+            "sandbox_create_ready_seconds": 1.795991,
+            "agent_setup_seconds": 0.756752,
+            "agent_execution_seconds": 85.970738,
+            "verifier_seconds": 31.357936,
+            "harbor_unattributed_seconds": 6.612320999999994,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 39.9882048338186,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 38.392004,
+            "sandbox_create_ready_seconds": 1.937401,
+            "agent_setup_seconds": 6.2e-05,
+            "agent_execution_seconds": 2.379728,
+            "verifier_seconds": 33.826307,
+            "harbor_unattributed_seconds": 0.248505999999999,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/records/branches/t00-b/branch.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t00-b/instance_NodeBB__NodeBB-1ea9481a__xX5PffR/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-recovery-v2-001/harbor/jobs/tc-failure-recovery-v2-001-t00-b-regrade",
+  "prefix_matches": true,
+  "tool_calls": 32,
+  "appended_cost": {
+    "model_usd": 0.015023711999999998,
+    "model_calls": 20,
+    "usage": {}
+  },
+  "end_to_end_model_usd": 0.019210871999999997,
+  "sandbox_reference_cny": 0.010927620231717594,
+  "sandbox_cost_kind": "reference estimate, not invoice",
+  "started_at_epoch": 1793108548.350487,
+  "finished_at_epoch": 1793108716.475348,
+  "new_process_events": [
+    {
+      "message": 42,
+      "kind": "edit_command"
+    },
+    {
+      "message": 45,
+      "kind": "tool_failure",
+      "excerpt": "{\n  \"returncode\": 1,\n  \"output\": \"\\u0027use strict\\u0027;\\n\\nmodule.exports = function (module) {\\n\\tconst helpers = require(\\u0027./helpers\\u0027);\\n\\n\\tmodule.flushdb = async function () {\\n\\t\\tawait module.client.send_command(\\u0027flushdb\\u0027, []);\\n\\t};\\n\\n\\tmodule.emptydb = async function () {\\n\\t\\tawait module.flushdb();\\n\\t\\tmodule.objectCache.reset();\\n\\t};\\n\\n\\tmodule.exists = async function (key) {\\n\\t\\tif (Array.isArray(key)) {\\n\\t\\t\\tconst batch = module.client.batch();\\n\\t\\t\\tkey.forEach(key =\\u003e batch.exists(key));\\n\\t\\t\\tconst data = await helpers.execBatch(batch);\\n\\t\\t\\t"
+    }
+  ]
+}

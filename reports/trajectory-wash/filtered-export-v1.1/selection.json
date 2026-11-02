@@ -1,0 +1,55 @@
+{
+  "policy": {
+    "min_score": 80.0,
+    "min_evidence": 0.75,
+    "pair_mode": "expand",
+    "exclude_errors": [
+      "command_or_path_unavailable"
+    ],
+    "cohort": "formal_ab",
+    "repository": null,
+    "group_by": "task",
+    "max_per_group": 2,
+    "require_label": true,
+    "limit": 20
+  },
+  "format": "references",
+  "summary": {
+    "n": 20,
+    "retention": 0.018001800180018002,
+    "success": 2,
+    "failure": 18,
+    "unscored": 0,
+    "label_coverage": 1.0,
+    "success_label_retention": 0.0056179775280898875,
+    "failure_label_retention": 0.028125,
+    "success_rate_scored_subset": 0.1,
+    "pairs": 0,
+    "pair_retention": 0.0,
+    "dangling_pairs": 0,
+    "tasks": 12,
+    "repositories": 6,
+    "mean_quality": 99.79718865,
+    "observed_flags": {
+      "tool_nonzero": 70,
+      "test_or_probe_nonzero": 9,
+      "repeat_after_nonzero": 1
+    },
+    "inferred_flags": {
+      "possible_feedback_ignored": 1
+    }
+  },
+  "reasons": {
+    "quality_threshold": 20
+  },
+  "source_manifest": {
+    "/Users/Apple/Projects/trajectory-critic/reports/trajectory-wash/run-v1.1/evaluation.jsonl": {
+      "sha256": "0c5c9e997eba8eb75f713192c551173461851c9429ab84b7448be70afde46a4c",
+      "bytes": 11152468
+    },
+    "/Users/Apple/Projects/trajectory-critic/reports/trajectory-wash/run-v1.1/preferences.jsonl": {
+      "sha256": "9c53fca135bdb9f08830f9f4e5e97902a0ae8150b314a1e8e75fea19ae9a8c11",
+      "bytes": 41064
+    }
+  }
+}

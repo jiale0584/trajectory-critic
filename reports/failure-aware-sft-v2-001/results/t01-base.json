@@ -1,0 +1,98 @@
+{
+  "status": "completed",
+  "task_id": "instance_flipt-io__flipt-524f277313606f8cd29b299617d6565c01642e15",
+  "repository": "flipt-io__flipt",
+  "arm": "base",
+  "reward": 0.0,
+  "summary": {
+    "branch_id": "t01-base",
+    "harbor_job": "tc-failure-aware-sft-v2-001-t01-base",
+    "sandbox_provider": "alibaba-e2b",
+    "trial_id": "instance_flipt-io__flipt-524f277__vKeycnp",
+    "first_resumed_api_call": 1,
+    "final_api_calls": 3,
+    "incremental_calls": 3,
+    "final_cost": 0.0,
+    "incremental_cost": 0.0,
+    "first_effective_modification": null,
+    "first_nonempty_checkpoint_patch": null,
+    "rollout_reward": 0.0,
+    "regrade_reward": 0.0,
+    "resolved": false,
+    "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "termination_reason": "RepeatedFormatError",
+    "request_budget": null,
+    "incremental_usage": null,
+    "artifact_provenance": {
+      "status": "completed",
+      "source": "live_repository_after_agent_exit",
+      "path": "/logs/agent/model.patch",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "truncated": false
+    },
+    "regrade_admitted": true,
+    "restore_seconds": null,
+    "timing": {
+      "rollout_wall_seconds": 518.9366545418743,
+      "restore_seconds": null,
+      "agent_seconds": 372.721548319,
+      "model_seconds": 372.69406370699994,
+      "tool_seconds": 0.0,
+      "patch_export_seconds": 0.1307787501718849,
+      "sandbox_and_harbor_overhead_seconds": 146.0843274727024,
+      "regrade_wall_seconds": 129.50226179114543,
+      "checkpoint_seconds": 0.0,
+      "execution_telemetry": {
+        "schema_version": "are-execution-telemetry-v0.1",
+        "rollout": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 518.9357970829587,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 515.90221,
+            "sandbox_create_ready_seconds": 3.293478,
+            "agent_setup_seconds": 1.411177,
+            "agent_execution_seconds": 383.396215,
+            "verifier_seconds": 127.232224,
+            "harbor_unattributed_seconds": 0.5691160000000082,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "regrade": {
+          "schema_version": "are-execution-telemetry-v0.1",
+          "host_command": {
+            "clock_source": "host_process_time.monotonic",
+            "harbor_command_seconds": 129.49756524991244,
+            "outcome": "completed"
+          },
+          "harbor_trial": {
+            "clock_source": "harbor_trial_wall_clock",
+            "duration_method": "paired timestamps from the same Harbor trial record",
+            "trial_wall_seconds": 127.517787,
+            "sandbox_create_ready_seconds": 1.806762,
+            "agent_setup_seconds": 5.6e-05,
+            "agent_execution_seconds": 0.293586,
+            "verifier_seconds": 125.016542,
+            "harbor_unattributed_seconds": 0.4008409999999998,
+            "cleanup_seconds": null
+          },
+          "events": []
+        },
+        "events": []
+      }
+    },
+    "regrade_only_retry": false,
+    "branch_record_path": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/records/roots/t01-base/root.json"
+  },
+  "raw_trajectory": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base/instance_flipt-io__flipt-524f277__vKeycnp/agent/mini-swe-agent.trajectory.json",
+  "regrade_job": "/Users/Apple/Projects/trajectory-critic/runs/failure-aware-sft-v2-001/evaluation/harbor/jobs/tc-failure-aware-sft-v2-001-t01-base-regrade",
+  "tool_calls": 0,
+  "seconds": 648.4073040485382
+}

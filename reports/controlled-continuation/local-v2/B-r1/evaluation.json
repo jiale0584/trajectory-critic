@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "reward": 0,
+  "returncode": 1,
+  "output": "F\n======================================================================\nFAIL: test_private_sum (__main__.IndependentControlledCase.test_private_sum)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<string>\", line 5, in test_private_sum\nAssertionError: 6 != 5\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n",
+  "grading_source": "independent local unittest after canonical patch replay",
+  "synthetic": true
+}

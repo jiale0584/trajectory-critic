@@ -1,0 +1,7 @@
+{
+  "epoch": 1793210834.570179,
+  "RetCode": 0,
+  "instance_id": "gpu-instance-38e4d58d",
+  "reason": "reuse accepted actual GPU/sandbox evidence; no formal rollout has started",
+  "old_gpu_started": false
+}

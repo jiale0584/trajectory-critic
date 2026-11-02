@@ -1,0 +1,11 @@
+{
+  "dataset": "8702da81749d0851",
+  "hashes_checked": 16,
+  "rows_checked": {
+    "train": 543,
+    "validation": 120,
+    "test": 192
+  },
+  "input_tokenization": "passed",
+  "gpu_verified": false
+}
