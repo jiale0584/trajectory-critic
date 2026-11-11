@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-11",
+  "source_commit": "856fd230d26d7ba99fd082c942a23ce9ecce6ccd",
+  "sanitized_source_commit": "0b0546b7ea30aaf92856b085bf6dbfbe6ed9e855",
+  "source_tree": "4acb4e5cb19ed96617890fd40217b39f6506f238",
+  "sanitized_source_tree": "da19f06a399de91d7642847cfe89bbbdba9e64f4",
+  "files_preserved": 2032,
+  "files_with_deployment_redactions": 276,
+  "replacements": {
+    "ssh_address": 2,
+    "gpu_instance_identifier": 269,
+    "gpu_volume_identifier": 25,
+    "temporary_model_hostname": 87
+  },
+  "redaction_inventory_sha256": "def127cd11a9722a62d7edb6d842397c06df55aeb01fa2fda4fd8448c7f7f535",
+  "inventory_encoding": "SHA256 of UTF-8 json.dumps(per-file rows, sort_keys=True, separators=(',', ':')); each row contains path, before_sha256, after_sha256, in source git ls-tree -r order",
+  "verification": "Every source file and Git file mode retained. Sanitized source bytes equal original bytes after only the declared deployment substitutions. No result, reward, budget, training-step or optimizer-update values changed.",
+  "source_scope": "Original main publication snapshot; raw local research branches and ignored data are not part of this public history.",
+  "email": "Author, committer and tagger metadata use the owner's GitHub noreply address.",
+  "placeholders": "Temporary hostnames and GPU/volume resource IDs use a stable SHA256-derived eight-hex pseudonym; SSH address uses ssh-server.example.invalid. The original values are not included here.",
+  "hash_boundary": "Original research input hashes and the 2026-11-02 publication manifest remain historical provenance. The sanitized Git tree identifies second-pass publication bytes, before subsequent documentation and license additions."
+}

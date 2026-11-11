@@ -28,4 +28,4 @@ The separately retained Boltons and more-itertools fixture licenses are already 
 - `ricdomolm/mini-coder-4b`: the retained author model card reports MIT; <https://huggingface.co/ricdomolm/mini-coder-4b>.
 - Qwen model revisions and their terms are identified in the training/configuration records. Model weights, optimizer checkpoints and complete raw datasets are not distributed in this repository.
 
-The 2026-11-11 cleanup changes deployment identifiers in historical evidence copies only; the accompanying redaction manifest records affected paths and before/after SHA256 values. Original task source hashes continue to identify original research inputs rather than the sanitized evidence copies.
+The 2026-11-11 cleanup changes deployment identifiers in historical evidence copies only; the accompanying redaction manifest records source/sanitized Git trees, replacement counts, and the digest of the locally retained per-file SHA256 audit inventory. Original task source hashes continue to identify original research inputs rather than the sanitized evidence copies.
