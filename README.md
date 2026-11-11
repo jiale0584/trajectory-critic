@@ -136,3 +136,5 @@ python3 -B -m analysis.rtmc_offline --help
 - `main` 是从现有工程整理的独立发布快照；本地研究分支与原提交历史完整保留，未将带风险的历史推送到远程。
 - 密钥由仓库外的 `secrets.env` 提供。模型权重、Optimizer Checkpoint、大型轨迹、云端原始归档和临时日志保留在原本地/既有冷存位置；详见[发布范围](docs/RELEASE_SCOPE.zh-CN.md)。
 - 发布报告中的原始输入哈希用于追溯历史实验，不意味着所有被引用的原始文件都随 GitHub 分发；发布副本的脱敏另有记录。
+- 2026-11-11 经授权进一步脱敏了公开历史中的个人邮箱、SSH 地址、临时模型服务域名和 GPU 实例标识；只替换部署定位信息，不改变训练/评分数值或结论。详见[发布范围](docs/RELEASE_SCOPE.zh-CN.md)。
+- 本地凭据变量名见 [`.env.example`](.env.example)，真实值保存到仓库外的 `~/secrets.env`。随实验保留的上游测试源码与摘录遵循各自许可证，见[第三方说明](THIRD_PARTY_NOTICES.md)。

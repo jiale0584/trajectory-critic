@@ -14,6 +14,26 @@ analysis/*
 !analysis/test_rtmc.py
 .env
 *.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secrets.env
+COLD_STORAGE.md
+# Original archives, runtime logs and model state stay local; tracked evidence is retained.
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.log
+*.safetensors
+*.ckpt
+*.pt
+*.pth
 *.pyc
 .DS_Store
 reports/failure-recovery-v2-001/runner*.log

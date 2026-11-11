@@ -1,0 +1,12 @@
+# Keep all built-in rules. Only reviewed hash fields and the official public
+# provider hostname are exempted; no file, directory, or commit is skipped.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Research provenance SHA1/SHA256 values, not authentication tokens"
+regexTarget = "match"
+regexes = [
+  '''(?i)^(?:tokenizer(?:_config)?\.json|special_tokens_map\.json|added_tokens\.json|api\.rst|tokenizer_sha(?:256)?|tokenizer_revision|state_token_hash)"\s*:\s*"[0-9a-f]{40}(?:[0-9a-f]{24})?"$''',
+  '''^api_hostname"\s*:\s*"api\.cn-hangzhou\.e2b\.fc\.aliyuncs\.com"$''',
+]
